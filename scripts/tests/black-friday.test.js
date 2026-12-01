@@ -76,7 +76,7 @@ teste('oferta no HTML bruto: abertura, valores, passos, regras e assinantes, pal
     'Plano Negócio de R$ 169 por R$ 84,50 na primeira mensalidade',
     'No plano anual, o desconto vale na primeira das mensalidades.',
     'Como usar, em 3 passos',
-    '1 Crie a conta e use a Aura no teste Sem cartão. O teste dura 7 dias contados a partir da sua primeira venda, com limite de 15 dias desde o cadastro.',
+    '1 Crie a conta e use a Aura no teste Sem cartão. O teste dura 15 dias desde o cadastro.',
     '2 Na hora de assinar, escolha o plano Essencial ou Negócio, mensal ou anual.',
     '3 Digite BLACK50 no pagamento Use o campo de cupom do pagamento; o valor com desconto aparece antes de confirmar.',
     'Regras, sem letra miúda',
@@ -100,7 +100,7 @@ teste('fora de propósito: sem contagem regressiva, "últimas vagas", número de
 // ───────────── FAQ = JSON-LD ─────────────
 const FAQ = [
   ['O código vale no plano anual?', 'Sim, na primeira mensalidade; o anual é cobrado mês a mês.'],
-  ['Perco os dias de teste se assinar antes do fim?', 'Sim: ao assinar, o teste termina e a primeira cobrança é feita; por isso, assine quando já tiver visto a Aura funcionar na sua loja. O teste dura 7 dias contados a partir da sua primeira venda, com limite de 15 dias desde o cadastro.'],
+  ['Perco os dias de teste se assinar antes do fim?', 'Sim: ao assinar, o teste termina e a primeira cobrança é feita; por isso, assine quando já tiver visto a Aura funcionar na sua loja. O teste dura 15 dias desde o cadastro.'],
   ['Posso juntar o BLACK50 com outro código?', 'Não: o pagamento aceita um código por vez.'],
   ['Até quando vale?', 'Até 30/11/2026 ou enquanto houver cupons; depois disso o preço volta ao de lista.'],
 ];
