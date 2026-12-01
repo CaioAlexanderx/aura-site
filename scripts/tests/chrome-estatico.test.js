@@ -46,6 +46,11 @@ const template = (v) => {
   return m[1];
 };
 const NAV = template('navHTML');
+// 01/12/2026 (funil): o botão "Criar conta grátis" leva a /comecar?de=<página>.
+// No js/chrome.js o lugar da página é __PAGINA__; no HTML ele vira o nome do
+// arquivo sem .html ("home" na index).
+const nomePagina = (f) => { const n = f.replace(/\.html$/, ''); return n === 'index' ? 'home' : n; };
+const navDe = (f) => NAV.split('__PAGINA__').join(nomePagina(f));
 const FOOTER = template('footerHTML');
 
 const RE_BLOCO = (parte) => new RegExp('<!-- chrome:' + parte + ':start\\b[^>]*-->([\\s\\S]*?)\\n<!-- chrome:' + parte + ':end -->', 'g');
@@ -71,7 +76,7 @@ teste('as 31 páginas do chrome.js (com a home) têm o menu e o rodapé gravados
     const nav = blocos(html, 'nav'), foot = blocos(html, 'footer');
     assert.equal(nav.length, 1, f + ': ' + nav.length + ' bloco(s) de menu');
     assert.equal(foot.length, 1, f + ': ' + foot.length + ' bloco(s) de rodapé');
-    assert.equal(nav[0], NAV, f + ': menu diferente do navHTML do js/chrome.js (rode o script)');
+    assert.equal(nav[0], navDe(f), f + ': menu diferente do navHTML do js/chrome.js (rode o script)');
     assert.equal(foot[0], FOOTER, f + ': rodapé diferente do footerHTML do js/chrome.js (rode o script)');
     assert.equal((html.match(/<nav class="site-nav"/g) || []).length, 1, f + ': menu duplicado');
     assert.equal((html.match(/<footer class="site-footer"/g) || []).length, 1, f + ': rodapé duplicado');
@@ -93,13 +98,15 @@ const SEGMENTOS = [
 ];
 const linksComTexto = (html) => [...html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]*)<\/a>/g)].map((m) => [m[1], m[2].trim()]);
 
-teste('o HTML bruto dessas páginas traz os links das verticais e do produto', () => {
-  const noMenu = ['/negocio', '/studio', '/segmentos', '/planos', '/sobre', '/comecar'];
-  const noRodape = ['/negocio', '/studio', '/planos', '/comparativo', '/erp-para-pequenas-empresas', '/sobre', '/privacidade', '/dpa', ...SEGMENTOS.map((s) => s[0])];
+teste('o HTML bruto dessas páginas traz os links do menu e do rodapé', () => {
+  const noRodape = ['/negocio', '/studio', '/planos', '/comparativo', '/erp-para-pequenas-empresas', '/sobre', '/contato', '/privacidade', '/dpa', ...SEGMENTOS.map((s) => s[0])];
   for (const f of COMPARTILHADAS) {
     const html = read(f);
     const hNav = hrefs(blocos(html, 'nav')[0] || ''), hFoot = hrefs(blocos(html, 'footer')[0] || '');
+    const noMenu = ['/segmentos', '/planos', '/sobre', 'https://app.getaura.com.br', '/comecar?de=' + nomePagina(f)];
     for (const h of noMenu) assert.ok(hNav.includes(h), f + ': menu sem ' + h);
+    for (const h of ['/negocio', '/studio', '/#contato']) assert.ok(!hNav.includes(h), f + ': menu ainda leva a ' + h);
+    assert.ok(!hFoot.includes('/#contato'), f + ': rodapé ainda leva a /#contato');
     for (const h of noRodape) assert.ok(hFoot.includes(h), f + ': rodapé sem ' + h);
   }
 });
@@ -111,13 +118,14 @@ teste('menu e rodapé sem Dojô e sem Jacareí; Segmentos no menu e coluna Segme
     assert.ok(!/Jacare/i.test(html), nome + ' ainda cita Jacareí');
   }
   assert.ok(FOOTER.includes('© 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96'), 'linha de baixo do rodapé');
-  // "Segmentos" entre Verticais e Planos, no computador e no painel do celular
+  // 01/12 (funil): Segmentos · Planos · Sobre · Entrar · "Criar conta grátis", no computador
+  // e no painel do celular; "Verticais" saiu
   const meio = NAV.slice(NAV.indexOf('class="nav-links"'), NAV.indexOf('nav-mobile-toggle'));
   const painel = NAV.slice(NAV.indexOf('nav-mobile-panel'));
   for (const [onde, trecho] of [['menu', meio], ['painel do celular', painel]]) {
-    const iSeg = trecho.indexOf('<a href="/segmentos">Segmentos</a>');
-    assert.ok(iSeg > trecho.indexOf('/studio') && iSeg < trecho.indexOf('href="/planos"'), onde + ': Segmentos fora do lugar');
+    assert.deepEqual(linksComTexto(trecho), [['/segmentos', 'Segmentos'], ['/planos', 'Planos'], ['/sobre', 'Sobre'], ['https://app.getaura.com.br', 'Entrar'], ['/comecar?de=__PAGINA__', 'Criar conta grátis']], onde);
   }
+  assert.ok(!/Verticais|nav-dropdown/.test(NAV), 'o menu ainda tem Verticais');
   const seg = FOOTER.slice(FOOTER.indexOf('<div class="footer-seg">'));
   assert.deepEqual(linksComTexto(seg.slice(0, seg.indexOf('<h5>Produto</h5>'))), SEGMENTOS);
   for (const [href] of SEGMENTOS) assert.ok(fs.existsSync(path.join(ROOT, href.slice(1) + '.html')), 'sem página para ' + href);
@@ -143,7 +151,7 @@ teste('Studio e Dojô seguem com menu e rodapé próprios no HTML; a home leva �
 
 teste('a demo da pele 2026 usa o mesmo menu e rodapé', () => {
   const html = read('_skin-2026-demo.html');
-  assert.deepEqual(blocos(html, 'nav'), [NAV]);
+  assert.deepEqual(blocos(html, 'nav'), [navDe('_skin-2026-demo.html')]);
   assert.deepEqual(blocos(html, 'footer'), [FOOTER]);
 });
 
@@ -215,7 +223,7 @@ teste('js/chrome.js: com o menu e o rodapé já na página, não injeta de novo'
 
 teste('js/chrome.js: sem o bloco (página antiga ou em cache), injeta como antes', () => {
   const m = rodaChrome([]);
-  assert.equal(m.nav.html, NAV);
+  assert.equal(m.nav.html, navDe('index.html'), 'sem endereço, a página vale "home"');
   assert.equal(m.footer.html, FOOTER);
 });
 

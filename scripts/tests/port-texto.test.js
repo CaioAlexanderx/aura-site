@@ -102,6 +102,58 @@ for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
   });
 }
 
+// ───────────── a base só mudou no menu e no rodapé (01/12/2026) ─────────────
+// Em 01/12 o menu mudou (pacote do piloto do funil) e o extrator passou a
+// deixar o menu e o rodapé gravados pelo inject-chrome.py fora da base. A base
+// foi regravada nas páginas com esse bloco. Prova de que só saiu o menu e o
+// rodapé: a base de cada página não redesenhada é a base do commit em que foi
+// gravada (BASE_COMMIT) menos o texto, os links e os alt do menu e do rodapé
+// do js/chrome.js daquele commit; o resto (meta e JSON-LD) é igual. Precisa do
+// histórico do git; sem ele (clone raso), o teste avisa e passa.
+const { spawnSync } = require('node:child_process');
+const BASE_COMMIT = '7a960c0';
+const git = (...args) => spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
+const tira = (lista, trecho) => {
+  if (!trecho.length) return lista;
+  for (let i = 0; i + trecho.length <= lista.length; i++) {
+    if (trecho.every((x, k) => lista[i + k] === x)) return [...lista.slice(0, i), ...lista.slice(i + trecho.length)];
+  }
+  throw new Error('trecho do menu/rodapé não achado: ' + JSON.stringify(trecho.slice(0, 3)));
+};
+
+teste(`a base das páginas não redesenhadas = base de ${BASE_COMMIT} sem o menu e o rodapé`, () => {
+  const tem = git('cat-file', '-e', BASE_COMMIT + '^{commit}');
+  if (tem.status !== 0) { console.log(`       (sem o commit ${BASE_COMMIT} no histórico: pulado)`); return; }
+  const chromeAntes = git('show', BASE_COMMIT + ':js/chrome.js').stdout;
+  const bloco = (v) => P.extrair('<body>' + chromeAntes.match(new RegExp('const ' + v + ' = `([\\s\\S]*?)`;'))[1] + '</body>');
+  const nav = bloco('navHTML'), foot = bloco('footerHTML');
+  let comMenu = 0;
+  for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
+    const antes = JSON.parse(git('show', `${BASE_COMMIT}:scripts/tests/port-base/${f.replace(/\.html$/, '')}.json`).stdout);
+    const agora = P.lerBase(f);
+    const temBloco = fs.readFileSync(path.join(ROOT, f), 'utf8').includes('<!-- chrome:nav:start');
+    if (!temBloco) { assert.deepEqual(agora, antes, f + ': página sem o menu do chrome.js, a base não podia mudar'); continue; }
+    comMenu++;
+    assert.ok(antes.texto.includes(nav.texto) && antes.texto.includes(foot.texto), f + ': base antiga sem o menu ou o rodapé');
+    const esperado = {
+      ...antes,
+      texto: antes.texto.replace(nav.texto, ' ').replace(foot.texto, ' ').replace(/\s+/g, ' ').trim(),
+      hrefs: tira(tira(antes.hrefs, nav.hrefs), foot.hrefs),
+      alts: tira(tira(antes.alts, nav.alts), foot.alts),
+    };
+    assert.deepEqual(agora, esperado, f + ': a base mudou fora do menu e do rodapé');
+  }
+  assert.equal(comMenu, 29, 'páginas não redesenhadas com o menu do chrome.js');
+});
+
+teste('extrator: menu e rodapé do inject-chrome.py ficam fora do conteúdo', () => {
+  const r = P.extrair('<body><!-- chrome:nav:start (x) -->\n<nav><a href="/planos">Planos</a></nav>\n<!-- chrome:nav:end --><p>meio</p><!-- chrome:footer:start (x) --><footer>pé<img alt="A"></footer>\n<!-- chrome:footer:end --></body>');
+  assert.equal(r.texto, 'meio');
+  assert.deepEqual(r.hrefs, []);
+  assert.deepEqual(r.alts, []);
+  assert.deepEqual(r.chrome, { texto: 'Planos pé', hrefs: ['/planos'], alts: ['A'] });
+});
+
 // Nas redesenhadas, toda tela real (capítulo .fig e tela de comando da home,
 // .tela da página de segmento) leva o selo "Conta de demonstração".
 teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () => {

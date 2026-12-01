@@ -6,6 +6,13 @@
    scripts/inject-chrome.py copia os dois para o HTML de cada página
    (buscadores e IAs leem sem rodar JS). Mudou aqui? Rode o script e
    commite os HTML; o teste scripts/tests/chrome-estatico.test.js confere.
+
+   01/12/2026 (funil, aprovado pelo Caio): menu com Segmentos, Planos,
+   Sobre, Entrar e o botão "Criar conta grátis"; "Verticais" saiu (o Studio
+   virou cartão de segmento na home e o Dojô saiu do site). O botão leva a
+   /comecar?de=<página atual>: no HTML o inject-chrome.py troca __PAGINA__
+   pelo nome da página ("home" na home); aqui, na injeção de reserva, a troca
+   sai do endereço. O "Quero que me chamem" do rodapé leva a /contato.
    ========================================================= */
 (function() {
   const navHTML = `
@@ -15,36 +22,22 @@
     <span class="brand-name">Aura</span>
   </a>
   <div class="nav-links">
-    <a href="/">Início</a>
-    <div class="nav-dropdown">
-      <button>Verticais ▾</button>
-      <div class="nav-dropdown-panel">
-        <a class="nav-dropdown-item" href="/negocio" style="--v-accent:#7c3aed; --v-glow:rgba(124,58,237,0.4)"><span class="v-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4l8 16H4z"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/></svg></span><span><div class="v-name">Aura Negócio</div><div class="v-tag">Carro-chefe · varejo geral</div></span></a>
-        <a class="nav-dropdown-item" href="/studio" style="--v-accent:#E11D74; --v-glow:rgba(225,29,116,0.4)"><span class="v-mark v-mark-img"><img src="/assets/studio/app-icon.svg" alt="" width="34" height="34"></span><span><div class="v-name">Aura Studio</div><div class="v-tag">Customização, impressão, ateliês</div></span></a>
-      </div>
-    </div>
     <a href="/segmentos">Segmentos</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
-    <a href="/#contato">Contato</a>
     <span class="nav-cta-row">
       <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Entrar</a>
-      <a href="/comecar" class="btn btn-primary btn-sm">Começar grátis</a>
+      <a href="/comecar?de=__PAGINA__" class="btn btn-primary btn-sm">Criar conta grátis</a>
     </span>
   </div>
   <button class="nav-mobile-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
   <div class="nav-mobile-panel">
-    <a href="/">Início</a>
-    <div class="nav-mobile-section">Verticais</div>
-    <a href="/negocio" class="nav-mobile-vert"><span class="vdot" style="background:#7c3aed"></span>Aura Negócio</a>
-    <a href="/studio" class="nav-mobile-vert"><span class="vdot" style="background:#E11D74"></span>Aura Studio</a>
     <a href="/segmentos">Segmentos</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
-    <a href="/#contato">Contato</a>
     <div class="nav-mobile-ctas">
       <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Entrar</a>
-      <a href="/comecar" class="btn btn-primary btn-lg">Começar grátis</a>
+      <a href="/comecar?de=__PAGINA__" class="btn btn-primary btn-lg">Criar conta grátis</a>
     </div>
   </div>
 </nav>`;
@@ -81,7 +74,7 @@
       </div>
       <div>
         <h5>Contato</h5>
-        <a href="https://wa.me/5511956305269" target="_blank" rel="noopener">(11) 95630-5269</a><a href="/#contato">Quero que me chamem</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+        <a href="https://wa.me/5511956305269" target="_blank" rel="noopener">(11) 95630-5269</a><a href="/contato">Quero que me chamem</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -103,13 +96,20 @@
   // <!-- chrome:nav:start --> ... <!-- chrome:nav:end -->). Se a página já
   // tem .site-nav / .site-footer, não injeta de novo: só tira um data-mount
   // que tenha sobrado. A injeção fica de reserva para página sem o bloco.
+  // Nome da página para o de= do botão: "/" -> "home"; "/planos" ou "/planos.html" -> "planos".
+  const paginaAtual = () => {
+    const p = (typeof location !== 'undefined' && location.pathname) || '/';
+    const nome = p.replace(/^.*\//, '').replace(/\.html$/, '');
+    return !nome || nome === 'index' ? 'home' : nome;
+  };
+  const pagina = paginaAtual();
   const fill = (mountSel, presentSel, html) => {
     const mount = document.querySelector(mountSel);
     if (!mount) return;
     if (presentSel && document.querySelector(presentSel)) mount.remove();
     else mount.outerHTML = html;
   };
-  fill('[data-mount="nav"]', '.site-nav', navHTML);
+  fill('[data-mount="nav"]', '.site-nav', navHTML.split('__PAGINA__').join(pagina));
   fill('[data-mount="footer"]', '.site-footer', footerHTML);
   fill('[data-mount="wa"]', null, waHTML);
 })();

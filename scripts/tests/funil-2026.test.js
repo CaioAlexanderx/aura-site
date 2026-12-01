@@ -29,12 +29,17 @@ const PAGINAS = {
   'index.html': {
     blocos: ['home-topo', 'home-segmentos', 'home-dentro', 'home-preco', 'home-faq', 'home-fim'],
     comecar: '/comecar?de=home',
-    whatsapp: 'Oi! Vim pelo site da Aura e queria conhecer o sistema.',
+    // data-texto do link -> mensagem (pacote do piloto aprovado pelo Caio, 01/12)
+    whatsapp: { 'home-whatsapp': 'Oi! Vim pela página inicial do site da Aura e queria conhecer o sistema.' },
   },
   'sistema-para-loja-de-roupas.html': {
     blocos: ['roupas-1-topo', 'roupas-2-tela', 'roupas-3-funcoes', 'roupas-4-ativacao', 'roupas-5-plano', 'roupas-6-diferencial', 'roupas-7-faq', 'roupas-8-fecho'],
     comecar: '/comecar?ramo=varejo&de=sistema-para-loja-de-roupas',
-    whatsapp: 'Oi! Vim pela página de roupas do site da Aura e queria entender a grade.',
+    whatsapp: {
+      'roupas-1-whatsapp': 'Oi! Vim pela página de lojas de roupas do site da Aura e queria entender como funciona a grade.',
+      'roupas-8-whatsapp': 'Oi! Vim pela página de lojas de roupas do site da Aura e queria tirar uma dúvida antes de criar a conta.',
+      'roupas-whatsapp': 'Oi! Vim pela página de lojas de roupas do site da Aura e queria falar com alguém da equipe.',
+    },
   },
 };
 
@@ -63,7 +68,7 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
     const main = body.slice(body.indexOf('<main>'), body.indexOf('</main>'));
     for (const m of main.matchAll(/<(h1|h2|h3)\b([^>]*)>/g)) assert.match(m[2], /data-texto="/, `<${m[1]}> sem data-texto: ${m[0]}`);
     for (const m of main.matchAll(/<p\b([^>]*)>/g)) {
-      if (/class="(selo|segs-mais)"/.test(m[1])) continue; // selo da tela e o link de "todos os segmentos" (que tem o seu)
+      if (/class="(selo|segs-mais|comp-l)"/.test(m[1])) continue; // selo da tela e o link de "todos os segmentos" (que tem o seu)
       assert.match(m[1], /data-texto="/, 'parágrafo sem data-texto: ' + m[0]);
     }
   });
@@ -80,14 +85,12 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
     for (const m of body.matchAll(/<(a|button)\b[^>]*>([\s\S]*?)<\/\1>/g)) assert.ok(!/\bdias?\b/i.test(semTags(m[2])), 'botão com dias: ' + semTags(m[2]));
   });
 
-  teste(`${f}: WhatsApp com a origem no texto da mensagem`, () => {
-    const was = [...body.matchAll(/href="https:\/\/wa\.me\/5511956305269\?text=([^"]+)"/g)].map((m) => decodeURIComponent(m[1]));
-    assert.ok(was.length >= 1);
-    for (const t of was) assert.equal(t, cfg.whatsapp);
-    if (f === 'index.html') {
-      assert.equal(was.length, 1, 'na home o WhatsApp fica só no botão do canto');
-      assert.match(body, /<a class="wa" href="https:\/\/wa\.me\//);
-    }
+  teste(`${f}: WhatsApp com a origem no texto da mensagem, uma mensagem por lugar`, () => {
+    const was = [...body.matchAll(/<a\b[^>]*href="https:\/\/wa\.me\/5511956305269\?text=([^"]+)"[^>]*>/g)]
+      .map((m) => [(m[0].match(/data-texto="([^"]+)"/) || [])[1], decodeURIComponent(m[1])]);
+    assert.deepEqual(Object.fromEntries(was), cfg.whatsapp);
+    assert.equal(was.length, Object.keys(cfg.whatsapp).length, 'link de WhatsApp sem data-texto ou repetido');
+    if (f === 'index.html') assert.match(body, /<a class="wa" href="https:\/\/wa\.me\//, 'na home o WhatsApp fica só no botão do canto');
   });
 
   teste(`${f}: FAQ do HTML = FAQPage do JSON-LD`, () => {
@@ -115,7 +118,7 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
   });
 }
 
-teste('roupas: o plano indicado tem o preço e os itens do js/plans-data.js', () => {
+teste('roupas: "Quanto custa" com Essencial e Negócio lado a lado, preços do js/plans-data.js', () => {
   const ctx = { window: {} };
   vm.runInNewContext(read('js/plans-data.js'), ctx);
   const planos = ctx.window.AURA_PLANS;
@@ -123,19 +126,16 @@ teste('roupas: o plano indicado tem o preço e os itens do js/plans-data.js', ()
   const anual = (m) => Math.round(m * (5 / 6) * 100) / 100;
   const html = read('sistema-para-loja-de-roupas.html');
   const bloco = html.slice(html.indexOf('id="roupas-5-plano"'), html.indexOf('id="roupas-6-diferencial"'));
-  const card = bloco.match(/<div class="pc[^"]*" data-plano="([a-z]+)">([\s\S]*?)<\/div>\s*<\/div>/);
-  assert.ok(card, 'sem o cartão do plano');
-  const p = planos[card[1]];
-  assert.ok(p, 'plano desconhecido: ' + card[1]);
-  const txt = semTags(card[2]);
-  assert.ok(txt.includes(p.label), 'nome');
-  assert.ok(txt.includes(br(anual(p.price)) + ' /mês'), 'preço anual ' + br(anual(p.price)));
-  assert.ok(txt.includes(br(p.price) + '/mês no mensal'), 'preço mensal ' + br(p.price));
-  const itens = [...card[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => semTags(m[1]));
-  assert.ok(itens.length >= 4);
-  for (const i of itens) assert.ok(p.features.includes(i), 'item fora do plans-data.js: ' + i);
-  const neg = planos.negocio;
-  assert.ok(txt.includes(br(anual(neg.price)) + '/mês no anual, ou ' + br(neg.price) + ' no mensal'), 'linha do Negócio');
+  const cards = [...bloco.matchAll(/<div class="pc[^"]*" data-plano="([a-z]+)">([\s\S]*?)<\/ul>/g)];
+  assert.deepEqual(cards.map((c) => c[1]), ['essencial', 'negocio']);
+  for (const [, k, corpo] of cards) {
+    const p = planos[k];
+    assert.match(corpo, new RegExp('data-texto="roupas-5-' + k + '-nome">' + p.label + '<'));
+    const preco = semTags(corpo.match(new RegExp('data-texto="roupas-5-' + k + '-preco">([^]*?)</p>'))[1]);
+    assert.equal(preco, br(anual(p.price)) + '/mês no plano anual, ou ' + br(p.price) + ' no mensal', k);
+  }
+  assert.match(semTags(bloco), /O anual é cobrado mês a mês, sem fidelidade\./);
+  assert.match(bloco, /<a class="comp" href="\/planos" data-texto="roupas-5-link">Comparar os planos →<\/a>/);
 });
 
 teste('home: os dois preços do topo da seção de preço batem com o js/plans-data.js', () => {

@@ -13,6 +13,11 @@
      - jsonld: cada bloco <script type="application/ld+json">, já como JSON;
      - alts: o alt de cada <img>, em ordem (alt vazio também conta).
 
+   O menu e o rodapé gravados pelo scripts/inject-chrome.py (entre os
+   marcadores <!-- chrome:*:start/end -->) ficam fora: vêm do js/chrome.js,
+   iguais em todas as páginas, e o chrome-estatico.test.js os confere. Mudar o
+   menu não mexe na base (01/12/2026; antes disso a base os incluía).
+
    E compara com a base gravada em scripts/tests/port-base/<slug>.json.
 
    Acréscimo visual permitido: um elemento com o atributo data-port-extra sai
@@ -94,7 +99,12 @@ function tokens(html) {
   const out = [];
   let i = 0;
   while (i < html.length) {
-    if (html.startsWith('<!--', i)) { const f = html.indexOf('-->', i + 4); i = f < 0 ? html.length : f + 3; continue; }
+    if (html.startsWith('<!--', i)) {
+      const f = html.indexOf('-->', i + 4);
+      const c = /^<!--\s*chrome:(nav|footer):(start|end)/.exec(html.slice(i, i + 40));
+      if (c) out.push({ tipo: 'chrome', parte: c[1], abre: c[2] === 'start' });
+      i = f < 0 ? html.length : f + 3; continue;
+    }
     if (html[i] === '<' && /[a-zA-Z/!]/.test(html[i + 1] || '')) {
       if (html[i + 1] === '!') { const f = html.indexOf('>', i); i = f < 0 ? html.length : f + 1; continue; } // doctype
       const fecha = html[i + 1] === '/';
@@ -127,14 +137,21 @@ function tokens(html) {
 
 // Extrai o conteúdo de uma página (string HTML).
 function extrair(html) {
-  const r = { meta: {}, jsonld: [], texto: '', hrefs: [], alts: [], extras: [] };
+  const r = { meta: {}, jsonld: [], texto: '', hrefs: [], alts: [], extras: [], chrome: { texto: '', hrefs: [], alts: [] } };
   const pilha = []; // {nome, extra}
   let noBody = false;
   let partes = [];
   let extraAtual = null; // {nivel, partes, links}
-  const sep = () => { (extraAtual ? extraAtual.partes : partes).push(' '); };
+  // Menu e rodapé gravados pelo inject-chrome.py (entre <!-- chrome:*:start --> e
+  // <!-- chrome:*:end -->) não são conteúdo da página: vêm do js/chrome.js, iguais
+  // em todas, e o chrome-estatico.test.js os confere. Vão para r.chrome, fora da base.
+  let emChrome = false;
+  const chromePartes = [];
+  const destino = () => (extraAtual ? extraAtual.partes : (emChrome ? chromePartes : partes));
+  const sep = () => { destino().push(' '); };
 
   for (const t of tokens(html)) {
+    if (t.tipo === 'chrome') { if (noBody) sep(); emChrome = t.abre; continue; }
     const dentroExtra = !!extraAtual;
     if (t.tipo === 'abre') {
       const a = t.attrs;
@@ -144,8 +161,8 @@ function extrair(html) {
         if (chave && (chave === 'description' || /^og:/.test(chave) || /^twitter:/.test(chave))) r.meta[chave] = normalizar(a.content || '');
       }
       if (t.nome === 'link' && /(^|\s)canonical(\s|$)/i.test(a.rel || '')) r.meta.canonical = a.href || '';
-      if (!dentroExtra && (t.nome === 'a' || t.nome === 'area') && 'href' in a) r.hrefs.push(a.href);
-      if (!dentroExtra && t.nome === 'img') r.alts.push('alt' in a ? normalizar(a.alt) : null);
+      if (!dentroExtra && (t.nome === 'a' || t.nome === 'area') && 'href' in a) (emChrome ? r.chrome.hrefs : r.hrefs).push(a.href);
+      if (!dentroExtra && t.nome === 'img') (emChrome ? r.chrome.alts : r.alts).push('alt' in a ? normalizar(a.alt) : null);
       if (dentroExtra && ((t.nome === 'a' && 'href' in a) || t.nome === 'img')) extraAtual.proibido = true;
       if (noBody && !INLINE.has(t.nome)) sep();
       if (!VOID.has(t.nome)) {
@@ -176,15 +193,16 @@ function extrair(html) {
           try { r.jsonld.push(JSON.parse(t.texto)); } catch (e) { r.jsonld.push({ erro: 'JSON-LD inválido: ' + e.message }); }
         }
       }
-      if (t.nome === 'textarea' && noBody) (extraAtual ? extraAtual.partes : partes).push(decodificar(t.texto));
+      if (t.nome === 'textarea' && noBody) destino().push(decodificar(t.texto));
       continue;
     }
     if (t.tipo === 'texto' && noBody) {
       if (pilha.some((p) => SEM_TEXTO.has(p.nome))) continue;
-      (extraAtual ? extraAtual.partes : partes).push(decodificar(t.texto));
+      destino().push(decodificar(t.texto));
     }
   }
   r.texto = normalizar(partes.join(''));
+  r.chrome.texto = normalizar(chromePartes.join(''));
   return r;
 }
 

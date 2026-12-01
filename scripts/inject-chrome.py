@@ -82,17 +82,31 @@ def block_re(part):
     return re.compile(r"<!-- chrome:" + part + r":start\b.*?-->.*?" + re.escape(end_marker(part)), re.S)
 
 
-def render(part, tpl):
+# 01/12/2026 (funil): o botao "Criar conta gratis" do menu leva a
+# /comecar?de=<pagina atual>. No template ele esta como __PAGINA__; aqui vira o
+# nome do arquivo sem .html ("home" na index), o mesmo que o js/chrome.js
+# calcula do endereco na injecao de reserva.
+PAGINA = "__PAGINA__"
+
+
+def nome_pagina(fname):
+    nome = os.path.basename(fname)
+    if nome.endswith(".html"):
+        nome = nome[:-5]
+    return "home" if nome in ("", "index") else nome
+
+
+def render(part, tpl, fname=""):
     # O template comeca com "\n" e termina na tag de fechamento, como no
     # outerHTML que o chrome.js faz: a arvore fica a mesma de antes.
-    return start_marker(part) + tpl + "\n" + end_marker(part)
+    return start_marker(part) + tpl.replace(PAGINA, nome_pagina(fname)) + "\n" + end_marker(part)
 
 
-def apply(src, tpls):
+def apply(src, tpls, fname=""):
     """Devolve o HTML com os blocos gravados (ou o mesmo HTML, se nao for o caso)."""
     new = src
     for part, _ in PARTS:
-        block = render(part, tpls[part])
+        block = render(part, tpls[part], fname)
         rx = block_re(part)
         if rx.search(new):
             new = rx.sub(lambda _: block, new, count=1)
@@ -120,7 +134,7 @@ def main():
     for f in files:
         path = os.path.join(ROOT, f)
         src = open(path, encoding="utf-8", newline="").read()
-        new = apply(src, tpls)
+        new = apply(src, tpls, f)
         has = all(block_re(p).search(new) for p, _ in PARTS)
         done += has
         if new != src:
