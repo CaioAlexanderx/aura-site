@@ -149,6 +149,15 @@ h2 em{font-style:normal;color:var(--acc2)}
 /* ---- WhatsApp fixo no canto: sólido, fora do vidro ---- */
 .wa{position:fixed;z-index:55;right:max(16px,env(safe-area-inset-right,0px));bottom:max(16px,env(safe-area-inset-bottom,0px));display:grid;place-items:center;width:48px;height:48px;border-radius:50%;color:#f3efff;background:rgba(22,14,52,.94);border:1px solid rgba(230,226,244,.3);box-shadow:0 10px 26px rgba(3,0,20,.5),inset 0 1px 0 rgba(255,255,255,.22)}
 
+/* ---- recortes das telas reais (01/12, "recortes focados"): cada recorte no tamanho real do app
+   (largura CSS = pixels da captura 2x ÷ 2, nunca maior); no celular, até 100% da coluna.
+   <img srcset 1x/2x> com width e height (sem salto de layout). Moldura de vidro fina, selo de demonstração. ---- */
+.recorte{margin:0;display:flex;flex-direction:column;align-items:flex-start;justify-self:start;width:fit-content;min-width:0;max-width:100%}
+.recorte .moldura{display:block;max-width:100%;border-radius:18px;overflow:hidden;border:1px solid var(--gb);background:#0b0a10;box-shadow:var(--sh),0 0 0 6px var(--g2)}
+.recorte img{display:block;max-width:100%;height:auto}
+.recorte figcaption{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 18px;width:100%;margin-top:14px}
+.recorte .leg{font-size:15px;font-weight:600;line-height:1.35;color:var(--ink)}
+
 /* ---- vidro (moldura e rótulo; nunca em texto longo, preço ou cadastro) ---- */
 .glass{background:linear-gradient(160deg,var(--g1),var(--g2));border:1px solid var(--gb);box-shadow:var(--sh),inset 0 1px 0 var(--hi)}
 

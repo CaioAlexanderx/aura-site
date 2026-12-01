@@ -9,8 +9,8 @@
    Capturas: arquivos em assets/capturas (as mesmas da v2, que vinham
    embutidas em base64). Computador e celular; a de celular entra até 560 px.
    ========================================================= */
-.pg-home{--i-caixa:url("../assets/capturas/caixa.webp");--i-nfce:url("../assets/capturas/nfce.webp");--i-crediario:url("../assets/capturas/crediario.webp");--i-estoque:url("../assets/capturas/estoque.webp");
-  --i-caixa-m:url("../assets/capturas/caixa-cel.webp");--i-nfce-m:url("../assets/capturas/nfce-cel.webp");--i-crediario-m:url("../assets/capturas/crediario-cel.webp");--i-estoque-m:url("../assets/capturas/estoque-cel.webp")}
+.pg-home{--i-caixa:url("../assets/capturas/caixa.webp");--i-nfce:url("../assets/capturas/nfce-emitir-2x.webp");--i-crediario:url("../assets/capturas/crediario.webp");--i-estoque:url("../assets/capturas/estoque.webp");
+  --i-caixa-m:url("../assets/capturas/caixa-cel.webp");--i-nfce-m:url("../assets/capturas/nfce-emitir-2x.webp");--i-crediario-m:url("../assets/capturas/crediario-cel.webp");--i-estoque-m:url("../assets/capturas/estoque-cel.webp")}
 
 /* ---------- tipografia editorial da v2 ---------- */
 .pg-home .sec{padding:clamp(80px,11vw,150px) 0}
@@ -130,13 +130,14 @@
 
 /* ---- telas reais: sempre na escala 1 ou maior, sem filtro por cima, recorte pela borda de um bloco ---- */
 .k-caixa{--img:var(--i-caixa);--nw:1553;--nh:707;--oy:290;--vw:960}
-.k-nfce{--img:var(--i-nfce);--nw:1120;--nh:710;--oy:30;--vw:960}
+/* nota fiscal (01/12): o recorte novo, no tamanho real e centrado na tela de comando */
+.k-nfce{--img:var(--i-nfce);--nw:449;--nh:399;--oy:0;--vw:99999;--ax:50}
 .k-crediario{--img:var(--i-crediario);--nw:1222;--nh:523;--oy:68;--vw:830}
 .k-estoque{--img:var(--i-estoque);--nw:1475;--nh:768;--oy:355;--vw:900}
 .shot{position:absolute;left:calc(var(--ax,0) * 1%);top:0;width:max(calc(100% * var(--nw) / var(--vw,var(--nw))),calc(var(--nw) * 1px));aspect-ratio:var(--nw)/var(--nh);background-image:var(--img);background-size:100% 100%;transform:translate(calc(var(--ax,0) * -1%),calc(var(--oy) / var(--nh) * -100%))}
 @media (max-width:560px){
   .k-caixa{--img:var(--i-caixa-m);--nw:375;--nh:480;--oy:0}
-  .k-nfce{--img:var(--i-nfce-m);--nw:375;--nh:648;--oy:155}
+  .k-nfce{--img:var(--i-nfce-m);--nw:375;--nh:333;--oy:0}
   .k-crediario{--img:var(--i-crediario-m);--nw:375;--nh:415;--oy:0}
   .k-estoque{--img:var(--i-estoque-m);--nw:375;--nh:340;--oy:0}
   .shot{--ax:50;--vw:var(--nw)}
@@ -145,6 +146,8 @@
 /* ---- a tela de comando: diálogo modal, sólido; nasce do rótulo tocado ---- */
 .hud{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;visibility:hidden;pointer-events:none;transition:visibility 0s .3s}
 .hud.open{visibility:visible;pointer-events:auto;transition-delay:0s}
+/* as telas inteiras da tela de comando só baixam quando ela abre (fechada, nada de imagem na primeira tela) */
+.hud:not(.open) .shot{background-image:none}
 .hud-bd{position:absolute;inset:0;background:rgba(4,2,15,.64);opacity:0;transition:opacity .2s}
 .hud.open .hud-bd{opacity:1}
 .hud-p{position:relative;display:flex;flex-direction:column;width:min(1000px,100%);max-height:calc(100vh - 32px);max-height:calc(100svh - 32px);border-radius:24px;color:#f3efff;background:linear-gradient(168deg,#2b2057 0%,#17103a 30%,#0c0722 100%);border:1px solid rgba(230,226,244,.36);box-shadow:0 34px 90px rgba(3,0,20,.7),0 0 0 1px rgba(124,58,237,.35),inset 0 1px 0 rgba(255,255,255,.26);opacity:0;transform:scale(.16);transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .24s}
@@ -202,23 +205,19 @@
 
 /* =====================================================================
    03 · POR DENTRO (v2): quatro capítulos com tela real.
-   FUNIL: selo "Conta de demonstração" em cada moldura (a v2 tinha só no rótulo da seção).
+   FUNIL: cada capítulo com um recorte focado no tamanho real do app (.recorte, no vidro.css),
+   com legenda e o selo "Conta de demonstração".
    ===================================================================== */
 .chap{margin-top:clamp(56px,8vw,110px);align-items:center}
 .chap .t{grid-column:1 / span 4;display:flex;flex-direction:column;gap:14px}
-.chap .fig{grid-column:5 / -1}
 .chap .n{position:relative;font-size:clamp(70px,9vw,132px);font-weight:800;letter-spacing:-.07em;line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--acc);opacity:.9}
 .chap .n::after{content:attr(data-n);position:absolute;left:0;top:0;color:var(--acc);opacity:0}
 .chap h3{font-size:clamp(28px,3.6vw,46px);letter-spacing:-.04em}
 .chap p{color:var(--ink2);max-width:36ch}
 .chap .meta{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:14px;border-top:1px solid var(--rule)}
-.fig{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:var(--ar,16/10);background:#0b0a10;box-shadow:var(--sh);border:1px solid var(--gb)}
-@media (min-width:561px){.fig .k-caixa{--vw:638;--oy:373;--pan:0}.fig.f-caixa{--ar:1.91}.fig .k-nfce{--vw:700;--ax:5.5;--oy:170}.fig.f-nfce{--ar:2.26}.fig .k-crediario{--vw:610;--oy:304}.fig.f-crediario{--ar:2.785}.fig .k-estoque{--vw:705;--oy:458}.fig.f-estoque{--ar:2.274}}
-@media (max-width:560px){.chap .fig{--ar:375/500;margin-left:calc(var(--gl) * -1);margin-right:calc(var(--gr) * -1);border-radius:0;border-left:0;border-right:0}.chap .fig.f-caixa{--ar:375/480}.chap .fig.f-nfce{--ar:375/493}.chap .fig.f-crediario{--ar:375/415}.chap .fig.f-estoque{--ar:375/340}}
-.fig .cap{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
-.fig .cap span{padding:7px 13px;border-radius:999px;font:500 12px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#f3efff;background:rgba(10,6,28,.86);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
-.fig .cap .demo{margin-left:auto;background:rgba(10,6,28,.92)}
-@media (max-width:860px){.chap .t,.chap .fig{grid-column:1 / -1}.chap .fig{margin-top:22px}}
+.chap .recorte{grid-column:5 / -1}
+.chap .bate{color:var(--ink);font-weight:600}
+@media (max-width:860px){.chap .t,.chap .recorte{grid-column:1 / -1}.chap .recorte{margin-top:22px}}
 
 /* =====================================================================
    04 · PREÇO (v2). Preço fora do vidro. FUNIL: os dois planos na mesma base
@@ -272,7 +271,6 @@
 
 /* ================= MOVIMENTO (só transform e opacity; exceção: o brilho do título) ================= */
 @keyframes drift{from{transform:translate3d(0,var(--amp),0)}to{transform:translate3d(0,calc(var(--amp) * -1),0)}}
-@keyframes pan{from{transform:translate(calc(var(--ax,0) * -1%),calc(var(--oy) / var(--nh) * -100%))}to{transform:translate(calc(var(--ax,0) * -1%),calc((var(--oy) + var(--pan,0)) / var(--nh) * -100%))}}
 @keyframes turn{to{transform:rotate(360deg)}}
 @keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
 @keyframes orbit{from{transform:rotate(262deg)}to{transform:rotate(622deg)}}
@@ -291,7 +289,6 @@
 @keyframes some-sat{to{opacity:0}}
 @supports (animation-timeline:view()){
   .bgfx i{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
-  .fig .shot.pan{animation:pan linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
   .chap .n::after{animation:surge linear both;animation-timeline:view();animation-range:entry 80% cover 45%}
   .seg{animation:rise cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% entry 70%}
   .orbl,.orbr{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%;--amp:8%}

@@ -191,7 +191,8 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
     const selos = (html.match(/>Conta de demonstração</g) || []).length;
     const molduras = (html.match(/<div class="fig f-[a-z]+"/g) || []).length // home: capítulos
       + (html.match(/<div class="tela t-[a-z]+/g) || []).length              // segmento: telas
-      + (html.match(/<div class="hud-p"/g) || []).length;                    // home: tela de comando
+      + (html.match(/<div class="hud-p"/g) || []).length                     // home: tela de comando
+      + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     assert.ok(molduras >= 1, f + ' sem tela real');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }

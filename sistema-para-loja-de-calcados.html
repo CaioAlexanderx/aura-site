@@ -27,7 +27,6 @@
 -->
 <link rel="stylesheet" href="css/vidro.css">
 <link rel="stylesheet" href="css/vidro-segmento.css">
-<link rel="stylesheet" href="css/previa.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -166,7 +165,7 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
 <section class="sec lock vis" data-tone="dark" data-eff="dark" id="calcados-1-topo" data-bloco="calcados-1-topo"><div class="vf">
   <div class="site" id="site">
     <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
-    <div class="hero">
+    <div class="hero sem-amostra">
       <div class="txt">
         <div class="marca">
           <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
@@ -197,17 +196,12 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
           <p class="fino" data-texto="calcados-1-fino">15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade.</p>
         </div></div>
       </div>
-      <!-- amostra da grade na primeira dobra: só no computador, com 1100 px de largura ou mais -->
-      <div class="amostra" aria-hidden="true">
-        <div class="tela t-grade r-grade-tabela"><div class="img"></div><i class="mira"></i></div>
-        <p class="selo">Conta de demonstração</p>
-      </div>
     </div>
   </div>
 </div></section>
 
 <!-- 2 · TELA · claro: a tela que esse lojista mais usa (a grade de cor e tamanho) -->
-<section class="sec vis" data-tone="light" data-eff="light" id="calcados-2-tela" data-bloco="calcados-2-tela" data-provisorio="Captura provisória: grade de roupas até a captura de calçados">
+<section class="sec vis" data-tone="light" data-eff="light" id="calcados-2-tela" data-bloco="calcados-2-tela">
   <i class="luz d" aria-hidden="true"></i>
   <span class="pux" id="pux" aria-hidden="true"></span>
   <div class="wrap">
@@ -217,10 +211,7 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
       <p class="lead rv" data-texto="calcados-2-texto">Antes de confiar o caixa da loja a um sistema, vale ver a tela. Na grade, um modelo em mais de uma cor, com a quantidade de cada número: o 37 tem a sua, o 38 tem a dele.</p>
     </header>
     <div class="g figs">
-      <figure class="fig f1 rv">
-        <div class="tela t-grade r-grade s1 nat" role="img" aria-label="Cadastro de produto na Aura com estoque por cor e tamanho: grade com rosa, preto e marrom nos tamanhos M, P e G, cada combinação com a sua quantidade"><div class="img"></div><i class="mira m-rol"></i></div>
-        <figcaption><span class="leg" data-texto="calcados-2-legenda">Número e cor, cada par com o seu estoque</span> <span class="selo">Conta de demonstração</span></figcaption>
-      </figure>
+      <figure class="recorte rv"><span class="moldura"><img src="assets/capturas/grade-calcados-1x.webp" srcset="assets/capturas/grade-calcados-1x.webp 1x, assets/capturas/grade-calcados-2x.webp 2x" width="620" height="501" alt="Cadastro de uma sandália na Aura com estoque por número e cor: preto e creme do 34 ao 44, cada combinação com a sua quantidade" loading="lazy" decoding="async"></span><figcaption><span class="leg" data-texto="calcados-2-recorte">Grade por número e cor</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
   </div>
 </section>

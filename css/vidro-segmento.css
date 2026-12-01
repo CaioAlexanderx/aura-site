@@ -11,7 +11,6 @@
    Os blocos 4, 5 e 6 são novos no molde; o resto vem dele. O que é novo
    está marcado com "FUNIL:".
    ========================================================= */
-.pg-seg{--i-grade:url("../assets/capturas/grade.webp");--i-grade-m:url("../assets/capturas/grade-cel.webp")}
 
 /* =====================================================================
    1 · TOPO. Título, frase e ação visíveis na primeira pintura; toda entrada
@@ -34,6 +33,7 @@
 @supports (height:1svh){.hero{padding-top:calc(74px + clamp(8px,2.4svh,34px));padding-bottom:clamp(64px,10svh,96px);--gap:clamp(8px,2svh,22px)}}
 .hero .txt{grid-column:1 / span 7;min-width:0}
 .hero .amostra{grid-column:8 / -1;min-width:0}
+.hero.sem-amostra .txt{grid-column:1 / span 10}
 /* guia 1: a etiqueta do ramo, pendurada no orbe por um cordão */
 .marca{display:flex;align-items:center}
 .orb2{flex:none;display:block;width:var(--orb);height:var(--orb);--orb:clamp(60px,11vh,88px);overflow:visible}
@@ -81,13 +81,11 @@
 .tela .img{position:absolute;left:0;top:0;width:calc(100% * var(--nw) / var(--cw));aspect-ratio:var(--nw)/var(--nh);background-image:var(--img);background-size:100% 100%;transform:translate(calc(var(--cx) / var(--nw) * -100%),calc(var(--cy) / var(--nh) * -100%))}
 /* guia 4: a mira, um contorno só no ponto que a legenda descreve */
 .tela .mira{position:absolute;left:calc((var(--mx) - var(--cx)) / var(--cw) * 100%);top:calc((var(--my) - var(--cy)) / var(--ch) * 100%);width:calc(var(--mw) / var(--cw) * 100%);aspect-ratio:var(--mw)/var(--mh);border-radius:12px;border:2px solid #f3efff;box-shadow:0 0 0 4px rgba(139,92,246,.6),0 0 22px rgba(139,92,246,.55);pointer-events:none}
-.t-grade{--img:var(--i-grade);--nw:618;--nh:512}
 .r-grade-tabela{--cx:18;--cy:223;--cw:419;--ch:184;--mx:178;--my:224;--mw:196;--mh:27}
 .r-grade{--cx:0;--cy:0;--cw:618;--ch:414;--mx:182;--my:255;--mw:245;--mh:150}
 @media (max-width:700px){.r-grade{--cx:18;--cy:223;--cw:419;--ch:184;--mx:182;--my:255;--mw:245;--mh:150}}
 @media (max-width:560px){
   /* grade no celular com captura própria, escala 1; mira na tabela M / P / G */
-  .t-grade{--img:var(--i-grade-m);--nw:375;--nh:465}
   .r-grade{--cx:0;--cy:0;--cw:375;--ch:465;--mx:146;--my:313;--mw:180;--mh:150}
   .tela.s1{aspect-ratio:auto;height:calc(var(--ch) * 1px);max-width:calc(var(--cw) * 1px)}
   .fig .tela.s1{margin-left:max(calc(var(--gl) * -1),calc((100% - var(--cw) * 1px) / 2));margin-right:max(calc(var(--gr) * -1),calc((100% - var(--cw) * 1px) / 2))}
@@ -112,6 +110,7 @@
 #roupas-2-tela{padding-top:32px}
 #roupas-2-tela .cab{margin-top:clamp(28px,4vw,56px)}
 .figs{margin-top:clamp(36px,5vw,64px)}
+.figs .recorte{grid-column:1 / -1}
 .fig{margin:0;min-width:0}
 .fig.f1{grid-column:1 / span 8}
 .fig figcaption{max-width:calc(var(--cw,618) * 1px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;margin-top:14px}
