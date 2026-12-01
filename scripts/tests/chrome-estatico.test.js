@@ -52,6 +52,15 @@ const NAV = template('navHTML');
 const nomePagina = (f) => { const n = f.replace(/\.html$/, ''); return n === 'index' ? 'home' : n; };
 const navDe = (f) => NAV.split('__PAGINA__').join(nomePagina(f));
 const FOOTER = template('footerHTML');
+// Revisão do Léo (01/12): o rodapé também leva de=<página> no "Criar conta
+// grátis" e, no WhatsApp (ícone e telefone), a mensagem com o nome legível da
+// página, da tabela NOMES_DAS_PAGINAS do js/chrome.js (lugar __WHATSAPP__).
+const NOMES = Object.fromEntries([...chromeJs.match(/const NOMES_DAS_PAGINAS = \{([\s\S]*?)\};/)[1].matchAll(/'([^']+)':\s*'([^']+)'/g)].map((m) => [m[1], m[2]]));
+const mensagemWa = (f) => NOMES[nomePagina(f)]
+  ? 'Oi! Vim pela ' + NOMES[nomePagina(f)] + ' do site da Aura e queria falar com alguém da equipe.'
+  : 'Oi! Vim pelo site da Aura e queria falar com alguém da equipe.';
+const preenche = (tpl, f) => tpl.split('__PAGINA__').join(nomePagina(f)).split('__WHATSAPP__').join(encodeURIComponent(mensagemWa(f)));
+const footerDe = (f) => preenche(FOOTER, f);
 
 const RE_BLOCO = (parte) => new RegExp('<!-- chrome:' + parte + ':start\\b[^>]*-->([\\s\\S]*?)\\n<!-- chrome:' + parte + ':end -->', 'g');
 const blocos = (html, parte) => [...html.matchAll(RE_BLOCO(parte))].map((m) => m[1]);
@@ -77,7 +86,7 @@ teste('as 31 páginas do chrome.js (com a home) têm o menu e o rodapé gravados
     assert.equal(nav.length, 1, f + ': ' + nav.length + ' bloco(s) de menu');
     assert.equal(foot.length, 1, f + ': ' + foot.length + ' bloco(s) de rodapé');
     assert.equal(nav[0], navDe(f), f + ': menu diferente do navHTML do js/chrome.js (rode o script)');
-    assert.equal(foot[0], FOOTER, f + ': rodapé diferente do footerHTML do js/chrome.js (rode o script)');
+    assert.equal(foot[0], footerDe(f), f + ': rodapé diferente do footerHTML do js/chrome.js (rode o script)');
     assert.equal((html.match(/<nav class="site-nav"/g) || []).length, 1, f + ': menu duplicado');
     assert.equal((html.match(/<footer class="site-footer"/g) || []).length, 1, f + ': rodapé duplicado');
   }
@@ -109,6 +118,19 @@ teste('o HTML bruto dessas páginas traz os links do menu e do rodapé', () => {
     assert.ok(!hFoot.includes('/#contato'), f + ': rodapé ainda leva a /#contato');
     for (const h of noRodape) assert.ok(hFoot.includes(h), f + ': rodapé sem ' + h);
   }
+});
+
+teste('rodapé: "Criar conta grátis" com de=<página> e WhatsApp com o nome legível de cada página', () => {
+  for (const f of COMPARTILHADAS) {
+    assert.ok(NOMES[nomePagina(f)], f + ': sem nome na tabela NOMES_DAS_PAGINAS do js/chrome.js');
+    const foot = blocos(read(f), 'footer')[0];
+    assert.ok(hrefs(foot).includes('/comecar?de=' + nomePagina(f)), f + ': "Criar conta grátis" do rodapé sem de=');
+    const was = hrefs(foot).filter((h) => h.startsWith('https://wa.me/'));
+    assert.equal(was.length, 2, f + ': ícone e telefone do WhatsApp');
+    for (const h of was) assert.equal(decodeURIComponent(h.split('?text=')[1]), mensagemWa(f), f);
+  }
+  assert.equal(mensagemWa('index.html'), 'Oi! Vim pela página inicial do site da Aura e queria falar com alguém da equipe.');
+  assert.equal(mensagemWa('nao-existe.html'), 'Oi! Vim pelo site da Aura e queria falar com alguém da equipe.');
 });
 
 teste('menu e rodapé sem Dojô e sem Jacareí; Segmentos no menu e coluna Segmentos no rodapé, na ordem', () => {
@@ -152,7 +174,7 @@ teste('Studio e Dojô seguem com menu e rodapé próprios no HTML; a home leva �
 teste('a demo da pele 2026 usa o mesmo menu e rodapé', () => {
   const html = read('_skin-2026-demo.html');
   assert.deepEqual(blocos(html, 'nav'), [navDe('_skin-2026-demo.html')]);
-  assert.deepEqual(blocos(html, 'footer'), [FOOTER]);
+  assert.deepEqual(blocos(html, 'footer'), [footerDe('_skin-2026-demo.html')]);
 });
 
 // --- O script: idempotente, e o resultado é o que está commitado ---
@@ -224,7 +246,7 @@ teste('js/chrome.js: com o menu e o rodapé já na página, não injeta de novo'
 teste('js/chrome.js: sem o bloco (página antiga ou em cache), injeta como antes', () => {
   const m = rodaChrome([]);
   assert.equal(m.nav.html, navDe('index.html'), 'sem endereço, a página vale "home"');
-  assert.equal(m.footer.html, FOOTER);
+  assert.equal(m.footer.html, footerDe('index.html'));
 });
 
 if (falhas) { console.log(`\n${falhas} falha(s)`); process.exit(1); }

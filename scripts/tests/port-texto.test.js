@@ -121,7 +121,35 @@ const tira = (lista, trecho) => {
   throw new Error('trecho do menu/rodapé não achado: ' + JSON.stringify(trecho.slice(0, 3)));
 };
 
-teste(`a base das páginas não redesenhadas = base de ${BASE_COMMIT} sem o menu e o rodapé`, () => {
+// Correção de promessa no JSON-LD (revisão do Léo, 01/12/2026), na fonte do
+// scripts/inject-jsonld.py (descrição e ofertas do aplicativo). Entre as
+// páginas travadas, só o /planos usa essa fonte. São só estes trechos; o resto
+// do JSON-LD do /planos tem de ficar igual ao de BASE_COMMIT.
+const CORRECOES_JSONLD = {
+  'planos.html': [
+    ['cobrança automática no WhatsApp', 'cobrança pronta para enviar pelo WhatsApp'],
+    ['cobranca automatica pelo WhatsApp', 'cobranca pronta para enviar pelo WhatsApp'],
+    ['teste grátis de 7 dias', 'teste grátis de 15 dias'],
+    ['Studio ou Dojô incluídos', 'Studio incluído'],
+  ],
+};
+function corrigeJsonld(f, jsonld) {
+  const trocas = CORRECOES_JSONLD[f];
+  if (!trocas) return jsonld;
+  let txt = JSON.stringify(jsonld);
+  for (const [de, para] of trocas) {
+    assert.ok(txt.includes(de), f + ': trecho a corrigir não está no JSON-LD antigo: ' + de);
+    txt = txt.split(de).join(para);
+  }
+  const j = JSON.parse(txt);
+  // a marca: sai "Aura Dojô" do alternateName do aplicativo
+  for (const g of j.flatMap((x) => x['@graph'] || [x])) {
+    if (Array.isArray(g.alternateName) && g.alternateName.includes('Aura Dojô')) g.alternateName = g.alternateName.filter((n) => n !== 'Aura Dojô');
+  }
+  return j;
+}
+
+teste(`a base das páginas não redesenhadas = base de ${BASE_COMMIT} sem o menu e o rodapé (e o /planos só com a correção do JSON-LD)`, () => {
   const tem = git('cat-file', '-e', BASE_COMMIT + '^{commit}');
   if (tem.status !== 0) { console.log(`       (sem o commit ${BASE_COMMIT} no histórico: pulado)`); return; }
   const chromeAntes = git('show', BASE_COMMIT + ':js/chrome.js').stdout;
@@ -137,6 +165,7 @@ teste(`a base das páginas não redesenhadas = base de ${BASE_COMMIT} sem o menu
     assert.ok(antes.texto.includes(nav.texto) && antes.texto.includes(foot.texto), f + ': base antiga sem o menu ou o rodapé');
     const esperado = {
       ...antes,
+      jsonld: corrigeJsonld(f, antes.jsonld),
       texto: antes.texto.replace(nav.texto, ' ').replace(foot.texto, ' ').replace(/\s+/g, ' ').trim(),
       hrefs: tira(tira(antes.hrefs, nav.hrefs), foot.hrefs),
       alts: tira(tira(antes.alts, nav.alts), foot.alts),

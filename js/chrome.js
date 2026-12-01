@@ -13,6 +13,13 @@
    /comecar?de=<página atual>: no HTML o inject-chrome.py troca __PAGINA__
    pelo nome da página ("home" na home); aqui, na injeção de reserva, a troca
    sai do endereço. O "Quero que me chamem" do rodapé leva a /contato.
+   Revisão do Léo (01/12): no rodapé, o "Criar conta grátis" também leva
+   de=<página>, e o WhatsApp (ícone e telefone) leva a mensagem
+   "Oi! Vim pela <nome> do site da Aura e queria falar com alguém da equipe.",
+   com o <nome> da tabela NOMES_DAS_PAGINAS abaixo (lugar __WHATSAPP__ no
+   template). Página fora da tabela: "Oi! Vim pelo site da Aura e queria
+   falar com alguém da equipe.". A tabela é a fonte única: o
+   inject-chrome.py a lê daqui.
    ========================================================= */
 (function() {
   const navHTML = `
@@ -56,7 +63,7 @@
         <div style="margin-top: 24px; display: flex; gap: 10px;">
           <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
           <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg></a>
-          <a href="https://wa.me/5511956305269" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+          <a href="https://wa.me/5511956305269?text=__WHATSAPP__" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
         </div>
       </div>
       <div>
@@ -70,11 +77,11 @@
       </div>
       <div>
         <h5>Produto</h5>
-        <a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a>
+        <a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a>
       </div>
       <div>
         <h5>Contato</h5>
-        <a href="https://wa.me/5511956305269" target="_blank" rel="noopener">(11) 95630-5269</a><a href="/contato">Quero que me chamem</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+        <a href="https://wa.me/5511956305269?text=__WHATSAPP__" target="_blank" rel="noopener">(11) 95630-5269</a><a href="/contato">Quero que me chamem</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -103,13 +110,52 @@
     return !nome || nome === 'index' ? 'home' : nome;
   };
   const pagina = paginaAtual();
+  // Nome de cada página na mensagem do WhatsApp do rodapé (padrão do Léo). Uma linha por página.
+  const NOMES_DAS_PAGINAS = {
+    'home': 'página inicial',
+    'aura-ou-gestaoclick': 'página de comparação Aura ou GestãoClick',
+    'aura-vs-bling': 'página de comparação Aura vs Bling',
+    'aura-vs-kyte': 'página de comparação Aura vs Kyte',
+    'aura-vs-nex': 'página de comparação Aura vs Nex',
+    'black-friday': 'página da Black Friday',
+    'comecar': 'página de criar conta',
+    'como-cobrar-fiado': 'página de como cobrar fiado',
+    'como-emitir-nfce-mei': 'página de como emitir NFC-e no MEI',
+    'comparativo': 'página do comparativo',
+    'contato': 'página de contato',
+    'emissor-de-nfce': 'página do emissor de NFC-e',
+    'erp-para-pequenas-empresas': 'página de ERP para pequenas empresas',
+    'frente-de-caixa': 'página de frente de caixa',
+    'melhores-sistemas-para-loja-de-roupas': 'página dos melhores sistemas para loja de roupas',
+    'negocio': 'página do Aura Negócio',
+    'planos': 'página de planos',
+    'produto': 'página do produto',
+    'quanto-custa-sistema-para-loja': 'página de quanto custa um sistema para loja',
+    'segmentos': 'página de segmentos',
+    'sistema-de-crediario': 'página de crediário',
+    'sistema-para-autopecas': 'página de autopeças',
+    'sistema-para-loja-de-calcados': 'página de lojas de calçados',
+    'sistema-para-loja-de-celular': 'página de lojas de celular',
+    'sistema-para-loja-de-material-de-construcao': 'página de lojas de material de construção',
+    'sistema-para-loja-de-perfumaria': 'página de perfumarias',
+    'sistema-para-loja-de-roupas': 'página de lojas de roupas',
+    'sistema-para-loja-de-semijoias': 'página de lojas de semijoias',
+    'sistema-para-otica': 'página de ótica',
+    'sistema-para-papelaria': 'página de papelaria',
+    'sobre': 'página sobre a Aura',
+    'studio': 'página do Aura Studio',
+  };
+  const mensagemWhatsApp = (p) => NOMES_DAS_PAGINAS[p]
+    ? 'Oi! Vim pela ' + NOMES_DAS_PAGINAS[p] + ' do site da Aura e queria falar com alguém da equipe.'
+    : 'Oi! Vim pelo site da Aura e queria falar com alguém da equipe.';
+  const preenche = (html) => html.split('__PAGINA__').join(pagina).split('__WHATSAPP__').join(encodeURIComponent(mensagemWhatsApp(pagina)));
   const fill = (mountSel, presentSel, html) => {
     const mount = document.querySelector(mountSel);
     if (!mount) return;
     if (presentSel && document.querySelector(presentSel)) mount.remove();
     else mount.outerHTML = html;
   };
-  fill('[data-mount="nav"]', '.site-nav', navHTML.split('__PAGINA__').join(pagina));
-  fill('[data-mount="footer"]', '.site-footer', footerHTML);
+  fill('[data-mount="nav"]', '.site-nav', preenche(navHTML));
+  fill('[data-mount="footer"]', '.site-footer', preenche(footerHTML));
   fill('[data-mount="wa"]', null, waHTML);
 })();

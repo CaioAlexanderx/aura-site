@@ -34,6 +34,7 @@ import glob
 import os
 import re
 import sys
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME_JS = os.path.join(ROOT, "js", "chrome.js")
@@ -96,10 +97,35 @@ def nome_pagina(fname):
     return "home" if nome in ("", "index") else nome
 
 
+# Revisao do Leo (01/12): o WhatsApp do rodape (icone e telefone) leva a
+# mensagem com o nome legivel da pagina. A tabela fica no js/chrome.js
+# (NOMES_DAS_PAGINAS, fonte unica); no template o lugar e __WHATSAPP__.
+WHATSAPP = "__WHATSAPP__"
+
+
+def nomes_das_paginas():
+    src = open(CHROME_JS, encoding="utf-8").read()
+    m = re.search(r"const NOMES_DAS_PAGINAS = \{(.*?)\};", src, re.S)
+    if not m:
+        sys.exit("js/chrome.js: nao achei `const NOMES_DAS_PAGINAS = {...};`")
+    return dict(re.findall(r"'([^']+)':\s*'([^']+)'", m.group(1)))
+
+
+def mensagem_whatsapp(fname):
+    nome = nomes_das_paginas().get(nome_pagina(fname))
+    if nome:
+        texto = "Oi! Vim pela " + nome + " do site da Aura e queria falar com alguém da equipe."
+    else:
+        texto = "Oi! Vim pelo site da Aura e queria falar com alguém da equipe."
+    # igual ao encodeURIComponent do navegador
+    return quote(texto, safe="!'()*-._~")
+
+
 def render(part, tpl, fname=""):
     # O template comeca com "\n" e termina na tag de fechamento, como no
     # outerHTML que o chrome.js faz: a arvore fica a mesma de antes.
-    return start_marker(part) + tpl.replace(PAGINA, nome_pagina(fname)) + "\n" + end_marker(part)
+    tpl = tpl.replace(PAGINA, nome_pagina(fname)).replace(WHATSAPP, mensagem_whatsapp(fname))
+    return start_marker(part) + tpl + "\n" + end_marker(part)
 
 
 def apply(src, tpls, fname=""):

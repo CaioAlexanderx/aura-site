@@ -22,22 +22,21 @@
      "name": "Aura",
      "alternateName": [
       "Aura Negócio",
-      "Aura Studio",
-      "Aura Dojô"
+      "Aura Studio"
      ],
      "url": "https://www.getaura.com.br/",
      "applicationCategory": "BusinessApplication",
      "applicationSubCategory": "ERP para pequenas empresas, PDV e gestão para varejo",
      "operatingSystem": "Web, Android, iOS",
      "inLanguage": "pt-BR",
-     "description": "ERP em nuvem para comércio e varejo: PDV com NFC-e, estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança automática no WhatsApp. Preço fixo por plano, teste grátis de 7 dias sem cartão.",
+     "description": "ERP em nuvem para comércio e varejo: PDV com NFC-e, estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança pronta para enviar pelo WhatsApp. Preço fixo por plano, teste grátis de 15 dias sem cartão.",
      "keywords": "ERP, ERP para pequenas empresas, ERP para loja, ERP em nuvem, sistema de gestão, PDV, frente de caixa, NFC-e, controle de estoque, crediário, fiado",
      "featureList": [
       "PDV (frente de caixa) com NFC-e em 1 clique",
       "NF-e, NFC-e e NFS-e sem modulo fiscal a parte",
       "Estoque com grade de tamanho, cor e modelo",
       "Troca e devolucao no caixa com saldo automatico",
-      "Crediario (fiado) com cobranca automatica pelo WhatsApp e PIX",
+      "Crediario (fiado) com cobranca pronta para enviar pelo WhatsApp e PIX",
       "Financeiro: contas a pagar/receber, conciliacao OFX, DRE, fluxo de caixa",
       "CRM com ranking por LTV e retencao de clientes",
       "Folha de pagamento e comissoes automaticas",
@@ -79,7 +78,7 @@
        "priceCurrency": "BRL",
        "url": "https://www.getaura.com.br/planos#negocio",
        "availability": "https://schema.org/InStock",
-       "description": "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. Studio ou Dojô incluídos. Preço: R$ 169 por mês no plano mensal; R$ 140,83 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "description": "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. Studio incluído. Preço: R$ 169 por mês no plano mensal; R$ 140,83 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
        "priceSpecification": [
         {
          "@type": "UnitPriceSpecification",
@@ -106,7 +105,7 @@
        "priceCurrency": "BRL",
        "url": "https://www.getaura.com.br/planos#expansao",
        "availability": "https://schema.org/InStock",
-       "description": "Tudo do Negócio (notas ilimitadas e crediário), mais usuários ilimitados, multi-CNPJ, BI, API e Customer Success dedicado. Studio ou Dojô incluídos. Preço: R$ 269 por mês no plano mensal; R$ 224,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "description": "Tudo do Negócio (notas ilimitadas e crediário), mais usuários ilimitados, multi-CNPJ, BI, API e Customer Success dedicado. Studio incluído. Preço: R$ 269 por mês no plano mensal; R$ 224,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
        "priceSpecification": [
         {
          "@type": "UnitPriceSpecification",
