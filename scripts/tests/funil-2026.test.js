@@ -118,6 +118,11 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
     const rel = [...html.matchAll(/(?:href|src)="((?:css|js|assets)\/[^"?#]+)"/g)].map((m) => m[1]);
     assert.ok(rel.length >= 3);
     for (const r of rel) assert.ok(fs.existsSync(path.join(ROOT, r)), 'falta ' + r);
+    // srcset das telas (1x/2x e o recorte de celular do <picture>)
+    for (const m of html.matchAll(/srcset="([^"]+)"/g)) for (const parte of m[1].split(',')) {
+      const arq = parte.trim().split(/\s+/)[0];
+      assert.ok(fs.existsSync(path.join(ROOT, arq)), 'falta ' + arq);
+    }
     const css = rel.filter((r) => r.endsWith('.css'));
     for (const c of css) {
       for (const m of read(c).matchAll(/url\("?\.\.\/([^")]+)"?\)/g)) assert.ok(fs.existsSync(path.join(ROOT, m[1])), c + ' pede ' + m[1]);
