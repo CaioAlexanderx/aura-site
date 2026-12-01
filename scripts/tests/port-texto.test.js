@@ -73,10 +73,10 @@ teste('lista de acréscimos permitidos é curta e explícita', () => {
 // ───────────── as páginas ─────────────
 const PAGINAS = P.paginasPublicas();
 // Redesenhadas no desenho de funil (01/12/2026): fora da comparação de texto.
-const REDESENHADAS = ['index.html', 'sistema-para-loja-de-roupas.html'];
+const REDESENHADAS = ['index.html', 'sistema-para-loja-de-roupas.html', 'sistema-para-loja-de-calcados.html'];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.deepEqual(REDESENHADAS, ['index.html', 'sistema-para-loja-de-roupas.html']);
+  assert.deepEqual(REDESENHADAS, ['index.html', 'sistema-para-loja-de-roupas.html', 'sistema-para-loja-de-calcados.html']);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -172,7 +172,7 @@ teste(`a base das páginas não redesenhadas = base de ${BASE_COMMIT} sem o menu
     };
     assert.deepEqual(agora, esperado, f + ': a base mudou fora do menu e do rodapé');
   }
-  assert.equal(comMenu, 29, 'páginas não redesenhadas com o menu do chrome.js');
+  assert.equal(comMenu, 28, 'páginas não redesenhadas com o menu do chrome.js');
 });
 
 teste('extrator: menu e rodapé do inject-chrome.py ficam fora do conteúdo', () => {

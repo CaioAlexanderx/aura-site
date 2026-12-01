@@ -41,7 +41,18 @@ const PAGINAS = {
       'roupas-whatsapp': 'Oi! Vim pela página de lojas de roupas do site da Aura e queria falar com alguém da equipe.',
     },
   },
+  'sistema-para-loja-de-calcados.html': {
+    blocos: ['calcados-1-topo', 'calcados-2-tela', 'calcados-3-funcoes', 'calcados-4-ativacao', 'calcados-5-plano', 'calcados-6-diferencial', 'calcados-7-faq', 'calcados-8-fecho'],
+    comecar: '/comecar?ramo=varejo&de=sistema-para-loja-de-calcados',
+    whatsapp: {
+      'calcados-1-whatsapp': 'Oi! Vim pela página de lojas de calçados do site da Aura e queria entender como funciona a grade por número.',
+      'calcados-8-whatsapp': 'Oi! Vim pela página de lojas de calçados do site da Aura e queria tirar uma dúvida antes de criar a conta.',
+      'calcados-whatsapp': 'Oi! Vim pela página de lojas de calçados do site da Aura e queria falar com alguém da equipe.',
+    },
+  },
 };
+// prefixo dos ids de cada página (data-texto e data-bloco)
+const PREFIXO = { 'index.html': 'home-', 'sistema-para-loja-de-roupas.html': 'roupas-', 'sistema-para-loja-de-calcados.html': 'calcados-' };
 
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
@@ -63,7 +74,7 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
   teste(`${f}: títulos, parágrafos e botões dos blocos com data-texto, sem repetir`, () => {
     const ids = [...body.matchAll(/data-texto="([^"]+)"/g)].map((m) => m[1]);
     assert.equal(new Set(ids).size, ids.length, 'data-texto repetido: ' + ids.filter((x, i) => ids.indexOf(x) !== i).join(', '));
-    const prefixo = f === 'index.html' ? 'home-' : 'roupas-';
+    const prefixo = PREFIXO[f];
     for (const id of ids) assert.ok(id.startsWith(prefixo), 'data-texto fora do padrão: ' + id);
     const main = body.slice(body.indexOf('<main>'), body.indexOf('</main>'));
     for (const m of main.matchAll(/<(h1|h2|h3)\b([^>]*)>/g)) assert.match(m[2], /data-texto="/, `<${m[1]}> sem data-texto: ${m[0]}`);
@@ -119,24 +130,24 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
   });
 }
 
-teste('roupas: "Quanto custa" com Essencial e Negócio lado a lado, preços do js/plans-data.js', () => {
+for (const [pag, seg] of [['sistema-para-loja-de-roupas.html', 'roupas'], ['sistema-para-loja-de-calcados.html', 'calcados']]) teste(`${seg}: "Quanto custa" com Essencial e Negócio lado a lado, preços do js/plans-data.js`, () => {
   const ctx = { window: {} };
   vm.runInNewContext(read('js/plans-data.js'), ctx);
   const planos = ctx.window.AURA_PLANS;
   const br = (n) => 'R$ ' + (Number.isInteger(n) ? String(n) : n.toFixed(2).replace('.', ','));
   const anual = (m) => Math.round(m * (5 / 6) * 100) / 100;
-  const html = read('sistema-para-loja-de-roupas.html');
-  const bloco = html.slice(html.indexOf('id="roupas-5-plano"'), html.indexOf('id="roupas-6-diferencial"'));
+  const html = read(pag);
+  const bloco = html.slice(html.indexOf('id="' + seg + '-5-plano"'), html.indexOf('id="' + seg + '-6-diferencial"'));
   const cards = [...bloco.matchAll(/<div class="pc[^"]*" data-plano="([a-z]+)">([\s\S]*?)<\/ul>/g)];
   assert.deepEqual(cards.map((c) => c[1]), ['essencial', 'negocio']);
   for (const [, k, corpo] of cards) {
     const p = planos[k];
-    assert.match(corpo, new RegExp('data-texto="roupas-5-' + k + '-nome">' + p.label + '<'));
-    const preco = semTags(corpo.match(new RegExp('data-texto="roupas-5-' + k + '-preco">([^]*?)</p>'))[1]);
+    assert.match(corpo, new RegExp('data-texto="' + seg + '-5-' + k + '-nome">' + p.label + '<'));
+    const preco = semTags(corpo.match(new RegExp('data-texto="' + seg + '-5-' + k + '-preco">([^]*?)</p>'))[1]);
     assert.equal(preco, br(anual(p.price)) + '/mês no plano anual, ou ' + br(p.price) + ' no mensal', k);
   }
   assert.match(semTags(bloco), /O anual é cobrado mês a mês, sem fidelidade\./);
-  assert.match(bloco, /<a class="comp" href="\/planos" data-texto="roupas-5-link">Comparar os planos →<\/a>/);
+  assert.ok(bloco.includes('<a class="comp" href="/planos" data-texto="' + seg + '-5-link">Comparar os planos →</a>'), 'link de comparar os planos');
 });
 
 teste('home: os dois preços do topo da seção de preço batem com o js/plans-data.js', () => {
@@ -160,7 +171,7 @@ teste('home: cartões de segmento na ordem do Léo, sem o Dojô', () => {
 });
 
 teste('arquivos do funil com fim de linha LF', () => {
-  for (const f of ['index.html', 'sistema-para-loja-de-roupas.html', 'css/vidro.css', 'css/vidro-home.css', 'css/vidro-segmento.css', 'css/previa.css', 'js/vidro.js', 'js/vidro-home.js', 'scripts/tests/funil-2026.test.js']) {
+  for (const f of ['index.html', 'sistema-para-loja-de-roupas.html', 'sistema-para-loja-de-calcados.html', 'css/vidro.css', 'css/vidro-home.css', 'css/vidro-segmento.css', 'css/previa.css', 'js/vidro.js', 'js/vidro-home.js', 'scripts/tests/funil-2026.test.js']) {
     assert.ok(!read(f).includes('\r'), f + ' com CRLF');
   }
 });
