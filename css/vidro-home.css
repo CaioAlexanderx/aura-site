@@ -9,8 +9,6 @@
    Capturas: arquivos em assets/capturas (as mesmas da v2, que vinham
    embutidas em base64). Computador e celular; a de celular entra até 560 px.
    ========================================================= */
-.pg-home{--i-caixa:url("../assets/capturas/caixa.webp");--i-nfce:url("../assets/capturas/nfce-emitir-2x.webp");--i-crediario:url("../assets/capturas/crediario.webp");--i-estoque:url("../assets/capturas/estoque.webp");
-  --i-caixa-m:url("../assets/capturas/caixa-cel.webp");--i-nfce-m:url("../assets/capturas/nfce-emitir-2x.webp");--i-crediario-m:url("../assets/capturas/crediario-cel.webp");--i-estoque-m:url("../assets/capturas/estoque-cel.webp")}
 
 /* ---------- tipografia editorial da v2 ---------- */
 .pg-home .sec{padding:clamp(80px,11vw,150px) 0}
@@ -128,19 +126,17 @@
 }
 @container (max-width:340px){.sat.l{right:109%}.sat.rr{left:109%}}
 
-/* ---- telas reais: sempre na escala 1 ou maior, sem filtro por cima, recorte pela borda de um bloco ---- */
-.k-caixa{--img:var(--i-caixa);--nw:1553;--nh:707;--oy:290;--vw:960}
-/* nota fiscal (01/12): o recorte novo, no tamanho real e centrado na tela de comando */
-.k-nfce{--img:var(--i-nfce);--nw:449;--nh:399;--oy:0;--vw:99999;--ax:50}
-.k-crediario{--img:var(--i-crediario);--nw:1222;--nh:523;--oy:68;--vw:830}
-.k-estoque{--img:var(--i-estoque);--nw:1475;--nh:768;--oy:355;--vw:900}
-.shot{position:absolute;left:calc(var(--ax,0) * 1%);top:0;width:max(calc(100% * var(--nw) / var(--vw,var(--nw))),calc(var(--nw) * 1px));aspect-ratio:var(--nw)/var(--nh);background-image:var(--img);background-size:100% 100%;transform:translate(calc(var(--ax,0) * -1%),calc(var(--oy) / var(--nh) * -100%))}
+/* ---- tela de comando (01/12): os recortes focados em 2x, cada um no tamanho real do app
+   (largura CSS = pixels ÷ 2, nunca maior), centrado no fundo da pele. Até 560 px, os recortes de celular. ---- */
+.k-caixa{--img:image-set(url("../assets/capturas/caixa-total-1x.webp") 1x,url("../assets/capturas/caixa-total-2x.webp") 2x);--w:319;--h:160}
+.k-nfce{--img:image-set(url("../assets/capturas/nfce-emitir-1x.webp") 1x,url("../assets/capturas/nfce-emitir-2x.webp") 2x);--w:448;--h:399}
+.k-crediario{--img:image-set(url("../assets/capturas/crediario-total-1x.webp") 1x,url("../assets/capturas/crediario-total-2x.webp") 2x);--w:784;--h:220}
+.k-estoque{--img:image-set(url("../assets/capturas/estoque-numeros-1x.webp") 1x,url("../assets/capturas/estoque-numeros-2x.webp") 2x);--w:784;--h:186}
+.shot{display:block;width:calc(var(--w) * 1px);max-width:100%;aspect-ratio:var(--w)/var(--h);background-image:var(--img);background-size:100% 100%;background-repeat:no-repeat;border-radius:14px;border:1px solid rgba(230,226,244,.16);box-shadow:0 18px 50px rgba(3,0,20,.55)}
 @media (max-width:560px){
-  .k-caixa{--img:var(--i-caixa-m);--nw:375;--nh:480;--oy:0}
-  .k-nfce{--img:var(--i-nfce-m);--nw:375;--nh:333;--oy:0}
-  .k-crediario{--img:var(--i-crediario-m);--nw:375;--nh:415;--oy:0}
-  .k-estoque{--img:var(--i-estoque-m);--nw:375;--nh:340;--oy:0}
-  .shot{--ax:50;--vw:var(--nw)}
+  .k-nfce{--img:image-set(url("../assets/capturas/nfce-emitir-cel-1x.webp") 1x,url("../assets/capturas/nfce-emitir-cel-2x.webp") 2x);--w:414;--h:251}
+  .k-crediario{--img:image-set(url("../assets/capturas/crediario-total-cel-1x.webp") 1x,url("../assets/capturas/crediario-total-cel-2x.webp") 2x);--w:295;--h:220}
+  .k-estoque{--img:image-set(url("../assets/capturas/estoque-numeros-cel-1x.webp") 1x,url("../assets/capturas/estoque-numeros-cel-2x.webp") 2x);--w:307;--h:186}
 }
 
 /* ---- a tela de comando: diálogo modal, sólido; nasce do rótulo tocado ---- */
@@ -157,8 +153,8 @@
 .tab{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid transparent;background:none;color:rgba(226,219,255,.86);font:600 14px var(--sans);cursor:pointer}
 .tab[aria-selected="true"]{color:#fff;background:rgba(124,58,237,.32);border-color:rgba(196,181,253,.55)}
 .hx{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.04);color:#f3efff;font-size:22px;line-height:1;cursor:pointer}
-.screen{position:relative;flex:none;margin:0 14px;aspect-ratio:2.175/1;max-height:calc(100vh - 200px);max-height:calc(100svh - 200px);overflow:hidden;border-radius:14px;background:#0b0a10;border:1px solid rgba(230,226,244,.16)}
-.slide{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity .3s}
+.screen{position:relative;flex:none;margin:0 14px;height:min(447px,calc(100vh - 200px));height:min(447px,calc(100svh - 200px));overflow:hidden;border-radius:14px;background:#0b0a10;border:1px solid rgba(230,226,244,.16)}
+.slide{position:absolute;inset:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,1fr);place-items:center;padding:24px;opacity:0;transition:opacity .3s;background:radial-gradient(ellipse 70% 80% at 50% 45%,rgba(124,58,237,.18),transparent 70%)}
 .slide.on{opacity:1}
 .hf{display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;padding:14px 20px 16px}
 .hf b{font-size:17px;font-weight:700;letter-spacing:-.01em;margin-right:10px}
@@ -168,7 +164,8 @@
   .hud{place-items:end center;padding:0}
   .hud-p{width:100%;max-height:94vh;max-height:94svh;border-radius:24px 24px 0 0;border-bottom:0}
   .hh{padding:10px 10px 8px}.tabs{gap:2px}.tab{padding:0 9px;font-size:13px}
-  .screen{margin:0;border-radius:0;border-left:0;border-right:0;aspect-ratio:375/500;max-height:calc(94vh - 176px);max-height:calc(94svh - 176px)}
+  .screen{margin:0;border-radius:0;border-left:0;border-right:0;height:min(300px,calc(94vh - 176px));height:min(300px,calc(94svh - 176px))}
+  .slide{padding:16px}
   .hf{padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px))}.hf b{display:block;margin:0 0 2px}
 }
 
@@ -216,7 +213,6 @@
 .chap p{color:var(--ink2);max-width:36ch}
 .chap .meta{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:14px;border-top:1px solid var(--rule)}
 .chap .recorte{grid-column:5 / -1}
-.chap .bate{color:var(--ink);font-weight:600}
 @media (max-width:860px){.chap .t,.chap .recorte{grid-column:1 / -1}.chap .recorte{margin-top:22px}}
 
 /* =====================================================================
