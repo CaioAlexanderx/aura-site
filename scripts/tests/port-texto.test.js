@@ -8,6 +8,11 @@
 //
 // Port não muda texto; PR de conteúdo atualiza a base:
 //   node scripts/port-texto.js --atualizar-base <página>
+//
+// Exceção explícita: as páginas REDESENHADAS (lista abaixo) mudam de estrutura
+// de propósito (desenho de funil do Léo, aprovado pelo Caio em 01/12/2026) e
+// saem da comparação de texto. O texto delas é provisório até o Léo trocar; a
+// base gravada fica como registro de como eram. As outras continuam travadas.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
@@ -67,6 +72,13 @@ teste('lista de acréscimos permitidos é curta e explícita', () => {
 
 // ───────────── as páginas ─────────────
 const PAGINAS = P.paginasPublicas();
+// Redesenhadas no desenho de funil (01/12/2026): fora da comparação de texto.
+const REDESENHADAS = ['index.html', 'sistema-para-loja-de-roupas.html'];
+
+teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
+  assert.deepEqual(REDESENHADAS, ['index.html', 'sistema-para-loja-de-roupas.html']);
+  for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
+});
 
 teste('36 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
   assert.equal(PAGINAS.length, 36, PAGINAS.join(', '));
@@ -82,7 +94,7 @@ teste('as páginas internas e as da festa ficam fora', () => {
 });
 
 let palavras = 0;
-for (const f of PAGINAS) {
+for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
   teste(`${f}: texto, links, meta, JSON-LD e alt iguais à base`, () => {
     const r = P.comparar(P.lerBase(f), P.extrairArquivo(f));
     palavras += r.palavras;
@@ -90,14 +102,18 @@ for (const f of PAGINAS) {
   });
 }
 
-teste('a home portada só acrescenta o selo, e ele está em toda tela real', () => {
-  const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
-  const r = P.extrairArquivo('index.html');
-  assert.ok(r.extras.length >= 1, 'home sem o selo "Conta de demonstração"');
-  for (const e of r.extras) assert.equal(e.texto, 'Conta de demonstração');
-  // cada moldura de tela (.s26-shot) leva o selo
-  const molduras = (html.match(/class="s26-shot\b/g) || []).length;
-  assert.equal(r.extras.length, molduras, 'moldura sem selo (ou selo fora de moldura)');
+// Nas redesenhadas, toda tela real (capítulo .fig e tela de comando da home,
+// .tela da página de segmento) leva o selo "Conta de demonstração".
+teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () => {
+  for (const f of REDESENHADAS) {
+    const html = fs.readFileSync(path.join(ROOT, f), 'utf8');
+    const selos = (html.match(/>Conta de demonstração</g) || []).length;
+    const molduras = (html.match(/<div class="fig f-[a-z]+"/g) || []).length // home: capítulos
+      + (html.match(/<div class="tela t-[a-z]+/g) || []).length              // segmento: telas
+      + (html.match(/<div class="hud-p"/g) || []).length;                    // home: tela de comando
+    assert.ok(molduras >= 1, f + ' sem tela real');
+    assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
+  }
 });
 
 if (falhas) { console.log(`\n${falhas} falha(s)`); process.exit(1); }

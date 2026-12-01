@@ -33,7 +33,9 @@ const PUBLICAS = fs.readdirSync(ROOT)
   .filter((f) => !/<meta name="robots" content="noindex/.test(read(f)))
   .sort();
 // Menu e rodapé próprios, escritos à mão no HTML (não vêm do chrome.js).
-const PROPRIOS = ['index.html', 'studio.html', 'dojo.html'];
+// 01/12/2026 (funil): a home redesenhada passou a usar o menu e o rodapé do
+// js/chrome.js, gravados pelo inject-chrome.py, como as páginas de segmento.
+const PROPRIOS = ['studio.html', 'dojo.html'];
 // Páginas legais: hoje não têm menu nem rodapé do site; continuam sem.
 const LEGAIS = ['termos.html', 'privacidade.html', 'dpa.html'];
 
@@ -55,7 +57,7 @@ const COMPARTILHADAS = PUBLICAS.filter((f) => !PROPRIOS.includes(f) && !LEGAIS.i
 teste('36 páginas públicas, cada uma numa categoria', () => {
   assert.equal(PUBLICAS.length, 36, 'páginas: ' + PUBLICAS.join(', '));
   for (const f of [...PROPRIOS, ...LEGAIS]) assert.ok(PUBLICAS.includes(f), 'sumiu ' + f);
-  assert.equal(COMPARTILHADAS.length, 30);
+  assert.equal(COMPARTILHADAS.length, 31);
 });
 
 teste('nenhuma página pública depende de data-mount para ter menu ou rodapé', () => {
@@ -63,7 +65,7 @@ teste('nenhuma página pública depende de data-mount para ter menu ou rodapé',
   assert.deepEqual(restos, [], 'rode python scripts/inject-chrome.py e commite: ' + restos.join(', '));
 });
 
-teste('as 30 páginas do chrome.js têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
+teste('as 31 páginas do chrome.js (com a home) têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
   for (const f of COMPARTILHADAS) {
     const html = read(f);
     const nav = blocos(html, 'nav'), foot = blocos(html, 'footer');
@@ -119,25 +121,20 @@ teste('menu e rodapé sem Dojô e sem Jacareí; Segmentos no menu e coluna Segme
   const seg = FOOTER.slice(FOOTER.indexOf('<div class="footer-seg">'));
   assert.deepEqual(linksComTexto(seg.slice(0, seg.indexOf('<h5>Produto</h5>'))), SEGMENTOS);
   for (const [href] of SEGMENTOS) assert.ok(fs.existsSync(path.join(ROOT, href.slice(1) + '.html')), 'sem página para ' + href);
-  // a home tem menu e rodapé próprios: mesma regra
-  const home = read('index.html');
-  const homeNav = home.slice(home.indexOf('<nav class="site-nav"'), home.indexOf('<!-- ============== HERO'));
-  const homeFoot = home.slice(home.indexOf('<footer class="site-footer"'));
-  assert.ok(!homeNav.includes('/dojo') && !homeFoot.includes('/dojo'), 'home: menu ou rodapé ainda leva a /dojo');
-  assert.equal((homeNav.match(/<a href="\/segmentos">Segmentos<\/a>/g) || []).length, 2, 'home: Segmentos no menu e no painel do celular');
-  const hSeg = homeFoot.slice(homeFoot.indexOf('<div class="footer-seg">'));
-  assert.deepEqual(linksComTexto(hSeg.slice(0, hSeg.indexOf('<h5>Produto</h5>'))), SEGMENTOS);
+  // a home usa o menu e o rodapé do chrome.js desde 01/12 (funil): a regra acima já vale para ela
+  assert.ok(COMPARTILHADAS.includes('index.html'), 'home fora das páginas do chrome.js');
 });
 
-teste('home, Studio e Dojô seguem com menu e rodapé próprios no HTML; legais seguem sem', () => {
+teste('Studio e Dojô seguem com menu e rodapé próprios no HTML; a home leva às verticais; legais seguem sem', () => {
   for (const f of PROPRIOS) {
     const html = read(f);
     assert.match(html, /<nav\b/, f + ' sem <nav>');
     assert.match(html, /<footer\b/, f + ' sem <footer>');
     assert.ok(!html.includes('chrome:nav:start'), f + ' não deveria ter o bloco do chrome.js');
   }
+  // 01/12 (funil): o Dojô saiu da home; ela segue levando ao Negócio e ao Studio
   const home = hrefs(read('index.html'));
-  for (const h of ['/negocio', '/studio', '/dojo']) assert.ok(home.includes(h), 'home sem ' + h);
+  for (const h of ['/negocio', '/studio']) assert.ok(home.includes(h), 'home sem ' + h);
   for (const f of LEGAIS) {
     const html = read(f);
     assert.ok(!html.includes('chrome:nav:start') && !html.includes('js/chrome.js') && !html.includes('site-nav'), f + ' ganhou o menu do site');

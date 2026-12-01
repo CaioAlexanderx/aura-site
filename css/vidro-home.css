@@ -1,0 +1,312 @@
+/* =========================================================
+   AURA — linguagem Vidro: a HOME (index.html). Carrega depois do vidro.css.
+
+   É a home v2 aprovada (home-vidro-v2.final, 23/11) com o funil de 01/12:
+   topo com um botão só, cartões de segmento logo abaixo (no lugar do índice
+   "Frentes" da v2) e as seções da v2 depois deles. O desenho de cada seção da
+   v2 foi copiado como estava; o que mudou está marcado com "FUNIL:".
+
+   Capturas: arquivos em assets/capturas (as mesmas da v2, que vinham
+   embutidas em base64). Computador e celular; a de celular entra até 560 px.
+   ========================================================= */
+.pg-home{--i-caixa:url("../assets/capturas/caixa.webp");--i-nfce:url("../assets/capturas/nfce.webp");--i-crediario:url("../assets/capturas/crediario.webp");--i-estoque:url("../assets/capturas/estoque.webp");
+  --i-caixa-m:url("../assets/capturas/caixa-cel.webp");--i-nfce-m:url("../assets/capturas/nfce-cel.webp");--i-crediario-m:url("../assets/capturas/crediario-cel.webp");--i-estoque-m:url("../assets/capturas/estoque-cel.webp")}
+
+/* ---------- tipografia editorial da v2 ---------- */
+.pg-home .sec{padding:clamp(80px,11vw,150px) 0}
+.pg-home .eb{display:flex;justify-content:space-between;gap:16px;font:500 12px/1.4 var(--mono);letter-spacing:.16em}
+.pg-home .eb b{color:var(--acc);font-weight:500}
+.pg-home h2{font-size:clamp(36px,6.4vw,84px);line-height:.95;letter-spacing:-.05em}
+.pg-home .lead{font-size:clamp(17px,1.7vw,21px);line-height:1.5;max-width:46ch}
+.mono{font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.btn{display:inline-flex;align-items:center;gap:12px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:700;font-size:15px}
+.btn.p{background:var(--btn);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 12px 28px rgba(124,58,237,.4);transition:transform .2s}
+@media (hover:hover){.btn.p:hover{transform:translateY(-2px)}}
+
+/* fundo das folhas: gradiente puro e pontos, sem filter:blur */
+.bgfx{position:absolute;inset:0;overflow:hidden;border-radius:inherit;pointer-events:none;z-index:0}
+.bgfx i{position:absolute;border-radius:50%;will-change:transform}
+.bgfx .a{width:78vmax;height:78vmax;left:-26vmax;top:-30vmax;background:radial-gradient(circle,var(--b1),transparent 66%);--amp:9%}
+.bgfx .b{width:70vmax;height:70vmax;right:-28vmax;bottom:-24vmax;background:radial-gradient(circle,var(--b2),transparent 66%);--amp:-12%}
+.bgfx .c{width:52vmax;height:52vmax;left:36%;top:34%;background:radial-gradient(circle,var(--b3),transparent 66%);--amp:16%}
+.bgfx::after{content:"";position:absolute;inset:0;background-image:radial-gradient(var(--dot) 1.1px,transparent 1.6px);background-size:30px 30px;-webkit-mask-image:radial-gradient(ellipse 70% 60% at 50% 38%,#000,transparent 78%);mask-image:radial-gradient(ellipse 70% 60% at 50% 38%,#000,transparent 78%);opacity:.9}
+[data-eff="light"] .bgfx::after{background-image:linear-gradient(var(--dot) 1px,transparent 1px),linear-gradient(90deg,var(--dot) 1px,transparent 1px);background-size:72px 72px;-webkit-mask-image:radial-gradient(ellipse 82% 72% at 50% 42%,#000,transparent 82%);mask-image:radial-gradient(ellipse 82% 72% at 50% 42%,#000,transparent 82%);opacity:1}
+.bgfx .nz{display:none;position:absolute;inset:0;opacity:.08;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+[data-eff="light"] .bgfx .nz{display:block}
+
+/* =====================================================================
+   01 · TOPO (o hero da v2). FUNIL: um botão só ("Criar conta grátis");
+   o "Ver a plataforma" e o WhatsApp saem do topo (o WhatsApp fica no canto).
+   ===================================================================== */
+.vf{container-type:inline-size}
+.sec.lock{padding:0;overflow:visible}
+/* guia B: o topo termina 24 px antes do fim da tela; com a sobreposição de 40 px, a folha seguinte aparece na dobra */
+.site{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:calc(100vh - 24px);min-height:calc(100svh - 24px);color:#f3efff;font-variant-numeric:tabular-nums;background-color:#04020f;background-image:
+  radial-gradient(ellipse 40% 34% at 50% 30%,rgba(139,92,246,.26) 0%,rgba(124,58,237,.10) 45%,transparent 72%),
+  radial-gradient(ellipse 60% 54% at 0% 100%,#010005 0%,rgba(1,0,5,.9) 32%,transparent 66%),
+  radial-gradient(ellipse 60% 54% at 100% 0%,#010005 0%,rgba(1,0,5,.9) 32%,transparent 66%),
+  radial-gradient(ellipse 90% 70% at 50% 50%,#0b0724 0%,#04020f 72%)}
+.site a:focus-visible,.site button:focus-visible,.hud button:focus-visible{outline:2px solid #c4b5fd;outline-offset:3px;border-radius:999px}
+.bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;--sp:30px}
+.bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(190,180,240,.2) .9px,transparent 1.5px);background-size:var(--sp) var(--sp);background-position:50% 0;-webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 34%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%);mask-image:radial-gradient(ellipse 62% 58% at 50% 34%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%)}
+.bg .lum{position:absolute;border-radius:50%}
+.bg .l1{width:720px;height:720px;left:calc(50% - 800px);top:-330px;background:radial-gradient(circle,rgba(139,92,246,.26),rgba(124,58,237,0) 68%)}
+.bg .l2{width:520px;height:520px;left:calc(50% + 200px);top:calc(50% - 40px);background:radial-gradient(circle,rgba(192,132,252,.16),rgba(91,33,182,0) 68%)}
+.bg .dots{position:absolute;inset:0;width:100%;height:100%;display:block;animation:surge .6s 1.6s backwards}
+.bg .vig{position:absolute;inset:0;background:radial-gradient(ellipse 100% 90% at 50% 40%,transparent 55%,rgba(4,2,15,.9) 100%)}
+.hero{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%;max-width:1240px;margin:0 auto;padding:92px 32px 60px;--gap:clamp(10px,2.2vh,22px);--gap:clamp(10px,2.2svh,22px)}
+/* orbe: tamanho pela altura da tela */
+.logo{position:relative;flex:none;--orb:clamp(132px,calc(46vh - 170px),260px);--orb:clamp(132px,calc(46svh - 170px),260px);width:var(--orb);aspect-ratio:1;transform:translate(calc(var(--px,0) * 10px),calc(var(--py,0) * 10px));transition:transform .7s cubic-bezier(.4,0,.2,1)}
+.logo::after{content:"";position:absolute;z-index:-1;inset:10% -8% -24%;border-radius:50%;background:radial-gradient(closest-side,rgba(124,58,237,.5),rgba(124,58,237,0))}
+.logo .rg{position:absolute;border-radius:50%;border:1px solid rgba(230,226,244,.10);pointer-events:none}
+.logo .r1{inset:-24%;-webkit-mask-image:linear-gradient(180deg,transparent 12%,#000 30%,#000 58%,transparent 76%);mask-image:linear-gradient(180deg,transparent 12%,#000 30%,#000 58%,transparent 76%)}
+.logo .r2{inset:-64%;border-color:rgba(230,226,244,.09);-webkit-mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 54%,transparent 68%);mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 54%,transparent 68%)}
+.logo .r3{inset:-120%;border-color:rgba(230,226,244,.07);-webkit-mask-image:linear-gradient(180deg,transparent 22%,#000 36%,#000 52%,transparent 64%);mask-image:linear-gradient(180deg,transparent 22%,#000 36%,#000 52%,transparent 64%)}
+.logo .r1,.logo .r2,.logo .r3{animation:anel .6s var(--d,.3s) cubic-bezier(.2,.8,.2,1) backwards}
+.logo .rx{-webkit-mask-image:linear-gradient(180deg,transparent 6%,#000 26%,#000 62%,transparent 84%);mask-image:linear-gradient(180deg,transparent 6%,#000 26%,#000 62%,transparent 84%)}
+.logo .r4{inset:-190%;border-color:rgba(230,226,244,.075)}.logo .r5{inset:-270%;border-color:rgba(230,226,244,.06)}.logo .r6{inset:-360%;border-color:rgba(230,226,244,.05)}.logo .r7{inset:-470%;border-color:rgba(230,226,244,.04)}.logo .r8{inset:-600%;border-color:rgba(230,226,244,.03)}
+/* guia C: um ponto só orbita no anel dos rótulos e acende cada um ao passar */
+.logo .orb{position:absolute;inset:-64%;border-radius:50%;pointer-events:none;transform:rotate(262deg);animation:orbit 26s 4s linear infinite}
+.logo .orb span{position:absolute;left:50%;top:-3px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#e9e2ff;box-shadow:0 0 10px 2px #a78bfa}
+.orb2{position:relative;display:block;width:100%;height:100%;overflow:visible}
+.orb2 .as-arc{transform-origin:60px 60px;animation:as-sway var(--s) ease-in-out infinite alternate}
+.orb2 .as-a1{--s:7s}.orb2 .as-a2{--s:5.6s;animation-delay:-1.3s}.orb2 .as-a3{--s:4.6s;animation-delay:-2.1s}.orb2 .as-a4{--s:3.8s;animation-delay:-.7s}
+.orb2 .as-core{transform-origin:60px 60px;animation:as-core 3.2s ease-in-out infinite}
+.orb2 .ig{transform-origin:60px 60px;animation:acende .4s .1s cubic-bezier(.2,.8,.2,1) backwards}
+.orb2 .ia{animation:arco .4s var(--d) ease-out backwards}
+/* rótulos em volta do orbe: abrem a tela só com clique, toque ou Enter */
+.sat{position:absolute;margin:-22px 0 0;display:flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:999px;white-space:nowrap;cursor:pointer;font:600 14px var(--sans);letter-spacing:0;color:#f3efff;border:1px solid rgba(255,255,255,.2);background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 30px rgba(3,0,20,.5);transition:background-color .2s,border-color .2s}
+.sat i{display:block;width:6px;height:6px;border-radius:50%;background:#8b5cf6;box-shadow:0 0 10px rgba(139,92,246,.8)}
+.sat.l{right:157%}.sat.rr{left:157%}.sat.t{top:11%}.sat.b{top:89%}
+.sat::before{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;border:1px solid rgba(233,226,255,.75);box-shadow:0 0 24px 2px rgba(139,92,246,.6);opacity:0;transition:opacity .45s;animation:pisca .6s var(--d,1.2s) backwards}
+.sat.lit::before,.sat:hover::before,.sat:focus-visible::before,.sat[aria-expanded="true"]::before{opacity:1}
+.sat::after{content:"ver a tela";position:absolute;left:50%;top:calc(100% + 6px);transform:translateX(-50%);font:500 12px var(--sans);color:#d9d0f5;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s}
+@media (hover:hover){.sat:hover::after,.sat:focus-visible::after{opacity:1}.sat[aria-expanded="true"]::after{opacity:0}}
+/* hover-reveal não existe no toque: lá aparece a dica fixa */
+.dica{display:none;margin:10px 0 0;font:500 12px var(--sans);color:rgba(226,219,255,.92)}
+@media (hover:none){.dica{display:block}}
+.eyebrow{display:flex;align-items:center;gap:10px;margin-top:var(--gap);font:500 13px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:rgba(226,219,255,.86)}
+.eyebrow i{width:5px;height:5px;border-radius:50%;background:#a78bfa;box-shadow:0 0 10px #a78bfa;display:block}
+.eyebrow em{font-style:normal;color:#c4b5fd}
+/* caminho de luz, passo 2: o brilho atravessa o título, uma vez (a exceção da v2 a "só transform e opacity") */
+.site h1{margin:calc(var(--gap) * .6) 0 -.14em;padding:.08em 0 .14em;max-width:900px;font-size:clamp(40px,min(6.2cqw,10.5vh),80px);font-size:clamp(40px,min(6.2cqw,10.5svh),80px);line-height:.96;letter-spacing:-.045em;color:transparent;background-image:linear-gradient(176deg,transparent 43%,#fff 50%,transparent 57%),var(--hgrad);background-size:100% 300%,100% 100%;background-position:0 0,0 0;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;animation:brilho .6s .45s cubic-bezier(.4,0,.2,1) backwards}
+/* a placa de vidro: a única superfície com desfoque real do topo, além da barra */
+.stage{position:relative;isolation:isolate;width:100%;max-width:720px;margin-top:var(--gap)}
+.stage::before{content:"";position:absolute;z-index:-1;left:-8%;right:-8%;top:34%;bottom:-16%;border-radius:50%;background:radial-gradient(closest-side,rgba(139,92,246,.6),rgba(124,58,237,0))}
+.slab{position:relative;display:flex;flex-direction:column;align-items:center;padding:clamp(16px,2.6vh,26px) 34px clamp(12px,2vh,18px);border-radius:30px;border:1px solid rgba(255,255,255,.16);background:radial-gradient(120% 70% at 6% 0%,rgba(255,255,255,.14),transparent 55%),linear-gradient(155deg,rgba(255,255,255,.15) 0%,rgba(255,255,255,.055) 40%,rgba(196,181,253,.07) 100%);-webkit-backdrop-filter:blur(24px) saturate(165%);backdrop-filter:blur(24px) saturate(165%);box-shadow:0 34px 90px rgba(3,0,20,.6),inset 0 1px 0 rgba(255,255,255,.32),inset 0 0 48px rgba(167,139,250,.07)}
+.slab::after{content:"";position:absolute;left:12%;right:12%;top:-1px;height:1px;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);opacity:.6;animation:fio .4s .8s cubic-bezier(.2,.8,.2,1) backwards}
+.sub{margin:0;font-size:clamp(16px,1.5cqw,19px);line-height:1.5;color:rgba(240,235,255,.96);text-wrap:pretty}
+.sub2{margin:clamp(6px,1.2vh,12px) 0 0;max-width:600px;font-size:clamp(14px,1.25cqw,16px);line-height:1.5;color:rgba(214,206,244,.88);text-wrap:pretty}
+.site .ctas{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 22px;margin-top:clamp(14px,2.4vh,24px)}
+/* o único sólido da tela; o contorno claro garante 3:1 contra a placa */
+.btn1{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 8px 0 24px;border-radius:999px;color:#fff;font-size:15px;font-weight:700;white-space:nowrap;background:linear-gradient(135deg,#8b5cf6,#7c3aed 45%,#6d28d9);box-shadow:0 0 0 1.5px rgba(236,228,255,.8),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.25),0 12px 28px rgba(60,20,140,.5);transition:transform .08s ease-out}
+.btn1:active{transform:scale(.98)}
+@media (hover:hover){.btn1:hover{transform:translateY(-2px)}.btn1:active{transform:scale(.98)}}
+/* guia A, passo 4: a luz pousa no botão e fica */
+.btn1::before{content:"";position:absolute;z-index:-1;inset:-18px -30px;border-radius:999px;pointer-events:none;background:radial-gradient(closest-side,rgba(196,181,253,.5),rgba(139,92,246,0));animation:pousa .4s .9s ease-out backwards}
+.btn1 .ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(9,9,11,.28)}
+.btn1 .ic svg{animation:seta .3s 1s ease-in-out}
+.strip{display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px;width:100%;margin-top:clamp(12px,2vh,20px);padding-top:clamp(10px,1.6vh,14px);border-top:1px solid rgba(255,255,255,.12);font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:rgba(226,219,255,.9)}
+/* primeiro gesto de rolagem: o orbe encolhe e sobe, os rótulos saem */
+@supports (animation-timeline:scroll()){
+  .logo{animation:some-orb linear both;animation-timeline:scroll(root);animation-range:0 180px}
+  .sat{animation:some-sat linear both;animation-timeline:scroll(root);animation-range:40px 200px}
+  .sat:focus-visible{opacity:1!important}
+}
+.sec:not(.vis) .logo .orb,.sec:not(.vis) .as-arc,.sec:not(.vis) .as-core{animation-play-state:paused}
+@container (max-width:900px){.sat.l{right:113%}.sat.rr{left:113%}.logo .orb{inset:-24%}}
+@container (max-width:700px){
+  .bg{--sp:22px}
+  .hero{padding:88px 20px 60px}
+  .logo{--orb:clamp(112px,15vh,140px);--orb:clamp(112px,15svh,140px)}
+  .sat{padding:0 10px;font-size:13px;gap:0}.sat i{display:none}.sat.t{top:20%}.sat.b{top:80%}.sat.l{right:118%}.sat.rr{left:118%}
+  .eyebrow{font-size:12px;letter-spacing:.14em}
+  .site h1{font-size:clamp(32px,10.6cqw,44px)}
+  .slab{padding:18px 18px 14px;border-radius:24px;-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+  .site .ctas{flex-direction:column;width:100%;gap:4px}.btn1{width:100%;justify-content:space-between}
+  .strip{gap:4px 8px;letter-spacing:0}.strip [aria-hidden]{display:none}.strip span:not([aria-hidden])~span:not([aria-hidden]){padding-left:8px;border-left:1px solid rgba(255,255,255,.28)}
+}
+@container (max-width:340px){.sat.l{right:109%}.sat.rr{left:109%}}
+
+/* ---- telas reais: sempre na escala 1 ou maior, sem filtro por cima, recorte pela borda de um bloco ---- */
+.k-caixa{--img:var(--i-caixa);--nw:1553;--nh:707;--oy:290;--vw:960}
+.k-nfce{--img:var(--i-nfce);--nw:1120;--nh:710;--oy:30;--vw:960}
+.k-crediario{--img:var(--i-crediario);--nw:1222;--nh:523;--oy:68;--vw:830}
+.k-estoque{--img:var(--i-estoque);--nw:1475;--nh:768;--oy:355;--vw:900}
+.shot{position:absolute;left:calc(var(--ax,0) * 1%);top:0;width:max(calc(100% * var(--nw) / var(--vw,var(--nw))),calc(var(--nw) * 1px));aspect-ratio:var(--nw)/var(--nh);background-image:var(--img);background-size:100% 100%;transform:translate(calc(var(--ax,0) * -1%),calc(var(--oy) / var(--nh) * -100%))}
+@media (max-width:560px){
+  .k-caixa{--img:var(--i-caixa-m);--nw:375;--nh:480;--oy:0}
+  .k-nfce{--img:var(--i-nfce-m);--nw:375;--nh:648;--oy:155}
+  .k-crediario{--img:var(--i-crediario-m);--nw:375;--nh:415;--oy:0}
+  .k-estoque{--img:var(--i-estoque-m);--nw:375;--nh:340;--oy:0}
+  .shot{--ax:50;--vw:var(--nw)}
+}
+
+/* ---- a tela de comando: diálogo modal, sólido; nasce do rótulo tocado ---- */
+.hud{position:fixed;inset:0;z-index:70;display:grid;place-items:center;padding:16px;visibility:hidden;pointer-events:none;transition:visibility 0s .3s}
+.hud.open{visibility:visible;pointer-events:auto;transition-delay:0s}
+.hud-bd{position:absolute;inset:0;background:rgba(4,2,15,.64);opacity:0;transition:opacity .2s}
+.hud.open .hud-bd{opacity:1}
+.hud-p{position:relative;display:flex;flex-direction:column;width:min(1000px,100%);max-height:calc(100vh - 32px);max-height:calc(100svh - 32px);border-radius:24px;color:#f3efff;background:linear-gradient(168deg,#2b2057 0%,#17103a 30%,#0c0722 100%);border:1px solid rgba(230,226,244,.36);box-shadow:0 34px 90px rgba(3,0,20,.7),0 0 0 1px rgba(124,58,237,.35),inset 0 1px 0 rgba(255,255,255,.26);opacity:0;transform:scale(.16);transition:transform .38s cubic-bezier(.2,.8,.2,1),opacity .24s}
+.hud.open .hud-p{opacity:1;transform:none}
+.hh{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px 10px}
+.tabs{display:flex;gap:4px;min-width:0}
+.tab{flex:none;min-height:44px;padding:0 14px;border-radius:999px;border:1px solid transparent;background:none;color:rgba(226,219,255,.86);font:600 14px var(--sans);cursor:pointer}
+.tab[aria-selected="true"]{color:#fff;background:rgba(124,58,237,.32);border-color:rgba(196,181,253,.55)}
+.hx{flex:none;width:44px;height:44px;display:grid;place-items:center;border-radius:50%;border:1px solid rgba(255,255,255,.2);background:rgba(255,255,255,.04);color:#f3efff;font-size:22px;line-height:1;cursor:pointer}
+.screen{position:relative;flex:none;margin:0 14px;aspect-ratio:2.175/1;max-height:calc(100vh - 200px);max-height:calc(100svh - 200px);overflow:hidden;border-radius:14px;background:#0b0a10;border:1px solid rgba(230,226,244,.16)}
+.slide{position:absolute;inset:0;overflow:hidden;opacity:0;transition:opacity .3s}
+.slide.on{opacity:1}
+.hf{display:flex;align-items:baseline;justify-content:space-between;gap:6px 16px;flex-wrap:wrap;padding:14px 20px 16px}
+.hf b{font-size:17px;font-weight:700;letter-spacing:-.01em;margin-right:10px}
+.hf span.d{color:rgba(226,219,255,.86);font-size:14px}
+.hf em{font:normal 500 12px var(--mono);letter-spacing:.12em;text-transform:uppercase;color:rgba(196,186,232,.86)}
+@media (max-width:560px){
+  .hud{place-items:end center;padding:0}
+  .hud-p{width:100%;max-height:94vh;max-height:94svh;border-radius:24px 24px 0 0;border-bottom:0}
+  .hh{padding:10px 10px 8px}.tabs{gap:2px}.tab{padding:0 9px;font-size:13px}
+  .screen{margin:0;border-radius:0;border-left:0;border-right:0;aspect-ratio:375/500;max-height:calc(94vh - 176px);max-height:calc(94svh - 176px)}
+  .hf{padding:12px 16px calc(14px + env(safe-area-inset-bottom,0px))}.hf b{display:block;margin:0 0 2px}
+}
+
+/* =====================================================================
+   02 · SEGMENTOS. FUNIL: cartões de segmento logo abaixo do topo. Ocupam a
+   folha escura e o lugar do índice "Frentes" da v2 (mesmo tom, mesmo fundo).
+   Cartão com rótulo curto pode ter vidro (sem texto longo nem preço).
+   A seta muda no hover só onde há mouse; no toque ela já está desenhada.
+   ===================================================================== */
+.part-h{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin-top:40px}
+.part-h h2{grid-column:1 / span 9}
+.part-h .lead{grid-column:1 / span 6;margin-top:22px}
+@media (max-width:860px){.part-h h2,.part-h .lead{grid-column:1 / -1}}
+.segs{list-style:none;margin:clamp(36px,5vw,64px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.segs li{display:flex;min-width:0}
+.seg{position:relative;flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;gap:10px 16px;align-items:start;min-height:168px;padding:22px 22px 24px;border-radius:24px;color:var(--ink);transition:translate .35s cubic-bezier(.2,.7,.2,1)}
+.seg .no{grid-column:1;grid-row:1;font:500 12px/1.4 var(--mono);letter-spacing:.14em;color:var(--ink3)}
+.seg .nm{grid-column:1;grid-row:2;font-size:clamp(22px,2.1vw,28px);font-weight:800;letter-spacing:-.035em;line-height:1.08}
+.seg .de{grid-column:1 / -1;grid-row:3;align-self:end;color:var(--ink2);font-size:15px;line-height:1.5;max-width:34ch}
+.seg .ar{grid-column:2;grid-row:1 / span 2;align-self:start;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--rule);color:var(--acc);font-size:17px;transition:background-color .25s,transform .25s,color .25s}
+.seg .tg{display:inline-block;margin-left:8px;padding:3px 10px;border-radius:999px;font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;vertical-align:middle;background:rgba(139,92,246,.4);color:#f3efff}
+@media (hover:hover){.seg:hover{translate:0 -4px}.seg:hover .ar{background:var(--acc2);color:#fff;transform:rotate(-45deg)}}
+@media (max-width:1000px){.segs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:620px){
+  .segs{grid-template-columns:1fr;gap:10px}
+  .seg{min-height:0;padding:16px 16px 18px;border-radius:20px;gap:6px 14px}
+  .seg .no{display:none}
+  .seg .nm{grid-row:1;align-self:center;font-size:22px}
+  .seg .de{grid-row:2;font-size:15px}
+  .seg .ar{grid-row:1;width:40px;height:40px}
+}
+.segs-mais{margin-top:22px;color:var(--ink2);font-size:15px}
+.segs-mais a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
+
+/* =====================================================================
+   03 · POR DENTRO (v2): quatro capítulos com tela real.
+   FUNIL: selo "Conta de demonstração" em cada moldura (a v2 tinha só no rótulo da seção).
+   ===================================================================== */
+.chap{margin-top:clamp(56px,8vw,110px);align-items:center}
+.chap .t{grid-column:1 / span 4;display:flex;flex-direction:column;gap:14px}
+.chap .fig{grid-column:5 / -1}
+.chap .n{position:relative;font-size:clamp(70px,9vw,132px);font-weight:800;letter-spacing:-.07em;line-height:.8;color:transparent;-webkit-text-stroke:1.5px var(--acc);opacity:.9}
+.chap .n::after{content:attr(data-n);position:absolute;left:0;top:0;color:var(--acc);opacity:0}
+.chap h3{font-size:clamp(28px,3.6vw,46px);letter-spacing:-.04em}
+.chap p{color:var(--ink2);max-width:36ch}
+.chap .meta{display:flex;flex-wrap:wrap;gap:8px 18px;padding-top:14px;border-top:1px solid var(--rule)}
+.fig{position:relative;border-radius:26px;overflow:hidden;aspect-ratio:var(--ar,16/10);background:#0b0a10;box-shadow:var(--sh);border:1px solid var(--gb)}
+@media (min-width:561px){.fig .k-caixa{--vw:638;--oy:373;--pan:0}.fig.f-caixa{--ar:1.91}.fig .k-nfce{--vw:700;--ax:5.5;--oy:170}.fig.f-nfce{--ar:2.26}.fig .k-crediario{--vw:610;--oy:304}.fig.f-crediario{--ar:2.785}.fig .k-estoque{--vw:705;--oy:458}.fig.f-estoque{--ar:2.274}}
+@media (max-width:560px){.chap .fig{--ar:375/500;margin-left:calc(var(--gl) * -1);margin-right:calc(var(--gr) * -1);border-radius:0;border-left:0;border-right:0}.chap .fig.f-caixa{--ar:375/480}.chap .fig.f-nfce{--ar:375/493}.chap .fig.f-crediario{--ar:375/415}.chap .fig.f-estoque{--ar:375/340}}
+.fig .cap{position:absolute;left:16px;right:16px;bottom:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.fig .cap span{padding:7px 13px;border-radius:999px;font:500 12px var(--mono);letter-spacing:.13em;text-transform:uppercase;color:#f3efff;background:rgba(10,6,28,.86);border:1px solid rgba(255,255,255,.3);box-shadow:inset 0 1px 0 rgba(255,255,255,.18)}
+.fig .cap .demo{margin-left:auto;background:rgba(10,6,28,.92)}
+@media (max-width:860px){.chap .t,.chap .fig{grid-column:1 / -1}.chap .fig{margin-top:22px}}
+
+/* =====================================================================
+   04 · PREÇO (v2). Preço fora do vidro. FUNIL: os dois planos na mesma base
+   (anual em destaque, mensal embaixo), valores do js/plans-data.js.
+   ===================================================================== */
+.big{grid-column:1 / span 11;margin-top:40px}
+.prices{margin-top:clamp(44px,6vw,80px);border-top:1px solid var(--rule)}
+.pr{grid-column:span 6;padding:30px 0 10px}
+.pr+.pr{border-left:1px solid var(--rule);padding-left:clamp(20px,4vw,56px)}
+.pr .nm{font:500 12px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.pr .v{font-size:clamp(52px,8vw,112px);font-weight:800;letter-spacing:-.06em;line-height:1;margin-top:12px}
+.pr .v small{font-size:clamp(16px,1.6vw,20px);font-weight:600;letter-spacing:0;color:var(--ink2)}
+.pr p{color:var(--ink2);margin-top:12px;max-width:34ch;font-size:15px}
+.pr .ref{color:var(--ink);font-weight:600}
+.todos-precos{margin-top:22px;max-width:78ch;color:var(--ink2);font-size:14px;line-height:1.55}
+.todos-precos a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
+.facts{margin-top:clamp(40px,6vw,70px)}
+.fa{grid-column:span 4;border-top:1px solid var(--rule);padding-top:16px}
+.fa h4{margin:0 0 8px;font-size:19px;letter-spacing:-.02em}
+.fa p{color:var(--ink2);font-size:15px;max-width:34ch}
+.orbl{position:absolute;right:-6%;top:12%;width:min(560px,60vw);aspect-ratio:1;z-index:0;opacity:.7;pointer-events:none}
+.orbl svg,.orbr svg{width:100%;height:100%;overflow:visible}
+.spin{animation:turn 90s linear infinite}
+@media (max-width:860px){.pr,.fa{grid-column:1 / -1}.pr+.pr{border-left:0;border-top:1px solid var(--rule);padding-left:0;margin-top:20px}.fa{margin-top:22px}.big{grid-column:1 / -1}}
+
+/* =====================================================================
+   05 · PERGUNTAS (variante "com FAQ" da v2, 23/11): <details>, sem vidro.
+   ===================================================================== */
+.faqh .qs{margin-top:clamp(40px,6vw,70px);max-width:920px;border-bottom:1px solid var(--rule)}
+.faqh details{border-top:1px solid var(--rule)}
+.faqh summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:44px;padding:20px 0 12px;border-radius:6px}
+.faqh summary::-webkit-details-marker{display:none}
+.faqh summary h3{margin:0;font-size:clamp(18px,1.7vw,22px);font-weight:700;letter-spacing:-.02em;line-height:1.3;color:var(--ink)}
+.faqh summary::after{content:"";flex:none;width:9px;height:9px;margin-right:6px;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:translateY(-3px) rotate(45deg)}
+.faqh details[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.faqh .faq-r p{margin:0 0 22px;max-width:68ch;color:var(--ink2);font-size:16px;line-height:1.6}
+.faqh .faq-r a{color:var(--acc);text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+@media (max-width:760px){.faqh summary{padding:18px 0 10px}.faqh .faq-r p{font-size:15px}}
+
+/* =====================================================================
+   06 · FIM (v2) + rodapé. FUNIL: um botão só (o WhatsApp fica no canto).
+   ===================================================================== */
+.final{padding-bottom:0}
+.final .t{grid-column:1 / span 8}
+.final .ctas{display:flex;flex-wrap:wrap;justify-content:flex-start;gap:12px;margin-top:32px}
+.final .orbr{position:absolute;right:-4%;top:6%;width:min(520px,52vw);aspect-ratio:1;z-index:0;pointer-events:none}
+.final .site-footer{margin-top:clamp(70px,10vw,130px)}
+@media (max-width:860px){.final .t{grid-column:1 / -1}}
+@media (max-width:620px){.final .btn.p{width:100%;justify-content:center}}
+.arc{transform-origin:60px 60px;animation:sway var(--d) ease-in-out infinite alternate}
+
+/* ================= MOVIMENTO (só transform e opacity; exceção: o brilho do título) ================= */
+@keyframes drift{from{transform:translate3d(0,var(--amp),0)}to{transform:translate3d(0,calc(var(--amp) * -1),0)}}
+@keyframes pan{from{transform:translate(calc(var(--ax,0) * -1%),calc(var(--oy) / var(--nh) * -100%))}to{transform:translate(calc(var(--ax,0) * -1%),calc((var(--oy) + var(--pan,0)) / var(--nh) * -100%))}}
+@keyframes turn{to{transform:rotate(360deg)}}
+@keyframes sway{from{transform:rotate(-5deg)}to{transform:rotate(5deg)}}
+@keyframes orbit{from{transform:rotate(262deg)}to{transform:rotate(622deg)}}
+@keyframes as-sway{from{rotate:-5deg}to{rotate:5deg}}
+@keyframes as-core{0%,100%{scale:1;opacity:.9}50%{scale:1.18;opacity:1}}
+@keyframes acende{from{opacity:.35;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes arco{from{opacity:.5}to{opacity:1}}
+@keyframes anel{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+@keyframes brilho{from{background-position:0 100%,0 0}to{background-position:0 0,0 0}}
+@keyframes fio{0%{opacity:0;transform:scaleX(.2)}60%{opacity:1;transform:none}100%{opacity:.6;transform:none}}
+@keyframes pousa{from{opacity:0}to{opacity:1}}
+@keyframes seta{0%,100%{transform:none}50%{transform:translateX(4px)}}
+@keyframes pisca{0%,100%{opacity:0}35%{opacity:1}}
+@keyframes surge{from{opacity:0}to{opacity:1}}
+@keyframes some-orb{to{scale:.85;translate:0 -24px}}
+@keyframes some-sat{to{opacity:0}}
+@supports (animation-timeline:view()){
+  .bgfx i{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+  .fig .shot.pan{animation:pan linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
+  .chap .n::after{animation:surge linear both;animation-timeline:view();animation-range:entry 80% cover 45%}
+  .seg{animation:rise cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% entry 70%}
+  .orbl,.orbr{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%;--amp:8%}
+}
+@supports not (animation-timeline:view()){
+  .js .rv .n::after{transition:opacity .6s .3s}.js .rv.go .n::after{opacity:1}
+}
+.sec:not(.vis) .arc,.sec:not(.vis) .spin{animation-play-state:paused}
+.prices,.facts,.faqh .qs{content-visibility:auto;contain-intrinsic-size:auto 600px}
+html[data-motion="off"] .chap .n::after{opacity:1}
+@media (prefers-reduced-motion:reduce){.chap .n::after{opacity:1}.sat::before{opacity:.35}}
+html[data-motion="off"] .sat::before{opacity:.35}
+
+/* ---- quedas do topo ---- */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.slab{background:rgba(22,14,52,.92)}}
+@media (prefers-reduced-transparency:reduce){.slab{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(22,14,52,.94)}}
+html[data-lite] .slab{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(22,14,52,.9)}
+html[data-lite] .site h1{animation:none}

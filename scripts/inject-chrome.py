@@ -24,9 +24,9 @@ Idempotente: o bloco fica entre <!-- chrome:nav:start ... --> e
 
 Quais paginas: as que tem o data-mount (ou o bloco ja gravado). Ficam de fora,
 como no inject-jsonld.py: termos, privacidade, dpa, Casamento* e _*. A home
-ja tem menu e rodape proprios escritos no HTML; studio e dojo tem os seus; as
-paginas legais nao tem menu nem rodape do site. Nenhuma delas tem data-mount,
-entao nenhuma muda. A excecao e a demonstracao da pele 2026
+usa o bloco desde o desenho de funil (01/12/2026). Studio e dojo tem menu e
+rodape proprios; as paginas legais nao tem menu nem rodape do site. Nenhuma
+dessas tem data-mount, entao nenhuma muda. A excecao e a demonstracao da pele 2026
 (_skin-2026-demo.html), pagina interna de revisao que mostra o menu e o
 rodape na pele nova.
 """

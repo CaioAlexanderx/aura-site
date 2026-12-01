@@ -191,6 +191,15 @@ def extract_faq(src):
     for q, a in re.findall(r'<div class="faq-q">(.*?)</div>\s*<div class="faq-a">(.*?)</div>', src, re.S):
         q = re.sub(r'<span class="ic">.*?</span>', "", q, flags=re.S)
         items.append((strip_tags(q), strip_tags(a)))
+    # Linguagem Vidro (funil de 01/12/2026: index e sistema-para-loja-de-roupas):
+    # <details class="faq"><summary><h3>pergunta</h3>...</summary><div class="faq-r">resposta</div></details>.
+    # O h3 e o p levam data-texto (ids do Leo) e a resposta pode ter um trecho
+    # marcado como provisorio (<span data-provisorio-trecho>); as tags saem no strip_tags.
+    for q, a in re.findall(
+        r'<details class="faq"[^>]*>\s*<summary[^>]*>\s*<h3[^>]*>(.*?)</h3>.*?</summary>\s*<div class="faq-r"[^>]*>(.*?)</div>\s*</details>',
+        src, re.S,
+    ):
+        items.append((strip_tags(q), strip_tags(a)))
     return items
 
 

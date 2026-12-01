@@ -1,0 +1,168 @@
+// Desenho de funil (01/12/2026): a home e a página piloto de roupas. Sem dependência e sem rede.
+//   node scripts/tests/funil-2026.test.js
+//
+// Trava a estrutura que o Léo aprovou com o Caio (o texto é dele e muda à vontade):
+//   - os blocos, na ordem, com id e data-bloco iguais;
+//   - todo título, parágrafo e botão de bloco com data-texto, sem id repetido;
+//   - botão principal "Criar conta grátis" para /comecar?ramo=<seg>&de=<página>
+//     (na home, de=home), sem número de dias em botão nenhum;
+//   - WhatsApp com a origem no texto da mensagem; na home, só no botão do canto;
+//   - preço do plano indicado igual ao js/plans-data.js (anual = mensal x 5/6);
+//   - FAQ do HTML = FAQPage do JSON-LD;
+//   - as faixas de texto provisório só existem pelo css/previa.css (dá para tirar);
+//   - todo arquivo relativo que as páginas pedem existe, e nada vem do Google Fonts.
+const assert = require('node:assert/strict');
+const fs = require('node:fs');
+const path = require('node:path');
+const vm = require('node:vm');
+
+const ROOT = path.join(__dirname, '..', '..');
+const read = (f) => fs.readFileSync(path.join(ROOT, f), 'utf8');
+
+let falhas = 0;
+function teste(nome, fn) {
+  try { fn(); console.log('ok   - ' + nome); }
+  catch (e) { falhas++; console.log('FAIL - ' + nome + '\n       ' + String(e.message).replace(/\n/g, '\n       ')); }
+}
+
+const PAGINAS = {
+  'index.html': {
+    blocos: ['home-topo', 'home-segmentos', 'home-dentro', 'home-preco', 'home-faq', 'home-fim'],
+    comecar: '/comecar?de=home',
+    whatsapp: 'Oi! Vim pelo site da Aura e queria conhecer o sistema.',
+  },
+  'sistema-para-loja-de-roupas.html': {
+    blocos: ['roupas-1-topo', 'roupas-2-tela', 'roupas-3-funcoes', 'roupas-4-ativacao', 'roupas-5-plano', 'roupas-6-diferencial', 'roupas-7-faq', 'roupas-8-fecho'],
+    comecar: '/comecar?ramo=varejo&de=sistema-para-loja-de-roupas',
+    whatsapp: 'Oi! Vim pela página de roupas do site da Aura e queria entender a grade.',
+  },
+};
+
+const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const corpo = (html) => html.slice(html.indexOf('<body'));
+// o menu e o rodapé vêm do js/chrome.js (iguais em 31 páginas): ficam fora das regras de botão
+const semChrome = (html) => corpo(html)
+  .replace(/<!-- chrome:nav:start[\s\S]*?<!-- chrome:nav:end -->/, '')
+  .replace(/<!-- chrome:footer:start[\s\S]*?<!-- chrome:footer:end -->/, '');
+
+for (const [f, cfg] of Object.entries(PAGINAS)) {
+  const html = read(f);
+  const body = semChrome(html);
+
+  teste(`${f}: blocos na ordem, cada um com id = data-bloco`, () => {
+    const achados = [...html.matchAll(/<section\b[^>]*\bid="([^"]+)"[^>]*\bdata-bloco="([^"]+)"/g)];
+    assert.deepEqual(achados.map((m) => m[1]), cfg.blocos);
+    for (const m of achados) assert.equal(m[1], m[2], 'id e data-bloco diferentes em ' + m[1]);
+  });
+
+  teste(`${f}: títulos, parágrafos e botões dos blocos com data-texto, sem repetir`, () => {
+    const ids = [...body.matchAll(/data-texto="([^"]+)"/g)].map((m) => m[1]);
+    assert.equal(new Set(ids).size, ids.length, 'data-texto repetido: ' + ids.filter((x, i) => ids.indexOf(x) !== i).join(', '));
+    const prefixo = f === 'index.html' ? 'home-' : 'roupas-';
+    for (const id of ids) assert.ok(id.startsWith(prefixo), 'data-texto fora do padrão: ' + id);
+    const main = body.slice(body.indexOf('<main>'), body.indexOf('</main>'));
+    for (const m of main.matchAll(/<(h1|h2|h3)\b([^>]*)>/g)) assert.match(m[2], /data-texto="/, `<${m[1]}> sem data-texto: ${m[0]}`);
+    for (const m of main.matchAll(/<p\b([^>]*)>/g)) {
+      if (/class="(selo|segs-mais)"/.test(m[1])) continue; // selo da tela e o link de "todos os segmentos" (que tem o seu)
+      assert.match(m[1], /data-texto="/, 'parágrafo sem data-texto: ' + m[0]);
+    }
+  });
+
+  teste(`${f}: botão principal "Criar conta grátis" leva a ${cfg.comecar}; nenhum botão fala em dias`, () => {
+    const botoes = [...body.matchAll(/<a\b[^>]*class="(?:btn1[^"]*|btn p)"[^>]*>([\s\S]*?)<\/a>/g)];
+    assert.ok(botoes.length >= 2, 'menos de 2 botões principais');
+    for (const b of botoes) {
+      assert.match(semTags(b[1]), /^Criar conta grátis( →)?$/, 'rótulo: ' + semTags(b[1]));
+      assert.ok(b[0].includes('href="' + cfg.comecar.replace(/&/g, '&amp;') + '"'), 'destino: ' + b[0].slice(0, 160));
+    }
+    const comecar = [...body.matchAll(/href="(\/comecar[^"]*)"/g)].map((m) => m[1].replace(/&amp;/g, '&'));
+    for (const h of comecar) assert.equal(h, cfg.comecar);
+    for (const m of body.matchAll(/<(a|button)\b[^>]*>([\s\S]*?)<\/\1>/g)) assert.ok(!/\bdias?\b/i.test(semTags(m[2])), 'botão com dias: ' + semTags(m[2]));
+  });
+
+  teste(`${f}: WhatsApp com a origem no texto da mensagem`, () => {
+    const was = [...body.matchAll(/href="https:\/\/wa\.me\/5511956305269\?text=([^"]+)"/g)].map((m) => decodeURIComponent(m[1]));
+    assert.ok(was.length >= 1);
+    for (const t of was) assert.equal(t, cfg.whatsapp);
+    if (f === 'index.html') {
+      assert.equal(was.length, 1, 'na home o WhatsApp fica só no botão do canto');
+      assert.match(body, /<a class="wa" href="https:\/\/wa\.me\//);
+    }
+  });
+
+  teste(`${f}: FAQ do HTML = FAQPage do JSON-LD`, () => {
+    const faq = [...html.matchAll(/<details class="faq"[^>]*>\s*<summary[^>]*>\s*<h3[^>]*>([\s\S]*?)<\/h3>[\s\S]*?<\/summary>\s*<div class="faq-r"[^>]*>([\s\S]*?)<\/div>\s*<\/details>/g)]
+      .map((m) => [semTags(m[1]), semTags(m[2])]);
+    const ld = JSON.parse(html.match(/<script type="application\/ld\+json">\s*([\s\S]*?)<\/script>/)[1]);
+    const page = ld['@graph'].find((g) => g['@type'] === 'FAQPage');
+    assert.ok(page, 'sem FAQPage');
+    assert.deepEqual(page.mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), faq);
+    assert.ok(faq.length >= 4);
+  });
+
+  teste(`${f}: arquivos relativos existem; sem Google Fonts; faixas provisórias só pelo css/previa.css`, () => {
+    const rel = [...html.matchAll(/(?:href|src)="((?:css|js|assets)\/[^"?#]+)"/g)].map((m) => m[1]);
+    assert.ok(rel.length >= 3);
+    for (const r of rel) assert.ok(fs.existsSync(path.join(ROOT, r)), 'falta ' + r);
+    const css = rel.filter((r) => r.endsWith('.css'));
+    for (const c of css) {
+      for (const m of read(c).matchAll(/url\("?\.\.\/([^")]+)"?\)/g)) assert.ok(fs.existsSync(path.join(ROOT, m[1])), c + ' pede ' + m[1]);
+      assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(read(c)), c + ' puxa fonte do Google');
+      if (c !== 'css/previa.css') assert.ok(!/data-provisorio/.test(read(c)), c + ' estiliza a faixa provisória');
+    }
+    assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(html));
+    assert.ok(css.includes('css/previa.css'));
+  });
+}
+
+teste('roupas: o plano indicado tem o preço e os itens do js/plans-data.js', () => {
+  const ctx = { window: {} };
+  vm.runInNewContext(read('js/plans-data.js'), ctx);
+  const planos = ctx.window.AURA_PLANS;
+  const br = (n) => 'R$ ' + (Number.isInteger(n) ? String(n) : n.toFixed(2).replace('.', ','));
+  const anual = (m) => Math.round(m * (5 / 6) * 100) / 100;
+  const html = read('sistema-para-loja-de-roupas.html');
+  const bloco = html.slice(html.indexOf('id="roupas-5-plano"'), html.indexOf('id="roupas-6-diferencial"'));
+  const card = bloco.match(/<div class="pc[^"]*" data-plano="([a-z]+)">([\s\S]*?)<\/div>\s*<\/div>/);
+  assert.ok(card, 'sem o cartão do plano');
+  const p = planos[card[1]];
+  assert.ok(p, 'plano desconhecido: ' + card[1]);
+  const txt = semTags(card[2]);
+  assert.ok(txt.includes(p.label), 'nome');
+  assert.ok(txt.includes(br(anual(p.price)) + ' /mês'), 'preço anual ' + br(anual(p.price)));
+  assert.ok(txt.includes(br(p.price) + '/mês no mensal'), 'preço mensal ' + br(p.price));
+  const itens = [...card[2].matchAll(/<li>([\s\S]*?)<\/li>/g)].map((m) => semTags(m[1]));
+  assert.ok(itens.length >= 4);
+  for (const i of itens) assert.ok(p.features.includes(i), 'item fora do plans-data.js: ' + i);
+  const neg = planos.negocio;
+  assert.ok(txt.includes(br(anual(neg.price)) + '/mês no anual, ou ' + br(neg.price) + ' no mensal'), 'linha do Negócio');
+});
+
+teste('home: os dois preços do topo da seção de preço batem com o js/plans-data.js', () => {
+  const ctx = { window: {} };
+  vm.runInNewContext(read('js/plans-data.js'), ctx);
+  const html = read('index.html');
+  for (const k of ['essencial', 'negocio']) {
+    const p = ctx.window.AURA_PLANS[k];
+    const an = (Math.round(p.price * (5 / 6) * 100) / 100).toFixed(2).replace('.', ',');
+    assert.match(html, new RegExp('<div class="nm">' + p.label + '</div><div class="v">R\\$ ' + an + '<small> /mês</small></div><p[^>]*><span class="ref">No plano anual, ou R\\$ ' + p.price + '/mês no mensal.</span>'));
+  }
+});
+
+teste('home: cartões de segmento na ordem do Léo, sem o Dojô', () => {
+  const html = read('index.html');
+  const bloco = html.slice(html.indexOf('id="home-segmentos"'), html.indexOf('id="home-dentro"'));
+  const hrefs = [...bloco.matchAll(/<a class="seg[^"]*" href="([^"]+)"/g)].map((m) => m[1]);
+  assert.deepEqual(hrefs, ['/sistema-para-loja-de-roupas', '/sistema-para-loja-de-calcados', '/sistema-para-loja-de-perfumaria', '/sistema-para-loja-de-semijoias', '/sistema-para-otica', '/sistema-para-loja-de-material-de-construcao', '/sistema-para-loja-de-celular', '/sistema-para-papelaria', '/studio']);
+  for (const h of hrefs) assert.ok(fs.existsSync(path.join(ROOT, h.slice(1) + '.html')), 'sem página ' + h);
+  assert.ok(!/dojo|Doj[ôo]/i.test(bloco));
+});
+
+teste('arquivos do funil com fim de linha LF', () => {
+  for (const f of ['index.html', 'sistema-para-loja-de-roupas.html', 'css/vidro.css', 'css/vidro-home.css', 'css/vidro-segmento.css', 'css/previa.css', 'js/vidro.js', 'js/vidro-home.js', 'scripts/tests/funil-2026.test.js']) {
+    assert.ok(!read(f).includes('\r'), f + ' com CRLF');
+  }
+});
+
+if (falhas) { console.log(`\n${falhas} falha(s)`); process.exit(1); }
+console.log('\ntodos os testes passaram');
