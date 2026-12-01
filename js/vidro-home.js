@@ -90,7 +90,7 @@
   var T = {
     caixa: ['Caixa', 'Venda em poucos toques: busque ou bipe, escolha a variante e divida o pagamento.'],
     nfce: ['Nota fiscal', 'Emite a NFC-e direto do Caixa.'],
-    estoque: ['Estoque', 'Grade com a foto de cada produto, para ver o que está acabando num olhar.'],
+    estoque: ['Estoque', 'Quanto vale o seu estoque e o que precisa repor, logo de cara.'],
     crediario: ['Crediário', 'O fiado numa tela: quanto está em aberto, quem atrasou e a cobrança pelo WhatsApp.']
   };
   function mostra(k) {
