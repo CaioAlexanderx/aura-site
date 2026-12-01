@@ -1,0 +1,110 @@
+{
+ "pagina": "studio.html",
+ "meta": {
+  "title": "Aura Studio — o sistema completo pra quem vive de personalizar",
+  "description": "Loja digital com mockup 3D, seletor de personalização pro cliente, estoque em 3D, Kanban de produção e WhatsApp integrado. O produto mais completo para personalizados.",
+  "canonical": "https://www.getaura.com.br/studio",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Aura Studio — o sistema completo pra quem vive de personalizar",
+  "og:description": "Loja digital com mockup 3D, seletor de personalização pro cliente, estoque em 3D, Kanban de produção e WhatsApp integrado. O produto mais completo para personalizados.",
+  "og:url": "https://www.getaura.com.br/studio",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/studio#webpage",
+     "url": "https://www.getaura.com.br/studio",
+     "name": "Aura Studio — o sistema completo pra quem vive de personalizar",
+     "description": "Loja digital com mockup 3D, seletor de personalização pro cliente, estoque em 3D, Kanban de produção e WhatsApp integrado. O produto mais completo para personalizados.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/studio#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/studio#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Aura Studio",
+       "item": "https://www.getaura.com.br/studio"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Studio Personalização Mockup 3D Loja digital Produção Pra quem é Família Aura Entrar Começar agora Aura Studio · personalizados Do clique do cliente à entrega na mão. Num sistema só. A Aura Studio é a plataforma mais completa pra quem vive de personalizar. Loja digital com mockup 3D, personalização feita pelo próprio cliente, estoque visual, esteira de produção e WhatsApp integrado — para aposentar as suas planilhas. Criar minha loja Falar no WhatsApp 5 ferramentas, 1 sistema · 0 planilhas · 100% na nuvem Marina Estúdio Aurora Mockup 3Dgira 360° WhatsApppronto pra enviar Loja no arloja.getaura.com.br/sua-loja arraste pra girar Tudo num lugar só Cinco ferramentas que conversam entre si O cliente personaliza, o pedido cai na produção, a peça sai do estoque e a atualização vai pro WhatsApp. A jornada inteira, sem trocar de aba. 01 Kanban de produção Da arte à entrega num quadro só. Cada pedido no seu lugar. 02 Estoque em 3D Todo item com mockup 3D. Você vê o produto, não uma linha de planilha. 03 Loja digital Sua vitrine online com mock 3D — a visão de quem compra. 04 Personalização O cliente escolhe cor, arte e nome — e vê o resultado na hora. 05 WhatsApp integrado Atualização completa — mas no seu tempo. Você aprova cada envio. O cliente personaliza · ao vivo A arte fica pronta antes de você produzir O seletor de personalização vive dentro da sua loja. O cliente escolhe o produto, a cor, escreve o nome e sobe a logo — e vê o mockup 3D girar em tempo real. Quando o pedido chega pra você, a arte já está conferida e aprovada. Cor, texto, arte e foto — o cliente monta a peça do jeito dele. Pré-visualização 3D instantânea: o que ele vê é o que você produz. Menos retrabalho: a arte chega aprovada, sem vai-e-volta. Ana Ana Ana pré-visualização 3D Produto Caneca Camiseta Ecobag Cor base Texto da peça A partir de R$ 39,00 Aprovar arte Estoque · mockup 3D em todo item Seu estoque como ele realmente é: visual Cada item do catálogo carrega seu próprio mockup 3D — passe o mouse e gire. Variações de cor, preço e disponibilidade num cartão que parece a prateleira, não uma planilha. Mock 3D 48 em estoque Aura Canecas Caneca cerâmica 325ml R$ 39,90 Mock 3D 7 em estoque Festa Camisetas Camiseta DTF premium R$ 59,90 Mock 3D 120 em estoque eco Brindes Ecobag algodão cru R$ 45,00 Mock 3D Sob encomenda foto do produto Decoração Quadro decorativo A2 R$ 89,00 Mock 3D 36 em estoque Pai Canecas Caneca mágica térmica R$ 54,90 Mock 3D 12 em estoque 15 anos Festas Kit camiseta evento R$ 49,90 capa da loja A Ateliê Aurora ★ 4.9 · Belo Horizonte · MG · loja verificada Tudo Canecas Camisetas Brindes Mais vendido Caneca personalizada R$ 39,90 · ★ 4.9 Camiseta sob medida R$ 59,90 · ★ 5.0 Personalizar e pedir Loja digital · a visão do cliente A sua vitrine, do jeito que o cliente vê Uma loja online pronta, com a sua cara e a sua cor. Cada produto abre com mock 3D, o cliente personaliza e finaliza o pedido — que cai direto na sua produção. Sem marketplace no meio, sem comissão escondida. Link próprio (aura.studio/sualoja) — compartilhe no story, na bio, no grupo. Mock 3D em cada produto e personalização na própria página. Cores da sua marca — a loja se veste com a sua identidade. Montar minha loja Produção · KDS Da arte à entrega, num quadro só O esteira de produção mostra cada pedido na coluna certa — aguardando, arte, aprovado, em produção, pronto, entregue. Arraste, atualize e nunca mais perca um prazo numa conversa solta. app.aura.studio/producao Aguardando2 ASX-103914 jun Quadro decorativo A2 Beatriz Nunes 3 unR$ 540 ASX-103424 jun Convites 15 anos Renata Dias 80 unR$ 1.200 Aguardando arte1 Camanhã Canecas de cerâmica João Pedro Lima 24 unR$ 720 Arte aprovada1 ASX-104018 jun Adesivos de marca Studio Luz Foto 500 unR$ 950 Em produção2 Mhoje Camisetas evento Malu Eventos 40 unR$ 2.000 Pronto1 ASX-1031retira hoje Kit lembrancinhas Festa da Lara 60 unR$ 900 WhatsApp · integração completa Integrado de verdade Cada pedido tem um botão de WhatsApp com a mensagem já montada: status, arte, prazo. A integração é completa, mas você manda. Nenhuma mensagem sai sem o seu toque — porque atendimento de personalizado é relação, não robô. Mensagem pronta com os dados do pedido — é só revisar e enviar. Você no controle: aprova cada envio, no seu tom, na sua hora. Histórico no pedido: tudo que foi falado fica junto da ordem. JP João Pedro Lima pedido ASX-1041 · online Oi! Conseguiu ver a arte das canecas? 😊09:12 Canecas de cerâmica · 24 unmockup 3D · arte v2 Prontinho, João! Mandei o mockup pra você girar e conferir antes da gente produzir. 🎨09:14 Ficou lindo! Pode produzir 🙌09:15 Arte aprovada — vamos pra produção! 🚀 Envio manual · você aprova A mensagem fica pronta no pedido. Nada vai pro cliente sem o seu OK. 5 ferramentas num sistema só — loja, 3D, estoque, produção e WhatsApp 3D mockup em todo item do estoque e da loja 0 planilhas, abas perdidas e copia-e-cola de pedido 100% na nuvem, com financeiro e fiscal brasileiros Por que a Aura Studio O mais completo pra personalizados Loja, 3D, estoque, produção e WhatsApp costumam morar em quatro ferramentas diferentes. Aqui, é uma só — pensada pro seu negócio, não adaptada de um ERP genérico. Recurso Aura Studio ERP genérico Plataforma de e-commerce Planilha + WhatsApp Loja digital com mock 3D — parcial — Seletor de personalização pro cliente — plugin — Estoque com mockup 3D — — — Kanban de produção genérico — — WhatsApp integrado (você aprova) — — manual Financeiro & fiscal brasileiros parcial — — Tudo num lugar só — — — Pra quem é Feita pra todo mundo que vive de personalizar Se o seu produto sai com o nome, a cor ou a arte do cliente, a Aura Studio é pra você. Camisetaria & estamparia DTF, sublimação e serigrafia com pedidos em lote e mockup pronto. Canecas & foto-presente Caneca mágica, térmica e brindes com a foto e o nome de cada cliente. Festas & lembrancinhas Kits, topos de bolo, convites e personalizados pra cada evento. Brindes corporativos Pedido em volume com a marca do cliente, aprovação e prazo no quadro. Papelaria personalizada Convites, planners, adesivos e cadernos sob medida, do digital ao papel. Gráfica rápida Cartões, banners e impressão sob demanda com fila de produção organizada. Gravação a laser & MDF Troféus, placas e decoração gravada com mockup antes de cortar. Presentes criativos Almofadas, quadros e kits montados — cada um do jeito do cliente. Bora começar? Sua loja, seu 3D e sua produção no ar hoje Tudo que o seu ateliê precisa pra vender, personalizar, produzir e entregar — num sistema só. Sem fidelidade, sem letras miúdas. Criar minha loja grátis Falar no WhatsApp Aura Studio O vertical da plataforma Aura pra quem faz personalizados. A tecnologia mora no detalhe. Produto Personalização Estoque 3D Loja digital Produção Pra quem é Camisetaria Canecas & brindes Festas Corporativo Aura Por que Aura WhatsApp Começar grátis Família Aura © 2026 Aura · Studio Negócio · Studio",
+ "hrefs": [
+  "#top",
+  "#personalizar",
+  "#estoque",
+  "#loja",
+  "#producao",
+  "#ramos",
+  "/",
+  "https://app.getaura.com.br/login",
+  "/comecar?ramo=studio",
+  "/comecar?ramo=studio",
+  "https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura%20Studio",
+  "#producao",
+  "#estoque",
+  "#loja",
+  "#personalizar",
+  "#wa",
+  "#final",
+  "/comecar?ramo=studio",
+  "/comecar?ramo=studio",
+  "https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura%20Studio",
+  "#top",
+  "#personalizar",
+  "#estoque",
+  "#loja",
+  "#producao",
+  "#ramos",
+  "#ramos",
+  "#ramos",
+  "#ramos",
+  "#completo",
+  "#wa",
+  "/comecar?ramo=studio",
+  "/"
+ ],
+ "alts": [
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  "",
+  ""
+ ]
+}

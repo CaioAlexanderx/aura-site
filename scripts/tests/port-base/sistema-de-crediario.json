@@ -1,0 +1,165 @@
+{
+ "pagina": "sistema-de-crediario.html",
+ "meta": {
+  "title": "Sistema de crediário para loja — fiado com carnê e cobrança no WhatsApp | Aura",
+  "description": "Controle o fiado da sua loja com carnê, limite por cliente e cobrança pronta no WhatsApp com PIX. Crediário semanal, quinzenal ou mensal. Teste 7 dias grátis, sem cartão.",
+  "canonical": "https://www.getaura.com.br/sistema-de-crediario",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Sistema de crediário para loja — o caderninho se aposentou",
+  "og:description": "Carnê, limite por cliente e cobrança pronta no WhatsApp com PIX. Teste 7 dias grátis.",
+  "og:url": "https://www.getaura.com.br/sistema-de-crediario",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/sistema-de-crediario#webpage",
+     "url": "https://www.getaura.com.br/sistema-de-crediario",
+     "name": "Sistema de crediário para loja — fiado com carnê e cobrança no WhatsApp | Aura",
+     "description": "Controle o fiado da sua loja com carnê, limite por cliente e cobrança pronta no WhatsApp com PIX. Crediário semanal, quinzenal ou mensal. Teste 7 dias grátis, sem cartão.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/sistema-de-crediario#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/sistema-de-crediario#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Segmentos",
+       "item": "https://www.getaura.com.br/segmentos"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sistema de crediário para loja",
+       "item": "https://www.getaura.com.br/sistema-de-crediario"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/sistema-de-crediario#faq",
+     "url": "https://www.getaura.com.br/sistema-de-crediario",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Funciona pra fiado semanal, quinzenal e mensal?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim — você escolhe o ritmo por cliente. Tem freguesia que paga toda sexta e cliente que paga todo dia 5? Cada um no seu carnê."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Preciso de maquininha pra usar o crediário?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O crediário é seu, na sua conta. O cliente paga em dinheiro, PIX ou como você combinar — sem taxa de cartão no meio."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "E se o cliente não pagar?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura te mostra quem está em atraso, calcula juros e multa dentro do limite legal e deixa a mensagem de cobrança pronta no WhatsApp. Constância cobra mais que grito."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O crediário completo está no plano Negócio: R$ 140,83/mês no anual (R$ 169 no mensal), preço fixo — não sobe porque você vendeu mais. E os primeiros 7 dias são grátis, sem cartão."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Início Verticais ▾ Aura Negócio Carro-chefe · varejo geral Aura Studio Customização, impressão, ateliês Segmentos Planos Sobre Contato Entrar Começar grátis Início Verticais Aura Negócio Aura Studio Segmentos Planos Sobre Contato Entrar Começar grátis Sistema de crediário para loja O caderninho de fiado se aposentou. A Aura controla o crediário da sua loja: carnê, limite por cliente e a cobrança já pronta no WhatsApp — com valor, data e PIX. Você só aperta o botão. Testar grátis por 7 dias → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um sistema de crediário (fiado) para lojas: carnê por cliente, limite de crédito, score e cobrança automática pronta no WhatsApp com valor, data e PIX — você só aperta o botão. Está no plano Negócio, por R$ 140,83/mês no anual (R$ 169/mês no mensal), junto com PDV, estoque, NFC-e e financeiro. 7 dias grátis, sem cartão. Leia o guia como cobrar fiado sem perder o cliente. Como funciona Vender fiado é bom. Receber é melhor. 1 Cada cliente com sua conta, sem rasura Saldo, parcelas e vencimento de cada cliente, organizados sozinhos. Carnê semanal, quinzenal ou mensal — do jeito que a sua freguesia já paga. Nada se perde, nada \"fica pra depois\". 2 Cobrar sem briga e sem vergonha Venceu a parcela, a Aura monta a mensagem com o valor, a data e a sua chave PIX. Você toca em \"Cobrar\" e ela vai pro WhatsApp do cliente — educada, profissional, sem constrangimento. O cliente paga e continua cliente. 3 Saiba pra quem vale a pena vender fiado Limite por cliente e um aviso quando alguém é risco — antes de você liberar a compra. Quem paga em dia, compra mais. Quem some, você fica sabendo. 4 Juros e multa dentro da lei, calculados sozinhos Mora e multa por atraso com limite do Código de Defesa do Consumidor já travado no sistema. Você cobra o que é justo — sem virar vilão e sem fazer conta de cabeça. Quer ver como isso se compara com Kyte, Nex e Bling? A gente fez a tabela por você. Veja por dentro O fiado, como está no sistema. Quanto você tem para receber, o que já venceu e quem atrasou, separado por faixa de atraso, numa tela só. Em Clientes, quem parou de comprar aparece com quanto já gastou na loja e um cupom pronto para mandar no WhatsApp. app.getaura.com.br · Crediário Cobrança pronta no WhatsApp, em um toque app.getaura.com.br · Clientes Cliente parado volta com um cupom no WhatsApp Dúvidas de quem vende fiado Perguntas que todo lojista faz Funciona pra fiado semanal, quinzenal e mensal? Sim — você escolhe o ritmo por cliente. Tem freguesia que paga toda sexta e cliente que paga todo dia 5? Cada um no seu carnê. Preciso de maquininha pra usar o crediário? Não. O crediário é seu, na sua conta. O cliente paga em dinheiro, PIX ou como você combinar — sem taxa de cartão no meio. E se o cliente não pagar? A Aura te mostra quem está em atraso, calcula juros e multa dentro do limite legal e deixa a mensagem de cobrança pronta no WhatsApp. Constância cobra mais que grito. Quanto custa? O crediário completo está no plano Negócio: R$ 140,83/mês no anual (R$ 169 no mensal), preço fixo — não sobe porque você vendeu mais. E os primeiros 7 dias são grátis, sem cartão. Começar grátis → Aura. Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil. \"Aura, a plataforma do empreendedor brasileiro.\" Verticais Aura NegócioAura Studio Segmentos Loja de roupasMaterial de construçãoCelular e assistência técnicaLoja de calçadosÓticaPapelariaPerfumaria e cosméticosSemijoias e bijuteria Todos os ramos → Produto PlanosComparativoERP para pequenas empresasEntrarCriar conta grátisSobre a Aura Contato (11) 95630-5269Quero que me chamem@aura_tecnologia © 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96 PrivacidadeDPA",
+ "hrefs": [
+  "/",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/comecar?ramo=varejo",
+  "https://wa.me/5511956305269?text=Quero%20saber%20do%20credi%C3%A1rio%20da%20Aura",
+  "/como-cobrar-fiado",
+  "/comparativo",
+  "/comecar?ramo=varejo",
+  "https://instagram.com/aura_tecnologia",
+  "https://tiktok.com/@aura_tecnologia",
+  "https://wa.me/5511956305269",
+  "/negocio",
+  "/studio",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-loja-de-celular",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-otica",
+  "/sistema-para-papelaria",
+  "/sistema-para-loja-de-perfumaria",
+  "/sistema-para-loja-de-semijoias",
+  "/segmentos",
+  "/planos",
+  "/comparativo",
+  "/erp-para-pequenas-empresas",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/sobre",
+  "https://wa.me/5511956305269",
+  "/#contato",
+  "https://instagram.com/aura_tecnologia",
+  "/privacidade",
+  "/dpa"
+ ],
+ "alts": [
+  "",
+  "Tela do Crediário da Aura: R$ 2.289,50 em aberto, parcelas vencidas, carteira por faixa de atraso e a lista de clientes com o botão de cobrar no WhatsApp",
+  "Tela de Clientes da Aura: reativação por WhatsApp com 24 clientes sem comprar há 60 dias ou mais, que já gastaram R$ 12.673,10, e o botão de mandar cupom",
+  "Aura"
+ ]
+}

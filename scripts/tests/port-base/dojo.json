@@ -1,0 +1,103 @@
+{
+ "pagina": "dojo.html",
+ "meta": {
+  "title": "Aura Dojô — A plataforma completa para academias de artes marciais.",
+  "description": "Gestão completa para academias de artes marciais: alunos e turmas, frequência por check-in, carteirinha digital com verificação pública e a mensalidade que se paga sozinha. Plataforma Oficial da FPKT.",
+  "canonical": "https://www.getaura.com.br/dojo",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Aura Dojô — A plataforma completa para academias de artes marciais.",
+  "og:description": "Gestão completa para academias de artes marciais: alunos e turmas, frequência por check-in, carteirinha digital com verificação pública e a mensalidade que se paga sozinha. Plataforma Oficial da FPKT.",
+  "og:url": "https://www.getaura.com.br/dojo",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/dojo#webpage",
+     "url": "https://www.getaura.com.br/dojo",
+     "name": "Aura Dojô — A plataforma completa para academias de artes marciais.",
+     "description": "Gestão completa para academias de artes marciais: alunos e turmas, frequência por check-in, carteirinha digital com verificação pública e a mensalidade que se paga sozinha. Plataforma Oficial da FPKT.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/dojo#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/dojo#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Aura Dojô",
+       "item": "https://www.getaura.com.br/dojo"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura. Aura Dojô.Artes Marciais Recursos Carteirinha Mensalidade Eventos Planos Família Aura WhatsApp Aura Dojô · Gestão para academias Do primeiro treino à faixa preta — sua academia em ordem. A plataforma mais completa para academias de artes marciais. Alunos e turmas, frequência por check-in, carteirinha digital com verificação pública e a mensalidade que se paga sozinha. Falar no WhatsApp Ver demonstração → Plataforma Oficial da FPKTFederação Paulista de Karatê Tradicional Adimplência 96% ↑ 12 em 3 meses Aura Dojô. Portal do aluno Olá, Hana Mensalidade de maio Pago no automático · 10 mai Em dia Próxima aula Infantil A · hoje 18h HA Faixa atual 5º kyu · apto ao exame Abrir carteirinha Início Aulas Pagar Perfil Aura DojôCarteirinha Válida HA Hana Onishi Karatê · Dojô Setsugekka 5º kyu — amarela Verificado getaura.com.br/v/FPKT-2381 Feito para o tatame, o ringue e o octógono KaratêJudôJiu-JitsuTaekwondoMuay ThaiBoxeMMAKung FuCapoeira KaratêJudôJiu-JitsuTaekwondoMuay ThaiBoxeMMAKung FuCapoeira Gestão de alunos e turmas Cada aluno, cada turma, cada presença. Cadastro completo do aluno, turmas por horário e professor, e a chamada feita em segundos. A frequência vira histórico — e o histórico vira graduação. Cadastro e ficha do aluno Dados, responsável, contato e documentos — tudo num lugar só. Frequência por check-in Chamada da turma em um toque. Presença registrada e contabilizada. Faixas e graduação Histórico do branco ao preto, elegibilidade e exame na hora certa. app.auradojo.com.br/turmas/frequencia Chamada de hoje · Seg 18h Infantil A 18 / 22 presentes Aluno Faixa Presença HA Hana Onishi 5º kyu Amarela LM Lucas Martins 6º kyu Laranja BC Beatriz Costa 7º kyu Branca RT Rafael Tanaka 4º kyu Verde SO Sofia Oliveira 5º kyu Amarela Carteirinha digital A identidade do aluno, verificável por qualquer um. Todo aluno ganha uma carteirinha digital com QR Code único. Quem apontar a câmera abre a página pública de verificação — sem login, sem app. Faixa, dojô e situação, confirmados na hora. QR Code único por aluno Cada carteirinha tem seu código — impossível de falsificar. Página pública de verificação Recepção de campeonato, seguro, banca — todos conferem em segundos. Para todos os alunos Emitida automaticamente no cadastro. Atualiza sozinha a cada graduação. Aura DojôCarteirinha Digital 2026 HA Hana Onishi Karatê · Dojô Setsugekka 5º kyu — faixa amarela Matrícula FPKT-2381 Membro desde 2022 Situação Ativo · em dia Validade 12 / 2026 Verificado Aponte a câmera para validar em getaura.com.br/v/FPKT-2381 getaura.com.br/v/FPKT-2381 Carteirinha válida Hana Onishi · matrícula FPKT-2381 Modalidade Karatê Faixa atual 5º kyu Academia Dojô Setsugekka Situação Ativo Verificado por Aura Dojô · Plataforma Oficial da FPKT Cobrança automática · PIX A mensalidade que se paga sozinha. Você cadastra o valor e o vencimento uma vez. A Aura cobra, lembra e dá baixa — no PIX, todo mês. Sua única tarefa é dar aula. D-3antes Lembrete amigável \"Sua mensalidade vence em 3 dias\" — pelo portal e WhatsApp. D-0vence Cobrança no PIX QR Code e PIX Copia e Cola prontos. Recorrência paga sem clique. D+2após Aviso de atraso Régua de lembretes continua sozinha, no tom da sua academia. Pagoauto Baixa automática Recebeu, baixou, atualizou a adimplência. Sem planilha. Mensalidade. Responsável · Família Onishi Maio 2026 R$ 160,00 Pago · 10 mai Recorrência ativa Próxima cobrança · 10 jun PIX Copia e Cola 00020126…5204000053039865802BR Copiar código Pagar agora Mais que cobrança A academia conversa, compete e gradua. Comunicação integrada WhatsApp + portal do aluno e do responsável Você no controle Novo comunicado Turma Infantil A Responsáveis + turma Treino de sábado remarcado para 9h. Exame de faixa confirmado para 24 de maio — boa preparação a todos. Enviar pelo WhatsApp Publicar no portal Nada é disparado sozinho. Você escreve, escolhe a turma e decide a hora — a Aura só entrega. Eventos, exames e ranking Inscrições, bancas e competições onde houver Temporada 2026 24 MAI · SÁB · 9H Exame de faixa · Kyu Dojô Setsugekka · banca Sensei Onishi (8º Dan) Inscritos32 atletas 1º Rafael Tanaka Kumite · até 14 anos Ouro 2º Sofia Oliveira Kata · até 12 anos Prata A plataforma mais completa Tudo o que a sua academia precisa, num só lugar. Da recepção ao tatame, do caixa à graduação. Sem planilha, sem app solto, sem mensalidade perdida. Alunos e turmas Cadastro, responsável, turmas por horário e professor. Tudo organizado. Frequência por check-in Chamada em um toque. Presença e assiduidade viram relatório. Faixas e graduação Histórico de faixas, kyu e dan, elegibilidade e certificado. Carteirinha digital QR Code único e página pública de verificação para cada aluno. Mensalidade no PIX Cobrança automática, régua de lembretes, vencimento e baixa sozinha. Financeiro e adimplência Quem está em dia, quem atrasou, entradas e saídas. O caixa sob controle. Comunicação integrada WhatsApp e portal do aluno. Você decide o quê e quando — nada automático. Eventos e exames Inscrições, bancas examinadoras e agenda da temporada. Competições e ranking Chaves, resultados e ranking de atletas onde a modalidade pede. Plataforma Oficial Plataforma Oficial da FPKT. A Federação Paulista de Karatê Tradicional gere praticantes, graduações e eventos na Aura. A mesma confiança da federação, agora na sua academia. Saber mais → Comece hoje · sem fidelidade Sua academia organizada por R$ 140,83/mês no plano anual (2 meses grátis) · ou R$ 169/mês no mensal Alunos, turmas, frequência, carteirinha digital, mensalidade automática no PIX, eventos e financeiro. Tudo incluído, sem módulo à parte. Alunos & turmas Carteirinha digital PIX automático Eventos & exames Portal do aluno Falar no WhatsApp Criar conta grátis Suporte humano · feito no Brasil Para federações e confederaçõesAtendimento dedicado por contrato — gestão de filiados, graduações e calendário oficial. Falar com o time → Aura Dojô. A plataforma completa para academias de artes marciais. Gestão de alunos, carteirinha digital e mensalidade no automático — com a disciplina do dojô. Plataforma Oficial da FPKT Plataforma Alunos e turmas Carteirinha digital Mensalidade no PIX Eventos e exames Planos Contato (11) 95630-5269 Entrar Criar conta Família Aura © 2026 Aura Tecnologia · Tecnologia para Negócios 空 — Aura Dojô · Karatê & artes marciais",
+ "hrefs": [
+  "/dojo",
+  "#recursos",
+  "#carteirinha",
+  "#mensalidade",
+  "#eventos",
+  "#planos",
+  "/",
+  "https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura%20Doj%C3%B4%20para%20minha%20academia",
+  "https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura%20Doj%C3%B4%20para%20minha%20academia",
+  "#recursos",
+  "https://wa.me/5511956305269?text=Quero%20saber%20mais%20sobre%20a%20parceria%20FPKT",
+  "https://wa.me/5511956305269?text=Quero%20o%20teste%20gr%C3%A1tis%20da%20Aura%20Doj%C3%B4",
+  "/comecar",
+  "https://wa.me/5511956305269?text=Sou%20de%20uma%20federa%C3%A7%C3%A3o%20e%20quero%20atendimento%20dedicado",
+  "#recursos",
+  "#carteirinha",
+  "#mensalidade",
+  "#eventos",
+  "#planos",
+  "https://wa.me/5511956305269",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/"
+ ],
+ "alts": [
+  "",
+  "Aura Dojô",
+  "FPKT",
+  "",
+  "",
+  "QR",
+  "",
+  "QR Code da carteirinha",
+  "FPKT",
+  "",
+  "QR PIX",
+  "FPKT — Federação Paulista de Karatê Tradicional",
+  "",
+  "FPKT"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "pagina": "contato.html",
+ "meta": {
+  "title": "Contato — Aura. Tecnologia para Negócios",
+  "description": "Fale com a equipe Aura. Solicite uma demonstração ou tire dúvidas pelo WhatsApp.",
+  "canonical": "https://www.getaura.com.br/contato",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Contato — Aura. Tecnologia para Negócios",
+  "og:description": "Fale com a equipe Aura. Solicite uma demonstração ou tire dúvidas pelo WhatsApp.",
+  "og:url": "https://www.getaura.com.br/contato",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/contato#webpage",
+     "url": "https://www.getaura.com.br/contato",
+     "name": "Contato — Aura. Tecnologia para Negócios",
+     "description": "Fale com a equipe Aura. Solicite uma demonstração ou tire dúvidas pelo WhatsApp.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/contato#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/contato#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Contato",
+       "item": "https://www.getaura.com.br/contato"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Início Verticais ▾ Aura Negócio Carro-chefe · varejo geral Aura Studio Customização, impressão, ateliês Segmentos Planos Sobre Contato Entrar Começar grátis Início Verticais Aura Negócio Aura Studio Segmentos Planos Sobre Contato Entrar Começar grátis Fale com a gente Chama a gente no WhatsApp. Atendimento humano. Resposta no mesmo dia útil. Chamar no WhatsApp → ou Prefere que a gente te chame? Deixa seu WhatsApp Quero que me chamem → A gente nunca compartilha seus dados. WhatsApp (11) 95630-5269 Resposta no mesmo dia útil Empresa AURA LTDA CNPJ 66.088.450/0001-96 Já tem conta? Entre direto no app e gerencie seu negócio. → Aura. Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil. \"Aura, a plataforma do empreendedor brasileiro.\" Verticais Aura NegócioAura Studio Segmentos Loja de roupasMaterial de construçãoCelular e assistência técnicaLoja de calçadosÓticaPapelariaPerfumaria e cosméticosSemijoias e bijuteria Todos os ramos → Produto PlanosComparativoERP para pequenas empresasEntrarCriar conta grátisSobre a Aura Contato (11) 95630-5269Quero que me chamem@aura_tecnologia © 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96 PrivacidadeDPA",
+ "hrefs": [
+  "/",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura%20e%20quero%20falar%20com%20a%20equipe",
+  "https://wa.me/5511956305269",
+  "https://app.getaura.com.br",
+  "https://instagram.com/aura_tecnologia",
+  "https://tiktok.com/@aura_tecnologia",
+  "https://wa.me/5511956305269",
+  "/negocio",
+  "/studio",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-loja-de-celular",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-otica",
+  "/sistema-para-papelaria",
+  "/sistema-para-loja-de-perfumaria",
+  "/sistema-para-loja-de-semijoias",
+  "/segmentos",
+  "/planos",
+  "/comparativo",
+  "/erp-para-pequenas-empresas",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/sobre",
+  "https://wa.me/5511956305269",
+  "/#contato",
+  "https://instagram.com/aura_tecnologia",
+  "/privacidade",
+  "/dpa"
+ ],
+ "alts": [
+  "",
+  "Aura"
+ ]
+}

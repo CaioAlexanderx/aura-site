@@ -1,0 +1,127 @@
+{
+ "pagina": "segmentos.html",
+ "meta": {
+  "title": "Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura",
+  "description": "Sistema de gestão por ramo: loja de roupas, calçados, material de construção, papelaria, celular e assistência, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida — grade, troca, fiado, orçamento, ordem de serviço.",
+  "canonical": "https://www.getaura.com.br/segmentos",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura",
+  "og:description": "Sistema de gestão por ramo: roupas, calçados, construção, papelaria, celular, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida.",
+  "og:url": "https://www.getaura.com.br/segmentos",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/segmentos#webpage",
+     "url": "https://www.getaura.com.br/segmentos",
+     "name": "Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura",
+     "description": "Sistema de gestão por ramo: loja de roupas, calçados, material de construção, papelaria, celular e assistência, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida — grade, troca, fiado, orçamento, ordem de serviço.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/segmentos#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/segmentos#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Sistema por ramo",
+       "item": "https://www.getaura.com.br/segmentos"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Início Verticais ▾ Aura Negócio Carro-chefe · varejo geral Aura Studio Customização, impressão, ateliês Segmentos Planos Sobre Contato Entrar Começar grátis Início Verticais Aura Negócio Aura Studio Segmentos Planos Sobre Contato Entrar Começar grátis Segmentos Feito para o seu tipo de negócio. Módulos específicos que se adaptam ao que você faz. Varejo já vem completo no Essencial. As especializações (Studio e Dojô) já vêm incluídas nos planos Negócio e Expansão — sem custo à parte. 🛍️ Aura NegócioCarro-chefe Incluso desde o Essencial · a partir de R$ 74,17/mês no anual (R$ 89 no mensal) Operação completa pra loja física e online. PDV com NFC-e, crediário próprio, troca de mercadoria, multi-CNPJ e curva ABC — sem precisar amarrar 5 sistemas. PDV com NFC-e em 1 clique Crediário próprio sem maquininha (semanal/quinzenal/mensal) Troca de mercadoria com saldo automático Multi-pagamento na mesma venda (Pix + cartão + dinheiro) Estoque com código de barras + curva ABC automática Variantes (tamanho, cor, modelo) Importação DANFE XML do fornecedor Multi-CNPJ consolidado (matriz + filiais) Etiquetas customizadas 33×21mm Ver Aura Negócio → 🎨 Aura Studio Incluída no Negócio e Expansão Para ateliês de customização, gráficas e personalização: configurador, aprovação de arte e produção em kanban. Configurador de produto (texto, cor, imagem) Aprovação de arte por WhatsApp KDS de produção em kanban Orçamentos, insumos e loja digital Ver Aura Studio → 🥋 Aura DojôKaratê · FPKT Incluída no Negócio e Expansão Federações e academias de artes marciais. Aura Karate é parceira oficial da FPKT (JKA em breve). Praticantes e graduações (kyu/dan) Eventos e exames de faixa Certificados digitais de graduação Anuidades e mensalidades com PIX Inadimplência, financeiro e dojôs filiados Ver Aura Dojô → Por ramo A Aura no balcão do seu ramo Cada ramo tem sua dor — grade, troca, fiado, orçamento, ordem de serviço. Veja a Aura configurada pro seu. Loja de roupasGrade de tamanho e cor, troca no caixa e fiado da freguesia. Loja de calçadosGrade por número e modelo, troca de número e crediário. Material de construçãoOrçamento que vira venda, estoque item a item e conta de obra. PapelariaOrçamento de lista escolar, estoque e fiado de convênio. Celular & assistênciaOrdem de serviço do conserto, PDV e estoque de acessórios. AutopeçasEstoque-catálogo na loja virtual e conta de oficina. Semijoias & bijuteriaEstoque por modelo, cor e banho, parcelado e loja virtual. Perfumaria & cosméticosEstoque por marca e linha, fiado e catálogo na loja virtual. ÓticaReceituário, esteira do laboratório na OS, sinal na abertura e aviso de óculos prontos no WhatsApp. Por recurso: Frente de caixa (PDV) · Emissor de NFC-e Não encontrou seu segmento? Fale com a equipe — podemos adaptar a Aura para o seu tipo de negócio. Falar com a equipe Aura. Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil. \"Aura, a plataforma do empreendedor brasileiro.\" Verticais Aura NegócioAura Studio Segmentos Loja de roupasMaterial de construçãoCelular e assistência técnicaLoja de calçadosÓticaPapelariaPerfumaria e cosméticosSemijoias e bijuteria Todos os ramos → Produto PlanosComparativoERP para pequenas empresasEntrarCriar conta grátisSobre a Aura Contato (11) 95630-5269Quero que me chamem@aura_tecnologia © 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96 PrivacidadeDPA",
+ "hrefs": [
+  "/",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/negocio",
+  "/studio",
+  "/dojo",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-papelaria",
+  "/sistema-para-loja-de-celular",
+  "/sistema-para-autopecas",
+  "/sistema-para-loja-de-semijoias",
+  "/sistema-para-loja-de-perfumaria",
+  "/sistema-para-otica",
+  "/frente-de-caixa",
+  "/emissor-de-nfce",
+  "/contato",
+  "https://instagram.com/aura_tecnologia",
+  "https://tiktok.com/@aura_tecnologia",
+  "https://wa.me/5511956305269",
+  "/negocio",
+  "/studio",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-loja-de-celular",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-otica",
+  "/sistema-para-papelaria",
+  "/sistema-para-loja-de-perfumaria",
+  "/sistema-para-loja-de-semijoias",
+  "/segmentos",
+  "/planos",
+  "/comparativo",
+  "/erp-para-pequenas-empresas",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/sobre",
+  "https://wa.me/5511956305269",
+  "/#contato",
+  "https://instagram.com/aura_tecnologia",
+  "/privacidade",
+  "/dpa"
+ ],
+ "alts": [
+  "",
+  "Aura"
+ ]
+}

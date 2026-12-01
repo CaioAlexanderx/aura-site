@@ -1,0 +1,120 @@
+{
+ "pagina": "comecar.html",
+ "meta": {
+  "title": "Começar grátis · Aura — 7 dias do Negócio, sem cartão.",
+  "description": "Crie sua conta Aura e teste o plano Negócio completo por 7 dias. Sem cartão, sem compromisso.",
+  "canonical": "https://www.getaura.com.br/comecar",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Começar grátis · Aura — 7 dias do plano Negócio",
+  "og:description": "Crie sua conta Aura e teste o plano Negócio completo por 7 dias. Sem cartão, sem compromisso.",
+  "og:url": "https://www.getaura.com.br/comecar",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/comecar#webpage",
+     "url": "https://www.getaura.com.br/comecar",
+     "name": "Começar grátis · Aura — 7 dias do Negócio, sem cartão.",
+     "description": "Crie sua conta Aura e teste o plano Negócio completo por 7 dias. Sem cartão, sem compromisso.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/comecar#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/comecar#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Começar grátis",
+       "item": "https://www.getaura.com.br/comecar"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Início Verticais ▾ Aura Negócio Carro-chefe · varejo geral Aura Studio Customização, impressão, ateliês Segmentos Planos Sobre Contato Entrar Começar grátis Início Verticais Aura Negócio Aura Studio Segmentos Planos Sobre Contato Entrar Começar grátis Comece grátis 7 dias do plano Negócio completo. Grátis, sem cartão. 1 CNPJ 2 Ramo 3 Conta Vamos começar pelo seu CNPJ A gente puxa os dados da Receita pra adiantar seu cadastro. Leva 2 segundos. CNPJ Continuar → Ainda não tenho CNPJ / sou autônomo Encontramos seu negócio Razão social— Nome fantasia— Cidade / UF— Atividade— Confirmar e continuar → Não é essa empresa? Corrigir CNPJ Voltar Qual é o seu ramo? A Aura já abre montada pro seu tipo de loja. Pelo seu CNPJ, parece que é Loja em geralroupas, calçados, papelaria… Material de construçãoorçamento, entrega, m² e kg Óticareceita e laboratório Assistência técnicaordem de serviço e garantia Personalizadosarte, produção, mockup 3D Outroa gente te ajuda a montar Você também faz consertos ou serviços com prazo? Sim Não Liga a Ordem de Serviço junto. Continuar → Dá pra mudar depois, falando com a gente Voltar Falta pouco. Crie seu acesso. Seu teste de 7 dias no plano Negócio começa agora. Nome completo E-mail WhatsApp Senha Use ao menos 8 caracteres. Li e aceito os Termos de Uso e a Política de Privacidade. Criar conta e começar → Já tem conta? Entrar Conta criada! Seu teste do Negócio está rodando. Redirecionando pro Aura… Levando você pro app Seus dados são protegidos · LGPD Aura. Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil. \"Aura, a plataforma do empreendedor brasileiro.\" Verticais Aura NegócioAura Studio Segmentos Loja de roupasMaterial de construçãoCelular e assistência técnicaLoja de calçadosÓticaPapelariaPerfumaria e cosméticosSemijoias e bijuteria Todos os ramos → Produto PlanosComparativoERP para pequenas empresasEntrarCriar conta grátisSobre a Aura Contato (11) 95630-5269Quero que me chamem@aura_tecnologia © 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96 PrivacidadeDPA",
+ "hrefs": [
+  "/",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "/planos",
+  "/sobre",
+  "/#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "#",
+  "#",
+  "#",
+  "https://wa.me/5511956305269?text=Quero%20ajuda%20pra%20escolher%20o%20ramo%20da%20minha%20loja%20na%20Aura",
+  "#",
+  "/termos",
+  "/privacidade",
+  "https://app.getaura.com.br",
+  "https://instagram.com/aura_tecnologia",
+  "https://tiktok.com/@aura_tecnologia",
+  "https://wa.me/5511956305269",
+  "/negocio",
+  "/studio",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-loja-de-celular",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-otica",
+  "/sistema-para-papelaria",
+  "/sistema-para-loja-de-perfumaria",
+  "/sistema-para-loja-de-semijoias",
+  "/segmentos",
+  "/planos",
+  "/comparativo",
+  "/erp-para-pequenas-empresas",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/sobre",
+  "https://wa.me/5511956305269",
+  "/#contato",
+  "https://instagram.com/aura_tecnologia",
+  "/privacidade",
+  "/dpa"
+ ],
+ "alts": [
+  "",
+  "Aura"
+ ]
+}
