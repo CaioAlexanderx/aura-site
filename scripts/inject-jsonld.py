@@ -155,7 +155,7 @@ def software():
         "applicationSubCategory": "ERP para pequenas empresas, PDV e gestão para varejo",
         "operatingSystem": "Web, Android, iOS",
         "inLanguage": "pt-BR",
-        "description": "ERP em nuvem para comércio e varejo: PDV com NFC-e, estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança automática no WhatsApp. Preço fixo por plano, teste grátis de 7 dias sem cartão.",
+        "description": "ERP em nuvem para comércio e varejo: PDV com NFC-e, estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança automática no WhatsApp. Preço fixo por plano, teste grátis de 15 dias sem cartão.",
         "keywords": "ERP, ERP para pequenas empresas, ERP para loja, ERP em nuvem, sistema de gestão, PDV, frente de caixa, NFC-e, controle de estoque, crediário, fiado",
         "featureList": FEATURES,
         "offers": offers,
