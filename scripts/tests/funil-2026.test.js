@@ -114,7 +114,8 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
       if (c !== 'css/previa.css') assert.ok(!/data-provisorio/.test(read(c)), c + ' estiliza a faixa provisória');
     }
     assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(html));
-    assert.ok(css.includes('css/previa.css'));
+    // a página só liga o css/previa.css enquanto tiver faixa de texto provisório
+    assert.equal(css.includes('css/previa.css'), /data-provisorio/.test(html), 'css/previa.css ligado sem faixa, ou faixa sem o css');
   });
 }
 
