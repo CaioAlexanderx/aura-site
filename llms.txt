@@ -28,7 +28,7 @@ Sistema completo pra loja física (e loja online inclusa) que resolve as cinco d
 - **Equipe**: cadastro, comissões automáticas, ranking de vendedores, folha de pagamento com holerite (INSS, IRRF, FGTS).
 - **Canais digitais**: loja online inclusa (Canal Digital), WhatsApp Business com templates, HUB Social (Instagram + WhatsApp em automação).
 - **Escala**: multi-CNPJ consolidado, API completa e webhooks, relatórios customizados (BI).
-- **Serviços**: ordem de serviço (assistência técnica de celular, laboratório de lente na ótica) com status e aviso no WhatsApp; agenda online.
+- **Serviços**: ordem de serviço com status (assistência técnica de celular; laboratório de lente na ótica, com mensagem de óculos prontos para enviar pelo WhatsApp); agenda online.
 
 ## Planos e preços (fonte: https://www.getaura.com.br/planos)
 
@@ -69,7 +69,7 @@ Preço fixo por plano. Não há cobrança por pedido, por nota ou por volume de 
 - [Sistema para loja de calçados](https://www.getaura.com.br/sistema-para-loja-de-calcados): grade por numeração, troca de número.
 - [Sistema para loja de material de construção](https://www.getaura.com.br/sistema-para-loja-de-material-de-construcao): orçamento que vira venda, conta de obra, venda por metro e quilo.
 - [Sistema para papelaria](https://www.getaura.com.br/sistema-para-papelaria): orçamento de lista escolar, milhares de itens pequenos.
-- [Sistema para loja de celular e assistência técnica](https://www.getaura.com.br/sistema-para-loja-de-celular): ordem de serviço com aviso no WhatsApp.
+- [Sistema para loja de celular e assistência técnica](https://www.getaura.com.br/sistema-para-loja-de-celular): ordem de serviço com status do conserto.
 - [Sistema para autopeças](https://www.getaura.com.br/sistema-para-autopecas): estoque por código, catálogo online, conta de oficina.
 - [Sistema para loja de semijoias](https://www.getaura.com.br/sistema-para-loja-de-semijoias): estoque por modelo e banho, parcelado e fiado.
 - [Sistema para perfumaria e cosméticos](https://www.getaura.com.br/sistema-para-loja-de-perfumaria): estoque por marca e linha, loja virtual.
