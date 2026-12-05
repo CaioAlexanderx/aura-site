@@ -28,7 +28,6 @@
 -->
 <link rel="stylesheet" href="css/vidro.css">
 <link rel="stylesheet" href="css/vidro-segmento.css">
-<link rel="stylesheet" href="css/previa.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -213,10 +212,7 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
       <p class="lead rv" data-texto="papelaria-2-texto">Antes de confiar o caixa da loja a um sistema, vale ver a tela. No estoque, cada item aparece com o código, a variação, a quantidade, o preço e a margem, e os que estão acabando vêm marcados.</p>
     </header>
     <div class="g figs">
-      <!-- CAPTURA (Nina): trocar o espaço reservado abaixo pelo recorte do molde de roupas (figure.recorte com
-           picture 1x/2x, source de celular até 600 px, figcaption com esta legenda e o selo "Conta de demonstração").
-           Arquivos em assets/capturas/: papelaria-tela-1x.webp, papelaria-tela-2x.webp, papelaria-tela-cel-1x.webp, papelaria-tela-cel-2x.webp -->
-      <figure class="reserva rv" data-tela-em-captura="papelaria-tela"><div class="vazio"><span data-texto="papelaria-2-reserva" data-provisorio-trecho="Provisório">Tela em captura</span></div><figcaption><span class="leg" data-texto="papelaria-2-recorte">Saldo de cada item e o aviso do que precisa repor</span></figcaption></figure>
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/papelaria-tela-cel-1x.webp 1x, assets/capturas/papelaria-tela-cel-2x.webp 2x" width="382" height="282"><img src="assets/capturas/papelaria-tela-1x.webp" srcset="assets/capturas/papelaria-tela-1x.webp 1x, assets/capturas/papelaria-tela-2x.webp 2x" width="762" height="420" alt="Estoque na Aura com caderno, caneta, lápis e papel sulfite, cada item com o saldo e o preço; o que precisa repor leva o aviso Baixo" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="papelaria-2-recorte">Saldo de cada item e o aviso do que precisa repor</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
   </div>
 </section>

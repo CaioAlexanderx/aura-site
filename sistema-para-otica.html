@@ -28,7 +28,6 @@
 -->
 <link rel="stylesheet" href="css/vidro.css">
 <link rel="stylesheet" href="css/vidro-segmento.css">
-<link rel="stylesheet" href="css/previa.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -213,10 +212,7 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
       <p class="lead rv" data-texto="otica-2-texto">Antes de confiar o balcão da ótica a um sistema, vale ver a tela. Na esteira, cinco estações mostram quantos pares estão aguardando envio, no laboratório, recebidos, em montagem e prontos. Os que passaram do prazo vêm destacados.</p>
     </header>
     <div class="g figs">
-      <!-- CAPTURA (Nina): a tela é a esteira do laboratório. trocar o espaço reservado abaixo pelo recorte do molde de roupas (figure.recorte com
-           picture 1x/2x, source de celular até 600 px, figcaption com esta legenda e o selo "Conta de demonstração").
-           Arquivos em assets/capturas/: otica-tela-1x.webp, otica-tela-2x.webp, otica-tela-cel-1x.webp, otica-tela-cel-2x.webp -->
-      <figure class="reserva rv" data-tela-em-captura="otica-tela"><div class="vazio"><span data-texto="otica-2-reserva" data-provisorio-trecho="Provisório">Tela em captura</span></div><figcaption><span class="leg" data-texto="otica-2-recorte">Cada par na sua estação, com o atraso em destaque</span></figcaption></figure>
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/otica-tela-cel-1x.webp 1x, assets/capturas/otica-tela-cel-2x.webp 2x" width="358" height="288"><img src="assets/capturas/otica-tela-1x.webp" srcset="assets/capturas/otica-tela-1x.webp 1x, assets/capturas/otica-tela-2x.webp 2x" width="784" height="114" alt="Esteira da ótica na Aura com as estações aguardando envio, no laboratório, recebidas, montagem e prontas, a quantidade em cada uma e o aviso de que dois passaram do prazo" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="otica-2-recorte">Cada par na sua estação, com o atraso em destaque</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
   </div>
 </section>
