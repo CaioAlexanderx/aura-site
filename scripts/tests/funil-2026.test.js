@@ -54,13 +54,13 @@ const PAGINAS = {
 // As outras páginas de segmento no mesmo molde (05/12): arquivo, prefixo dos ids,
 // ramo do /comecar, nome da página na mensagem e a dúvida do botão do topo.
 const SEGMENTOS = [
-  ['sistema-para-loja-de-perfumaria', 'perfumaria', 'varejo', 'página de perfumarias', 'como funciona o estoque por tamanho'],
-  ['sistema-para-loja-de-semijoias', 'semijoias', 'varejo', 'página de lojas de semijoias', 'como funciona o estoque por cor e tamanho'],
-  ['sistema-para-otica', 'otica', 'otica', 'página de ótica', 'como funciona a OS de óculos'],
+  ['sistema-para-loja-de-perfumaria', 'perfumaria', 'varejo', 'página de lojas de perfumaria e cosméticos', 'como funciona o estoque por cor e tom'],
+  ['sistema-para-loja-de-semijoias', 'semijoias', 'varejo', 'página de lojas de semijoias', 'como funciona a venda condicional'],
+  ['sistema-para-otica', 'otica', 'otica', 'página de óticas', 'como funciona a OS de óculos com o laboratório'],
   ['sistema-para-loja-de-material-de-construcao', 'matcon', 'matcon', 'página de lojas de material de construção', 'como funciona o orçamento'],
-  ['sistema-para-loja-de-celular', 'celular', 'assistencia', 'página de lojas de celular', 'como funciona a ordem de serviço'],
-  ['sistema-para-papelaria', 'papelaria', 'varejo', 'página de papelaria', 'como funciona o estoque'],
-  ['sistema-para-autopecas', 'autopecas', 'varejo', 'página de autopeças', 'como funciona o estoque por código de peça'],
+  ['sistema-para-loja-de-celular', 'celular', 'assistencia', 'página de lojas de celular e assistência técnica', 'como funciona a ordem de serviço'],
+  ['sistema-para-papelaria', 'papelaria', 'varejo', 'página de papelarias', 'como funciona o estoque com código de barras'],
+  ['sistema-para-autopecas', 'autopecas', 'varejo', 'página de lojas de autopeças', 'como funciona a busca de peças no estoque'],
 ];
 for (const [slug, seg, ramo, nome, duvida] of SEGMENTOS) {
   const base = 'Oi! Vim pela ' + nome + ' do site da Aura e queria ';
