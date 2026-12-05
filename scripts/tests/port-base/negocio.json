@@ -2,12 +2,12 @@
  "pagina": "negocio.html",
  "meta": {
   "title": "ERP e sistema de gestão para varejo e comércio — PDV, estoque e fiscal | Aura",
-  "description": "ERP e sistema de gestão para o seu comércio: PDV com NFC-e, controle de estoque, financeiro, fiscal e crediário (fiado) com cobrança no WhatsApp. Pra qualquer varejo — vestuário, mercearia, ótica, papelaria, distribuidora. Preço fixo, 7 dias grátis.",
+  "description": "ERP e sistema de gestão para o seu comércio: PDV com NFC-e, controle de estoque, financeiro, fiscal e crediário (fiado) com cobrança no WhatsApp. Pra qualquer varejo — vestuário, mercearia, ótica, papelaria, distribuidora. Preço fixo, 15 dias grátis.",
   "canonical": "https://www.getaura.com.br/negocio",
   "og:type": "website",
   "og:site_name": "Aura",
   "og:title": "ERP e sistema de gestão para varejo e comércio — PDV, estoque e fiscal | Aura",
-  "og:description": "Sistema de gestão para o seu comércio: PDV com NFC-e, estoque, financeiro, fiscal e fiado no WhatsApp. Pra qualquer varejo. Preço fixo, 7 dias grátis.",
+  "og:description": "Sistema de gestão para o seu comércio: PDV com NFC-e, estoque, financeiro, fiscal e fiado no WhatsApp. Pra qualquer varejo. Preço fixo, 15 dias grátis.",
   "og:url": "https://www.getaura.com.br/negocio",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -21,7 +21,7 @@
      "@id": "https://www.getaura.com.br/negocio#webpage",
      "url": "https://www.getaura.com.br/negocio",
      "name": "ERP e sistema de gestão para varejo e comércio — PDV, estoque e fiscal | Aura",
-     "description": "ERP e sistema de gestão para o seu comércio: PDV com NFC-e, controle de estoque, financeiro, fiscal e crediário (fiado) com cobrança no WhatsApp. Pra qualquer varejo — vestuário, mercearia, ótica, papelaria, distribuidora. Preço fixo, 7 dias grátis.",
+     "description": "ERP e sistema de gestão para o seu comércio: PDV com NFC-e, controle de estoque, financeiro, fiscal e crediário (fiado) com cobrança no WhatsApp. Pra qualquer varejo — vestuário, mercearia, ótica, papelaria, distribuidora. Preço fixo, 15 dias grátis.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"

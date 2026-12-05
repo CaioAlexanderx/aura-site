@@ -1,13 +1,13 @@
 {
  "pagina": "comecar.html",
  "meta": {
-  "title": "Começar grátis · Aura — 7 dias do Negócio, sem cartão.",
-  "description": "Crie sua conta Aura e teste o plano Negócio completo por 7 dias. Sem cartão, sem compromisso.",
+  "title": "Começar grátis · Aura — 15 dias do Negócio, sem cartão.",
+  "description": "Crie sua conta Aura e teste o plano Negócio completo por 15 dias. Sem cartão, sem compromisso.",
   "canonical": "https://www.getaura.com.br/comecar",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Começar grátis · Aura — 7 dias do plano Negócio",
-  "og:description": "Crie sua conta Aura e teste o plano Negócio completo por 7 dias. Sem cartão, sem compromisso.",
+  "og:title": "Começar grátis · Aura — 15 dias do plano Negócio",
+  "og:description": "Crie sua conta Aura e teste o plano Negócio completo por 15 dias. Sem cartão, sem compromisso.",
   "og:url": "https://www.getaura.com.br/comecar",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/comecar#webpage",
      "url": "https://www.getaura.com.br/comecar",
-     "name": "Começar grátis · Aura — 7 dias do Negócio, sem cartão.",
-     "description": "Crie sua conta Aura e teste o plano Negócio completo por 7 dias. Sem cartão, sem compromisso.",
+     "name": "Começar grátis · Aura — 15 dias do Negócio, sem cartão.",
+     "description": "Crie sua conta Aura e teste o plano Negócio completo por 15 dias. Sem cartão, sem compromisso.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -58,7 +58,7 @@
    ]
   }
  ],
- "texto": "Comece grátis 7 dias do plano Negócio completo. Grátis, sem cartão. 1 CNPJ 2 Ramo 3 Conta Vamos começar pelo seu CNPJ A gente puxa os dados da Receita pra adiantar seu cadastro. Leva 2 segundos. CNPJ Continuar → Ainda não tenho CNPJ / sou autônomo Encontramos seu negócio Razão social— Nome fantasia— Cidade / UF— Atividade— Confirmar e continuar → Não é essa empresa? Corrigir CNPJ Voltar Qual é o seu ramo? A Aura já abre montada pro seu tipo de loja. Pelo seu CNPJ, parece que é Loja em geralroupas, calçados, papelaria… Material de construçãoorçamento, entrega, m² e kg Óticareceita e laboratório Assistência técnicaordem de serviço e garantia Personalizadosarte, produção, mockup 3D Outroa gente te ajuda a montar Você também faz consertos ou serviços com prazo? Sim Não Liga a Ordem de Serviço junto. Continuar → Dá pra mudar depois, falando com a gente Voltar Falta pouco. Crie seu acesso. Seu teste de 7 dias no plano Negócio começa agora. Nome completo E-mail WhatsApp Senha Use ao menos 8 caracteres. Li e aceito os Termos de Uso e a Política de Privacidade. Criar conta e começar → Já tem conta? Entrar Conta criada! Seu teste do Negócio está rodando. Redirecionando pro Aura… Levando você pro app Seus dados são protegidos · LGPD",
+ "texto": "Comece grátis 15 dias do plano Negócio completo. Grátis, sem cartão. 1 CNPJ 2 Ramo 3 Conta Vamos começar pelo seu CNPJ A gente puxa os dados da Receita pra adiantar seu cadastro. Leva 2 segundos. CNPJ Continuar → Ainda não tenho CNPJ / sou autônomo Encontramos seu negócio Razão social— Nome fantasia— Cidade / UF— Atividade— Confirmar e continuar → Não é essa empresa? Corrigir CNPJ Voltar Qual é o seu ramo? A Aura já abre montada pro seu tipo de loja. Pelo seu CNPJ, parece que é Loja em geralroupas, calçados, papelaria… Material de construçãoorçamento, entrega, m² e kg Óticareceita e laboratório Assistência técnicaordem de serviço e garantia Personalizadosarte, produção, mockup 3D Outroa gente te ajuda a montar Você também faz consertos ou serviços com prazo? Sim Não Liga a Ordem de Serviço junto. Continuar → Dá pra mudar depois, falando com a gente Voltar Falta pouco. Crie seu acesso. Seu teste de 15 dias no plano Negócio começa agora. Nome completo E-mail WhatsApp Senha Use ao menos 8 caracteres. Li e aceito os Termos de Uso e a Política de Privacidade. Criar conta e começar → Já tem conta? Entrar Conta criada! Seu teste do Negócio está rodando. Redirecionando pro Aura… Levando você pro app Seus dados são protegidos · LGPD",
  "hrefs": [
   "#",
   "#",

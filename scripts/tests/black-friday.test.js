@@ -47,7 +47,7 @@ const TEXTO_MAIN = texto(MAIN);
 
 // ───────────── textos exatos ─────────────
 const TITLE = 'Black Friday na Aura: 50% na primeira mensalidade';
-const META = 'Do sistema para loja Aura, 50% de desconto na primeira mensalidade com o código BLACK50, até 30/11 ou enquanto houver cupons. Veja as regras e como usar.';
+const META = 'A Black Friday 2026 da Aura terminou em 30/11. Veja os planos e crie sua conta para testar.';
 
 teste('head: title, meta description, canonical e og exatamente como aprovados', () => {
   assert.equal((HTML.match(/<title>([\s\S]*?)<\/title>/) || [])[1], TITLE);
@@ -76,7 +76,7 @@ teste('oferta no HTML bruto: abertura, valores, passos, regras e assinantes, pal
     'Plano Negócio de R$ 169 por R$ 84,50 na primeira mensalidade',
     'No plano anual, o desconto vale na primeira das mensalidades.',
     'Como usar, em 3 passos',
-    '1 Crie a conta e use a Aura no teste Sem cartão. O teste dura 7 dias contados a partir da sua primeira venda, com limite de 15 dias desde o cadastro.',
+    '1 Crie a conta e use a Aura no teste Sem cartão. O teste dura 15 dias desde o cadastro.',
     '2 Na hora de assinar, escolha o plano Essencial ou Negócio, mensal ou anual.',
     '3 Digite BLACK50 no pagamento Use o campo de cupom do pagamento; o valor com desconto aparece antes de confirmar.',
     'Regras, sem letra miúda',
@@ -100,7 +100,7 @@ teste('fora de propósito: sem contagem regressiva, "últimas vagas", número de
 // ───────────── FAQ = JSON-LD ─────────────
 const FAQ = [
   ['O código vale no plano anual?', 'Sim, na primeira mensalidade; o anual é cobrado mês a mês.'],
-  ['Perco os dias de teste se assinar antes do fim?', 'Sim: ao assinar, o teste termina e a primeira cobrança é feita; por isso, assine quando já tiver visto a Aura funcionar na sua loja. O teste dura 7 dias contados a partir da sua primeira venda, com limite de 15 dias desde o cadastro.'],
+  ['Perco os dias de teste se assinar antes do fim?', 'Sim: ao assinar, o teste termina e a primeira cobrança é feita; por isso, assine quando já tiver visto a Aura funcionar na sua loja. O teste dura 15 dias desde o cadastro.'],
   ['Posso juntar o BLACK50 com outro código?', 'Não: o pagamento aceita um código por vez.'],
   ['Até quando vale?', 'Até 30/11/2026 ou enquanto houver cupons; depois disso o preço volta ao de lista.'],
 ];
@@ -171,8 +171,11 @@ teste('menu e rodapé do site no HTML bruto (gravados pelo inject-chrome.py)', (
   assert.equal((HTML.match(/<!-- chrome:footer:start/g) || []).length, 1);
 });
 
-teste('o aviso de encerramento não está no HTML bruto durante a campanha', () => {
-  assert.ok(!/terminou/i.test(HTML));
+// 01/12/2026: com a campanha encerrada, a meta description, o og:description e o
+// JSON-LD dizem que a Black Friday terminou. O aviso de encerramento continua fora
+// do <main> bruto: quem troca a oferta pelo aviso é o js/black-friday.js.
+teste('o aviso de encerramento não está no <main> bruto', () => {
+  assert.ok(!/terminou/i.test(MAIN));
 });
 
 // ───────────── janela em Brasília ─────────────
