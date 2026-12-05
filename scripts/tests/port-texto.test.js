@@ -73,10 +73,18 @@ teste('lista de acréscimos permitidos é curta e explícita', () => {
 // ───────────── as páginas ─────────────
 const PAGINAS = P.paginasPublicas();
 // Redesenhadas no desenho de funil (01/12/2026): fora da comparação de texto.
-const REDESENHADAS = ['index.html', 'sistema-para-loja-de-roupas.html', 'sistema-para-loja-de-calcados.html'];
+const REDESENHADAS = [
+  'index.html', 'sistema-para-loja-de-roupas.html', 'sistema-para-loja-de-calcados.html',
+  // 05/12/2026: as outras 7 de segmento, no mesmo molde
+  'sistema-para-loja-de-perfumaria.html', 'sistema-para-loja-de-semijoias.html', 'sistema-para-otica.html',
+  'sistema-para-loja-de-material-de-construcao.html', 'sistema-para-loja-de-celular.html', 'sistema-para-papelaria.html',
+  'sistema-para-autopecas.html',
+];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.deepEqual(REDESENHADAS, ['index.html', 'sistema-para-loja-de-roupas.html', 'sistema-para-loja-de-calcados.html']);
+  assert.equal(REDESENHADAS.length, 10);
+  assert.equal(new Set(REDESENHADAS).size, 10);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -155,7 +163,8 @@ teste('extrator: menu e rodapé do inject-chrome.py ficam fora do conteúdo', ()
 });
 
 // Nas redesenhadas, toda tela real (capítulo .fig e tela de comando da home,
-// .tela da página de segmento) leva o selo "Conta de demonstração".
+// .tela da página de segmento) leva o selo "Conta de demonstração". Página sem a
+// captura pronta tem o espaço reservado (data-tela-em-captura), sem imagem e sem selo.
 teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () => {
   for (const f of REDESENHADAS) {
     const html = fs.readFileSync(path.join(ROOT, f), 'utf8');
@@ -164,7 +173,8 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<div class="tela t-[a-z]+/g) || []).length              // segmento: telas
       + (html.match(/<div class="hud-p"/g) || []).length                     // home: tela de comando
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
-    assert.ok(molduras >= 1, f + ' sem tela real');
+    const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
+    assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });

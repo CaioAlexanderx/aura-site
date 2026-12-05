@@ -32,7 +32,7 @@ node scripts/tests/chrome-estatico.test.js        # menu e rodapé no HTML bruto
 node scripts/tests/faixa-bf.test.js               # faixa da Black Friday (home e /planos): textos, janela 02/11–30/11 em Brasília, fechar
 node scripts/tests/black-friday.test.js           # página /black-friday: textos aprovados, FAQ = JSON-LD, links com UTM, encerramento em 01/12, sitemap
 node scripts/tests/sitemap-lastmod.test.js        # lastmod pela data do último commit da página: só para a frente, data de Brasília, build do wrangler
-node scripts/tests/funil-2026.test.js             # home e /sistema-para-loja-de-roupas no desenho de funil: blocos, data-texto, botões, WhatsApp, preço = plans-data.js, FAQ = JSON-LD
+node scripts/tests/funil-2026.test.js             # home e páginas de segmento no desenho de funil: blocos, data-texto, botões, WhatsApp, preço = plans-data.js, FAQ = JSON-LD
 ```
 
 Todos de uma vez: `node --test scripts/tests/*.test.js`.
@@ -46,5 +46,7 @@ Todos de uma vez: `node --test scripts/tests/*.test.js`.
 A home (`index.html`) e a página piloto `/sistema-para-loja-de-roupas` estão na linguagem Vidro (home v2 e molde de segmento aprovados), na estrutura de funil do Léo: botão principal "Criar conta grátis" para `/comecar?ramo=<seg>&de=<página>` (na home, `de=home`) e WhatsApp com a origem no texto da mensagem. Desenho em `css/vidro.css` (base, menu e rodapé do `js/chrome.js` redesenhados), `css/vidro-home.css` e `css/vidro-segmento.css`; comportamento em `js/vidro.js` e `js/vidro-home.js`; capturas em `assets/capturas/`. Caminhos relativos, para a prévia abrir fora do domínio.
 
 Cada bloco tem `id` e `data-bloco` (`home-topo`, `roupas-1-topo`...) e cada título, parágrafo e botão tem `data-texto`, para o Léo achar e trocar o texto. As faixas "Texto provisório" vêm só do `css/previa.css` (atributos `data-provisorio` e `data-provisorio-trecho`): tirar o `<link>` dele das duas páginas apaga as faixas. As duas páginas saem da comparação de texto do teste de port (lista `REDESENHADAS` em `scripts/tests/port-texto.test.js`); as outras continuam travadas.
+
+05/12: as outras 7 páginas de segmento (perfumaria, semijoias, ótica, material de construção, celular, papelaria e autopeças) entraram no mesmo molde, com o texto de hoje como provisório (`data-provisorio`) e o bloco 2 com o espaço da captura (`data-tela-em-captura`, arquivos `assets/capturas/<segmento>-tela[-cel]-{1x,2x}.webp`).
 
 Pacote do piloto (01/12, aprovado pelo Caio): textos finais nas duas páginas, bloco 5 de roupas virou "Quanto custa" (Essencial e Negócio lado a lado), e o menu das 31 páginas ficou Segmentos · Planos · Sobre · Entrar · "Criar conta grátis" (o botão leva a `/comecar?de=<página>`: no `js/chrome.js` o lugar é `__PAGINA__`, que o `inject-chrome.py` troca pelo nome do arquivo, "home" na index). "Verticais" saiu do menu; "Quero que me chamem" no rodapé leva a `/contato`. O teste de port deixa o menu e o rodapé gravados pelo `inject-chrome.py` fora da base (mudar o menu não mexe na base) e prova que a regravação de 01/12 só tirou o menu e o rodapé.

@@ -308,3 +308,9 @@ html[data-motion="off"] .seg::after{transform:none}
 @media (prefers-reduced-transparency:reduce){.slab{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(22,14,52,.94)}}
 html[data-lite] .slab{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(22,14,52,.9)}
 html[data-lite] .site h1{animation:none}
+
+/* espaço da captura que ainda não existe (páginas de segmento sem recorte pronto) */
+.figs .reserva{grid-column:1 / -1;margin:0;min-width:0}
+.reserva .vazio{display:flex;align-items:center;justify-content:center;width:100%;max-width:620px;min-height:180px;aspect-ratio:16/9;padding:20px;border-radius:18px;border:1.5px dashed var(--rule);color:var(--ink2);font-size:15px;text-align:center}
+.reserva figcaption{margin-top:14px}
+.reserva .leg{font-size:15px;font-weight:600;line-height:1.35;color:var(--ink)}

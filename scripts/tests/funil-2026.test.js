@@ -1,4 +1,4 @@
-// Desenho de funil (01/12/2026): a home e a página piloto de roupas. Sem dependência e sem rede.
+// Desenho de funil (01/12/2026): a home e as páginas de segmento. Sem dependência e sem rede.
 //   node scripts/tests/funil-2026.test.js
 //
 // Trava a estrutura que o Léo aprovou com o Caio (o texto é dele e muda à vontade):
@@ -51,8 +51,33 @@ const PAGINAS = {
     },
   },
 };
+// As outras páginas de segmento no mesmo molde (05/12): arquivo, prefixo dos ids,
+// ramo do /comecar, nome da página na mensagem e a dúvida do botão do topo.
+const SEGMENTOS = [
+  ['sistema-para-loja-de-perfumaria', 'perfumaria', 'varejo', 'página de perfumarias', 'como funciona o estoque por tamanho'],
+  ['sistema-para-loja-de-semijoias', 'semijoias', 'varejo', 'página de lojas de semijoias', 'como funciona o estoque por cor e tamanho'],
+  ['sistema-para-otica', 'otica', 'otica', 'página de ótica', 'como funciona a OS de óculos'],
+  ['sistema-para-loja-de-material-de-construcao', 'matcon', 'matcon', 'página de lojas de material de construção', 'como funciona o orçamento'],
+  ['sistema-para-loja-de-celular', 'celular', 'assistencia', 'página de lojas de celular', 'como funciona a ordem de serviço'],
+  ['sistema-para-papelaria', 'papelaria', 'varejo', 'página de papelaria', 'como funciona o estoque'],
+  ['sistema-para-autopecas', 'autopecas', 'varejo', 'página de autopeças', 'como funciona o estoque por código de peça'],
+];
+for (const [slug, seg, ramo, nome, duvida] of SEGMENTOS) {
+  const base = 'Oi! Vim pela ' + nome + ' do site da Aura e queria ';
+  PAGINAS[slug + '.html'] = {
+    blocos: ['1-topo', '2-tela', '3-funcoes', '4-ativacao', '5-plano', '6-diferencial', '7-faq', '8-fecho'].map((b) => seg + '-' + b),
+    comecar: '/comecar?ramo=' + ramo + '&de=' + slug,
+    whatsapp: {
+      [seg + '-1-whatsapp']: base + 'entender ' + duvida + '.',
+      [seg + '-8-whatsapp']: base + 'tirar uma dúvida antes de criar a conta.',
+      [seg + '-whatsapp']: base + 'falar com alguém da equipe.',
+    },
+  };
+}
 // prefixo dos ids de cada página (data-texto e data-bloco)
 const PREFIXO = { 'index.html': 'home-', 'sistema-para-loja-de-roupas.html': 'roupas-', 'sistema-para-loja-de-calcados.html': 'calcados-' };
+for (const [slug, seg] of SEGMENTOS) PREFIXO[slug + '.html'] = seg + '-';
+const DE_SEGMENTO = Object.keys(PAGINAS).filter((f) => f !== 'index.html').map((f) => [f, PREFIXO[f].slice(0, -1)]);
 
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
@@ -135,7 +160,7 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
   });
 }
 
-for (const [pag, seg] of [['sistema-para-loja-de-roupas.html', 'roupas'], ['sistema-para-loja-de-calcados.html', 'calcados']]) teste(`${seg}: "Quanto custa" com Essencial e Negócio lado a lado, preços do js/plans-data.js`, () => {
+for (const [pag, seg] of DE_SEGMENTO) teste(`${seg}: "Quanto custa" com Essencial e Negócio lado a lado, preços do js/plans-data.js`, () => {
   const ctx = { window: {} };
   vm.runInNewContext(read('js/plans-data.js'), ctx);
   const planos = ctx.window.AURA_PLANS;
@@ -175,8 +200,20 @@ teste('home: cartões de segmento na ordem do Léo, sem o Dojô', () => {
   assert.ok(!/dojo|Doj[ôo]/i.test(bloco));
 });
 
+// Regra do Léo (05/12): texto sobre mensagem não promete envio sozinho nem canal oficial.
+// Vale para a página inteira (meta e JSON-LD juntos). Ficam de fora dois recursos
+// no JSON-LD da home, que não falam de mensagem.
+teste('funil: nenhuma mensagem "automática", que "dispara" ou por "WhatsApp oficial"; ótica sem lembrete de adaptação ou de receita', () => {
+  for (const f of Object.keys(PAGINAS)) {
+    const html = read(f).replace(/"Troca e devolucao no caixa com saldo automatico"|"Folha de pagamento e comissoes automaticas"/g, '');
+    const achado = html.match(/.{0,60}(autom[aá]tic|dispar|WhatsApp oficial).{0,40}/i);
+    assert.equal(achado, null, f + ': ' + (achado && achado[0]));
+  }
+  assert.ok(!/p[óo]s-venda de adapta|lembrete|receita est[áa] para vencer|revise sua receita/i.test(read('sistema-para-otica.html')));
+});
+
 teste('arquivos do funil com fim de linha LF', () => {
-  for (const f of ['index.html', 'sistema-para-loja-de-roupas.html', 'sistema-para-loja-de-calcados.html', 'css/vidro.css', 'css/vidro-home.css', 'css/vidro-segmento.css', 'css/previa.css', 'js/vidro.js', 'js/vidro-home.js', 'scripts/tests/funil-2026.test.js']) {
+  for (const f of [...Object.keys(PAGINAS), 'css/vidro.css', 'css/vidro-home.css', 'css/vidro-segmento.css', 'css/previa.css', 'js/vidro.js', 'js/vidro-home.js', 'scripts/tests/funil-2026.test.js']) {
     assert.ok(!read(f).includes('\r'), f + ' com CRLF');
   }
 });
