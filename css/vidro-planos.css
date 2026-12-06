@@ -271,3 +271,6 @@ html:not(.js) .so-muda{display:none}
 /* ---------- quedas ---------- */
 @media (prefers-reduced-motion:reduce){.plano,.funil{animation:none!important}}
 html[data-motion="off"] .plano,html[data-motion="off"] .funil{animation:none}
+
+/* Os botões do WhatsApp da /planos ficam parados (Caio, 06/12): nem o link do topo, nem o balão do canto, nem o link claro. */
+.pg-planos .lnk,.pg-planos .lnk-claro,.pg-planos a.wa{animation:none!important;transition:none!important}
