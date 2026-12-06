@@ -48,9 +48,10 @@
 .bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;--sp:30px}
 .bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(190,180,240,.2) .9px,transparent 1.5px);background-size:var(--sp) var(--sp);background-position:50% 0;-webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 34%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%);mask-image:radial-gradient(ellipse 62% 58% at 50% 34%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%)}
 .bg .lum{position:absolute;border-radius:50%}
-.bg .l1{width:720px;height:720px;left:calc(50% - 800px);top:-330px;background:radial-gradient(circle,rgba(139,92,246,.26),rgba(124,58,237,0) 68%)}
-.bg .l2{width:520px;height:520px;left:calc(50% + 200px);top:calc(50% - 40px);background:radial-gradient(circle,rgba(192,132,252,.26),rgba(91,33,182,0) 68%)}
-.bg .dots{position:absolute;inset:0;width:100%;height:100%;display:block;animation:surge .6s 1.6s backwards}
+.bg .l1{width:720px;height:720px;left:calc(50% - 800px);top:-330px;background:radial-gradient(circle,rgba(139,92,246,.21),rgba(124,58,237,0) 68%)}
+.bg .l2{width:520px;height:520px;left:calc(50% + 200px);top:calc(50% - 40px);background:radial-gradient(circle,rgba(192,132,252,.17),rgba(91,33,182,0) 68%)}
+.bg .dots{position:absolute;inset:0;width:100%;height:100%;display:block;opacity:.6;animation:acende-fundo .6s 1.6s backwards}
+@keyframes acende-fundo{from{opacity:0}}
 .bg .vig{position:absolute;inset:0;background:radial-gradient(ellipse 100% 90% at 50% 40%,transparent 55%,rgba(4,2,15,.9) 100%)}
 .hero{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%;max-width:1240px;margin:0 auto;padding:92px 32px 60px;--gap:clamp(10px,2.2vh,22px);--gap:clamp(10px,2.2svh,22px)}
 /* orbe: tamanho pela altura da tela */
@@ -77,8 +78,8 @@
 .nome-hero::after{content:".";color:#9a6cf7}
 .dica+.eyebrow{margin-top:var(--gap)}
 /* rótulos em volta do orbe: abrem a tela só com clique, toque ou Enter */
-.sat{position:absolute;margin:-22px 0 0;display:flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:999px;white-space:nowrap;cursor:pointer;font:600 14px var(--sans);letter-spacing:0;color:#f3efff;border:1px solid rgba(255,255,255,.2);background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 30px rgba(3,0,20,.5);transition:background-color .2s,border-color .2s}
-.sat i{display:block;width:6px;height:6px;border-radius:50%;background:#8b5cf6;box-shadow:0 0 10px rgba(139,92,246,.8)}
+.sat{position:absolute;margin:-27px 0 0;display:flex;align-items:center;gap:10px;min-height:54px;padding:0 22px;border-radius:999px;white-space:nowrap;cursor:pointer;font:600 17px var(--sans);letter-spacing:0;color:#f3efff;border:1px solid rgba(255,255,255,.2);background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 30px rgba(3,0,20,.5);transition:background-color .2s,border-color .2s}
+.sat i{display:block;width:7px;height:7px;border-radius:50%;background:#8b5cf6;box-shadow:0 0 10px rgba(139,92,246,.8)}
 .sat.l{right:157%}.sat.rr{left:157%}.sat.t{top:11%}.sat.b{top:89%}
 .sat::before{content:"";position:absolute;inset:-1px;border-radius:inherit;pointer-events:none;border:1px solid rgba(233,226,255,.75);box-shadow:0 0 24px 2px rgba(139,92,246,.6);opacity:0;transition:opacity .45s;animation:pisca .6s var(--d,1.2s) backwards}
 .sat.lit::before,.sat:hover::before,.sat:focus-visible::before,.sat[aria-expanded="true"]::before{opacity:1}
@@ -122,14 +123,18 @@
   .hero{padding:88px 20px 60px}
   .logo{--orb:clamp(96px,13vh,132px);--orb:clamp(96px,13svh,132px)}
   .nome-hero{font-size:clamp(34px,5.6vh,46px)}
-  .sat{padding:0 10px;font-size:13px;gap:0}.sat i{display:none}.sat.t{top:20%}.sat.b{top:80%}.sat.l{right:118%}.sat.rr{left:118%}
+  .sat{margin-top:-24px;min-height:48px;padding:0 13px;font-size:15px;gap:0}.sat i{display:none}.sat.t{top:20%}.sat.b{top:80%}.sat.l{right:118%}.sat.rr{left:118%}
   .eyebrow{font-size:12px;letter-spacing:.14em}
   .site h1{font-size:clamp(32px,10.6cqw,44px)}
   .slab{padding:18px 18px 14px;border-radius:24px;-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
   .site .ctas{flex-direction:column;width:100%;gap:4px}.btn1{width:100%;justify-content:space-between}
   .strip{gap:4px 8px;letter-spacing:0}.strip [aria-hidden]{display:none}.strip span:not([aria-hidden])~span:not([aria-hidden]){padding-left:8px;border-left:1px solid rgba(255,255,255,.28)}
 }
-@container (max-width:340px){.sat.l{right:109%}.sat.rr{left:109%}}
+@container (max-width:340px){.sat.l{right:109%}.sat.rr{left:109%}.sat{padding:0 10px;font-size:14px}}
+/* tela baixa no computador: os rótulos descem um pouco para não encostar no menu */
+@media (max-height:700px) and (min-width:701px){.sat.t{top:19%}.sat.b{top:93%}}
+/* celular muito baixo (320x568): o respiro cede para o botão ficar na primeira tela */
+@media (max-height:599px) and (max-width:700px){.hero{--gap:6px!important;padding-bottom:44px}.nome-hero{font-size:28px;margin-top:2px}.slab{padding-top:10px}.site .ctas{margin-top:8px}.site .sub2{margin-top:4px}}
 
 /* ---- tela de comando (01/12): os recortes focados em 2x, cada um no tamanho real do app
    (largura CSS = pixels ÷ 2, nunca maior), centrado no fundo da pele. Até 560 px, os recortes de celular. ---- */
