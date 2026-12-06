@@ -49,12 +49,12 @@
 .bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(190,180,240,.2) .9px,transparent 1.5px);background-size:var(--sp) var(--sp);background-position:50% 0;-webkit-mask-image:radial-gradient(ellipse 62% 58% at 50% 34%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%);mask-image:radial-gradient(ellipse 62% 58% at 50% 34%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%)}
 .bg .lum{position:absolute;border-radius:50%}
 .bg .l1{width:720px;height:720px;left:calc(50% - 800px);top:-330px;background:radial-gradient(circle,rgba(139,92,246,.26),rgba(124,58,237,0) 68%)}
-.bg .l2{width:520px;height:520px;left:calc(50% + 200px);top:calc(50% - 40px);background:radial-gradient(circle,rgba(192,132,252,.16),rgba(91,33,182,0) 68%)}
+.bg .l2{width:520px;height:520px;left:calc(50% + 200px);top:calc(50% - 40px);background:radial-gradient(circle,rgba(192,132,252,.26),rgba(91,33,182,0) 68%)}
 .bg .dots{position:absolute;inset:0;width:100%;height:100%;display:block;animation:surge .6s 1.6s backwards}
 .bg .vig{position:absolute;inset:0;background:radial-gradient(ellipse 100% 90% at 50% 40%,transparent 55%,rgba(4,2,15,.9) 100%)}
 .hero{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;width:100%;max-width:1240px;margin:0 auto;padding:92px 32px 60px;--gap:clamp(10px,2.2vh,22px);--gap:clamp(10px,2.2svh,22px)}
 /* orbe: tamanho pela altura da tela */
-.logo{position:relative;flex:none;--orb:clamp(132px,calc(46vh - 170px),260px);--orb:clamp(132px,calc(46svh - 170px),260px);width:var(--orb);aspect-ratio:1;transform:translate(calc(var(--px,0) * 10px),calc(var(--py,0) * 10px));transition:transform .7s cubic-bezier(.4,0,.2,1)}
+.logo{position:relative;flex:none;--orb:clamp(112px,calc(46vh - 214px),232px);--orb:clamp(112px,calc(46svh - 214px),232px);width:var(--orb);aspect-ratio:1;transform:translate(calc(var(--px,0) * 10px),calc(var(--py,0) * 10px));transition:transform .7s cubic-bezier(.4,0,.2,1)}
 .logo::after{content:"";position:absolute;z-index:-1;inset:10% -8% -24%;border-radius:50%;background:radial-gradient(closest-side,rgba(124,58,237,.5),rgba(124,58,237,0))}
 .logo .rg{position:absolute;border-radius:50%;border:1px solid rgba(230,226,244,.10);pointer-events:none}
 .logo .r1{inset:-24%;-webkit-mask-image:linear-gradient(180deg,transparent 12%,#000 30%,#000 58%,transparent 76%);mask-image:linear-gradient(180deg,transparent 12%,#000 30%,#000 58%,transparent 76%)}
@@ -72,6 +72,10 @@
 .orb2 .as-core{transform-origin:60px 60px;animation:as-core 3.2s ease-in-out infinite}
 .orb2 .ig{transform-origin:60px 60px;animation:acende .4s .1s cubic-bezier(.2,.8,.2,1) backwards}
 .orb2 .ia{animation:arco .4s var(--d) ease-out backwards}
+/* o nome completa a logo, na mesma grafia do menu (o ponto violeta é CSS) */
+.nome-hero{position:relative;margin:clamp(8px,1.6vh,18px) 0 0;font:400 clamp(40px,7.4vh,68px)/.9 var(--serif);letter-spacing:-.02em;color:#f3efff;animation:surge .5s .5s backwards}
+.nome-hero::after{content:".";color:#9a6cf7}
+.dica+.eyebrow{margin-top:var(--gap)}
 /* rótulos em volta do orbe: abrem a tela só com clique, toque ou Enter */
 .sat{position:absolute;margin:-22px 0 0;display:flex;align-items:center;gap:9px;min-height:44px;padding:0 16px;border-radius:999px;white-space:nowrap;cursor:pointer;font:600 14px var(--sans);letter-spacing:0;color:#f3efff;border:1px solid rgba(255,255,255,.2);background:linear-gradient(160deg,rgba(255,255,255,.15),rgba(255,255,255,.045));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 12px 30px rgba(3,0,20,.5);transition:background-color .2s,border-color .2s}
 .sat i{display:block;width:6px;height:6px;border-radius:50%;background:#8b5cf6;box-shadow:0 0 10px rgba(139,92,246,.8)}
@@ -116,7 +120,8 @@
 @container (max-width:700px){
   .bg{--sp:22px}
   .hero{padding:88px 20px 60px}
-  .logo{--orb:clamp(112px,15vh,140px);--orb:clamp(112px,15svh,140px)}
+  .logo{--orb:clamp(96px,13vh,132px);--orb:clamp(96px,13svh,132px)}
+  .nome-hero{font-size:clamp(34px,5.6vh,46px)}
   .sat{padding:0 10px;font-size:13px;gap:0}.sat i{display:none}.sat.t{top:20%}.sat.b{top:80%}.sat.l{right:118%}.sat.rr{left:118%}
   .eyebrow{font-size:12px;letter-spacing:.14em}
   .site h1{font-size:clamp(32px,10.6cqw,44px)}
@@ -284,7 +289,6 @@
 @keyframes some-orb{to{scale:.85;translate:0 -24px}}
 @keyframes some-sat{to{opacity:0}}
 @supports (animation-timeline:view()){
-  .bgfx i{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%}
   .chap .n::after{animation:surge linear both;animation-timeline:view();animation-range:entry 80% cover 45%}
   .seg{animation:rise cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% entry 70%}
   .orbl,.orbr{animation:drift linear both;animation-timeline:view();animation-range:cover 0% cover 100%;--amp:8%}
@@ -303,3 +307,18 @@ html[data-motion="off"] .sat::before{opacity:.35}
 @media (prefers-reduced-transparency:reduce){.slab{-webkit-backdrop-filter:none;backdrop-filter:none;background:rgba(22,14,52,.94)}}
 html[data-lite] .slab{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(22,14,52,.9)}
 html[data-lite] .site h1{animation:none}
+
+/* fundo vivo nas outras folhas da home: além de andar com a rolagem, o blush anda sozinho devagar
+   (propriedade translate, que soma com o transform da rolagem) */
+@keyframes vaga{from{translate:-5% -3%}to{translate:6% 4%}}
+.bgfx i{animation:vaga 13s ease-in-out infinite alternate}
+.bgfx .b{animation-duration:17s;animation-direction:alternate-reverse}
+.bgfx .c{animation-duration:11s}
+@supports (animation-timeline:view()){
+  .bgfx i{animation:drift linear both,vaga 13s ease-in-out infinite alternate;animation-timeline:view(),auto;animation-range:cover 0% cover 100%,normal}
+  .bgfx .b{animation-duration:auto,17s;animation-direction:normal,alternate-reverse}
+  .bgfx .c{animation-duration:auto,11s}
+}
+.sec:not(.vis) .bgfx i{animation-play-state:paused}
+html[data-lite] .bgfx i{animation:none!important}
+@media (prefers-reduced-motion:reduce){.bgfx i,.nome-hero{animation:none!important}}

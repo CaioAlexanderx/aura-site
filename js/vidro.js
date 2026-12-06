@@ -144,3 +144,72 @@
   }
   if (d.readyState === 'complete') setTimeout(mede, 700); else addEventListener('load', function () { setTimeout(mede, 700); });
 })();
+
+/* =========================================================
+   Fundo vivo do topo (home e segmentos): a grade é CSS; o canvas só desenha
+   os pontos acesos. Parado fora da tela, com a aba escondida e com a tela de
+   comando aberta; um quadro fixo com movimento reduzido ou no modo leve.
+   ========================================================= */
+(function () {
+  'use strict';
+  var d = document, root = d.documentElement;
+  var site = d.querySelector('.site'), bg = site && site.querySelector('.bg');
+  if (!bg) return;
+  var cv = bg.querySelector('.dots');
+  if (!cv) { cv = d.createElement('canvas'); cv.className = 'dots'; bg.insertBefore(cv, bg.querySelector('.vig')); }
+  var ctx = cv.getContext && cv.getContext('2d');
+  if (!ctx) return;
+  var mqR = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : { matches: false };
+  function parado() { return root.dataset.motion === 'off' || mqR.matches; }
+  function leve() { return root.dataset.lite === '1'; }
+  var folha = site.closest('.sec'), visivel = true, pausado = false;
+  var centrada = !!site.querySelector('#logo');
+  var foco = centrada ? { x: 0.5, y: 0.36, rx: 0.66, ry: 0.62 } : { x: 0.58, y: 0.44, rx: 0.72, ry: 0.68 };
+  var textos = centrada ? '.slab' : '.slab, .marca, h1, .frase';
+  var W = 0, H = 0, sp = 30, sparks = [], raf = 0, lastT = 0, acc = 0, zonas = [], seed = 7;
+  function det() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
+  function forca(x, y) { var a = (x - W * foco.x) / (W * foco.rx), b = (y - H * foco.y) / (H * foco.ry), u = Math.sqrt(a * a + b * b); return u < 0.5 ? 1 - 0.3 * u / 0.5 : (u < 0.92 ? 0.7 * (1 - (u - 0.5) / 0.42) : 0); }
+  function livre(x, y) { for (var i = 0; i < zonas.length; i++) { var z = zonas[i]; if (x > z[0] && x < z[2] && y > z[1] && y < z[3]) return false; } return true; }
+  function sorteia(rnd) {
+    var cols = Math.floor(W / sp / 2), rows = Math.floor(H / sp);
+    for (var n = 0; n < 10; n++) { var x = W / 2 + (Math.floor(rnd() * (2 * cols + 1)) - cols) * sp, y = sp / 2 + Math.floor(rnd() * rows) * sp, f = forca(x, y); if (f > 0.1 && livre(x, y)) return { x: x, y: y, f: f }; }
+    return null;
+  }
+  function ponto(s, e) {
+    ctx.clearRect(s.x - 12, s.y - 12, 24, 24); if (e <= 0) return; var a = e * s.f;
+    ctx.fillStyle = 'rgba(167,139,250,' + (0.24 * a).toFixed(3) + ')'; ctx.beginPath(); ctx.arc(s.x, s.y, 10, 0, 6.2832); ctx.fill();
+    ctx.fillStyle = 'rgba(' + Math.round(167 + 75 * e) + ',' + Math.round(139 + 100 * e) + ',' + Math.round(250 + 5 * e) + ',' + (0.25 + 0.75 * a).toFixed(3) + ')'; ctx.beginPath(); ctx.arc(s.x, s.y, 1 + 1.7 * e, 0, 6.2832); ctx.fill();
+  }
+  function quadro() { ctx.clearRect(0, 0, W, H); seed = 7; var n = Math.round(W * H / (sp * sp) * 0.01); for (var i = 0; i < n; i++) { var s = sorteia(det); if (s) ponto(s, 0.3 + det() * 0.5); } }
+  function rodando() { return visivel && !pausado && !d.hidden && !parado() && !leve(); }
+  function loop(now) {
+    raf = 0; if (!rodando()) return;
+    if (now - lastT > 33) {
+      var dt = Math.min(0.1, (now - lastT) / 1000); lastT = now;
+      acc += W * H / (sp * sp) * 0.012 * dt;
+      while (acc >= 1) { acc -= 1; var s = sorteia(Math.random); if (s) { s.t0 = now; s.dur = 1400 + Math.random() * 1600; sparks.push(s); } }
+      for (var k = sparks.length - 1; k >= 0; k--) { var p = (now - sparks[k].t0) / sparks[k].dur; if (p >= 1) { ponto(sparks[k], 0); sparks.splice(k, 1); } else { var e = Math.sin(Math.PI * p); ponto(sparks[k], e * e); } }
+    }
+    raf = requestAnimationFrame(loop);
+  }
+  function liga() {
+    if (raf) { cancelAnimationFrame(raf); raf = 0; } if (!W) return;
+    if (parado() || leve()) { sparks.length = 0; quadro(); return; }
+    if (rodando()) { if (!sparks.length) ctx.clearRect(0, 0, W, H); lastT = performance.now(); raf = requestAnimationFrame(loop); }
+  }
+  function fit() {
+    var r = site.getBoundingClientRect(); W = r.width; H = r.height; if (!W) return;
+    sp = parseFloat(getComputedStyle(bg).getPropertyValue('--sp')) || 30;
+    var dpr = Math.min(window.devicePixelRatio || 1, 1.5); cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); ctx.setTransform(dpr, 0, 0, dpr, 0, 0); sparks.length = 0;
+    zonas = [[0, 0, W, 78]];
+    [].forEach.call(site.querySelectorAll(textos), function (el) { var q = el.getBoundingClientRect(); if (q.width) zonas.push([q.left - r.left - 16, q.top - r.top - 16, q.right - r.left + 16, q.bottom - r.top + 16]); });
+    liga();
+  }
+  d.addEventListener('aura-folha', function (e) { if (e.detail && e.detail.el === folha) { visivel = e.detail.vis; liga(); } });
+  d.addEventListener('aura-fundo', function (e) { pausado = !!e.detail; liga(); });
+  d.addEventListener('aura-leve', liga);
+  d.addEventListener('visibilitychange', liga);
+  if (mqR.addEventListener) mqR.addEventListener('change', liga);
+  if (window.ResizeObserver) new ResizeObserver(fit).observe(site); else addEventListener('resize', fit);
+  (window.requestIdleCallback || function (f) { setTimeout(f, 60); })(fit);
+})();

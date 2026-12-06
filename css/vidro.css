@@ -184,3 +184,17 @@ html[data-motion="off"] .js .rv,html[data-motion="off"].js .rv{opacity:1;transfo
 @media (prefers-reduced-transparency:reduce){.site-nav{-webkit-backdrop-filter:none;backdrop-filter:none;background:var(--solid)!important}}
 html[data-lite] .site-nav{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:var(--solid)!important}
 @media (max-width:700px){.site-nav{-webkit-backdrop-filter:blur(12px) saturate(140%);backdrop-filter:blur(12px) saturate(140%)}}
+
+/* ---------- fundo vivo (05/12): pontos que piscam (canvas, js/vidro.js) e o blush andando devagar.
+   Só transform; para fora da tela, no modo leve e com movimento reduzido. ---------- */
+.bg .dots{position:absolute;inset:0;width:100%;height:100%;display:block}
+.bg .l1{animation:blush-a 14s ease-in-out infinite alternate}
+.bg .l2{animation:blush-b 11s ease-in-out infinite alternate}
+@keyframes blush-a{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(260px,120px,0) scale(1.18)}}
+@keyframes blush-b{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-300px,-140px,0) scale(1.28)}}
+@media (max-width:700px){
+  @keyframes blush-a{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(180px,90px,0) scale(1.15)}}
+  @keyframes blush-b{from{transform:translate3d(0,0,0) scale(1)}to{transform:translate3d(-190px,-110px,0) scale(1.22)}}
+}
+.sec:not(.vis) .bg .lum,.sec:not(.vis) .bg::after{animation-play-state:paused}
+html[data-lite] .bg .lum,html[data-lite] .bg::after{animation:none!important}

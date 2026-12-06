@@ -24,23 +24,26 @@
   radial-gradient(ellipse 60% 54% at 100% 0%,#010005 0%,rgba(1,0,5,.9) 32%,transparent 66%),
   radial-gradient(ellipse 90% 70% at 50% 50%,#0b0724 0%,#04020f 72%)}
 .bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;--sp:30px}
-.bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(190,180,240,.2) .9px,transparent 1.5px);background-size:var(--sp) var(--sp);background-position:50% 0;-webkit-mask-image:radial-gradient(ellipse 70% 62% at 36% 36%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%);mask-image:radial-gradient(ellipse 70% 62% at 36% 36%,#000 0%,rgba(0,0,0,.55) 48%,transparent 80%)}
+.bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(190,180,240,.2) .9px,transparent 1.5px);background-size:var(--sp) var(--sp);background-position:50% 0;-webkit-mask-image:radial-gradient(ellipse 78% 70% at 56% 42%,#000 0%,rgba(0,0,0,.6) 52%,transparent 84%);mask-image:radial-gradient(ellipse 78% 70% at 56% 42%,#000 0%,rgba(0,0,0,.6) 52%,transparent 84%)}
 .bg .lum{position:absolute;border-radius:50%}
 .bg .l1{width:720px;height:720px;left:calc(50% - 860px);top:-360px;background:radial-gradient(circle,rgba(139,92,246,.28),rgba(124,58,237,0) 68%)}
-.bg .l2{width:560px;height:560px;left:calc(50% + 120px);top:calc(50% - 120px);background:radial-gradient(circle,rgba(192,132,252,.15),rgba(91,33,182,0) 68%)}
+.bg .l2{width:560px;height:560px;left:calc(50% + 120px);top:calc(50% - 120px);background:radial-gradient(circle,rgba(192,132,252,.26),rgba(91,33,182,0) 68%)}
 .bg .vig{position:absolute;inset:0;background:radial-gradient(ellipse 100% 90% at 50% 40%,transparent 55%,rgba(4,2,15,.9) 100%)}
 .hero{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-content:center;align-items:center;width:100%;max-width:1240px;margin:0 auto;padding:calc(74px + clamp(8px,2.4vh,34px)) var(--gr) clamp(64px,10vh,96px) var(--gl);--gap:clamp(8px,2vh,22px)}
 @supports (height:1svh){.hero{padding-top:calc(74px + clamp(8px,2.4svh,34px));padding-bottom:clamp(64px,10svh,96px);--gap:clamp(8px,2svh,22px)}}
 .hero .txt{grid-column:1 / span 7;min-width:0}
 .hero .amostra{grid-column:8 / -1;min-width:0}
 .hero.sem-amostra .txt{grid-column:1 / span 10}
-/* guia 1: a etiqueta do ramo, pendurada no orbe por um cordão */
+/* guia 1: a etiqueta do ramo, pendurada na marca (orbe + nome) por um cordão */
 .marca{display:flex;align-items:center}
+/* o nome completa a logo, na mesma grafia do menu (o ponto violeta é CSS) */
+.marca .nome{flex:none;margin-left:14px;font:400 clamp(38px,6.6vh,56px)/1 var(--serif);letter-spacing:-.02em;color:#f3efff}
+.marca .nome::after,.nome-hero::after{content:".";color:#9a6cf7}
 .orb2{flex:none;display:block;width:var(--orb);height:var(--orb);--orb:clamp(60px,11vh,88px);overflow:visible}
 @supports (height:1svh){.orb2{--orb:clamp(60px,11svh,88px)}}
 .orb2 .as-core{transform-origin:60px 60px;animation:as-core 3.2s ease-in-out infinite}
 .orb2 .ig{transform-origin:60px 60px;animation:acende .3s .05s cubic-bezier(.2,.8,.2,1) backwards}
-.cordao{flex:none;display:block;width:30px;height:22px;margin:0 -19px 0 -3px;position:relative;z-index:1;overflow:visible}
+.cordao{flex:none;display:block;width:30px;height:22px;margin:6px -19px 0 3px;position:relative;z-index:1;overflow:visible}
 .etq{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:34px;margin:0;padding:7px 18px 7px 12px;border-radius:9px 999px 999px 9px;font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(232,226,255,.94);border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.05));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 26px rgba(3,0,20,.5);transform-origin:17px 50%;animation:pende .5s .05s cubic-bezier(.2,.8,.2,1) backwards}
 .etq i{flex:none;display:block;width:10px;height:10px;border-radius:50%;background:#0a0620;box-shadow:0 0 0 1.5px rgba(221,211,255,.95),0 0 10px rgba(167,139,250,.9)}
 /* caminho de luz, passo 2: o brilho atravessa o título, uma vez (a exceção a "só transform e opacity") */
@@ -250,6 +253,12 @@
   .site h1{max-width:none;font-size:clamp(28px,8.6cqw,40px);text-wrap:pretty}
   .frase{font-size:clamp(15px,4.3cqw,16px)}
   .orb2{--orb:clamp(56px,8vh,68px)}
+  /* no celular a etiqueta desce para a linha de baixo da marca */
+  .marca{flex-wrap:wrap}
+  .marca .nome{margin-left:12px;font-size:clamp(34px,5.4vh,44px)}
+  /* o cordão vira a quebra de linha */
+  .marca .cordao{flex-basis:100%;height:0;margin:0;visibility:hidden}
+  .marca .etq{margin-top:10px}
   .etq{letter-spacing:.06em;padding-right:14px}
   .stage{width:100%}
   .slab{padding:10px 10px 9px;border-radius:24px;-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
@@ -259,7 +268,7 @@
   .fino{margin-top:2px;padding-top:7px;font-size:12px;text-align:center;text-wrap:balance}
 }
 /* o ornamento cede primeiro: sem altura, o orbe sai e fica o ponto da etiqueta */
-@media (max-height:599px),(max-width:700px) and (max-height:719px){.hero .orb2,.hero .cordao{display:none}}
+@media (max-height:599px),(max-width:700px) and (max-height:719px){.hero .orb2,.hero .cordao,.hero .marca .nome{display:none}.hero .marca .etq{margin-top:0}}
 @media (max-width:860px){
   .cap{grid-column:1 / -1;position:static}
   .fio{grid-column:1 / -1;margin-top:36px}
@@ -314,3 +323,29 @@ html[data-lite] .site h1{animation:none}
 .reserva .vazio{display:flex;align-items:center;justify-content:center;width:100%;max-width:620px;min-height:180px;aspect-ratio:16/9;padding:20px;border-radius:18px;border:1.5px dashed var(--rule);color:var(--ink2);font-size:15px;text-align:center}
 .reserva figcaption{margin-top:14px}
 .reserva .leg{font-size:15px;font-weight:600;line-height:1.35;color:var(--ink)}
+
+/* fundo vivo: um terceiro blush no lado livre do topo; as luzes das outras folhas andam devagar */
+.pg-seg .bg::after{content:"";position:absolute;right:-140px;top:6%;width:min(660px,120vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.27),rgba(124,58,237,0) 68%);animation:blush-c 17s ease-in-out infinite alternate}
+@keyframes blush-c{from{transform:translate3d(0,0,0) scale(.9)}to{transform:translate3d(-220px,160px,0) scale(1.15)}}
+.pg-seg .luz,.pg-seg .atv .luzf{animation:blush-a 18s ease-in-out infinite alternate}
+.pg-seg .luz.d{animation-name:blush-b}
+.sec:not(.vis) .luz,.sec:not(.vis) .luzf{animation-play-state:paused}
+html[data-lite] .pg-seg .luz,html[data-lite] .pg-seg .luzf{animation:none!important}
+
+/* passos da ativação: o numeral contornado da home, que acende em sequência (01, 02, 03) */
+.passos li{position:relative}
+.passos li::before,.passos li::after{content:"0" counter(p);display:block;font:800 clamp(56px,6vw,88px)/.8 var(--sans);letter-spacing:-.07em}
+.passos li::before{margin-bottom:18px;color:transparent;-webkit-text-stroke:1.5px var(--acc)}
+.passos li::after{position:absolute;left:0;top:16px;color:var(--acc);opacity:0}
+@supports (animation-timeline:view()){
+  .passos li::after{animation:surge linear both;animation-timeline:view();animation-range:cover 22% cover 30%}
+  .passos li:nth-child(2)::after{animation-range:cover 30% cover 38%}
+  .passos li:nth-child(3)::after{animation-range:cover 38% cover 46%}
+}
+@supports not (animation-timeline:view()){
+  .js .passos li::after{transition:opacity .6s .2s}.js .passos li:nth-child(2)::after{transition-delay:.6s}.js .passos li:nth-child(3)::after{transition-delay:1s}
+  .js .passos li.go::after{opacity:1}
+  html:not(.js) .passos li::after{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){.passos li::after{opacity:1!important}}
+html[data-motion="off"] .passos li::after{opacity:1}
