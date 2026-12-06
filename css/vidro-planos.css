@@ -1,0 +1,273 @@
+/* =========================================================
+   AURA — linguagem Vidro: PÁGINA DE PLANOS (mock de 05/12/2026).
+   Carrega depois do vidro.css e do vidro-segmento.css (de onde vêm a marca,
+   o botão, a placa, os passos, os fatos, as perguntas e o fecho).
+
+   A beleza desta página é o número: dois preços grandes, em folhas sólidas
+   (sem vidro atrás de preço, tabela ou texto longo), uma luz que desce de
+   cima à esquerda, atravessa os dois cartões e pousa num botão só.
+   ========================================================= */
+
+.so-leitor{position:absolute!important;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+
+/* =====================================================================
+   1 · TOPO
+   ===================================================================== */
+/* a folha seguinte sobe 40 px: o topo reserva a tela inteira e deixa 24 px dela espiando */
+.pg-planos .site{min-height:calc(100vh + 16px);min-height:calc(100svh + 16px)}
+.topo{position:relative;z-index:2;flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;width:100%;max-width:1068px;margin:0 auto;padding:calc(74px + clamp(6px,1.4vh,26px)) var(--gr) 56px var(--gl);text-align:center}
+.pg-planos .marca{justify-content:center}
+.pg-planos .orb2{--orb:clamp(34px,5.4vh,52px)}
+.pg-planos .marca .nome{margin-left:10px;font-size:clamp(28px,4.4vh,40px)}
+.pg-planos .site h1{max-width:none;margin:clamp(4px,1.2vh,16px) 0 0;font-size:clamp(38px,min(4.6vw,6.4vh),60px);animation:none}
+.pg-planos .frase{max-width:none;margin:clamp(2px,.8vh,10px) 0 0;font-size:clamp(16px,1.3vw,18px)}
+
+/* chave Anual | Mensal */
+.ciclo{position:relative;display:grid;grid-template-columns:1fr 1fr;margin-top:clamp(8px,1.6vh,20px);padding:3px;border-radius:999px;background:#150c33;border:1px solid rgba(255,255,255,.18);box-shadow:inset 0 1px 6px rgba(0,0,0,.35)}
+.ciclo::before{content:"";position:absolute;top:3px;bottom:3px;left:3px;width:calc(50% - 3px);border-radius:999px;background:#f3efff;box-shadow:0 6px 16px rgba(3,0,20,.4);transition:transform .22s cubic-bezier(.2,.8,.2,1)}
+body[data-ciclo="mensal"] .ciclo::before{transform:translateX(100%)}
+.ciclo button{position:relative;min-width:112px;min-height:44px;padding:0 20px;border:0;border-radius:999px;background:none;font:700 15px/1 var(--sans);color:rgba(232,226,255,.92);cursor:pointer;transition:color .22s}
+.ciclo button[aria-pressed="true"]{color:#18172b}
+
+/* os dois cartões: folhas sólidas claras, iguais em largura e altura */
+.cartoes{position:relative;isolation:isolate;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;width:100%;margin-top:clamp(10px,1.8vh,24px);text-align:left}
+/* a luz: de cima à esquerda, atravessando os dois */
+.cartoes::before{content:"";position:absolute;z-index:-1;left:-18%;top:-26%;width:96%;height:104%;border-radius:50%;background:radial-gradient(closest-side,rgba(167,139,250,.42),rgba(124,58,237,0));transform:rotate(18deg);pointer-events:none}
+.cartoes::after{content:"";position:absolute;z-index:-1;left:20%;right:20%;bottom:-18%;height:46%;border-radius:50%;background:radial-gradient(closest-side,rgba(139,92,246,.42),rgba(124,58,237,0));pointer-events:none}
+.plano{display:flex;flex-direction:column;min-width:0;padding:clamp(14px,2vh,26px) clamp(18px,2.2vw,30px) clamp(12px,1.8vh,24px);border-radius:26px;color:#18172b;color-scheme:light;background:linear-gradient(168deg,#fdfcff 0%,#f2effb 58%,#e7e2f6 100%);border:1.5px solid rgba(255,255,255,.7);box-shadow:0 30px 70px rgba(3,0,20,.55),inset 0 1px 0 #fff;animation:sobe .55s cubic-bezier(.2,.8,.2,1) backwards}
+.plano.p-negocio{border-color:#8b5cf6;box-shadow:0 30px 70px rgba(3,0,20,.55),0 0 0 3px rgba(139,92,246,.22),inset 0 1px 0 #fff;animation-delay:.08s}
+@keyframes sobe{from{opacity:0;transform:translate3d(0,26px,0)}to{opacity:1;transform:none}}
+.p-cab{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;min-height:28px}
+.plano .p-nome{font-size:22px;font-weight:800;letter-spacing:-.03em;line-height:1.2}
+.selo-plano{padding:4px 11px;border-radius:999px;font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:#4c1d95;background:rgba(139,92,246,.14);border:1px solid rgba(109,40,217,.28)}
+.p-apoio{margin-top:2px;font-size:15px;line-height:1.4;color:#3f3760}
+/* o preço: os dois valores ficam no HTML, empilhados; a chave só troca qual aparece */
+.p-precos{display:grid;margin-top:clamp(6px,1.4vh,18px)}
+.preco{grid-area:1/1;margin:0;transition:opacity .18s,visibility .18s}
+body[data-ciclo="anual"] .preco[data-quando="mensal"],body[data-ciclo="mensal"] .preco[data-quando="anual"]{opacity:0;visibility:hidden}
+.pv{display:flex;align-items:flex-start;gap:5px;font-weight:800;line-height:.9;letter-spacing:-.055em;font-variant-numeric:tabular-nums;color:#18172b}
+.pv .rs{margin-top:.12em;font-size:24px;letter-spacing:-.02em}
+.pv .int{font-size:clamp(52px,min(6.4vw,10vh),84px)}
+.pv .ct{margin:.1em 0 0 -3px;font-size:clamp(24px,min(2.6vw,4.2vh),34px)}
+.por{display:block;margin-top:6px;font-size:15px;line-height:1.4;color:#3b3461}
+.plano ul{list-style:none;margin:clamp(8px,1.6vh,20px) 0 0;padding:clamp(6px,1vh,12px) 0 0;border-top:1px solid rgba(24,23,43,.14);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;align-content:start}
+.plano li{position:relative;padding:clamp(3px,.6vh,7px) 0 clamp(3px,.6vh,7px) 22px;font-size:14px;line-height:1.35}
+.plano li::before{content:"";position:absolute;left:2px;top:calc(clamp(3px,.6vh,7px) + 4px);width:10px;height:5px;border-left:2px solid #6d28d9;border-bottom:2px solid #6d28d9;transform:rotate(-45deg)}
+.plano li.tudo{grid-column:1 / -1;padding-left:0;font-weight:700;color:#3b3461}
+.plano li.tudo::before{display:none}
+.p-negocio li:last-child{grid-column:1 / -1}
+/* uma coluna onde há altura sobrando (ou o cartão é estreito) */
+@media (min-height:900px),(max-width:960px){
+  .plano ul{grid-template-columns:1fr}
+  .plano li{font-size:15px}
+}
+
+/* os dois cartões desaguam num botão só */
+.pouso{display:flex;flex-direction:column;align-items:center;width:100%}
+.funil{order:2;display:block;width:100%;height:clamp(14px,2.8vh,34px);margin-top:2px;overflow:visible;animation:surge .5s .3s backwards}
+.funil path{fill:none;stroke:rgba(196,181,253,.7);stroke-width:1.5;vector-effect:non-scaling-stroke}
+.anual-obs{order:1;padding-top:clamp(6px,1.1vh,14px);font-size:14px;line-height:1.35;color:rgba(232,226,255,.92)}
+.pg-planos .stage{margin:0 auto}
+.pg-planos .topo .slab{padding:9px 14px 8px 9px}
+.pg-planos .topo .ctas{justify-content:center}
+.pg-planos .fino{margin-top:5px;padding-top:6px}
+
+/* faixa dos dois planos: só no celular. Sem JavaScript, nem ela nem a chave (não fariam nada) */
+.meias{display:none}
+html:not(.js) .meias,html:not(.js) .ciclo{display:none}
+body[data-ciclo="anual"] [data-quando="mensal"]:not(.preco),body[data-ciclo="mensal"] [data-quando="anual"]:not(.preco){display:none}
+
+/* computador de altura média (768 a 959): um pouco mais junto, para a placa inteira caber */
+@media (min-width:701px) and (min-height:780px) and (max-height:959px){
+  .topo{padding-top:80px;padding-bottom:48px}
+  .pg-planos .site h1{margin-top:4px;font-size:min(4.6vw,6vh,60px)}
+  .pg-planos .frase{margin-top:2px}
+  .funil{height:20px}
+  .ciclo{margin-top:12px}
+  .cartoes{margin-top:14px}
+  .pv .int{font-size:min(6.4vw,9vh)}
+}
+/* computador de 700 a 779 de altura (1280x720, 1366x768) */
+@media (min-width:701px) and (min-height:700px) and (max-height:779px){
+  .topo{padding-top:78px;padding-bottom:44px}
+  .pg-planos .orb2{--orb:34px}
+  .pg-planos .marca .nome{font-size:28px}
+  .pg-planos .site h1{margin-top:2px;font-size:40px}
+  .pg-planos .frase{margin-top:0;font-size:16px}
+  .ciclo{margin-top:8px;padding:2px}
+  .ciclo::before{top:2px;bottom:2px;left:2px;width:calc(50% - 2px)}
+  .cartoes{margin-top:10px}
+  .plano{padding-top:12px;padding-bottom:10px}
+  .p-precos{margin-top:4px}
+  .pv .int{font-size:58px}
+  .pv .ct{font-size:26px}
+  .por{margin-top:2px}
+  .plano ul{margin-top:6px;padding-top:5px}
+  .plano li{padding-top:2px;padding-bottom:2px}
+  .plano li::before{top:6px}
+  .funil{height:12px}
+  .anual-obs{padding-top:5px}
+  .pg-planos .topo .slab{padding-top:7px;padding-bottom:6px}
+}
+/* telas baixas de computador: quatro itens por cartão; o preço e o botão não saem da primeira tela */
+@media (min-width:701px) and (max-height:699px){
+  .topo{padding-top:76px;padding-bottom:40px}
+  .ciclo{margin-top:6px;padding:2px}
+  .ciclo::before{top:2px;bottom:2px;left:2px;width:calc(50% - 2px)}
+  .cartoes{margin-top:8px}
+  .plano{padding-top:11px;padding-bottom:9px}
+  .funil{height:8px}
+  .anual-obs{padding-top:4px}
+  .pg-planos .topo .slab{padding-top:6px;padding-bottom:5px}
+  .pg-planos .orb2,.pg-planos .marca .nome,.pg-planos .cordao{display:none}
+  .pg-planos .marca .etq{margin:0;min-height:28px;padding-top:4px;padding-bottom:4px}
+  .pg-planos .site h1{font-size:36px}
+  .p-precos{margin-top:4px}
+  .pv .int{font-size:50px}
+  .plano ul{margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
+  .plano li{font-size:14px}
+  .p-essencial li:nth-child(n+5),.p-negocio li:nth-child(n+6){display:none}
+}
+
+/* ---------- celular ---------- */
+@media (max-width:700px){
+  .pg-planos .bg{--sp:22px}
+  .topo{justify-content:flex-start;padding-top:78px;padding-bottom:64px}
+  .pg-planos .marca{flex-wrap:nowrap}
+  .pg-planos .orb2{--orb:32px}
+  .pg-planos .marca .nome{display:block;margin-left:8px;font-size:28px}
+  .pg-planos .marca .cordao{display:block;flex-basis:auto;width:22px;height:16px;margin:4px -17px 0 2px;visibility:visible}
+  .pg-planos .marca .etq{margin:0;min-height:30px;padding:5px 12px 5px 11px;letter-spacing:.06em;white-space:nowrap}
+  .pg-planos .site h1{margin-top:12px;font-size:clamp(28px,8.8vw,40px);line-height:1.04}
+  .pg-planos .frase{margin-top:8px;font-size:15px;text-wrap:balance}
+  .ciclo{margin-top:12px}
+  .meias{display:grid;grid-template-columns:1fr 1fr;gap:8px;width:100%;margin-top:10px}
+  .meia{display:flex;flex-direction:column;align-items:center;gap:3px;min-height:60px;padding:9px 6px 8px;border-radius:18px;border:1.5px solid rgba(255,255,255,.2);background:#150c33;color:#f3efff;font-family:var(--sans);cursor:pointer;transition:background-color .2s,color .2s,border-color .2s}
+  .meia .m-nome{font:500 12px/1.3 var(--mono);letter-spacing:.12em;text-transform:uppercase}
+  .meia .m-preco{font-size:22px;font-weight:800;letter-spacing:-.04em;line-height:1.1;font-variant-numeric:tabular-nums}
+  .meia[aria-pressed="true"]{background:#f3efff;border-color:#8b5cf6;color:#18172b;box-shadow:0 0 0 3px rgba(139,92,246,.3)}
+  .cartoes{grid-template-columns:minmax(0,1fr);margin-top:10px}
+  .plano{grid-area:1/1;animation-name:sobe;transition:opacity .2s,transform .2s,visibility .2s}
+  .cartoes[data-mostra="negocio"] .p-essencial{opacity:0;visibility:hidden;transform:translateX(-22px);animation:none}
+  .cartoes[data-mostra="essencial"] .p-negocio{opacity:0;visibility:hidden;transform:translateX(22px);animation:none}
+  .pv .int{font-size:52px}
+  .pv .ct{font-size:24px}
+  .pv .rs{font-size:19px}
+  .pouso{padding:12px 0}
+  .funil{display:none}
+  .anual-obs{padding:0;text-align:center}
+  .pg-planos .stage{width:100%}
+  .pg-planos .topo .slab{padding:10px 10px 9px;border-radius:24px}
+  .pg-planos .topo .ctas{flex-direction:column;align-items:stretch;gap:2px}
+  .pg-planos .btn1{justify-content:space-between}
+  .pg-planos .lnk{justify-content:center}
+  .pg-planos .fino{font-size:12px;text-wrap:balance}
+}
+@media (max-width:359px){
+  .pg-planos .orb2,.pg-planos .marca .cordao{display:none}
+  .pg-planos .marca .nome{margin:0 10px 0 0}
+}
+/* sem JavaScript no celular, os dois cartões aparecem um embaixo do outro */
+@media (max-width:700px){
+  html:not(.js) .plano{grid-area:auto;opacity:1!important;visibility:visible!important;transform:none!important}
+}
+
+/* =====================================================================
+   2 · QUATRO COISAS: cada uma com o par Essencial x Negócio em letra grande
+   ===================================================================== */
+.diferencas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(36px,5vw,60px) 48px;margin-top:clamp(40px,5vw,68px)}
+.difer{border-top:1px solid var(--rule);padding-top:20px}
+.difer h3{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.035em;line-height:1.1}
+.lado{display:grid;grid-template-columns:1fr 1fr;margin:20px 0 18px;border-radius:20px;background:#fbfaff;border:1px solid rgba(109,40,217,.14);box-shadow:0 14px 34px rgba(76,29,149,.1)}
+.lado>div{display:flex;flex-direction:column;align-items:flex-start;gap:10px;min-width:0;padding:14px 20px 16px}
+.lado>div.n{border-left:1px solid rgba(109,40,217,.16);background:rgba(139,92,246,.09);border-radius:0 20px 20px 0}
+.lado dt{font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.lado .n dt{color:var(--acc)}
+.lado dd{display:flex;align-items:center;min-height:42px;margin:0;font-size:clamp(26px,3vw,40px);font-weight:800;letter-spacing:-.045em;line-height:1;color:var(--ink)}
+.lado .n dd{color:#5b21b6}
+.lado .ok{width:40px;height:40px;stroke-width:3}
+.lado .traco{width:26px;height:3px}
+.difer p{max-width:52ch;color:var(--ink2);font-size:16px;line-height:1.6}
+.ver-tabela{margin-top:clamp(28px,3.4vw,44px)}
+.comp{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
+.ok{display:inline-block;flex:none;width:20px;height:20px;fill:none;stroke:#6d28d9;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;vertical-align:middle}
+.traco{display:inline-block;width:14px;height:2px;border-radius:2px;background:#8f89a9;vertical-align:middle}
+@media (max-width:860px){.diferencas{grid-template-columns:1fr}}
+@media (max-width:420px){.lado>div{padding:12px 14px 14px}.lado dd{font-size:24px}}
+
+/* =====================================================================
+   3 · OS 15 DIAS (os passos são os da folha de segmento, acendendo)
+   ===================================================================== */
+.teste h2{grid-column:1 / -1;margin-top:28px;font-size:clamp(32px,4.6vw,62px);line-height:1.02}
+.teste-fim{grid-column:1 / -1;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:18px 32px;margin-top:clamp(32px,4vw,52px);padding-top:24px;border-top:1px solid var(--rule)}
+.teste-fim p{font-size:17px;font-weight:600;color:var(--ink)}
+
+/* =====================================================================
+   4 · TABELA: peça de tipografia, duas colunas, nunca rola para o lado
+   ===================================================================== */
+#tabela .cab{text-align:center}
+#tabela .cab h2,#tabela .cab .eb{grid-column:1 / -1}
+#tabela{scroll-margin-top:0}
+.comparativo{--cv:180px;max-width:980px;margin:clamp(28px,4vw,48px) auto 0}
+.so-muda{display:flex;align-items:center;gap:12px;min-height:44px;margin:0 0 10px auto;padding:0 4px;border:0;background:none;font:700 15px/1.3 var(--sans);color:var(--ink);cursor:pointer}
+.so-muda .trilho{position:relative;flex:none;width:46px;height:26px;border-radius:999px;background:#c9c4dd;transition:background-color .2s}
+.so-muda .trilho i{position:absolute;left:3px;top:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 2px 6px rgba(24,23,43,.3);transition:transform .2s cubic-bezier(.2,.8,.2,1)}
+.so-muda[aria-checked="true"] .trilho{background:#6d28d9}
+.so-muda[aria-checked="true"] .trilho i{transform:translateX(20px)}
+html:not(.js) .so-muda{display:none}
+/* cabeçalho que gruda: os dois preços acompanham a leitura e somem com o fim da tabela */
+.quadro-cab{position:sticky;z-index:5;top:82px;display:grid;grid-template-columns:minmax(0,1fr) var(--cv) var(--cv);align-items:stretch;border-radius:18px;background:#fdfcff;border:1px solid rgba(109,40,217,.18);box-shadow:0 14px 30px rgba(76,29,149,.14)}
+.q-plano{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;padding:10px 4px;text-align:center}
+.q-plano b{font:500 12px/1.4 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink3)}
+.q-plano>span{font-size:20px;font-weight:800;letter-spacing:-.035em;line-height:1.2;font-variant-numeric:tabular-nums}
+.q-plano.n{border-radius:0 17px 17px 0;background:rgba(139,92,246,.1)}
+.q-plano.n b,.q-plano.n>span{color:#4c1d95}
+.grupo summary{list-style:none;display:flex;align-items:flex-end;justify-content:space-between;min-height:64px;padding:0 0 10px;border-bottom:1.5px solid rgba(24,23,43,.34);cursor:pointer;-webkit-tap-highlight-color:transparent}
+.grupo summary::-webkit-details-marker{display:none}
+.grupo .eb-g{font:500 12px/1.4 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--acc)}
+.grupo .chev{display:none}
+.grupo table{width:100%;table-layout:fixed;border-collapse:collapse}
+.grupo col.c-v{width:var(--cv)}
+.grupo th,.grupo td{padding:15px 8px;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.4;vertical-align:middle}
+.grupo th{padding-left:14px;text-align:left;font-weight:400;color:var(--ink)}
+.grupo td{text-align:center;font-weight:600;font-variant-numeric:tabular-nums}
+.grupo tr.muda{background:rgba(139,92,246,.09)}
+.grupo tr.muda th{font-weight:600;box-shadow:inset 3px 0 0 #8b5cf6}
+.comparativo.so-diferencas tr:not(.muda),.comparativo.so-diferencas .grupo.so-iguais{display:none}
+.rodapes{margin:22px 0 0;padding:0;list-style:none;font-size:13px;line-height:1.55;color:var(--ink2)}
+.rodapes li{padding:3px 0}
+.lojas{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;scroll-margin-top:96px;margin-top:clamp(32px,4vw,48px);padding:26px 30px;border-radius:24px;border:1.5px solid rgba(109,40,217,.28);background:linear-gradient(150deg,#fbfaff,#ece8fa)}
+.lojas h3{font-size:22px;letter-spacing:-.03em;line-height:1.2}
+.lojas p{max-width:62ch;margin-top:8px;font-size:16px;line-height:1.55;color:var(--ink2)}
+.lnk-claro{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:15px;font-weight:700;color:var(--acc)}
+.lnk-claro .ic{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;border:1px solid rgba(109,40,217,.34)}
+.lojas .lnk-claro{flex:none;white-space:nowrap}
+.p-essencial,.p-negocio{scroll-margin-top:90px}
+@media (max-width:700px){
+  .comparativo{--cv:74px;margin-left:-4px;margin-right:-4px}
+  .so-muda{margin-right:4px}
+  .quadro-cab{top:78px;border-radius:14px}
+  .q-plano{padding:8px 1px}
+  .q-plano b{letter-spacing:.02em}
+  .q-plano>span{font-size:15px}
+  .q-plano.n{border-radius:0 13px 13px 0}
+  .grupo summary{align-items:center;min-height:56px;padding:6px 4px 0;border-bottom:1px solid rgba(24,23,43,.3)}
+  .grupo .eb-g{letter-spacing:.1em}
+  .grupo .chev{display:block;flex:none;width:9px;height:9px;margin:0 8px 4px 0;border-right:2px solid var(--acc);border-bottom:2px solid var(--acc);transform:rotate(45deg);transition:transform .2s}
+  .grupo[open] .chev{margin-bottom:-4px;transform:rotate(225deg)}
+  .grupo th,.grupo td{padding:12px 3px;font-size:14px}
+  .grupo th{padding-left:9px;padding-right:8px}
+  .lojas{flex-direction:column;align-items:flex-start;padding:22px 20px}
+}
+@media (min-width:701px){.grupo summary{cursor:default}}
+
+/* =====================================================================
+   5 e 6 · O QUE VALE PARA OS DOIS e PERGUNTAS
+   ===================================================================== */
+.iguais h2{grid-column:1 / -1}
+.pg-planos .faq .resp{font-size:15px}
+.mais-duvida{border-top:1px solid var(--rule);padding-top:12px}
+
+/* ---------- quedas ---------- */
+@media (prefers-reduced-motion:reduce){.plano,.funil{animation:none!important}}
+html[data-motion="off"] .plano,html[data-motion="off"] .funil{animation:none}

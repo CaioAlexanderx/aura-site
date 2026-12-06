@@ -145,8 +145,9 @@ teste('honeypot e tempo valem antes do Turnstile (robô não gasta siteverify)',
 // ───────────── HTML ─────────────
 // 01/12/2026 (funil): a home redesenhada não tem mais o formulário "Quero que
 // me chamem" nem o aviso de saída (a home v2 não tem; o WhatsApp fica só no
-// botão do canto). O formulário segue em /contato e /planos.
-const COM_FORM = ['contato.html', 'planos.html'];
+// botão do canto). 05/12/2026: o /planos novo também não tem formulário
+// (decisão 12 do Caio). O formulário segue em /contato.
+const COM_FORM = ['contato.html'];
 
 teste('HTML: honeypot invisível, fora da tela, sem nome que o navegador preenche', () => {
   for (const f of COM_FORM) {
@@ -167,7 +168,7 @@ teste('HTML: data-turnstile-sitekey existe e está VAZIO nos dois blocos', () =>
   for (const f of COM_FORM) {
     for (const m of read(f).matchAll(/data-turnstile-sitekey="([^"]*)"/g)) vistos.push([f, m[1]]);
   }
-  assert.equal(vistos.length, 2); // contato e planos (a home saiu em 01/12)
+  assert.equal(vistos.length, 1); // só contato (a home saiu em 01/12, o /planos em 05/12)
   for (const [f, v] of vistos) assert.equal(v, '', f + ' com sitekey preenchida');
 });
 

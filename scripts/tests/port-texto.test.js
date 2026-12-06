@@ -79,12 +79,14 @@ const REDESENHADAS = [
   'sistema-para-loja-de-perfumaria.html', 'sistema-para-loja-de-semijoias.html', 'sistema-para-otica.html',
   'sistema-para-loja-de-material-de-construcao.html', 'sistema-para-loja-de-celular.html', 'sistema-para-papelaria.html',
   'sistema-para-autopecas.html',
+  // 05/12/2026: /planos, com o plano e os textos do Léo aprovados pelo Caio
+  'planos.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 10);
-  assert.equal(new Set(REDESENHADAS).size, 10);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 11);
+  assert.equal(new Set(REDESENHADAS).size, 11);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -113,42 +115,18 @@ for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
 // ───────────── a base é a do main ─────────────
 // A base das páginas não redesenhadas é o conteúdo da origin/main no commit
 // MAIN (merge de 05/12/2026: #53, campanha vencida, e #54, teste de 15 dias).
-// O menu e o rodapé mudaram nesta branch, mas ficam fora da extração. A única
-// diferença permitida é a correção de promessa no JSON-LD (revisão do Léo,
-// 01/12/2026), na fonte do scripts/inject-jsonld.py; entre as páginas
-// travadas, só o /planos usa essa fonte. Precisa do histórico do git; sem ele
-// (clone raso), o teste avisa e passa.
+// O menu e o rodapé mudaram nesta branch, mas ficam fora da extração. O /planos,
+// única página travada que tinha exceção de JSON-LD, foi redesenhado em 05/12.
 const { spawnSync } = require('node:child_process');
 const MAIN = '4be9928';
 const git = (...args) => spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 
-const CORRECOES_JSONLD = {
-  'planos.html': [
-    ['Studio ou Dojô incluídos', 'Studio incluído'],
-  ],
-};
-function corrigeJsonld(f, jsonld) {
-  const trocas = CORRECOES_JSONLD[f];
-  if (!trocas) return jsonld;
-  let txt = JSON.stringify(jsonld);
-  for (const [de, para] of trocas) {
-    assert.ok(txt.includes(de), f + ': trecho a corrigir não está no JSON-LD do main: ' + de);
-    txt = txt.split(de).join(para);
-  }
-  const j = JSON.parse(txt);
-  // a marca: sai "Aura Dojô" do alternateName do aplicativo
-  for (const g of j.flatMap((x) => x['@graph'] || [x])) {
-    if (Array.isArray(g.alternateName) && g.alternateName.includes('Aura Dojô')) g.alternateName = g.alternateName.filter((n) => n !== 'Aura Dojô');
-  }
-  return j;
-}
-
-teste(`a base das páginas não redesenhadas = conteúdo do main ${MAIN} (o /planos só com a correção do JSON-LD)`, () => {
+teste(`a base das páginas não redesenhadas = conteúdo do main ${MAIN}`, () => {
   const tem = git('cat-file', '-e', MAIN + '^{commit}');
   if (tem.status !== 0) { console.log(`       (sem o commit ${MAIN} no histórico: pulado)`); return; }
   for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
     const main = P.paraBase(f, P.extrair(git('show', `${MAIN}:${f}`).stdout));
-    assert.deepEqual(P.lerBase(f), { ...main, jsonld: corrigeJsonld(f, main.jsonld) }, f + ': a base não é a do main');
+    assert.deepEqual(P.lerBase(f), main, f + ': a base não é a do main');
   }
 });
 
@@ -172,7 +150,8 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<div class="hud-p"/g) || []).length                     // home: tela de comando
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
-    assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
+    // o /planos não tem tela do produto (o plano do Léo proíbe)
+    if (f !== 'planos.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });

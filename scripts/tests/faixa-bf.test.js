@@ -267,10 +267,12 @@ teste('HTML: a oferta não está no HTML bruto (só existe se o JS montar dentro
   }
 });
 
-teste('HTML: em /planos o script vem antes dos cartões (que o plans-render.js monta no fim do body)', () => {
+teste('HTML: em /planos o script vem antes dos cartões, que estão no HTML com os ids que ele procura', () => {
   const html = read('planos.html');
-  assert.ok(html.indexOf('/js/faixa-bf.js') < html.indexOf('/js/plans-render.js'));
-  assert.ok(html.includes('data-plans-render="full"'));
+  for (const id of ['essencial', 'negocio']) {
+    const i = html.indexOf('id="' + id + '"');
+    assert.ok(i > html.indexOf('/js/faixa-bf.js'), id);
+  }
 });
 
 teste('arquivos novos e editados com LF', () => {

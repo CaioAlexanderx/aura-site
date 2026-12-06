@@ -68,7 +68,7 @@
       </div>
       <div>
         <h5>Verticais</h5>
-        <a href="/negocio">Aura Negócio</a><a href="/studio">Aura Studio</a>
+        <a href="/negocio">Aura Negócio</a><a href="/studio">Gráfica e personalizados</a>
       </div>
       <div class="footer-seg">
         <h5>Segmentos</h5>
@@ -143,7 +143,7 @@
     'sistema-para-otica': 'página de óticas',
     'sistema-para-papelaria': 'página de papelarias',
     'sobre': 'página sobre a Aura',
-    'studio': 'página do Aura Studio',
+    'studio': 'página de gráfica e personalizados',
   };
   const mensagemWhatsApp = (p) => NOMES_DAS_PAGINAS[p]
     ? 'Oi! Vim pela ' + NOMES_DAS_PAGINAS[p] + ' do site da Aura e queria falar com alguém da equipe.'

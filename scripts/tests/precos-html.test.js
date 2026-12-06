@@ -88,8 +88,9 @@ for (const file of ['planos.html', 'index.html']) {
     assert.match(neg, /notas fiscais ilimitadas/);
     assert.match(neg, /até 3 usuários/);
     assert.match(neg, /crediário/i);
-    assert.match(exp, /usuários ilimitados/);
-    assert.match(exp, /crediário/i);
+    // 05/12/2026 (Léo): o Expansão não promete mais usuários ilimitados, multi-CNPJ, BI nem API
+    assert.match(exp, /mais de uma loja ou precisa de mais acessos/);
+    assert.ok(!/ilimitad|multi-CNPJ|BI|API|Customer Success/.test(exp), 'Expansão voltou a prometer o que o código não sustenta');
   });
 }
 

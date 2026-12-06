@@ -51,24 +51,24 @@ SKIP_PREFIX = ("Casamento", "_")
 # lista) e uma IA lendo a lista corrida podia colar o R$ 89 no pacote de R$ 169.
 PLANS = [
     ("Essencial", "essencial", 89.00, 74.17,
-     "PDV com NFC-e, até 50 notas fiscais por mês (NF-e e NFC-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio."),
+     "PDV com NFC-e, até 50 notas fiscais por mês (NF-e, NFC-e e NFS-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio."),
     ("Negócio", "negocio", 169.00, 140.83,
-     "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. Studio incluído."),
+     "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. A parte de gráfica e personalizados vem incluída."),
     ("Expansão", "expansao", 269.00, 224.17,
-     "Tudo do Negócio (notas ilimitadas e crediário), mais usuários ilimitados, multi-CNPJ, BI, API e Customer Success dedicado. Studio incluído."),
+     "Para quem tem mais de uma loja ou precisa de mais acessos. R$ 269 por mês, ou R$ 224,17 no plano anual."),
 ]
 
 FEATURES = [
-    "PDV (frente de caixa) com NFC-e em 1 clique",
-    "NF-e, NFC-e e NFS-e sem modulo fiscal a parte",
-    "Estoque com grade de tamanho, cor e modelo",
-    "Troca e devolucao no caixa com saldo automatico",
-    "Crediario (fiado) com cobranca pronta para enviar pelo WhatsApp e PIX",
-    "Financeiro: contas a pagar/receber, conciliacao OFX, DRE, fluxo de caixa",
-    "CRM com ranking por LTV e retencao de clientes",
-    "Folha de pagamento e comissoes automaticas",
-    "Loja online inclusa e WhatsApp Business",
-    "Multi-CNPJ consolidado e API (plano Expansao)",
+    "Caixa no celular, no tablet ou no computador, com NFC-e",
+    "NFC-e e NFS-e nos planos Essencial e Negócio",
+    "Estoque com cor e tamanho",
+    "Troca no caixa e vale-troca no cupom",
+    "Entrada de mercadoria pelo XML da nota do fornecedor",
+    "Crediário (fiado) com limite por cliente e carnê",
+    "Mensagem de cobrança pronta para enviar pelo WhatsApp",
+    "Contas a pagar e a receber, conferência com o extrato e DRE para exportar",
+    "Folha de pagamento, holerite e comissão",
+    "Loja online com link para compartilhar",
 ]
 
 
@@ -122,7 +122,8 @@ def software():
             "priceCurrency": "BRL",
             "url": f"{SITE}/planos#{anchor}",
             "availability": "https://schema.org/InStock",
-            "description": (
+            # descrição que já traz o preço (texto do Marketing, 05/12) não repete a frase de preço
+            "description": desc if "R$" in desc else (
                 f"{desc} Preço: R$ {mo_txt} por mês no plano mensal; "
                 f"R$ {an_br} por mês no plano anual, cobrado mês a mês, sem fidelidade."
             ),
@@ -149,7 +150,7 @@ def software():
         "@type": "SoftwareApplication",
         "@id": APP_ID,
         "name": "Aura",
-        "alternateName": ["Aura Negócio", "Aura Studio"],
+        "alternateName": ["Aura Negócio"],
         "url": SITE + "/",
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "ERP para pequenas empresas, PDV e gestão para varejo",

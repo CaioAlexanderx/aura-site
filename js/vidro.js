@@ -163,9 +163,9 @@
   function parado() { return root.dataset.motion === 'off' || mqR.matches; }
   function leve() { return root.dataset.lite === '1'; }
   var folha = site.closest('.sec'), visivel = true, pausado = false;
-  var centrada = !!site.querySelector('#logo');
+  var centrada = !!site.querySelector('#logo') || site.getAttribute('data-foco') === 'centro';
   var foco = centrada ? { x: 0.5, y: 0.36, rx: 0.66, ry: 0.62 } : { x: 0.58, y: 0.44, rx: 0.72, ry: 0.68 };
-  var textos = centrada ? '.slab' : '.slab, .marca, h1, .frase';
+  var textos = site.querySelector('#logo') ? '.slab' : '.slab, .marca, h1, .frase';
   var W = 0, H = 0, sp = 30, sparks = [], raf = 0, lastT = 0, acc = 0, zonas = [], seed = 7;
   function det() { seed = (seed * 16807) % 2147483647; return seed / 2147483647; }
   function forca(x, y) { var a = (x - W * foco.x) / (W * foco.rx), b = (y - H * foco.y) / (H * foco.ry), u = Math.sqrt(a * a + b * b); return u < 0.5 ? 1 - 0.3 * u / 0.5 : (u < 0.92 ? 0.7 * (1 - (u - 0.5) / 0.42) : 0); }
