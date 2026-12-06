@@ -119,13 +119,11 @@ for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
 // travadas, só o /planos usa essa fonte. Precisa do histórico do git; sem ele
 // (clone raso), o teste avisa e passa.
 const { spawnSync } = require('node:child_process');
-const MAIN = 'd9d44c0';
+const MAIN = '4be9928';
 const git = (...args) => spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 
 const CORRECOES_JSONLD = {
   'planos.html': [
-    ['cobrança automática no WhatsApp', 'cobrança pronta para enviar pelo WhatsApp'],
-    ['cobranca automatica pelo WhatsApp', 'cobranca pronta para enviar pelo WhatsApp'],
     ['Studio ou Dojô incluídos', 'Studio incluído'],
   ],
 };
