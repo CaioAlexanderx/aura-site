@@ -251,7 +251,7 @@ html[data-skin="2026"] body {
 [data-skin="2026"] .site-nav .brand { display: flex; align-items: center; gap: 10px; font-family: var(--s26-serif); font-size: 23px; letter-spacing: -.5px; line-height: 1; }
 [data-skin="2026"] .site-nav .brand .glyph {
   display: block; width: 28px; height: 28px; flex: none; border-radius: 50%;
-  background: url("/assets/brand/logo-aura-84.png") center / cover no-repeat;
+  background: url("/assets/brand/logo-aura.svg") center / cover no-repeat;
   box-shadow: none; transition: none;
 }
 [data-skin="2026"] .site-nav .brand:hover .glyph { transform: none; }
