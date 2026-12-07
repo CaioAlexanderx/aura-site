@@ -163,12 +163,22 @@ teste('sobre.html: nada da história antiga (três produtos, Studio, Dojô, vert
   }
 });
 
-// /contato (06/12/2026): só o visual, com o texto do main. O topo ganhou o nome "Aura." ao lado do
-// orbe; a página não tem bolha do WhatsApp (o botão da página já é o do WhatsApp).
-teste('contato.html: só o nome "Aura" difere da base do main', () => {
-  const r = P.comparar(P.lerBase('contato.html'), P.extrairArquivo('contato.html'));
-  assert.deepEqual(r.problemas.filter((p) => !/entrou "Aura"/.test(p)), []);
-  assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
+// /contato (06/12/2026): visual novo e texto final do Léo (título, descrição e botão "Pedir contato").
+// Vale o texto aprovado em scripts/tests/texto-aprovado/contato.json. Para regravar, na raiz do site:
+//   node -e "const P=require('./scripts/port-texto.js');require('fs').writeFileSync('scripts/tests/texto-aprovado/contato.json',JSON.stringify(P.paraBase('contato.html',P.extrairArquivo('contato.html')),null,1)+String.fromCharCode(10))"
+teste('contato.html: texto, links, título, descrição e JSON-LD iguais ao texto aprovado', () => {
+  const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/contato.json'), 'utf8'));
+  const r = P.comparar(aprovado, P.extrairArquivo('contato.html'));
+  assert.deepEqual(r.problemas, []);
+  assert.equal(r.palavras, 0);
+});
+
+teste('contato.html: sem "Quero que me chamem", demonstração, Studio, Dojô, verticais ou três produtos no texto, na meta e no JSON-LD', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'contato.html'), 'utf8');
+  const sem = html.replace(/<!-- chrome:(nav|footer):start[\s\S]*?<!-- chrome:\1:end -->/g, '').replace(/<!--[\s\S]*?-->/g, '');
+  for (const proibido of [/Quero que me chamem/i, /demonstra/i, /Studio/, /Dojô|dojo/i, /vertical|verticais/i, /três produtos/i]) {
+    assert.ok(!proibido.test(sem), 'a /contato ainda tem ' + proibido);
+  }
 });
 
 teste('contato.html: o bloco do WhatsApp mantém os ganchos do js/lead-capture.js', () => {
