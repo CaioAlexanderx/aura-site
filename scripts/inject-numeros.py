@@ -103,10 +103,10 @@ def mapa_html(p, d):
 
 
 def bloco_lista(p, d, chave):
-    """Titulo, os numeros (o primeiro em destaque) e a nota com a data."""
+    """Titulo, os numeros (na faixa, o primeiro em destaque) e a nota com a data."""
     f = d[chave]
     itens = f["itens"]
-    partes = [item_html(p, i + 1, it, i == 0) for i, it in enumerate(itens)]
+    partes = [item_html(p, i + 1, it, chave == "faixa" and i == 0) for i, it in enumerate(itens)]
     if chave == "faixa":
         # o mapa fica ao lado do primeiro numero (os estados)
         partes.insert(1, "\n".join("      " + x for x in mapa_html(p, d).split("\n")))
@@ -131,6 +131,7 @@ def bloco_llms(p, d):
 DESTINOS = {
     "home": ("index.html", "home-numeros", lambda p, d: bloco_lista(p, d, "faixa")),
     "sobre": ("sobre.html", "sobre-4", lambda p, d: bloco_lista(p, d, "faixa")),
+    "crediario": ("sistema-de-crediario.html", "crediario-4", lambda p, d: bloco_lista(p, d, "crediario")),
     "roupas": ("sistema-para-loja-de-roupas.html", "roupas-6", bloco_roupas),
     "llms": ("llms.txt", "", bloco_llms),
 }

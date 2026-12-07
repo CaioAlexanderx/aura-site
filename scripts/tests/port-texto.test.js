@@ -87,12 +87,14 @@ const REDESENHADAS = [
   'sobre.html',
   // 06/12/2026: /contato, só o visual (texto de hoje; o Léo reescreve depois); ganhou o nome "Aura."; o js/lead-capture.js e o bloco [data-wa-lead] são os de antes
   'contato.html',
+  // 07/12/2026: /sistema-de-crediario, layout novo com o texto de hoje (o Léo manda o texto novo depois)
+  'sistema-de-crediario.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 14);
-  assert.equal(new Set(REDESENHADAS).size, 14);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 15);
+  assert.equal(new Set(REDESENHADAS).size, 15);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -213,6 +215,29 @@ teste('extrator: menu e rodapé do inject-chrome.py ficam fora do conteúdo', ()
   assert.deepEqual(r.hrefs, []);
   assert.deepEqual(r.alts, []);
   assert.deepEqual(r.chrome, { texto: 'Planos pé', hrefs: ['/planos'], alts: ['A'] });
+});
+
+// /sistema-de-crediario (07/12/2026) é só layout: enquanto o texto novo do Léo não chega,
+// nenhum parágrafo, título, pergunta ou legenda da versão do main pode sumir, e o
+// título, a descrição e o JSON-LD são os mesmos. Quando o texto novo entrar, esta
+// trava sai e a página ganha o seu texto-aprovado.
+teste('sistema-de-crediario.html: layout novo, texto de hoje', () => {
+  const base = P.lerBase('sistema-de-crediario.html');
+  const atual = P.extrairArquivo('sistema-de-crediario.html');
+  assert.deepEqual(atual.meta, base.meta);
+  assert.deepEqual(atual.jsonld, base.jsonld);
+  const html = fs.readFileSync(path.join(ROOT, 'sistema-de-crediario.html'), 'utf8');
+  const limpo = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const corpo = limpo(html.replace(/<br>/g, ' '));
+  const main = git('show', `${MAIN}:sistema-de-crediario.html`);
+  if (main.status !== 0) return;
+  const miolo = main.stdout.replace(/<!-- chrome:(nav|footer):start[\s\S]*?chrome:(nav|footer):end -->/g, '');
+  const trechos = ['h1', 'h2', 'h3', 'p', 'figcaption'].flatMap((t) => miolo.match(new RegExp('<' + t + '(?=[ >])[^>]*>[\\s\\S]*?</' + t + '>', 'g')) || []);
+  assert.ok(trechos.length >= 20, 'poucos trechos lidos do main: ' + trechos.length);
+  for (const x of trechos) {
+    const s = limpo(x.replace(/<br>/g, ' '));
+    if (s) assert.ok(corpo.includes(s), 'sumiu o texto: ' + s.slice(0, 80));
+  }
 });
 
 // Nas redesenhadas, toda tela real (capítulo .fig e tela de comando da home,
