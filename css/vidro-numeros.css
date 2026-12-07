@@ -1,0 +1,43 @@
+/* =========================================================
+   AURA: linguagem Vidro, faixa "A Aura em números" (06/12/2026).
+   Usada na home e na /sobre (claro ou escuro: só usa as cores do tom da seção) e,
+   na loja de roupas, a linha de prova (.prova). O HTML dos números é gravado por
+   scripts/inject-numeros.py a partir de data/numeros.json; o estilo é este.
+   Um destaque (os estados, o número maior) e três números em linhas, cada um
+   com o número à esquerda e a legenda ao lado.
+   ========================================================= */
+.numeros h2{max-width:14em;font-size:clamp(34px,4.4vw,60px);line-height:1.02;margin:0 0 clamp(32px,4.4vw,60px)}
+
+.num-lista{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(28px,5vw,80px);align-items:start}
+.num-lista .num-dest{grid-column:1;grid-row:1 / span 3}
+.num-lista .num:not(.num-dest){grid-column:2}
+
+.num{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1.5em auto auto;align-content:start;border-top:1px solid var(--rule);padding:14px 0 clamp(22px,2.6vw,34px)}
+.num .na{grid-row:1;margin:0;font:500 12px/1.5 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.num .n{grid-row:2;margin:6px 0 0;font-size:clamp(36px,4.1vw,60px);font-weight:800;letter-spacing:-.055em;line-height:1;color:var(--ink);white-space:nowrap}
+.num .l{grid-row:3;margin:14px 0 0;max-width:34ch;font-size:clamp(16px,1.3vw,18px);line-height:1.5;color:var(--ink2);text-wrap:pretty}
+
+/* as três linhas: número à esquerda, a legenda ao lado */
+.num-lista .num:not(.num-dest){grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);column-gap:clamp(18px,3vw,44px);grid-template-rows:1.5em auto}
+.num-lista .num:not(.num-dest) .na{grid-column:1}
+.num-lista .num:not(.num-dest) .n{grid-column:1}
+.num-lista .num:not(.num-dest) .l{grid-column:2;grid-row:1 / span 2;align-self:end;margin:0;padding-bottom:4px}
+
+/* o destaque: os estados, bem maiores que os outros três */
+.num-dest .n{margin-top:10px;font-size:clamp(112px,16vw,248px);letter-spacing:-.07em;line-height:.86;background:var(--hgrad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.num-dest .n .nd{display:block;margin-top:.14em;font-size:clamp(26px,3.2vw,46px);font-weight:700;letter-spacing:-.04em;line-height:1;-webkit-text-fill-color:var(--ink);color:var(--ink)}
+.num-dest .na{font-size:13px}
+.num-dest .l{max-width:26ch;font-size:clamp(17px,1.5vw,20px)}
+
+.num-nota{margin:clamp(22px,3vw,38px) 0 0;font:500 12px/1.6 var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--ink3)}
+
+/* linha de prova de uma página de segmento (só lojas de roupas) */
+.prova{grid-column:1 / -1;margin:clamp(22px,3vw,40px) 0 0;padding-top:16px;border-top:1px solid var(--rule);max-width:44ch;font-size:clamp(18px,1.6vw,22px);font-weight:600;line-height:1.4;letter-spacing:-.01em;color:var(--ink);text-wrap:pretty}
+
+@media (max-width:860px){
+  .num-lista{grid-template-columns:minmax(0,1fr)}
+  .num-lista .num-dest,.num-lista .num:not(.num-dest){grid-column:1;grid-row:auto}
+  .num-lista .num:not(.num-dest){grid-template-columns:minmax(0,1fr);grid-template-rows:1.5em auto auto}
+  .num-lista .num:not(.num-dest) .l{grid-column:1;grid-row:3;margin:12px 0 0;padding:0;align-self:start}
+  .num-dest .n{font-size:clamp(120px,40vw,200px)}
+}

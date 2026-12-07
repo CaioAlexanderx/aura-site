@@ -26,6 +26,7 @@
 <link rel="stylesheet" href="css/vidro.css">
 <link rel="stylesheet" href="css/vidro-segmento.css">
 <link rel="stylesheet" href="css/vidro-sobre.css">
+<link rel="stylesheet" href="css/vidro-numeros.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -206,12 +207,33 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
 <section class="sec vis" data-tone="light" data-eff="light" id="sobre-4-numeros" data-bloco="sobre-4-numeros">
   <i class="luz e" aria-hidden="true"></i>
   <div class="wrap">
-    <div class="nums">
-      <div class="num rv"><div class="n" data-texto="sobre-4-1-numero">9</div><div class="l" data-texto="sobre-4-1-rotulo">ramos de loja com página própria</div></div>
-      <div class="num rv"><div class="n" data-texto="sobre-4-2-numero">15</div><div class="l" data-texto="sobre-4-2-rotulo">dias de teste grátis, sem cartão</div></div>
-      <div class="num rv"><div class="n" data-texto="sobre-4-3-numero">0</div><div class="l" data-texto="sobre-4-3-rotulo">fidelidade, pagamento mensal</div></div>
-      <div class="num rv"><div class="n" data-texto="sobre-4-4-numero">100%</div><div class="l" data-texto="sobre-4-4-rotulo">feita no Brasil, em português</div></div>
-    </div>
+<!-- numeros:sobre:start (gerado por scripts/inject-numeros.py a partir de data/numeros.json; edite la) -->
+<div class="numeros">
+  <h2 class="rv pf" data-texto="sobre-4-titulo">A Aura em números</h2>
+  <div class="num-lista">
+      <div class="num num-dest rv">
+        <p class="na" data-texto="sobre-4-1-antes">Presença em</p>
+        <p class="n" data-texto="sobre-4-1-numero">21<span class="nd"> estados</span></p>
+        <p class="l" data-texto="sobre-4-1-legenda">Lojas cadastradas nas cinco regiões do país.</p>
+      </div>
+      <div class="num rv">
+        <p class="n" data-texto="sobre-4-2-numero">R$ 1,7 milhão</p>
+        <p class="l" data-texto="sobre-4-2-legenda">em vendas registradas no Caixa desde abril.</p>
+      </div>
+      <div class="num rv">
+        <p class="na" data-texto="sobre-4-3-antes">Mais de</p>
+        <p class="n" data-texto="sobre-4-3-numero">140 mil</p>
+        <p class="l" data-texto="sobre-4-3-legenda">peças controladas no estoque.</p>
+      </div>
+      <div class="num rv">
+        <p class="na" data-texto="sobre-4-4-antes">Mais de</p>
+        <p class="n" data-texto="sobre-4-4-numero">R$ 670 mil</p>
+        <p class="l" data-texto="sobre-4-4-legenda">em pagamentos de crediário registrados pelas lojas na Aura, e cerca de R$ 950 mil em aberto.</p>
+      </div>
+  </div>
+  <p class="num-nota" data-texto="sobre-4-nota">Posição de 06/12/2026, a partir dos registros das lojas na Aura. Atualizado todo mês.</p>
+</div>
+<!-- numeros:sobre:end -->
   </div>
 </section>
 

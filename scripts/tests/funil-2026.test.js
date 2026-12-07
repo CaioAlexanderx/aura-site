@@ -27,7 +27,7 @@ function teste(nome, fn) {
 
 const PAGINAS = {
   'index.html': {
-    blocos: ['home-topo', 'home-segmentos', 'home-dentro', 'home-preco', 'home-faq', 'home-fim'],
+    blocos: ['home-topo', 'home-numeros', 'home-segmentos', 'home-dentro', 'home-preco', 'home-faq', 'home-fim'],
     comecar: '/comecar?de=home',
     // data-texto do link -> mensagem (pacote do piloto aprovado pelo Caio, 01/12)
     whatsapp: { 'home-whatsapp': 'Oi! Vim pela página inicial do site da Aura e queria conhecer o sistema.' },

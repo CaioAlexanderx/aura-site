@@ -26,6 +26,7 @@
 -->
 <link rel="stylesheet" href="css/vidro.css">
 <link rel="stylesheet" href="css/vidro-home.css">
+<link rel="stylesheet" href="css/vidro-numeros.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -398,6 +399,39 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
     </div>
   </div>
 </div></section>
+
+<!-- 01b · NÚMEROS · claro. Prova antes do pedido de cadastro, logo depois da primeira tela (fora da primeira dobra). Dados: data/numeros.json. -->
+<section class="sec vis" data-tone="light" data-eff="light" id="home-numeros" data-bloco="home-numeros">
+  <div class="wrap">
+<!-- numeros:home:start (gerado por scripts/inject-numeros.py a partir de data/numeros.json; edite la) -->
+<div class="numeros">
+  <h2 class="rv pf" data-texto="home-numeros-titulo">A Aura em números</h2>
+  <div class="num-lista">
+      <div class="num num-dest rv">
+        <p class="na" data-texto="home-numeros-1-antes">Presença em</p>
+        <p class="n" data-texto="home-numeros-1-numero">21<span class="nd"> estados</span></p>
+        <p class="l" data-texto="home-numeros-1-legenda">Lojas cadastradas nas cinco regiões do país.</p>
+      </div>
+      <div class="num rv">
+        <p class="n" data-texto="home-numeros-2-numero">R$ 1,7 milhão</p>
+        <p class="l" data-texto="home-numeros-2-legenda">em vendas registradas no Caixa desde abril.</p>
+      </div>
+      <div class="num rv">
+        <p class="na" data-texto="home-numeros-3-antes">Mais de</p>
+        <p class="n" data-texto="home-numeros-3-numero">140 mil</p>
+        <p class="l" data-texto="home-numeros-3-legenda">peças controladas no estoque.</p>
+      </div>
+      <div class="num rv">
+        <p class="na" data-texto="home-numeros-4-antes">Mais de</p>
+        <p class="n" data-texto="home-numeros-4-numero">R$ 670 mil</p>
+        <p class="l" data-texto="home-numeros-4-legenda">em pagamentos de crediário registrados pelas lojas na Aura, e cerca de R$ 950 mil em aberto.</p>
+      </div>
+  </div>
+  <p class="num-nota" data-texto="home-numeros-nota">Posição de 06/12/2026, a partir dos registros das lojas na Aura. Atualizado todo mês.</p>
+</div>
+<!-- numeros:home:end -->
+  </div>
+</section>
 
 <!-- 02 · SEGMENTOS · escuro. Cartões de segmento logo abaixo do topo (no lugar do índice "Frentes" da v2). -->
 <section class="sec vis" data-tone="dark" data-eff="dark" id="home-segmentos" data-bloco="home-segmentos">

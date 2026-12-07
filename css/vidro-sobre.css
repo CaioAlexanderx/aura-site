@@ -29,11 +29,7 @@
 .pg-sobre .fio p{max-width:46ch;font-size:17px}
 .pg-sobre .sec.atv h2{grid-column:auto;font-size:clamp(34px,4.4vw,60px);margin-top:28px}
 
-/* ---------- 4 · NÚMEROS ---------- */
-.nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
-.num{border-top:1px solid var(--rule);padding-top:18px}
-.num .n{font-size:clamp(40px,5.2vw,76px);font-weight:800;letter-spacing:-.06em;line-height:1;color:var(--ink);white-space:nowrap}
-.num .l{margin-top:12px;max-width:24ch;font:500 12px/1.45 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+/* ---------- 4 · NÚMEROS: ver css/vidro-numeros.css ---------- */
 
 /* ---------- 5 · FECHO ---------- */
 .pg-sobre .fecho h2{font-size:clamp(44px,7vw,96px);line-height:.98}
@@ -47,9 +43,6 @@
 /* ---------- celular ---------- */
 @media (max-width:980px){
   .manif{grid-column:1 / -1;margin-top:28px}
-}
-@media (max-width:860px){
-  .nums{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:34px}
 }
 @media (max-width:560px){
   .pg-sobre .fio li{padding-left:76px}

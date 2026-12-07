@@ -8,6 +8,12 @@ English summary: Aura is a Brazilian cloud POS/ERP for small retailers (clothing
 
 Sistema completo pra loja física (e loja online inclusa) que resolve as cinco dores que fazem um lojista trocar de sistema: crediário com cobrança no WhatsApp, troca no caixa, grade de tamanhos, preço fixo e suporte humano.
 
+## A Aura em números
+
+<!-- numeros:llms:start (gerado por scripts/inject-numeros.py a partir de data/numeros.json; edite la) -->
+Em 06/12/2026, as lojas da Aura tinham registrado R$ 1,7 milhão em vendas no Caixa desde abril, em 21 estados.
+<!-- numeros:llms:end -->
+
 ## Para quem é
 
 - Lojas de varejo em geral (vertical **Aura Negócio**, carro-chefe): roupas, calçados, material de construção, papelaria, celular e assistência técnica, autopeças, semijoias e bijuterias, perfumaria e cosméticos, ótica.

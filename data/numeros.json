@@ -1,0 +1,27 @@
+{
+  "_leia": "Fonte unica dos numeros da Aura nas paginas (faixa da home e da /sobre, linha da loja de roupas, bloco do crediario, llms.txt). Mudou o mes? Edite so este arquivo e rode: python scripts/inject-numeros.py. Valores sempre arredondados para baixo. Regras (decisao do Caio, 06/12/2026): sempre com a data; 'pagamentos registrados pelas lojas na Aura', nunca 'recebidos pela Aura'; 'em aberto', nunca 'a receber'; sem contagem de lojas, clientes ou assinantes; sem serie por mes; sem travessao. O teste scripts/tests/numeros.test.js trava as palavras proibidas e a data velha (mais de 40 dias).",
+  "referencia": "2026-12-06",
+  "faixa": {
+    "titulo": "A Aura em números",
+    "nota": "Posição de {data}, a partir dos registros das lojas na Aura. Atualizado todo mês.",
+    "itens": [
+      { "id": "estados", "antes": "Presença em", "numero": "21", "depois": "estados", "legenda": "Lojas cadastradas nas cinco regiões do país." },
+      { "id": "vendas", "antes": "", "numero": "R$ 1,7 milhão", "depois": "", "legenda": "em vendas registradas no Caixa desde abril." },
+      { "id": "pecas", "antes": "Mais de", "numero": "140 mil", "depois": "", "legenda": "peças controladas no estoque." },
+      { "id": "crediario", "antes": "Mais de", "numero": "R$ 670 mil", "depois": "", "legenda": "em pagamentos de crediário registrados pelas lojas na Aura, e cerca de R$ 950 mil em aberto." }
+    ]
+  },
+  "crediario": {
+    "titulo": "O fiado na Aura, em números",
+    "nota": "Posição de {data}, a partir dos registros das lojas.",
+    "itens": [
+      { "antes": "Mais de", "numero": "R$ 670 mil", "legenda": "em pagamentos de crediário registrados pelas lojas na Aura." },
+      { "antes": "Cerca de", "numero": "R$ 950 mil", "legenda": "em carnês e fiados em aberto." },
+      { "antes": "Mais de", "numero": "R$ 350 mil", "legenda": "em vendas no crediário feitas pelo Caixa." }
+    ]
+  },
+  "roupas": {
+    "texto": "Mais de R$ 1 milhão em vendas de lojas de roupas registradas na Aura. Posição de {data}."
+  },
+  "llms": "Em {data}, as lojas da Aura tinham registrado R$ 1,7 milhão em vendas no Caixa desde abril, em 21 estados."
+}
