@@ -3,38 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Emissor de NFC-e e NF-e — nota fiscal em 1 clique no PDV | Aura</title>
-<meta name="description" content="Emissor de NFC-e, NF-e e NFS-e integrado ao PDV: cupom fiscal com QR Code da SEFAZ direto do caixa, em 1 clique, desde R$ 74,17/mês no plano anual — sem módulo fiscal cobrado à parte. Teste 15 dias grátis.">
+<title>Emissor de NFC-e para loja: a nota sai junto com a venda no caixa | Aura</title>
+<meta name="description" content="Emissor de NFC-e dentro do caixa: a nota sai junto com a venda, com sugestão de NCM no cadastro do produto e envio pelo WhatsApp do cliente. Até 50 notas por mês no Essencial, ilimitadas no Negócio. Teste 15 dias grátis, sem cartão.">
 <link rel="canonical" href="https://www.getaura.com.br/emissor-de-nfce">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aura">
-<meta property="og:title" content="Emissor de NFC-e e NF-e — nota fiscal em 1 clique no PDV">
-<meta property="og:description" content="NFC-e, NF-e e NFS-e direto do caixa, com QR Code da SEFAZ, desde R$ 74,17/mês no plano anual. Sem módulo fiscal à parte. Teste 15 dias grátis.">
+<meta property="og:title" content="Emissor de NFC-e para loja: a nota sai junto com a venda no caixa">
+<meta property="og:description" content="Emissor de NFC-e dentro do caixa: a nota sai junto com a venda, com sugestão de NCM no cadastro do produto e envio pelo WhatsApp do cliente. Até 50 notas por mês no Essencial, ilimitadas no Negócio. Teste 15 dias grátis, sem cartão.">
 <meta property="og:url" content="https://www.getaura.com.br/emissor-de-nfce">
 <meta property="og:image" content="https://www.getaura.com.br/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
-<link rel="stylesheet" href="/css/tokens.css?v=2">
-<link rel="stylesheet" href="/css/site.css?v=3">
-<link rel="stylesheet" href="/css/verticals.css?v=2">
-<style>
-  .lp-hero { padding: 150px 0 70px; position: relative; overflow: hidden; }
-  .lp-blocks { max-width: 880px; margin: 0 auto; display: grid; gap: 16px; }
-  .lp-block { display: grid; grid-template-columns: 56px 1fr; gap: 20px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 18px; padding: 26px 28px; align-items: start; }
-  @media (max-width: 600px) { .lp-block { grid-template-columns: 1fr; gap: 12px; } }
-  .lp-num { width: 56px; height: 56px; border-radius: 16px; background: linear-gradient(135deg, #7c3aed, #a78bfa); display: grid; place-items: center; font-family: var(--font-heading); font-size: 22px; color: #fff; box-shadow: 0 8px 20px rgba(124,58,237,0.4); }
-  .lp-block h3 { font-family: var(--font-heading); font-size: 22px; color: #f5f1ff; margin: 4px 0 8px; letter-spacing: -0.01em; }
-  .lp-block p { font-size: 15px; line-height: 1.65; color: rgba(220,215,255,0.78); margin: 0; }
-  .lp-faq { max-width: 720px; margin: 0 auto; }
-  .lp-faq-item { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 14px; padding: 20px 24px; margin-bottom: 10px; }
-  .lp-faq-item h3 { font-size: 16px; color: #f5f1ff; margin: 0 0 6px; font-weight: 600; }
-  .lp-faq-item p { font-size: 14px; line-height: 1.6; color: rgba(220,215,255,0.72); margin: 0; }
-  /* GEO 14/09/2026: resposta direta (pra IA e pra quem tem pressa) */
-  .lp-answer { padding: 40px 0 0; }
-  .lp-answer-text { font-size: 17px; line-height: 1.7; color: rgba(232,224,255,0.88); border-left: 3px solid #7c3aed; padding-left: 18px; margin: 0; }
-  .lp-answer-text strong { color: #c4b5fd; font-weight: 600; }
-</style>
+<!--
+  /EMISSOR-DE-NFCE na linguagem Vidro, no molde das páginas de segmento (07/12/2026). Texto do Léo.
+  Blocos: 1-topo · 2-tela · 3-funcoes · 4-fatos · 5-plano · 7-faq · 8-fecho
+  Cada título, parágrafo e botão tem data-texto. O texto aprovado está travado em
+  scripts/tests/texto-aprovado/emissor-de-nfce.json.
+  FAQ do bloco 7: o mesmo texto vai para o JSON-LD (python scripts/inject-jsonld.py).
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-funcao.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -44,8 +34,8 @@
    "@type": "WebPage",
    "@id": "https://www.getaura.com.br/emissor-de-nfce#webpage",
    "url": "https://www.getaura.com.br/emissor-de-nfce",
-   "name": "Emissor de NFC-e e NF-e — nota fiscal em 1 clique no PDV | Aura",
-   "description": "Emissor de NFC-e, NF-e e NFS-e integrado ao PDV: cupom fiscal com QR Code da SEFAZ direto do caixa, em 1 clique, desde R$ 74,17/mês no plano anual — sem módulo fiscal cobrado à parte. Teste 15 dias grátis.",
+   "name": "Emissor de NFC-e para loja: a nota sai junto com a venda no caixa | Aura",
+   "description": "Emissor de NFC-e dentro do caixa: a nota sai junto com a venda, com sugestão de NCM no cadastro do produto e envio pelo WhatsApp do cliente. Até 50 notas por mês no Essencial, ilimitadas no Negócio. Teste 15 dias grátis, sem cartão.",
    "inLanguage": "pt-BR",
    "isPartOf": {
     "@id": "https://www.getaura.com.br/#website"
@@ -74,13 +64,7 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Segmentos",
-     "item": "https://www.getaura.com.br/segmentos"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Emissor de NFC-e e NF-e",
+     "name": "Emissor de NFC-e",
      "item": "https://www.getaura.com.br/emissor-de-nfce"
     }
    ]
@@ -93,34 +77,50 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Preciso de certificado digital?",
+     "name": "Preciso de certificado digital para emitir NFC-e?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Pra NFC-e e NF-e, sim — você configura uma vez com o seu certificado digital A1 e pronto, emite à vontade. A gente te guia no passo a passo."
+      "text": "Precisa. A NFC-e é assinada com o certificado digital A1 da sua empresa. Você cadastra o certificado na Aura uma vez e passa a emitir do Caixa."
      }
     },
     {
      "@type": "Question",
-     "name": "Quantas notas posso emitir?",
+     "name": "Quantas notas posso emitir por mês?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "No plano de R$ 74,17/mês (anual) são até 50 emissões/mês de NFC-e e NF-e. No plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) é ilimitado, com NFS-e (serviços) incluída."
+      "text": "São até 50 notas por mês no Essencial, ilimitadas no Negócio. No Essencial, a conta soma NFC-e, NF-e e NFS-e."
      }
     },
     {
      "@type": "Question",
-     "name": "Emite NFC-e e NF-e de verdade, homologada?",
+     "name": "A Aura emite NFS-e para quem presta serviço?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim — NFC-e (cupom) e NF-e direto do caixa, com QR Code da SEFAZ. Os XMLs ficam guardados e o DANFE sai pronto pra imprimir ou enviar."
+      "text": "Emite, nos dois planos. No Essencial, a NFS-e entra nas 50 notas do mês. A emissão depende da prefeitura da sua cidade, então vale confirmar com a gente antes."
      }
     },
     {
      "@type": "Question",
-     "name": "Quanto custa?",
+     "name": "Consigo emitir NF-e quando vendo para uma empresa?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com a emissão já incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva notas ilimitadas, NFS-e e a loja inteira: PDV, estoque, financeiro e crediário. 15 dias grátis pra provar."
+      "text": "A Aura emite NF-e de venda para empresa. Antes de contar com ela na sua loja, chame a gente no WhatsApp para conferir o seu caso."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Dá para mandar a nota para o cliente pelo WhatsApp?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dá. Depois de emitir a NFC-e no Caixa, você envia a nota pelo WhatsApp do cliente."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto custa o emissor de NFC-e da Aura?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A emissão já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com até 50 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e tem notas ilimitadas, crediário e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
      }
     }
    ]
@@ -129,9 +129,17 @@
 }
 </script>
 <!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="LP Emissor NFC-e">
+<body class="pg-seg pg-funcao">
 <!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
   <a href="/" class="brand">
@@ -162,112 +170,196 @@
 </nav>
 <!-- chrome:nav:end -->
 
-<section class="section dark deep lp-hero" data-screen-label="hero">
-  <div class="orbs">
-    <div class="orb violet" style="width: 560px; height: 560px; top: -120px; left: -140px; opacity: 0.45;"></div>
-    <div class="orb pink" style="width: 420px; height: 420px; bottom: -140px; right: -120px; opacity: 0.3;"></div>
-  </div>
-  <div class="grain"></div>
-  <div class="container text-center" style="position: relative; max-width: 800px;">
-    <div class="eyebrow center" style="margin-bottom: 16px;" data-reveal>Emissor de NFC-e, NF-e e NFS-e</div>
-    <h1 class="display" data-typein>A nota fiscal que sai <em>junto com a venda</em> — em 1 clique.</h1>
-    <p class="lead" style="margin: 16px auto 28px;" data-reveal data-reveal-delay="2">NFC-e direto do caixa, com QR Code da SEFAZ e impressão na hora. NF-e e NFS-e no mesmo sistema, sem módulo fiscal cobrado à parte. Desde o plano de R$ 74,17/mês no anual (R$ 89/mês no mensal).</p>
-    <div class="row" style="justify-content: center;" data-reveal data-reveal-delay="3">
-      <a href="/comecar" class="btn btn-primary btn-lg">Criar conta grátis <span class="arrow">→</span></a>
-      <a href="https://wa.me/5511956305269?text=Quero%20emitir%20NFC-e%20com%20a%20Aura" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">Chamar no WhatsApp</a>
-    </div>
-    <p style="font-size: 13px; color: rgba(220,215,255,0.5); margin-top: 14px;" data-reveal data-reveal-delay="4">Sem cartão de crédito. Sem fidelidade. Sem pegadinha.</p>
-  </div>
-</section>
-<!-- resposta direta -->
-<section class="section dark lp-answer" data-screen-label="resposta">
-  <div class="container" style="max-width: 760px;">
-    <p class="lp-answer-text"><strong>Em uma frase:</strong> A Aura é um emissor de NFC-e e NF-e integrado ao PDV: a nota sai junto com a venda, em 1 clique, com QR Code da SEFAZ e impressão na hora. NF-e, NFC-e e NFS-e no mesmo sistema, sem módulo fiscal cobrado à parte, com apoio contábil guiado para MEI e Simples Nacional. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Leia o guia <a href="/como-emitir-nfce-mei" style="color:#c4b5fd; text-decoration: underline;">como emitir NFC-e sendo MEI</a>.</p>
-  </div>
-</section>
-
-
-<section class="section dark" data-screen-label="como">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 56px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">Nota fiscal sem dor de cabeça</div>
-      <h2 class="h1">Emitir nota tinha que ser<br>parte da <em style="color:#a78bfa;">venda</em> — não um bicho de sete cabeças.</h2>
-    </div>
-    <div class="lp-blocks">
-      <div class="lp-block" data-reveal>
-        <div class="lp-num">1</div>
-        <div>
-          <h3>NFC-e em 1 clique, direto do caixa</h3>
-          <p>Fez a venda na <a href="/frente-de-caixa" style="color:#a78bfa; text-decoration: underline;">frente de caixa</a>, emitiu o cupom fiscal — com QR Code da SEFAZ e impressão em térmica comum. O cliente sai com a nota e o estoque já baixou.</p>
+<main>
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="nfce-1-topo" data-bloco="nfce-1-topo"><div class="vf">
+  <div class="site" id="site">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="hero sem-amostra">
+      <div class="txt">
+        <div class="marca">
+          <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+          <span class="nome" translate="no">Aura</span>
+          <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="etq" data-texto="nfce-1-rotulo"><i aria-hidden="true"></i>Emissor de NFC-e</p>
         </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="1">
-        <div class="lp-num">2</div>
-        <div>
-          <h3>NF-e e NFS-e no mesmo lugar</h3>
-          <p>Vendeu pra empresa? Emite NF-e. Prestou serviço? Emite NFS-e. Tudo no mesmo sistema, com os XMLs guardados e o DANFE pronto pra enviar por e-mail ou WhatsApp.</p>
-        </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="2">
-        <div class="lp-num">3</div>
-        <div>
-          <h3>Sem módulo fiscal cobrado à parte</h3>
-          <p>A emissão de notas já vem incluída desde o plano de R$ 74,17/mês no anual. Tem sistema por aí que cobra um módulo fiscal separado, ou por nota emitida — a gente não. Veja na <a href="/comparativo" style="color:#a78bfa; text-decoration: underline;">tabela comparativa</a>.</p>
-        </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="3">
-        <div class="lp-num">4</div>
-        <div>
-          <h3>Apoio contábil guiado, pra MEI e Simples</h3>
-          <p>Cálculo de DAS-MEI, guias e categorização — sem precisar ser contador pra entender. A nota certa, no regime certo, sem susto no fim do mês.</p>
-        </div>
+        <h1 class="pf" data-texto="nfce-1-titulo">Você fecha a venda no caixa e a NFC-e <em>sai junto</em></h1>
+        <p class="frase" data-texto="nfce-1-promessa">Na Aura, a nota sai do mesmo Caixa onde você escolhe os produtos e recebe o pagamento. São até 50 notas por mês no Essencial, ilimitadas no Negócio.</p>
+        <div class="stage"><div class="slab">
+          <div class="ctas">
+            <a class="btn1" id="acao" href="/comecar?de=emissor-de-nfce" data-texto="nfce-1-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+            <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20do%20emissor%20de%20NFC-e%20do%20site%20da%20Aura%20e%20queria%20entender%20o%20que%20preciso%20para%20emitir%20nota." data-texto="nfce-1-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+          </div>
+          <p class="fino" data-texto="nfce-1-fino">15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade.</p>
+        </div></div>
       </div>
     </div>
   </div>
-</section>
+</div></section>
 
-<!-- VEJA POR DENTRO: capturas reais do app (mesmos arquivos da home, /assets/home/) -->
-<section class="section dark shots-section" data-screen-label="por-dentro">
-  <div class="container">
-    <div class="shots-intro" data-reveal>
-      <div class="eyebrow center">Veja por dentro</div>
-      <h2 class="h2">A nota sai <em>de onde a venda acontece.</em></h2>
-      <p>Não tem programa separado para emitir NFC-e: a nota é parte da venda, no mesmo caixa onde você escolhe os produtos e recebe. O CPF do cliente entra ali mesmo, só se ele pedir.</p>
-    </div>
-    <div class="shots-grid is-single">
-      <figure class="shot-fig" data-reveal>
-        <div class="app-shot">
-          <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getaura.com.br · Caixa</span></div>
-          <picture>
-            <source type="image/webp" srcset="/assets/home/caixa.webp">
-            <img src="/assets/home/caixa.jpg" width="1568" height="744" loading="lazy" decoding="async" alt="Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário">
-          </picture>
-        </div>
-        <figcaption class="shot-tag">Nota fiscal sai do próprio caixa</figcaption>
-      </figure>
+<section class="sec vis" data-tone="light" data-eff="light" id="nfce-2-tela" data-bloco="nfce-2-tela">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="nfce-2-rotulo">Veja por dentro</p>
+      <h2 class="rv pf" data-texto="nfce-2-titulo">A nota sai de <em>onde a venda acontece</em></h2>
+      <p class="lead rv" data-texto="nfce-2-texto">A NFC-e é emitida no Caixa, na mesma tela em que você escolhe os produtos e recebe o pagamento. A emissão pode ser automática: finalizou a venda, a nota sai.</p>
+    </header>
+    <div class="g figs">
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/caixa-venda-cel-1x.webp 1x, assets/capturas/caixa-venda-cel-2x.webp 2x" width="376" height="574"><img src="assets/capturas/caixa-venda-1x.webp" srcset="assets/capturas/caixa-venda-1x.webp 1x, assets/capturas/caixa-venda-2x.webp 2x" width="932" height="575" alt="Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento Pix, dinheiro, débito, crédito e crediário" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="nfce-2-1-legenda">A NFC-e sai do próprio Caixa</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="section dark deep" data-screen-label="faq">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 40px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">Dúvidas sobre nota fiscal</div>
-      <h2 class="h2" style="color: white;">Perguntas que todo lojista faz</h2>
-    </div>
-    <div class="lp-faq" data-reveal>
-      <div class="lp-faq-item"><h3>Preciso de certificado digital?</h3><p>Pra NFC-e e NF-e, sim — você configura uma vez com o seu certificado digital A1 e pronto, emite à vontade. A gente te guia no passo a passo.</p></div>
-      <div class="lp-faq-item"><h3>Quantas notas posso emitir?</h3><p>No plano de R$ 74,17/mês (anual) são até 50 emissões/mês de NFC-e e NF-e. No plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) é ilimitado, com NFS-e (serviços) incluída.</p></div>
-      <div class="lp-faq-item"><h3>Emite NFC-e e NF-e de verdade, homologada?</h3><p>Sim — NFC-e (cupom) e NF-e direto do caixa, com QR Code da SEFAZ. Os XMLs ficam guardados e o DANFE sai pronto pra imprimir ou enviar.</p></div>
-      <div class="lp-faq-item"><h3>Quanto custa?</h3><p>A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com a emissão já incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva notas ilimitadas, NFS-e e a loja inteira: PDV, estoque, financeiro e crediário. 15 dias grátis pra provar.</p></div>
-    </div>
-    <div class="text-center" style="margin-top: 40px;" data-reveal>
-      <a href="/comecar" class="btn btn-primary btn-lg">Começar grátis <span class="arrow">→</span></a>
+<section class="sec vis" data-tone="light" data-eff="light" id="nfce-3-funcoes" data-bloco="nfce-3-funcoes">
+  <i class="luz e" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g como">
+      <header class="cap">
+        <p class="eb" data-texto="nfce-3-rotulo">O dia a dia da nota fiscal</p>
+        <h2 class="rv pf" data-texto="nfce-3-titulo">A nota na venda, no WhatsApp do cliente e <em>no cadastro do produto</em></h2>
+      </header>
+      <ol class="fio">
+        <li>
+          <span class="conta" data-n="1">1</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="nfce-3-1-titulo">Fechou a venda, a nota saiu</h3>
+            <p data-texto="nfce-3-1-texto">Você finaliza a venda no Caixa e a NFC-e pode sair automaticamente, na mesma tela. O cliente recebe a nota sem esperar você abrir outro programa. <a class="txtlnk" href="/frente-de-caixa">Ver a frente de caixa da Aura →</a></p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="2">2</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="nfce-3-2-titulo">A nota vai pelo WhatsApp do cliente</h3>
+            <p data-texto="nfce-3-2-texto">O cliente prefere receber a nota no celular. Do próprio Caixa, você envia a NFC-e pelo WhatsApp dele.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="3">3</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="nfce-3-3-titulo">O NCM vem sugerido no cadastro</h3>
+            <p data-texto="nfce-3-3-texto">Todo produto leva um NCM na nota. No cadastro do produto, a Aura sugere o código e você confirma. Na dúvida sobre um item, vale conferir com o seu contador.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="4">4</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="nfce-3-4-titulo">Venda para empresa e serviço prestado</h3>
+            <p data-texto="nfce-3-4-texto">Além da NFC-e, a Aura emite NF-e de venda para empresa e NFS-e de serviço. A NFS-e está nos dois planos e depende da prefeitura da sua cidade.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<section class="sec dif vis" data-tone="light" data-eff="light" id="nfce-4-fatos" data-bloco="nfce-4-fatos">
+  <div class="wrap">
+    <div class="g">
+      <p class="eb" style="grid-column:1 / -1" data-texto="nfce-4-rotulo">O que vale saber antes</p>
+      <h2 class="rv pf" data-texto="nfce-4-titulo">Quatro fatos sobre a nota fiscal na Aura</h2>
+      <div class="fatos">
+        <div class="fato rv"><h3 data-texto="nfce-4-1-titulo">Limite de notas por plano</h3><p data-texto="nfce-4-1-texto">São até 50 notas por mês no Essencial, ilimitadas no Negócio. A conta do Essencial soma NFC-e, NF-e e NFS-e.</p></div>
+        <div class="fato rv"><h3 data-texto="nfce-4-2-titulo">NFS-e nos dois planos</h3><p data-texto="nfce-4-2-texto">Quem presta serviço emite NFS-e no Essencial e no Negócio. A emissão depende da prefeitura da sua cidade, então confirme com a gente antes de contar com ela.</p></div>
+        <div class="fato rv"><h3 data-texto="nfce-4-3-titulo">Emissão dentro do Caixa</h3><p data-texto="nfce-4-3-texto">A NFC-e sai da tela da venda. Você emite sem abrir outro programa e sem digitar os produtos de novo.</p></div>
+        <div class="fato rv"><h3 data-texto="nfce-4-4-titulo">Para MEI e Simples Nacional</h3><p data-texto="nfce-4-4-texto">A Aura atende lojas MEI e do Simples Nacional. Se você é MEI e vai emitir NFC-e pela primeira vez, o guia mostra o caminho. <a class="txtlnk" href="/como-emitir-nfce-mei">Ler o guia de NFC-e para MEI →</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="nfce-5-plano" data-bloco="nfce-5-plano">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="nfce-5-rotulo">Quanto custa</p>
+      <h2 class="rv pf" data-texto="nfce-5-titulo">A nota fiscal já vem no plano Essencial</h2>
+      <p class="lead rv" data-texto="nfce-5-frase">Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo quantas notas a loja emite.</p>
+    </header>
+    <div class="g planos">
+      <div class="pc rv" data-plano="essencial">
+        <p class="nm" data-texto="nfce-5-essencial-nome">Essencial</p>
+        <p class="v" data-texto="nfce-5-essencial-preco"><span class="pv">R$ 74,17</span><small>/mês no plano anual, ou R$ 89 no mensal</small></p>
+        <ul data-texto="nfce-5-essencial-inclui"><li>NFC-e direto do caixa</li><li>NFS-e de serviço</li><li>até 50 notas por mês</li><li>sugestão de NCM no cadastro</li><li>envio da nota pelo WhatsApp do cliente</li><li>1 usuário</li></ul>
+      </div>
+      <div class="pc rv" data-plano="negocio">
+        <p class="nm" data-texto="nfce-5-negocio-nome">Negócio</p>
+        <p class="v" data-texto="nfce-5-negocio-preco"><span class="pv">R$ 140,83</span><small>/mês no plano anual, ou R$ 169 no mensal</small></p>
+        <ul data-texto="nfce-5-negocio-inclui"><li class="tudo">Tudo do Essencial, e mais:</li><li>crediário (fiado) com carnê</li><li>notas ilimitadas</li><li>até 3 usuários</li><li>loja online</li></ul>
+      </div>
+      <p class="obs" data-texto="nfce-5-preco-obs">O anual é cobrado mês a mês, sem fidelidade.</p>
+      <p class="comp-l"><a class="comp" href="/planos" data-texto="nfce-5-link">Comparar os planos →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="light" data-eff="light" id="nfce-7-faq" data-bloco="nfce-7-faq">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g faq">
+      <header class="cap">
+        <p class="eb" data-texto="nfce-7-rotulo">Dúvidas sobre nota fiscal</p>
+        <h2 class="rv pf" data-texto="nfce-7-titulo">Perguntas que ouvimos no balcão</h2>
+        <p class="resp" data-texto="nfce-7-resumo">A Aura é um emissor de NFC-e que funciona dentro da frente de caixa: a nota sai junto com a venda, sem outro programa. O cadastro do produto sugere o NCM e a nota pode ser enviada pelo WhatsApp do cliente. São até 50 notas por mês no plano Essencial, ilimitadas no Negócio, com NFS-e de serviço nos dois planos. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. <a class="txtlnk" href="/como-emitir-nfce-mei">Ler o guia de NFC-e para MEI →</a></p>
+      </header>
+      <div class="qs">
+        <details class="faq" open><summary><h3 data-texto="nfce-7-1-pergunta">Preciso de certificado digital para emitir NFC-e?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="nfce-7-1-resposta">Precisa. A NFC-e é assinada com o certificado digital A1 da sua empresa. Você cadastra o certificado na Aura uma vez e passa a emitir do Caixa.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="nfce-7-2-pergunta">Quantas notas posso emitir por mês?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="nfce-7-2-resposta">São até 50 notas por mês no Essencial, ilimitadas no Negócio. No Essencial, a conta soma NFC-e, NF-e e NFS-e.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="nfce-7-3-pergunta">A Aura emite NFS-e para quem presta serviço?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="nfce-7-3-resposta">Emite, nos dois planos. No Essencial, a NFS-e entra nas 50 notas do mês. A emissão depende da prefeitura da sua cidade, então vale confirmar com a gente antes.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="nfce-7-4-pergunta">Consigo emitir NF-e quando vendo para uma empresa?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="nfce-7-4-resposta">A Aura emite NF-e de venda para empresa. Antes de contar com ela na sua loja, chame a gente no WhatsApp para conferir o seu caso.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="nfce-7-5-pergunta">Dá para mandar a nota para o cliente pelo WhatsApp?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="nfce-7-5-resposta">Dá. Depois de emitir a NFC-e no Caixa, você envia a nota pelo WhatsApp do cliente.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="nfce-7-6-pergunta">Quanto custa o emissor de NFC-e da Aura?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="nfce-7-6-resposta">A emissão já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com até 50 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e tem notas ilimitadas, crediário e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="nfce-8-fecho" data-bloco="nfce-8-fecho">
+  <div class="wrap">
+    <div class="chegada">
+      <i class="fiof" aria-hidden="true"></i>
+      <div class="logo logo-fecho" aria-hidden="true">
+        <div class="rg r1" style="--d:.3s"></div><div class="rg r2" style="--d:.38s"></div><div class="rg r3" style="--d:.46s"></div>
+        <div class="orb"><span></span></div>
+        <svg class="orb2" viewBox="0 0 120 120">
+          <defs>
+            <radialGradient id="lf-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+            <linearGradient id="lf-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="lf-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+            <radialGradient id="lf-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#lf-sph)"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="url(#lf-rimg)" stroke-width="2"/>
+          <g class="as-arc as-a1"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a2"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a3"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a4"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g>
+          <g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#lf-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g>
+        </svg>
+      </div>
+      <div class="fecho" id="fecho">
+        <h2 class="pf" data-texto="nfce-8-titulo">Abra a conta e veja a nota sair do caixa</h2>
+        <p class="sub" data-texto="nfce-8-texto">São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos.</p>
+        <div class="stage"><div class="ctas">
+          <a class="btn1" href="/comecar?de=emissor-de-nfce" data-texto="nfce-8-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+          <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20do%20emissor%20de%20NFC-e%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta." data-texto="nfce-8-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+        </div></div>
+      </div>
+    </div>
+    <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
@@ -305,9 +397,13 @@
   </div>
 </footer>
 <!-- chrome:footer:end -->
-<div data-mount="wa"></div>
-<script src="/js/chrome.js"></script>
-<script src="/js/site.js"></script>
+  </div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20do%20emissor%20de%20NFC-e%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="nfce-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+
+<script src="js/vidro.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

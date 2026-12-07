@@ -3,38 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Frente de caixa (PDV) rápido com NFC-e e troca no caixa | Aura</title>
-<meta name="description" content="Sistema PDV / frente de caixa para sua loja: venda rápida com código de barras, NFC-e em 1 clique, recebimento por PIX, cartão e dinheiro, troca no caixa com saldo e estoque em tempo real. Teste 15 dias grátis.">
+<title>Frente de caixa (PDV) para loja: venda no leitor, troca no caixa e NFC-e | Aura</title>
+<meta name="description" content="Frente de caixa (PDV) para loja: venda por leitor de código de barras ou busca, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Teste 15 dias grátis, sem cartão.">
 <link rel="canonical" href="https://www.getaura.com.br/frente-de-caixa">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aura">
-<meta property="og:title" content="Frente de caixa (PDV) rápido com NFC-e e troca no caixa">
-<meta property="og:description" content="Venda rápida com código de barras, NFC-e em 1 clique, recebimento por PIX e cartão e troca no próprio caixa. Teste 15 dias grátis.">
+<meta property="og:title" content="Frente de caixa (PDV) para loja: venda no leitor, troca no caixa e NFC-e">
+<meta property="og:description" content="Frente de caixa (PDV) para loja: venda por leitor de código de barras ou busca, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Teste 15 dias grátis, sem cartão.">
 <meta property="og:url" content="https://www.getaura.com.br/frente-de-caixa">
 <meta property="og:image" content="https://www.getaura.com.br/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
-<link rel="stylesheet" href="/css/tokens.css?v=2">
-<link rel="stylesheet" href="/css/site.css?v=3">
-<link rel="stylesheet" href="/css/verticals.css?v=2">
-<style>
-  .lp-hero { padding: 150px 0 70px; position: relative; overflow: hidden; }
-  .lp-blocks { max-width: 880px; margin: 0 auto; display: grid; gap: 16px; }
-  .lp-block { display: grid; grid-template-columns: 56px 1fr; gap: 20px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 18px; padding: 26px 28px; align-items: start; }
-  @media (max-width: 600px) { .lp-block { grid-template-columns: 1fr; gap: 12px; } }
-  .lp-num { width: 56px; height: 56px; border-radius: 16px; background: linear-gradient(135deg, #7c3aed, #a78bfa); display: grid; place-items: center; font-family: var(--font-heading); font-size: 22px; color: #fff; box-shadow: 0 8px 20px rgba(124,58,237,0.4); }
-  .lp-block h3 { font-family: var(--font-heading); font-size: 22px; color: #f5f1ff; margin: 4px 0 8px; letter-spacing: -0.01em; }
-  .lp-block p { font-size: 15px; line-height: 1.65; color: rgba(220,215,255,0.78); margin: 0; }
-  .lp-faq { max-width: 720px; margin: 0 auto; }
-  .lp-faq-item { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 14px; padding: 20px 24px; margin-bottom: 10px; }
-  .lp-faq-item h3 { font-size: 16px; color: #f5f1ff; margin: 0 0 6px; font-weight: 600; }
-  .lp-faq-item p { font-size: 14px; line-height: 1.6; color: rgba(220,215,255,0.72); margin: 0; }
-  /* GEO 14/09/2026: resposta direta (pra IA e pra quem tem pressa) */
-  .lp-answer { padding: 40px 0 0; }
-  .lp-answer-text { font-size: 17px; line-height: 1.7; color: rgba(232,224,255,0.88); border-left: 3px solid #7c3aed; padding-left: 18px; margin: 0; }
-  .lp-answer-text strong { color: #c4b5fd; font-weight: 600; }
-</style>
+<!--
+  /FRENTE-DE-CAIXA na linguagem Vidro, no molde das páginas de segmento (07/12/2026). Texto do Léo.
+  Blocos: 1-topo · 2-tela · 3-funcoes · 4-fatos · 5-plano · 7-faq · 8-fecho
+  Cada título, parágrafo e botão tem data-texto. O texto aprovado está travado em
+  scripts/tests/texto-aprovado/frente-de-caixa.json.
+  FAQ do bloco 7: o mesmo texto vai para o JSON-LD (python scripts/inject-jsonld.py).
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-funcao.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -44,8 +34,8 @@
    "@type": "WebPage",
    "@id": "https://www.getaura.com.br/frente-de-caixa#webpage",
    "url": "https://www.getaura.com.br/frente-de-caixa",
-   "name": "Frente de caixa (PDV) rápido com NFC-e e troca no caixa | Aura",
-   "description": "Sistema PDV / frente de caixa para sua loja: venda rápida com código de barras, NFC-e em 1 clique, recebimento por PIX, cartão e dinheiro, troca no caixa com saldo e estoque em tempo real. Teste 15 dias grátis.",
+   "name": "Frente de caixa (PDV) para loja: venda no leitor, troca no caixa e NFC-e | Aura",
+   "description": "Frente de caixa (PDV) para loja: venda por leitor de código de barras ou busca, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Teste 15 dias grátis, sem cartão.",
    "inLanguage": "pt-BR",
    "isPartOf": {
     "@id": "https://www.getaura.com.br/#website"
@@ -74,13 +64,7 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Segmentos",
-     "item": "https://www.getaura.com.br/segmentos"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
-     "name": "Frente de caixa (PDV) rápido com NFC-e e troca no caixa",
+     "name": "Frente de caixa (PDV)",
      "item": "https://www.getaura.com.br/frente-de-caixa"
     }
    ]
@@ -93,34 +77,50 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Preciso de internet pra usar?",
+     "name": "Preciso de internet para usar o Caixa da Aura?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim — a Aura é na nuvem, então roda com internet (até em conexão simples). A vantagem: seus dados ficam seguros e sincronizados em todos os aparelhos, sem instalar nada nem perder venda se o computador pifar."
+      "text": "Precisa. A Aura é um sistema em nuvem e funciona no navegador do celular, do tablet ou do computador, sem instalar programa."
      }
     },
     {
      "@type": "Question",
-     "name": "Funciona com a impressora e a maquininha que já tenho?",
+     "name": "Funciona com o leitor, a impressora e a maquininha que já tenho?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "O cupom NFC-e sai em impressora térmica comum. A venda no cartão é registrada no Caixa, e a taxa da maquininha entra como despesa. A loja online recebe pelo Mercado Pago, a partir do plano Negócio."
+      "text": "O Caixa vende pelo leitor de código de barras, e o cupom imprime em impressora térmica de bobina. O cartão você passa na sua maquininha e registra a venda no Caixa como débito ou crédito."
      }
     },
     {
      "@type": "Question",
-     "name": "Emite nota fiscal de verdade?",
+     "name": "Dá para receber em duas formas de pagamento na mesma venda?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim: NFC-e (cupom) e NF-e direto do caixa, com QR Code da SEFAZ, desde o plano de R$ 74,17/mês no anual. NFS-e (serviços) a partir do Negócio."
+      "text": "Dá. No Caixa da Aura você divide o pagamento na mesma venda, por exemplo uma parte em Pix e o resto no cartão."
      }
     },
     {
      "@type": "Question",
-     "name": "Quanto custa?",
+     "name": "Como funciona a troca de mercadoria no caixa?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: caixa, estoque, financeiro, crediário e loja online. 15 dias grátis pra provar."
+      "text": "O Caixa recebe a peça devolvida, gera o saldo e aplica na compra nova, na mesma venda. Você também pode ligar o vale-troca em QR Code, que sai impresso no cupom."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O Caixa da Aura emite nota fiscal?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Emite NFC-e direto da venda, nos dois planos: até 50 notas por mês no Essencial, ilimitadas no Negócio. A página do emissor de NFC-e explica o que é preciso para começar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quanto custa a frente de caixa da Aura?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O Caixa já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com NFC-e até 50 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
      }
     }
    ]
@@ -129,9 +129,17 @@
 }
 </script>
 <!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="LP Frente de Caixa">
+<body class="pg-seg pg-funcao">
 <!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
   <a href="/" class="brand">
@@ -162,122 +170,197 @@
 </nav>
 <!-- chrome:nav:end -->
 
-<section class="section dark deep lp-hero" data-screen-label="hero">
-  <div class="orbs">
-    <div class="orb violet" style="width: 560px; height: 560px; top: -120px; left: -140px; opacity: 0.45;"></div>
-    <div class="orb pink" style="width: 420px; height: 420px; bottom: -140px; right: -120px; opacity: 0.3;"></div>
-  </div>
-  <div class="grain"></div>
-  <div class="container text-center" style="position: relative; max-width: 800px;">
-    <div class="eyebrow center" style="margin-bottom: 16px;" data-reveal>Frente de caixa · PDV</div>
-    <h1 class="display" data-typein>A frente de caixa que <em>vende rápido</em> — e ainda emite a nota.</h1>
-    <p class="lead" style="margin: 16px auto 28px;" data-reveal data-reveal-delay="2">PDV completo no celular, tablet ou computador. Código de barras, NFC-e em 1 clique, recebimento por PIX, cartão e dinheiro, e troca no próprio caixa. Tudo conectado ao estoque, em tempo real.</p>
-    <div class="row" style="justify-content: center;" data-reveal data-reveal-delay="3">
-      <a href="/comecar?ramo=varejo" class="btn btn-primary btn-lg">Criar conta grátis <span class="arrow">→</span></a>
-      <a href="https://wa.me/5511956305269?text=Quero%20conhecer%20a%20frente%20de%20caixa%20da%20Aura" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">Chamar no WhatsApp</a>
-    </div>
-    <p style="font-size: 13px; color: rgba(220,215,255,0.5); margin-top: 14px;" data-reveal data-reveal-delay="4">Sem cartão de crédito. Sem fidelidade. Sem pegadinha.</p>
-  </div>
-</section>
-<!-- resposta direta -->
-<section class="section dark lp-answer" data-screen-label="resposta">
-  <div class="container" style="max-width: 760px;">
-    <p class="lp-answer-text"><strong>Em uma frase:</strong> A Aura é um frente de caixa (PDV) em nuvem para comércio: leitor de código de barras, NFC-e em 1 clique com QR Code da SEFAZ, recebimento por PIX, cartão e dinheiro, troca no próprio caixa e estoque atualizado em tempo real. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Veja <a href="/quanto-custa-sistema-para-loja" style="color:#c4b5fd; text-decoration: underline;">quanto custa um sistema para loja em 2026</a>.</p>
-  </div>
-</section>
-
-
-<section class="section dark" data-screen-label="como">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 56px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">O que faz um bom PDV</div>
-      <h2 class="h1">Caixa não é lugar de <em style="color:#a78bfa;">fila</em><br>nem de improviso.</h2>
-    </div>
-    <div class="lp-blocks">
-      <div class="lp-block" data-reveal>
-        <div class="lp-num">1</div>
-        <div>
-          <h3>Venda rápida, do jeito que o caixa precisa</h3>
-          <p>Leitor de código de barras, busca por nome, atalhos de teclado e venda em poucos toques. Funciona no celular, no tablet ou no computador — bipou, vendeu, e o estoque baixa na hora.</p>
+<main>
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="caixa-1-topo" data-bloco="caixa-1-topo"><div class="vf">
+  <div class="site" id="site">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="hero sem-amostra">
+      <div class="txt">
+        <div class="marca">
+          <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+          <span class="nome" translate="no">Aura</span>
+          <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="etq" data-texto="caixa-1-rotulo"><i aria-hidden="true"></i>Frente de caixa · PDV</p>
         </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="1">
-        <div class="lp-num">2</div>
-        <div>
-          <h3>NFC-e em 1 clique, desde o plano de R$ 74,17/mês no anual</h3>
-          <p>Cupom fiscal eletrônico direto do caixa, com QR Code da SEFAZ e impressão pronta. Tem PDV famoso por aí que não emite nota nenhuma — a gente fez a <a href="/comparativo" style="color:#a78bfa; text-decoration: underline;">tabela comparativa</a> pra você conferir.</p>
-        </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="2">
-        <div class="lp-num">3</div>
-        <div>
-          <h3>Troca e devolução no próprio caixa</h3>
-          <p>Cliente trouxe a peça de volta? O caixa recebe, gera o saldo e aplica na compra nova — na mesma venda, com estoque atualizado. Sem estorno manual, sem vale de papel. A maioria dos PDVs ainda manda você anotar troca no caderno.</p>
-        </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="3">
-        <div class="lp-num">4</div>
-        <div>
-          <h3>Recebe como o cliente quiser pagar</h3>
-          <p>PIX com QR Code na hora, cartão, dinheiro — e o fiado registrado na conta do cliente quando for o caso, com a <a href="/sistema-de-crediario" style="color:#a78bfa; text-decoration: underline;">cobrança pronta no WhatsApp</a>. Cada recebimento já cai no financeiro.</p>
-        </div>
+        <h1 class="pf" data-texto="caixa-1-titulo">O cliente paga metade no Pix, metade no cartão, e a nota sai <em>na mesma venda</em></h1>
+        <p class="frase" data-texto="caixa-1-promessa">No Caixa da Aura você vende pelo leitor ou pela busca, divide o pagamento, faz a troca ali mesmo e emite a NFC-e. O estoque baixa a cada venda. Funciona no navegador do celular, do tablet ou do computador.</p>
+        <div class="stage"><div class="slab">
+          <div class="ctas">
+            <a class="btn1" id="acao" href="/comecar?de=frente-de-caixa" data-texto="caixa-1-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+            <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20frente%20de%20caixa%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funcionam%20a%20venda%20e%20a%20troca%20no%20caixa." data-texto="caixa-1-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+          </div>
+          <p class="fino" data-texto="caixa-1-fino">15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade.</p>
+        </div></div>
       </div>
     </div>
   </div>
-</section>
+</div></section>
 
-<!-- VEJA POR DENTRO: capturas reais do app (mesmos arquivos da home, /assets/home/) -->
-<section class="section dark shots-section" data-screen-label="por-dentro">
-  <div class="container">
-    <div class="shots-intro" data-reveal>
-      <div class="eyebrow center">Veja por dentro</div>
-      <h2 class="h2">O caixa, <em>como está no sistema.</em></h2>
-      <p>Busca ou leitor de código, a foto de cada produto e o total sempre à vista. O pagamento sai em PIX, dinheiro, débito, crédito ou crediário. E cada venda baixa o estoque, que avisa quando um item está acabando.</p>
-    </div>
-    <div class="shots-grid">
-      <figure class="shot-fig" data-reveal>
-        <div class="app-shot">
-          <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getaura.com.br · Caixa</span></div>
-          <picture>
-            <source type="image/webp" srcset="/assets/home/caixa.webp">
-            <img src="/assets/home/caixa.jpg" width="1568" height="744" loading="lazy" decoding="async" alt="Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário">
-          </picture>
-        </div>
-        <figcaption class="shot-tag">Venda em poucos toques, com foto do produto</figcaption>
-      </figure>
-      <figure class="shot-fig" data-reveal data-reveal-delay="1">
-        <div class="app-shot">
-          <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getaura.com.br · Estoque</span></div>
-          <picture>
-            <source type="image/webp" srcset="/assets/home/estoque.webp">
-            <img src="/assets/home/estoque.jpg" width="1568" height="744" loading="lazy" decoding="async" alt="Tela do Estoque da Aura: valor em estoque, 23 alertas de estoque baixo e a lista de produtos com código, variante, quantidade, preço e margem">
-          </picture>
-        </div>
-        <figcaption class="shot-tag">Estoque que avisa quando está acabando</figcaption>
-      </figure>
+<section class="sec vis" data-tone="light" data-eff="light" id="caixa-2-tela" data-bloco="caixa-2-tela">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="caixa-2-rotulo">Veja por dentro</p>
+      <h2 class="rv pf" data-texto="caixa-2-titulo">O caixa, <em>como está no sistema</em></h2>
+      <p class="lead rv" data-texto="caixa-2-texto">Busca ou leitor de código, a foto de cada produto e o total sempre na tela. A venda fecha em Pix, dinheiro, débito, crédito ou, no plano Negócio, crediário. Cada venda baixa o estoque, que avisa quando um item está acabando.</p>
+    </header>
+    <div class="g figs">
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/caixa-venda-cel-1x.webp 1x, assets/capturas/caixa-venda-cel-2x.webp 2x" width="376" height="574"><img src="assets/capturas/caixa-venda-1x.webp" srcset="assets/capturas/caixa-venda-1x.webp 1x, assets/capturas/caixa-venda-2x.webp 2x" width="932" height="575" alt="Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento Pix, dinheiro, débito, crédito e crediário" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="caixa-2-1-legenda">Produtos com foto, total na tela e as formas de pagamento</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/estoque-alerta-cel-1x.webp 1x, assets/capturas/estoque-alerta-cel-2x.webp 2x" width="317" height="140"><img src="assets/capturas/estoque-numeros-1x.webp" srcset="assets/capturas/estoque-numeros-1x.webp 1x, assets/capturas/estoque-numeros-2x.webp 2x" width="784" height="140" alt="Os quatro números do Estoque da Aura: R$ 55.889,89 em estoque a preço de custo, 108 produtos, 13.032 unidades e 23 alertas de estoque baixo" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="caixa-2-2-legenda">O estoque baixa a cada venda e avisa o que está acabando</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
   </div>
 </section>
 
-<section class="section dark deep" data-screen-label="faq">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 40px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">Dúvidas de quem fica no caixa</div>
-      <h2 class="h2" style="color: white;">Perguntas que ouvimos no balcão</h2>
-    </div>
-    <div class="lp-faq" data-reveal>
-      <div class="lp-faq-item"><h3>Preciso de internet pra usar?</h3><p>Sim — a Aura é na nuvem, então roda com internet (até em conexão simples). A vantagem: seus dados ficam seguros e sincronizados em todos os aparelhos, sem instalar nada nem perder venda se o computador pifar.</p></div>
-      <div class="lp-faq-item"><h3>Funciona com a impressora e a maquininha que já tenho?</h3><p>O cupom NFC-e sai em impressora térmica comum. A venda no cartão é registrada no Caixa, e a taxa da maquininha entra como despesa. A loja online recebe pelo Mercado Pago, a partir do plano Negócio.</p></div>
-      <div class="lp-faq-item"><h3>Emite nota fiscal de verdade?</h3><p>Sim: NFC-e (cupom) e NF-e direto do caixa, com QR Code da SEFAZ, desde o plano de R$ 74,17/mês no anual. NFS-e (serviços) a partir do Negócio.</p></div>
-      <div class="lp-faq-item"><h3>Quanto custa?</h3><p>A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: caixa, estoque, financeiro, crediário e loja online. 15 dias grátis pra provar.</p></div>
-    </div>
-    <div class="text-center" style="margin-top: 40px;" data-reveal>
-      <a href="/comecar?ramo=varejo" class="btn btn-primary btn-lg">Começar grátis <span class="arrow">→</span></a>
+<section class="sec vis" data-tone="light" data-eff="light" id="caixa-3-funcoes" data-bloco="caixa-3-funcoes">
+  <i class="luz e" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g como">
+      <header class="cap">
+        <p class="eb" data-texto="caixa-3-rotulo">O dia a dia do caixa</p>
+        <h2 class="rv pf" data-texto="caixa-3-titulo">A fila andando, o pagamento dividido e a troca <em>resolvida no caixa</em></h2>
+      </header>
+      <ol class="fio">
+        <li>
+          <span class="conta" data-n="1">1</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="caixa-3-1-titulo">A venda anda no leitor e no teclado</h3>
+            <p data-texto="caixa-3-1-texto">Você passa o código de barras no leitor ou busca o produto pelo nome. O Caixa tem atalhos de teclado para quem prefere vender sem o mouse, e o estoque baixa na hora.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="2">2</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="caixa-3-2-titulo">Parte em dinheiro, o resto no cartão</h3>
+            <p data-texto="caixa-3-2-texto">O cliente quer pagar uma parte em dinheiro e o resto no crédito. Você divide o pagamento na mesma venda, cada forma com o seu valor.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="3">3</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="caixa-3-3-titulo">A troca acontece no caixa, com saldo</h3>
+            <p data-texto="caixa-3-3-texto">O cliente voltou com a peça. O Caixa recebe a devolução, gera o saldo e aplica na compra nova, na mesma venda. O cupom também pode sair com um vale-troca em QR Code, que você liga em Configurações.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="4">4</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="caixa-3-4-titulo">O cliente leva para experimentar em casa</h3>
+            <p data-texto="caixa-3-4-texto">Na venda condicional, o cliente leva as peças e decide depois. Nada é cobrado na hora. A loja liga essa opção em Configurações e acompanha as condicionais em Vendas.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<section class="sec dif vis" data-tone="light" data-eff="light" id="caixa-4-fatos" data-bloco="caixa-4-fatos">
+  <div class="wrap">
+    <div class="g">
+      <p class="eb" style="grid-column:1 / -1" data-texto="caixa-4-rotulo">O que vale saber antes</p>
+      <h2 class="rv pf" data-texto="caixa-4-titulo">Quatro fatos sobre o Caixa da Aura</h2>
+      <div class="fatos">
+        <div class="fato rv"><h3 data-texto="caixa-4-1-titulo">A NFC-e sai da venda</h3><p data-texto="caixa-4-1-texto">A NFC-e pode sair automaticamente ao finalizar a venda, no mesmo Caixa. São até 50 notas por mês no Essencial, ilimitadas no Negócio. <a class="txtlnk" href="/emissor-de-nfce">Ver o emissor de NFC-e →</a></p></div>
+        <div class="fato rv"><h3 data-texto="caixa-4-2-titulo">Fiado pelo Caixa, no plano Negócio</h3><p data-texto="caixa-4-2-texto">No plano Negócio, a venda a prazo sai do Caixa com carnê, e o limite de crédito do cliente aparece na tela. <a class="txtlnk" href="/sistema-de-crediario">Ver o crediário da Aura →</a></p></div>
+        <div class="fato rv"><h3 data-texto="caixa-4-3-titulo">Roda no navegador</h3><p data-texto="caixa-4-3-texto">Celular, tablet ou computador, sem instalar programa. Por ser um sistema em nuvem, o Caixa precisa de internet.</p></div>
+        <div class="fato rv"><h3 data-texto="caixa-4-4-titulo">Mensalidade fixa</h3><p data-texto="caixa-4-4-texto">A mensalidade continua a mesma quando a loja vende mais. O pagamento é mensal e sem fidelidade.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="caixa-5-plano" data-bloco="caixa-5-plano">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="caixa-5-rotulo">Quanto custa</p>
+      <h2 class="rv pf" data-texto="caixa-5-titulo">O Caixa já vem no plano Essencial</h2>
+      <p class="lead rv" data-texto="caixa-5-frase">Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou.</p>
+    </header>
+    <div class="g planos">
+      <div class="pc rv" data-plano="essencial">
+        <p class="nm" data-texto="caixa-5-essencial-nome">Essencial</p>
+        <p class="v" data-texto="caixa-5-essencial-preco"><span class="pv">R$ 74,17</span><small>/mês no plano anual, ou R$ 89 no mensal</small></p>
+        <ul data-texto="caixa-5-essencial-inclui"><li>Caixa com leitor e atalhos de teclado</li><li>Pagamento dividido na mesma venda</li><li>Troca no caixa e vale-troca no cupom</li><li>Venda condicional</li><li>NFC-e direto do caixa (até 50 notas por mês)</li><li>1 usuário</li></ul>
+      </div>
+      <div class="pc rv" data-plano="negocio">
+        <p class="nm" data-texto="caixa-5-negocio-nome">Negócio</p>
+        <p class="v" data-texto="caixa-5-negocio-preco"><span class="pv">R$ 140,83</span><small>/mês no plano anual, ou R$ 169 no mensal</small></p>
+        <ul data-texto="caixa-5-negocio-inclui"><li class="tudo">Tudo do Essencial, e mais:</li><li>crediário (fiado) com carnê</li><li>notas ilimitadas</li><li>até 3 usuários</li><li>loja online</li></ul>
+      </div>
+      <p class="obs" data-texto="caixa-5-preco-obs">O anual é cobrado mês a mês, sem fidelidade.</p>
+      <p class="comp-l"><a class="comp" href="/planos" data-texto="caixa-5-link">Comparar os planos →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="light" data-eff="light" id="caixa-7-faq" data-bloco="caixa-7-faq">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g faq">
+      <header class="cap">
+        <p class="eb" data-texto="caixa-7-rotulo">Dúvidas de quem fica no caixa</p>
+        <h2 class="rv pf" data-texto="caixa-7-titulo">Perguntas que ouvimos no balcão</h2>
+        <p class="resp" data-texto="caixa-7-resumo">A Aura é uma frente de caixa (PDV) em nuvem para lojas. A venda é feita por leitor de código de barras ou por busca, com atalhos de teclado, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Cada venda baixa o estoque. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão.</p>
+      </header>
+      <div class="qs">
+        <details class="faq" open><summary><h3 data-texto="caixa-7-1-pergunta">Preciso de internet para usar o Caixa da Aura?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="caixa-7-1-resposta">Precisa. A Aura é um sistema em nuvem e funciona no navegador do celular, do tablet ou do computador, sem instalar programa.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="caixa-7-2-pergunta">Funciona com o leitor, a impressora e a maquininha que já tenho?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="caixa-7-2-resposta">O Caixa vende pelo leitor de código de barras, e o cupom imprime em impressora térmica de bobina. O cartão você passa na sua maquininha e registra a venda no Caixa como débito ou crédito.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="caixa-7-3-pergunta">Dá para receber em duas formas de pagamento na mesma venda?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="caixa-7-3-resposta">Dá. No Caixa da Aura você divide o pagamento na mesma venda, por exemplo uma parte em Pix e o resto no cartão.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="caixa-7-4-pergunta">Como funciona a troca de mercadoria no caixa?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="caixa-7-4-resposta">O Caixa recebe a peça devolvida, gera o saldo e aplica na compra nova, na mesma venda. Você também pode ligar o vale-troca em QR Code, que sai impresso no cupom.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="caixa-7-5-pergunta">O Caixa da Aura emite nota fiscal?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="caixa-7-5-resposta">Emite NFC-e direto da venda, nos dois planos: até 50 notas por mês no Essencial, ilimitadas no Negócio. A página do emissor de NFC-e explica o que é preciso para começar. <a class="txtlnk faq-link" href="/emissor-de-nfce">Ver o emissor de NFC-e →</a></p></div></details>
+        <details class="faq"><summary><h3 data-texto="caixa-7-6-pergunta">Quanto custa a frente de caixa da Aura?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="caixa-7-6-resposta">O Caixa já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com NFC-e até 50 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="caixa-8-fecho" data-bloco="caixa-8-fecho">
+  <div class="wrap">
+    <div class="chegada">
+      <i class="fiof" aria-hidden="true"></i>
+      <div class="logo logo-fecho" aria-hidden="true">
+        <div class="rg r1" style="--d:.3s"></div><div class="rg r2" style="--d:.38s"></div><div class="rg r3" style="--d:.46s"></div>
+        <div class="orb"><span></span></div>
+        <svg class="orb2" viewBox="0 0 120 120">
+          <defs>
+            <radialGradient id="lf-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+            <linearGradient id="lf-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="lf-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+            <radialGradient id="lf-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#lf-sph)"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="url(#lf-rimg)" stroke-width="2"/>
+          <g class="as-arc as-a1"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a2"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a3"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a4"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g>
+          <g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#lf-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g>
+        </svg>
+      </div>
+      <div class="fecho" id="fecho">
+        <h2 class="pf" data-texto="caixa-8-titulo">Abra a conta e faça a primeira venda no Caixa</h2>
+        <p class="sub" data-texto="caixa-8-texto">São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos.</p>
+        <div class="stage"><div class="ctas">
+          <a class="btn1" href="/comecar?de=frente-de-caixa" data-texto="caixa-8-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+          <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20frente%20de%20caixa%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta." data-texto="caixa-8-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+        </div></div>
+      </div>
+    </div>
+    <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
@@ -315,9 +398,13 @@
   </div>
 </footer>
 <!-- chrome:footer:end -->
-<div data-mount="wa"></div>
-<script src="/js/chrome.js"></script>
-<script src="/js/site.js"></script>
+  </div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20frente%20de%20caixa%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="caixa-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+
+<script src="js/vidro.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

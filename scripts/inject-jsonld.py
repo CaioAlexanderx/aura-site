@@ -200,11 +200,15 @@ def extract_faq(src):
         r'<details class="faq"[^>]*>\s*<summary[^>]*>\s*<h3[^>]*>(.*?)</h3>.*?</summary>\s*<div class="faq-r"[^>]*>(.*?)</div>\s*</details>',
         src, re.S,
     ):
+        # link de apoio no fim da resposta (.faq-link) nao e parte da resposta
+        a = re.sub(r'\s*<a class="txtlnk faq-link".*?</a>', "", a, flags=re.S)
         items.append((strip_tags(q), strip_tags(a)))
     return items
 
 
-FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html")
+FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html", "frente-de-caixa.html", "emissor-de-nfce.html")
+# migalha escrita pelo Leo, quando o comeco do titulo nao serve
+MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.html": "Emissor de NFC-e"}
 
 
 def build_graph(fname, src):
@@ -229,7 +233,7 @@ def build_graph(fname, src):
     # "Sistema de crediario para loja: carne, ..." vira a migalha antes dos dois-pontos.
     funcao = fname in FUNCAO
     if funcao:
-        name = name.split(":")[0].strip()
+        name = MIGALHA.get(fname, name.split(":")[0].strip())
 
     if fname == "graficas-e-personalizados.html":
         name = "Gráfica e personalizados"

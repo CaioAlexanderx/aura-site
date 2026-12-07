@@ -95,12 +95,14 @@ const REDESENHADAS = [
   'whatsapp-para-lojas.html',
   // 07/12/2026: /segmentos, índice dos ramos com o texto dos cartões da home (travado em texto-aprovado/segmentos.json)
   'segmentos.html',
+  // 07/12/2026: /frente-de-caixa e /emissor-de-nfce, no molde aprovado (texto do Léo travado em texto-aprovado/)
+  'frente-de-caixa.html', 'emissor-de-nfce.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 18);
-  assert.equal(new Set(REDESENHADAS).size, 18);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 20);
+  assert.equal(new Set(REDESENHADAS).size, 20);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -290,6 +292,22 @@ teste('segmentos.html: cada cartão repete o texto do mesmo cartão na home, e t
   for (const r of [...ramos, '/graficas-e-personalizados']) assert.ok(daPagina.has(r), 'sem cartão: ' + r);
   assert.equal(daPagina.size, ramos.length + 1);
 });
+
+// /frente-de-caixa e /emissor-de-nfce (07/12/2026): texto do Léo. Sem apoio contábil, DAS-MEI,
+// guias fiscais nem categorização automática (a Aura não vende isso).
+for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html']) {
+  teste(`${pag}: texto, links, título, descrição e JSON-LD iguais ao texto aprovado`, () => {
+    const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/' + pag.replace('.html', '.json')), 'utf8'));
+    const r = P.comparar(aprovado, P.extrairArquivo(pag));
+    assert.deepEqual(r.problemas, []);
+    assert.equal(r.palavras, 0);
+  });
+  teste(`${pag}: não promete apoio contábil, DAS-MEI, guias fiscais nem categorização automática`, () => {
+    const html = fs.readFileSync(path.join(ROOT, pag), 'utf8');
+    const miolo = html.slice(html.indexOf('<main>'), html.indexOf('<!-- chrome:footer:start'));
+    assert.doesNotMatch(miolo, /apoio cont[áa]bil|DAS[- ]?MEI|guias? fisca|categoriza[çc][ãa]o autom/i);
+  });
+}
 
 // Nas redesenhadas, toda tela real (capítulo .fig e tela de comando da home,
 // .tela da página de segmento) leva o selo "Conta de demonstração". Página sem a

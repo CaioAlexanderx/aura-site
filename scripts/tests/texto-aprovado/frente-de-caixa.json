@@ -1,0 +1,133 @@
+{
+ "pagina": "frente-de-caixa.html",
+ "meta": {
+  "title": "Frente de caixa (PDV) para loja: venda no leitor, troca no caixa e NFC-e | Aura",
+  "description": "Frente de caixa (PDV) para loja: venda por leitor de código de barras ou busca, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Teste 15 dias grátis, sem cartão.",
+  "canonical": "https://www.getaura.com.br/frente-de-caixa",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Frente de caixa (PDV) para loja: venda no leitor, troca no caixa e NFC-e",
+  "og:description": "Frente de caixa (PDV) para loja: venda por leitor de código de barras ou busca, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Teste 15 dias grátis, sem cartão.",
+  "og:url": "https://www.getaura.com.br/frente-de-caixa",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/frente-de-caixa#webpage",
+     "url": "https://www.getaura.com.br/frente-de-caixa",
+     "name": "Frente de caixa (PDV) para loja: venda no leitor, troca no caixa e NFC-e | Aura",
+     "description": "Frente de caixa (PDV) para loja: venda por leitor de código de barras ou busca, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Teste 15 dias grátis, sem cartão.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/frente-de-caixa#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/frente-de-caixa#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Frente de caixa (PDV)",
+       "item": "https://www.getaura.com.br/frente-de-caixa"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/frente-de-caixa#faq",
+     "url": "https://www.getaura.com.br/frente-de-caixa",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Preciso de internet para usar o Caixa da Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Precisa. A Aura é um sistema em nuvem e funciona no navegador do celular, do tablet ou do computador, sem instalar programa."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Funciona com o leitor, a impressora e a maquininha que já tenho?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Caixa vende pelo leitor de código de barras, e o cupom imprime em impressora térmica de bobina. O cartão você passa na sua maquininha e registra a venda no Caixa como débito ou crédito."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá para receber em duas formas de pagamento na mesma venda?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá. No Caixa da Aura você divide o pagamento na mesma venda, por exemplo uma parte em Pix e o resto no cartão."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Como funciona a troca de mercadoria no caixa?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Caixa recebe a peça devolvida, gera o saldo e aplica na compra nova, na mesma venda. Você também pode ligar o vale-troca em QR Code, que sai impresso no cupom."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O Caixa da Aura emite nota fiscal?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Emite NFC-e direto da venda, nos dois planos: até 50 notas por mês no Essencial, ilimitadas no Negócio. A página do emissor de NFC-e explica o que é preciso para começar."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa a frente de caixa da Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Caixa já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com NFC-e até 50 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Frente de caixa · PDV O cliente paga metade no Pix, metade no cartão, e a nota sai na mesma venda No Caixa da Aura você vende pelo leitor ou pela busca, divide o pagamento, faz a troca ali mesmo e emite a NFC-e. O estoque baixa a cada venda. Funciona no navegador do celular, do tablet ou do computador. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro O caixa, como está no sistema Busca ou leitor de código, a foto de cada produto e o total sempre na tela. A venda fecha em Pix, dinheiro, débito, crédito ou, no plano Negócio, crediário. Cada venda baixa o estoque, que avisa quando um item está acabando. Produtos com foto, total na tela e as formas de pagamento Conta de demonstração O estoque baixa a cada venda e avisa o que está acabando Conta de demonstração O dia a dia do caixa A fila andando, o pagamento dividido e a troca resolvida no caixa 1 A venda anda no leitor e no teclado Você passa o código de barras no leitor ou busca o produto pelo nome. O Caixa tem atalhos de teclado para quem prefere vender sem o mouse, e o estoque baixa na hora. 2 Parte em dinheiro, o resto no cartão O cliente quer pagar uma parte em dinheiro e o resto no crédito. Você divide o pagamento na mesma venda, cada forma com o seu valor. 3 A troca acontece no caixa, com saldo O cliente voltou com a peça. O Caixa recebe a devolução, gera o saldo e aplica na compra nova, na mesma venda. O cupom também pode sair com um vale-troca em QR Code, que você liga em Configurações. 4 O cliente leva para experimentar em casa Na venda condicional, o cliente leva as peças e decide depois. Nada é cobrado na hora. A loja liga essa opção em Configurações e acompanha as condicionais em Vendas. O que vale saber antes Quatro fatos sobre o Caixa da Aura A NFC-e sai da venda A NFC-e pode sair automaticamente ao finalizar a venda, no mesmo Caixa. São até 50 notas por mês no Essencial, ilimitadas no Negócio. Ver o emissor de NFC-e → Fiado pelo Caixa, no plano Negócio No plano Negócio, a venda a prazo sai do Caixa com carnê, e o limite de crédito do cliente aparece na tela. Ver o crediário da Aura → Roda no navegador Celular, tablet ou computador, sem instalar programa. Por ser um sistema em nuvem, o Caixa precisa de internet. Mensalidade fixa A mensalidade continua a mesma quando a loja vende mais. O pagamento é mensal e sem fidelidade. Quanto custa O Caixa já vem no plano Essencial Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Caixa com leitor e atalhos de teclado Pagamento dividido na mesma venda Troca no caixa e vale-troca no cupom Venda condicional NFC-e direto do caixa (até 50 notas por mês) 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → Dúvidas de quem fica no caixa Perguntas que ouvimos no balcão A Aura é uma frente de caixa (PDV) em nuvem para lojas. A venda é feita por leitor de código de barras ou por busca, com atalhos de teclado, pagamento dividido na mesma venda, troca no caixa com saldo e NFC-e direto da venda. Cada venda baixa o estoque. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Preciso de internet para usar o Caixa da Aura? Precisa. A Aura é um sistema em nuvem e funciona no navegador do celular, do tablet ou do computador, sem instalar programa. Funciona com o leitor, a impressora e a maquininha que já tenho? O Caixa vende pelo leitor de código de barras, e o cupom imprime em impressora térmica de bobina. O cartão você passa na sua maquininha e registra a venda no Caixa como débito ou crédito. Dá para receber em duas formas de pagamento na mesma venda? Dá. No Caixa da Aura você divide o pagamento na mesma venda, por exemplo uma parte em Pix e o resto no cartão. Como funciona a troca de mercadoria no caixa? O Caixa recebe a peça devolvida, gera o saldo e aplica na compra nova, na mesma venda. Você também pode ligar o vale-troca em QR Code, que sai impresso no cupom. O Caixa da Aura emite nota fiscal? Emite NFC-e direto da venda, nos dois planos: até 50 notas por mês no Essencial, ilimitadas no Negócio. A página do emissor de NFC-e explica o que é preciso para começar. Ver o emissor de NFC-e → Quanto custa a frente de caixa da Aura? O Caixa já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com NFC-e até 50 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e faça a primeira venda no Caixa São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=frente-de-caixa",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20frente%20de%20caixa%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funcionam%20a%20venda%20e%20a%20troca%20no%20caixa.",
+  "/emissor-de-nfce",
+  "/sistema-de-crediario",
+  "/planos",
+  "/emissor-de-nfce",
+  "/comecar?de=frente-de-caixa",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20frente%20de%20caixa%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20frente%20de%20caixa%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": [
+  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento Pix, dinheiro, débito, crédito e crediário",
+  "Os quatro números do Estoque da Aura: R$ 55.889,89 em estoque a preço de custo, 108 produtos, 13.032 unidades e 23 alertas de estoque baixo"
+ ]
+}

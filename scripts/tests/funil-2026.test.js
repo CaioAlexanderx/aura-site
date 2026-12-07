@@ -113,6 +113,22 @@ PAGINAS['whatsapp-para-lojas.html'] = {
 };
 PREFIXO['whatsapp-para-lojas.html'] = 'wa-';
 
+// Páginas de função com os dois planos (07/12/2026).
+const FUNCAO_DOIS_PLANOS = [['frente-de-caixa.html', 'caixa', 'página de frente de caixa', 'entender como funcionam a venda e a troca no caixa'], ['emissor-de-nfce.html', 'nfce', 'página do emissor de NFC-e', 'entender o que preciso para emitir nota']];
+for (const [pag, pref, nome, duvida] of FUNCAO_DOIS_PLANOS) {
+  const base = 'Oi! Vim pela ' + nome + ' do site da Aura e queria ';
+  PAGINAS[pag] = {
+    blocos: ['1-topo', '2-tela', '3-funcoes', '4-fatos', '5-plano', '7-faq', '8-fecho'].map((b) => pref + '-' + b),
+    comecar: '/comecar?de=' + pag.replace('.html', ''),
+    whatsapp: {
+      [pref + '-1-whatsapp']: base + duvida + '.',
+      [pref + '-8-whatsapp']: base + 'tirar uma dúvida antes de criar a conta.',
+      [pref + '-whatsapp']: base + 'falar com alguém da equipe.',
+    },
+  };
+  PREFIXO[pag] = pref + '-';
+}
+
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
 // o menu e o rodapé vêm do js/chrome.js (iguais em 31 páginas): ficam fora das regras de botão
@@ -165,7 +181,7 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
 
   teste(`${f}: FAQ do HTML = FAQPage do JSON-LD`, () => {
     const faq = [...html.matchAll(/<details class="faq"[^>]*>\s*<summary[^>]*>\s*<h3[^>]*>([\s\S]*?)<\/h3>[\s\S]*?<\/summary>\s*<div class="faq-r"[^>]*>([\s\S]*?)<\/div>\s*<\/details>/g)]
-      .map((m) => [semTags(m[1]), semTags(m[2])]);
+      .map((m) => [semTags(m[1]), semTags(m[2].replace(/\s*<a class="txtlnk faq-link"[\s\S]*?<\/a>/g, ''))]);
     const ld = JSON.parse(html.match(/<script type="application\/ld\+json">\s*([\s\S]*?)<\/script>/)[1]);
     const page = ld['@graph'].find((g) => g['@type'] === 'FAQPage');
     assert.ok(page, 'sem FAQPage');
@@ -194,14 +210,14 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
   });
 }
 
-for (const [pag, seg] of DE_SEGMENTO) teste(`${seg}: "Quanto custa" com Essencial e Negócio lado a lado, preços do js/plans-data.js`, () => {
+for (const [pag, seg] of [...DE_SEGMENTO, ...FUNCAO_DOIS_PLANOS]) teste(`${seg}: "Quanto custa" com Essencial e Negócio lado a lado, preços do js/plans-data.js`, () => {
   const ctx = { window: {} };
   vm.runInNewContext(read('js/plans-data.js'), ctx);
   const planos = ctx.window.AURA_PLANS;
   const br = (n) => 'R$ ' + (Number.isInteger(n) ? String(n) : n.toFixed(2).replace('.', ','));
   const anual = (m) => Math.round(m * (5 / 6) * 100) / 100;
   const html = read(pag);
-  const bloco = html.slice(html.indexOf('id="' + seg + '-5-plano"'), html.indexOf('id="' + seg + '-6-diferencial"'));
+  const bloco = html.slice(html.indexOf('id="' + seg + '-5-plano"'), html.indexOf('</section>', html.indexOf('id="' + seg + '-5-plano"')));
   const cards = [...bloco.matchAll(/<div class="pc[^"]*" data-plano="([a-z]+)">([\s\S]*?)<\/ul>/g)];
   assert.deepEqual(cards.map((c) => c[1]), ['essencial', 'negocio']);
   for (const [, k, corpo] of cards) {
@@ -274,7 +290,8 @@ teste('home: cartões de segmento na ordem do Léo, sem o Dojô', () => {
 // no JSON-LD da home, que não falam de mensagem.
 teste('funil: nenhuma mensagem "automática", que "dispara" ou por "WhatsApp oficial"; ótica sem lembrete de adaptação ou de receita', () => {
   for (const f of Object.keys(PAGINAS)) {
-    const html = read(f).replace(/"Troca e devolucao no caixa com saldo automatico"|"Folha de pagamento e comissoes automaticas"/g, '');
+    const html = read(f).replace(/"Troca e devolucao no caixa com saldo automatico"|"Folha de pagamento e comissoes automaticas"/g, '')
+      .replace(/NFC-e pode sair automaticamente|A emissão pode ser automática/g, '');
     const achado = html.match(/.{0,60}(autom[aá]tic|dispar|WhatsApp oficial).{0,40}/i);
     assert.equal(achado, null, f + ': ' + (achado && achado[0]));
   }

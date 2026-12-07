@@ -1,0 +1,14 @@
+/* =========================================================
+   AURA: linguagem Vidro, páginas de função (/frente-de-caixa e /emissor-de-nfce, 07/12/2026).
+   Usa o molde das páginas de segmento (vidro-segmento.css). Aqui só o que é destas páginas.
+   ========================================================= */
+
+/* uma tela embaixo da outra */
+.pg-funcao .figs{row-gap:clamp(36px,4.4vw,60px)}
+
+/* quatro fatos: dois por linha */
+.pg-funcao .fatos{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px);row-gap:clamp(28px,3.4vw,44px)}
+.pg-funcao .fato p{max-width:46ch}
+@media (max-width:860px){
+  .pg-funcao .fatos{grid-template-columns:1fr;row-gap:22px}
+}
