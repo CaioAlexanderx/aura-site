@@ -3,7 +3,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Começar grátis · Aura — 15 dias do Negócio, sem cartão.</title>
 <meta name="description" content="Crie sua conta Aura e teste o plano Negócio completo por 15 dias. Sem cartão, sem compromisso.">
 <link rel="canonical" href="https://www.getaura.com.br/comecar">
@@ -16,493 +16,18 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
-<link rel="stylesheet" href="/css/tokens.css?v=2">
-<link rel="stylesheet" href="/css/site.css?v=2">
-<link rel="stylesheet" href="/css/verticals.css?v=2">
-<style>
-  /* =========================================================
-     /comecar — Checkout trial wizard
-     Mobile-first. Um passo por tela. Tokens do site.
-     ========================================================= */
-  .cmc-stage {
-    min-height: 100vh;
-    padding: clamp(104px, 14vh, 150px) clamp(18px, 5vw, 40px) clamp(48px, 8vh, 88px);
-    display: flex;
-    align-items: flex-start;
-    justify-content: center;
-  }
-  .cmc-shell {
-    position: relative;
-    z-index: 2;
-    width: 100%;
-    max-width: 520px;
-    margin: 0 auto;
-  }
-
-  /* ---- Header: eyebrow + fixed trial tagline ---- */
-  .cmc-head { text-align: center; margin-bottom: 28px; }
-  .cmc-head .eyebrow { justify-content: center; margin-bottom: 18px; }
-
-  .trial-tagline {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 11px 18px 11px 14px;
-    border-radius: var(--r-pill);
-    background: rgba(124,58,237,0.12);
-    border: 1px solid rgba(124,58,237,0.28);
-    font-size: 14px;
-    font-weight: 500;
-    color: var(--ink-2);
-    line-height: 1.3;
-    text-wrap: balance;
-    box-shadow: 0 8px 28px rgba(124,58,237,0.16);
-  }
-  .trial-tagline strong { color: var(--violet-3); font-weight: 700; }
-  .trial-dot {
-    width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0;
-    background: var(--green);
-    box-shadow: 0 0 0 0 rgba(52,211,153,0.55);
-    animation: trialPulse 2.2s var(--ease) infinite;
-  }
-  @keyframes trialPulse {
-    0%, 100% { box-shadow: 0 0 0 0 rgba(52,211,153,0.5); }
-    50%      { box-shadow: 0 0 0 7px rgba(52,211,153,0); }
-  }
-  @media (max-width: 460px) { .trial-tagline { font-size: 13px; padding: 10px 14px; } }
-
-  /* ---- Progress: 3 steps ---- */
-  .wiz-progress {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    margin-bottom: 26px;
-  }
-  .wiz-step { display: flex; align-items: center; gap: 10px; }
-  .wiz-step .dot {
-    width: 30px; height: 30px;
-    border-radius: 50%;
-    display: grid; place-items: center;
-    font-family: var(--font-mono);
-    font-size: 13px;
-    font-weight: 500;
-    color: var(--ink-3);
-    background: var(--bg-4);
-    border: 1px solid var(--border-2);
-    transition: all 0.3s var(--ease);
-    position: relative;
-  }
-  .wiz-step .lbl {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    transition: color 0.3s var(--ease);
-  }
-  .wiz-step.active .dot {
-    color: #fff;
-    background: linear-gradient(135deg, #7c3aed, #6d28d9);
-    border-color: transparent;
-    box-shadow: 0 6px 16px rgba(124,58,237,0.45);
-  }
-  .wiz-step.active .lbl { color: var(--ink); }
-  .wiz-step.done .dot {
-    color: #fff;
-    background: rgba(124,58,237,0.18);
-    border-color: rgba(124,58,237,0.45);
-  }
-  .wiz-step.done .dot .num { display: none; }
-  .wiz-step.done .dot .chk { display: block; }
-  .wiz-step .dot .chk { display: none; width: 14px; height: 14px; }
-  .wiz-connector {
-    width: 44px; height: 2px; border-radius: 2px;
-    background: var(--border-2);
-    overflow: hidden;
-    position: relative;
-  }
-  .wiz-connector::after {
-    content: ""; position: absolute; inset: 0;
-    background: linear-gradient(90deg, #7c3aed, #8b5cf6);
-    transform: scaleX(0); transform-origin: left;
-    transition: transform 0.45s var(--ease);
-  }
-  .wiz-connector.fill::after { transform: scaleX(1); }
-  @media (max-width: 460px) {
-    .wiz-progress { gap: 8px; }
-    .wiz-step { gap: 7px; }
-    .wiz-connector { width: 22px; }
-  }
-
-  /* ---- Card ---- */
-  .wiz-card {
-    position: relative;
-    background: rgba(255,255,255,0.035);
-    border: 1px solid rgba(255,255,255,0.09);
-    border-radius: 24px;
-    padding: clamp(24px, 4.5vw, 40px);
-    backdrop-filter: blur(20px);
-    -webkit-backdrop-filter: blur(20px);
-    box-shadow: 0 24px 60px rgba(0,0,0,0.4);
-    overflow: hidden;
-  }
-  .wiz-card::before {
-    content: ""; position: absolute; inset: 0; pointer-events: none;
-    border-radius: 24px;
-    background: radial-gradient(circle at 100% 0%, rgba(124,58,237,0.12), transparent 55%);
-  }
-
-  /* step transition — transform-only so content is never invisible if the
-     animation clock is frozen (background tab / export / reduced-motion). */
-  [data-step] { position: relative; z-index: 1; }
-  [data-step][hidden] { display: none; }
-  [data-step].entering { animation: stepIn 0.4s var(--ease) both; }
-  @keyframes stepIn {
-    from { transform: translateY(12px); }
-    to   { transform: none; }
-  }
-
-  .step-title {
-    font-family: var(--font-heading);
-    font-weight: 400;
-    font-size: clamp(26px, 4.5vw, 32px);
-    line-height: 1.1;
-    letter-spacing: -0.02em;
-    color: var(--ink);
-    margin-bottom: 8px;
-  }
-  .step-title em { font-style: italic; color: var(--violet-3); }
-  .step-sub {
-    font-size: 15px;
-    line-height: 1.5;
-    color: var(--ink-2);
-    margin-bottom: 26px;
-    text-wrap: pretty;
-  }
-
-  /* ---- Fields (≥16px to avoid iOS zoom) ---- */
-  .cmc-field { margin-bottom: 16px; }
-  .cmc-field label {
-    display: block;
-    font-family: var(--font-mono);
-    font-size: 10px;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--ink-3);
-    margin-bottom: 8px;
-  }
-  .cmc-field input {
-    width: 100%;
-    padding: 15px 16px;
-    background: rgba(0,0,0,0.22);
-    border: 1px solid var(--border-2);
-    border-radius: var(--r-xl);
-    font-family: var(--font-body);
-    font-size: 16px;
-    color: #f3f1ff;
-    -webkit-text-fill-color: #f3f1ff;
-    caret-color: var(--violet-3);
-    transition: all 0.2s var(--ease);
-  }
-  .cmc-field input::placeholder { color: rgba(170,160,235,0.4); -webkit-text-fill-color: rgba(170,160,235,0.4); }
-  /* keep autofilled text light on the dark field */
-  .cmc-field input:-webkit-autofill,
-  .cmc-field input:-webkit-autofill:hover,
-  .cmc-field input:-webkit-autofill:focus {
-    -webkit-text-fill-color: #f3f1ff;
-    caret-color: var(--violet-3);
-    transition: background-color 9999s ease-out 0s;
-  }
-  .cmc-field input:focus {
-    outline: none;
-    border-color: var(--violet);
-    box-shadow: 0 0 0 4px rgba(124,58,237,0.16);
-    background: rgba(124,58,237,0.05);
-  }
-  #cnpj { font-family: var(--font-mono); letter-spacing: 0.02em; font-size: 17px; }
-  .cmc-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-  @media (max-width: 480px) { .cmc-row { grid-template-columns: 1fr; gap: 0; } }
-  .field-hint { font-size: 12px; color: var(--ink-3); margin-top: 7px; }
-
-  /* ---- Buttons ---- */
-  .cmc-btn {
-    width: 100%;
-    justify-content: center;
-    margin-top: 8px;
-    padding: 16px 22px;
-    font-size: 16px;
-  }
-  /* .label do site.css (mono, caixa alta, ink-3) vazava pro texto do botão
-     e o deixava com cara de desabilitado. */
-  .cmc-btn .label { font: inherit; letter-spacing: inherit; text-transform: none; color: inherit; }
-  .cmc-btn[disabled] { opacity: 0.55; cursor: not-allowed; transform: none !important; box-shadow: 0 8px 24px rgba(124,58,237,0.2), inset 0 1px 0 rgba(255,255,255,0.18); }
-  .cmc-btn .spinner {
-    width: 17px; height: 17px;
-    border: 2px solid rgba(255,255,255,0.4);
-    border-top-color: #fff;
-    border-radius: 50%;
-    display: none;
-    animation: spin 0.7s linear infinite;
-  }
-  .cmc-btn.loading .label { display: none; }
-  .cmc-btn.loading .spinner { display: block; }
-  .cmc-btn.loading .arrow { display: none; }
-  @keyframes spin { to { transform: rotate(360deg); } }
-
-  .skip-link {
-    display: block;
-    text-align: center;
-    margin-top: 18px;
-    font-size: 13px;
-    color: var(--ink-3);
-    text-decoration: underline;
-    text-underline-offset: 3px;
-    text-decoration-color: rgba(170,160,235,0.35);
-    transition: color 0.2s var(--ease);
-  }
-  .skip-link:hover { color: var(--violet-3); }
-
-  /* ---- Form error ---- */
-  .form-error {
-    display: none;
-    align-items: flex-start;
-    gap: 9px;
-    margin-top: 14px;
-    padding: 12px 14px;
-    border-radius: var(--r-xl);
-    background: var(--red-wash);
-    border: 1px solid rgba(248,113,113,0.3);
-    color: #fca5a5;
-    font-size: 13.5px;
-    line-height: 1.4;
-  }
-  .form-error.show { display: flex; animation: stepIn 0.25s var(--ease) both; }
-  .form-error svg { width: 16px; height: 16px; flex-shrink: 0; margin-top: 1px; }
-
-  /* ---- CNPJ result card ---- */
-  [data-cnpj-result] {
-    margin-top: 18px;
-    padding: 18px;
-    border-radius: var(--r-2xl);
-    background: rgba(124,58,237,0.10);
-    border: 1px solid rgba(124,58,237,0.32);
-    animation: stepIn 0.35s var(--ease) both;
-  }
-  [data-cnpj-result][hidden] { display: none; }
-  .result-head {
-    display: flex; align-items: center; gap: 9px;
-    font-family: var(--font-mono);
-    font-size: 10px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--green);
-    margin-bottom: 14px;
-  }
-  .result-head svg { width: 15px; height: 15px; }
-  .result-rows { display: grid; gap: 11px; margin-bottom: 18px; }
-  .result-rows .r { display: flex; flex-direction: column; gap: 2px; }
-  .result-rows .r[hidden] { display: none; }
-  .result-rows .r .k {
-    font-family: var(--font-mono);
-    font-size: 9.5px; letter-spacing: 0.14em; text-transform: uppercase;
-    color: var(--ink-3);
-  }
-  .result-rows .r .v { font-size: 15px; color: var(--ink); font-weight: 500; }
-  .result-correct {
-    display: block; text-align: center; margin-top: 14px;
-    font-size: 12.5px; color: var(--ink-3);
-    text-decoration: underline; text-underline-offset: 3px;
-    text-decoration-color: rgba(170,160,235,0.3);
-  }
-  .result-correct:hover { color: var(--violet-3); }
-
-  /* ---- Passo Ramo: sugestão pelo CNPJ ---- */
-  .ramo-sug {
-    margin-bottom: 16px;
-    padding: 16px 18px;
-    border-radius: var(--r-2xl);
-    background: rgba(124,58,237,0.14);
-    border: 1px solid rgba(167,139,250,0.5);
-  }
-  .ramo-sug[hidden], .ramo-note[hidden], .ramo-extra[hidden] { display: none; }
-  .ramo-sug .k {
-    display: block;
-    font-family: var(--font-mono);
-    font-size: 10px;
-    letter-spacing: 0.14em;
-    text-transform: uppercase;
-    color: var(--violet-3);
-  }
-  .ramo-sug strong { display: block; margin-top: 5px; font-size: 17px; font-weight: 600; color: var(--ink); }
-  .ramo-sug .d { display: block; margin-top: 3px; font-size: 13.5px; line-height: 1.45; color: var(--ink-2); }
-  .ramo-note { margin: -4px 0 14px; font-size: 13px; color: var(--ink-3); }
-  .ramo-note b { color: var(--ink-2); font-weight: 600; }
-
-  /* ---- Passo Ramo: opções (radiogroup) ---- */
-  .ramo-opts { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-  @media (max-width: 360px) { .ramo-opts { grid-template-columns: 1fr; } }
-  .ramo-opt {
-    display: block;
-    width: 100%;
-    min-width: 0;
-    padding: 13px 14px;
-    text-align: left;
-    background: rgba(0,0,0,0.22);
-    border: 1px solid var(--border-2);
-    border-radius: var(--r-xl);
-    font-family: var(--font-body);
-    font-size: 15px;
-    font-weight: 500;
-    line-height: 1.3;
-    color: var(--ink);
-    cursor: pointer;
-    transition: all 0.18s var(--ease);
-  }
-  .ramo-opt .d { display: block; margin-top: 3px; font-size: 12.5px; font-weight: 400; color: var(--ink-3); }
-  .ramo-opt:hover { border-color: rgba(167,139,250,0.5); }
-  .ramo-opt:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(124,58,237,0.22); border-color: var(--violet); }
-  .ramo-opt[aria-checked="true"] {
-    background: rgba(124,58,237,0.2);
-    border-color: var(--violet-3);
-    box-shadow: inset 0 0 0 1px var(--violet-3);
-  }
-  .ramo-opt[aria-checked="true"] .d { color: var(--ink-2); }
-
-  /* ---- Passo Ramo: pergunta extra (OS) ---- */
-  .ramo-extra { margin-top: 20px; }
-  .ramo-extra .q { font-size: 14.5px; line-height: 1.4; color: var(--ink); font-weight: 500; margin-bottom: 10px; }
-  .ramo-toggle { display: inline-flex; gap: 8px; }
-  .ramo-toggle button {
-    min-width: 76px;
-    padding: 9px 18px;
-    border-radius: var(--r-pill);
-    background: rgba(0,0,0,0.22);
-    border: 1px solid var(--border-2);
-    font-family: var(--font-body);
-    font-size: 14px;
-    font-weight: 600;
-    color: var(--ink-2);
-    cursor: pointer;
-    transition: all 0.18s var(--ease);
-  }
-  .ramo-toggle button:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(124,58,237,0.22); }
-  .ramo-toggle button[aria-pressed="true"] {
-    color: #fff;
-    background: linear-gradient(135deg, #7c3aed, #6d28d9);
-    border-color: transparent;
-  }
-  .ramo-extra .field-hint { margin-top: 8px; }
-  [data-step="ramo"] .cmc-btn { margin-top: 22px; }
-
-  /* ---- Terms checkbox ---- */
-  .terms {
-    display: flex; align-items: flex-start; gap: 11px;
-    margin: 6px 0 4px;
-    font-size: 13.5px; line-height: 1.45;
-    color: var(--ink-2);
-    cursor: pointer;
-  }
-  .terms input { position: absolute; opacity: 0; width: 0; height: 0; }
-  .terms .box {
-    width: 22px; height: 22px; flex-shrink: 0;
-    border-radius: 7px;
-    border: 1.5px solid var(--border-2);
-    background: rgba(0,0,0,0.22);
-    display: grid; place-items: center;
-    transition: all 0.18s var(--ease);
-    margin-top: 1px;
-  }
-  .terms .box svg { width: 13px; height: 13px; opacity: 0; transform: scale(0.6); transition: all 0.18s var(--ease); color: #fff; }
-  .terms input:checked + .box {
-    background: linear-gradient(135deg, #7c3aed, #6d28d9);
-    border-color: transparent;
-  }
-  .terms input:checked + .box svg { opacity: 1; transform: scale(1); }
-  .terms input:focus-visible + .box { box-shadow: 0 0 0 4px rgba(124,58,237,0.18); }
-  .terms a { color: var(--violet-3); text-decoration: underline; text-underline-offset: 2px; }
-
-  /* ---- Step nav (back) ---- */
-  .step-back {
-    display: inline-flex; align-items: center; gap: 6px;
-    font-size: 13px; color: var(--ink-3);
-    margin-bottom: 18px;
-    transition: color 0.2s var(--ease);
-  }
-  .step-back:hover { color: var(--violet-3); }
-  .step-back svg { width: 15px; height: 15px; }
-
-  /* ---- Footer line under card ---- */
-  .wiz-foot {
-    margin-top: 22px;
-    text-align: center;
-    font-size: 13.5px;
-    color: var(--ink-3);
-  }
-  .wiz-foot a { color: var(--violet-3); font-weight: 600; }
-  .wiz-secure {
-    display: inline-flex; align-items: center; gap: 7px;
-    margin-top: 14px;
-    font-size: 12px; color: var(--ink-3);
-  }
-  .wiz-secure svg { width: 13px; height: 13px; opacity: 0.7; }
-
-  /* ---- Success ---- */
-  .success { text-align: center; padding: 8px 0 4px; }
-  .success-glyph {
-    width: 84px; height: 84px;
-    margin: 0 auto 24px;
-    position: relative;
-    display: grid; place-items: center;
-  }
-  .success-glyph .ring {
-    position: absolute; inset: 0;
-    border: 1.5px solid rgba(124,58,237,0.6);
-    border-radius: 50%;
-    animation: radarPulse 2.4s var(--ease) infinite;
-  }
-  .success-glyph .ring:nth-child(2) { animation-delay: 0.8s; }
-  .success-glyph .core {
-    width: 64px; height: 64px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #7c3aed, #6d28d9);
-    display: grid; place-items: center;
-    box-shadow: 0 10px 30px rgba(124,58,237,0.5);
-    animation: successPop 0.6s var(--ease) both;
-  }
-  .success-glyph .core svg { width: 30px; height: 30px; color: #fff; }
-  @keyframes successPop {
-    0% { transform: scale(0.4); opacity: 0; }
-    60% { transform: scale(1.12); }
-    80% { transform: scale(0.96); }
-    100% { transform: scale(1); opacity: 1; }
-  }
-  .success-redirect {
-    display: inline-flex; align-items: center; gap: 9px;
-    margin-top: 22px;
-    font-size: 13.5px; color: var(--ink-3);
-  }
-  .success-redirect .spinner {
-    width: 15px; height: 15px;
-    border: 2px solid rgba(167,139,250,0.3);
-    border-top-color: var(--violet-3);
-    border-radius: 50%;
-    animation: spin 0.8s linear infinite;
-  }
-
-  /* keep the marketing footer subtle distance */
-  .site-footer { margin-top: 0; }
-
-  /* Self-contained entrance — transform-only (opacity stays 1) so the wizard
-     is always visible, even if the animation clock is frozen. */
-  .cmc-rise { animation: cmcRise 0.6s var(--ease) both; }
-  .cmc-rise.d1 { animation-delay: 0.08s; }
-  .cmc-rise.d2 { animation-delay: 0.16s; }
-  @keyframes cmcRise { from { transform: translateY(16px); } to { transform: none; } }
-  @media (prefers-reduced-motion: reduce) {
-    .cmc-rise, [data-step].entering { animation: none; }
-  }
-</style>
+<!--
+  CADASTRO (/comecar) na linguagem Vidro (mock de 06/12/2026). SÓ O VISUAL: os passos, os campos,
+  os atributos data-* e o js/comecar.js são os de antes. Dois blocos:
+    comecar-1-cadastro (o assistente de 3 passos + sucesso) · comecar-2-rodape (só o rodapé)
+  O que o js/comecar.js liga e desliga (não renomear): [data-step] (cnpj, ramo, conta, sucesso),
+  [data-progress-for], [data-connector], [data-action], [data-error], [data-field], [data-row],
+  [data-ramo-*], [data-extra-os], .ramo-opt[data-segment], .form-error.show, .cmc-btn.loading,
+  .wiz-step.active/.done, .wiz-connector.fill, [data-step].entering.
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-comecar.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -551,9 +76,17 @@
 }
 </script>
 <!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="Comecar">
+<body class="pg-seg pg-comecar" data-screen-label="Comecar">
 <!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
   <a href="/" class="brand">
@@ -582,55 +115,66 @@
 </nav>
 <!-- chrome:nav:end -->
 
-<main class="section dark deep cmc-stage" data-screen-label="Comecar wizard">
-  <div class="orbs">
-    <div class="orb violet" style="width: 560px; height: 560px; top: -120px; right: -160px; opacity: 0.45;"></div>
-    <div class="orb indigo" style="width: 420px; height: 420px; bottom: -140px; left: -120px; opacity: 0.35;"></div>
-  </div>
-  <div class="grain"></div>
+<main>
+<!-- 1 · CADASTRO -->
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="comecar-1-cadastro" data-bloco="comecar-1-cadastro">
+  <div class="site" id="site" data-foco="centro">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="cmc-topo">
+      <div class="marca">
+                <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+        <span class="nome" translate="no">Aura</span>
+        <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+        <p class="etq" data-texto="comecar-1-rotulo"><i aria-hidden="true"></i>Comece grátis</p>
+      </div>
+      <p class="trial-tagline" data-texto="comecar-1-selo"><span class="trial-dot" aria-hidden="true"></span><span>15 dias do plano <strong>Negócio</strong> completo. Grátis, sem cartão.</span></p>
 
-  <div class="cmc-shell">
-    <!-- HEADER + fixed trial tagline (sempre visível) -->
-    <div class="cmc-head cmc-rise">
-      <div class="eyebrow center">Comece grátis</div>
-      <div class="trial-tagline">
-        <span class="trial-dot"></span>
-        <span>15 dias do plano <strong>Negócio</strong> completo. Grátis, sem cartão.</span>
+      <!-- PROGRESSO · 3 passos -->
+      <div class="wiz-progress" data-progress>
+        <div class="wiz-step active" data-progress-for="cnpj">
+          <span class="dot"><span class="num">1</span><svg class="chk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+          <span class="lbl">CNPJ</span>
+        </div>
+        <div class="wiz-connector" data-connector="ramo"></div>
+        <div class="wiz-step" data-progress-for="ramo">
+          <span class="dot"><span class="num">2</span><svg class="chk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+          <span class="lbl">Ramo</span>
+        </div>
+        <div class="wiz-connector" data-connector="conta"></div>
+        <div class="wiz-step" data-progress-for="conta">
+          <span class="dot"><span class="num">3</span><svg class="chk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
+          <span class="lbl">Conta</span>
+        </div>
       </div>
-    </div>
-
-    <!-- PROGRESS · 3 passos -->
-    <div class="wiz-progress cmc-rise d1" data-progress>
-      <div class="wiz-step active" data-progress-for="cnpj">
-        <span class="dot"><span class="num">1</span><svg class="chk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-        <span class="lbl">CNPJ</span>
-      </div>
-      <div class="wiz-connector" data-connector="ramo"></div>
-      <div class="wiz-step" data-progress-for="ramo">
-        <span class="dot"><span class="num">2</span><svg class="chk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-        <span class="lbl">Ramo</span>
-      </div>
-      <div class="wiz-connector" data-connector="conta"></div>
-      <div class="wiz-step" data-progress-for="conta">
-        <span class="dot"><span class="num">3</span><svg class="chk" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 8.5l3 3 6-7"/></svg></span>
-        <span class="lbl">Conta</span>
-      </div>
-    </div>
 
     <!-- WIZARD CARD -->
-    <div class="wiz-card cmc-rise d2">
+    <div class="wiz-card">
 
       <!-- ============ PASSO 1 · CNPJ ============ -->
       <section data-step="cnpj">
-        <h1 class="step-title">Vamos começar pelo seu <em>CNPJ</em></h1>
-        <p class="step-sub">A gente puxa os dados da Receita pra adiantar seu cadastro. Leva 2 segundos.</p>
+        <h1 data-texto="comecar-1-titulo" class="step-title">Vamos começar pelo seu <em>CNPJ</em></h1>
+        <p data-texto="comecar-1-frase" class="step-sub">A gente puxa os dados da Receita pra adiantar seu cadastro. Leva 2 segundos.</p>
 
         <div class="cmc-field">
           <label for="cnpj">CNPJ</label>
           <input name="cnpj" id="cnpj" type="text" inputmode="numeric" autocomplete="off" placeholder="00.000.000/0000-00" maxlength="18">
         </div>
 
-        <div class="form-error" data-error="cnpj">
+        <div class="form-error" role="alert" data-error="cnpj">
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6.5"/><path d="M8 5v3.5M8 11h.01"/></svg>
           <span data-error-msg></span>
         </div>
@@ -670,8 +214,8 @@
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5L5.5 8l4.5 4.5"/></svg>
           Voltar
         </a>
-        <h1 class="step-title" id="ramo-title">Qual é o seu <em>ramo</em>?</h1>
-        <p class="step-sub">A Aura já abre montada pro seu tipo de loja.</p>
+        <h1 data-texto="comecar-2-titulo" class="step-title" id="ramo-title">Qual é o seu <em>ramo</em>?</h1>
+        <p data-texto="comecar-2-frase" class="step-sub">A Aura já abre montada pro seu tipo de loja.</p>
 
         <!-- sugestão pelo CNAE (preenchida pelo JS) -->
         <div class="ramo-sug" data-ramo-sug hidden>
@@ -700,7 +244,7 @@
           <div class="field-hint" id="ramo-extra-hint">Liga a Ordem de Serviço junto.</div>
         </div>
 
-        <div class="form-error" data-error="ramo">
+        <div class="form-error" role="alert" data-error="ramo">
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6.5"/><path d="M8 5v3.5M8 11h.01"/></svg>
           <span data-error-msg></span>
         </div>
@@ -720,8 +264,8 @@
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 3.5L5.5 8l4.5 4.5"/></svg>
           Voltar
         </a>
-        <h1 class="step-title">Falta pouco. Crie seu <em>acesso.</em></h1>
-        <p class="step-sub">Seu teste de 15 dias no plano Negócio começa agora.</p>
+        <h1 data-texto="comecar-3-titulo" class="step-title">Falta pouco. Crie seu <em>acesso.</em></h1>
+        <p data-texto="comecar-3-frase" class="step-sub">Seu teste de 15 dias no plano Negócio começa agora.</p>
 
         <div class="cmc-field">
           <label for="acc-name">Nome completo</label>
@@ -751,7 +295,7 @@
           <span>Li e aceito os <a href="/termos" target="_blank" rel="noopener">Termos de Uso</a> e a <a href="/privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span>
         </label>
 
-        <div class="form-error" data-error="register">
+        <div class="form-error" role="alert" data-error="register">
           <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="8" cy="8" r="6.5"/><path d="M8 5v3.5M8 11h.01"/></svg>
           <span data-error-msg></span>
         </div>
@@ -762,7 +306,7 @@
           <span class="spinner"></span>
         </button>
 
-        <div class="wiz-foot" style="margin-top: 18px;">
+        <div class="wiz-foot">
           Já tem conta? <a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a>
         </div>
       </section>
@@ -777,8 +321,8 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 13l4 4 10-11"/></svg>
             </span>
           </div>
-          <h1 class="step-title" style="margin-bottom: 12px;">Conta criada!</h1>
-          <p class="step-sub" style="margin-bottom: 0;">Seu teste do <strong style="color:var(--violet-3);font-weight:700;">Negócio</strong> está rodando. Redirecionando pro Aura…</p>
+          <h1 data-texto="comecar-4-titulo" class="step-title">Conta criada!</h1>
+          <p class="step-sub" data-texto="comecar-4-frase">Seu teste do <strong>Negócio</strong> está rodando. Redirecionando pro Aura…</p>
           <div class="success-redirect">
             <span class="spinner"></span>
             <span>Levando você pro app</span>
@@ -788,15 +332,17 @@
 
     </div><!-- /wiz-card -->
 
-    <div class="wiz-secure-wrap" style="text-align:center;">
-      <span class="wiz-secure">
-        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2"/></svg>
-        Seus dados são protegidos · LGPD
-      </span>
+      <p class="wiz-secure-wrap"><span class="wiz-secure">
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5"/><path d="M5.5 7V5a2.5 2.5 0 015 0v2"/></svg>
+        <span data-texto="comecar-1-seguro">Seus dados são protegidos · LGPD</span>
+      </span></p>
     </div>
   </div>
-</main>
+</section>
 
+<!-- 2 · RODAPÉ -->
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="comecar-2-rodape" data-bloco="comecar-2-rodape">
+  <div class="wrap">
 <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
@@ -839,12 +385,15 @@
   </div>
 </footer>
 <!-- chrome:footer:end -->
-<div data-mount="wa"></div>
+  </div>
+</section>
+</main>
+<!-- WhatsApp do canto, com a origem no texto da mensagem -->
+<a class="wa" target="_blank" rel="noopener" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20criar%20conta%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="comecar-whatsapp" aria-label="Chamar no WhatsApp"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
 
-<script src="/js/chrome.js"></script>
+<script src="/js/vidro.js"></script>
 <script src="/js/phone-br.js"></script>
 <script src="/js/comecar.js"></script>
-<script src="/js/site.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

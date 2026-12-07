@@ -81,12 +81,14 @@ const REDESENHADAS = [
   'sistema-para-autopecas.html',
   // 05/12/2026: /planos, com o plano e os textos do Léo aprovados pelo Caio
   'planos.html',
+  // 06/12/2026: /comecar, só o visual (campos, passos e js/comecar.js iguais); ganhou o nome "Aura." e a bolha do WhatsApp
+  'comecar.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 11);
-  assert.equal(new Set(REDESENHADAS).size, 11);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 12);
+  assert.equal(new Set(REDESENHADAS).size, 12);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -111,6 +113,16 @@ for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
     assert.deepEqual(r.problemas, [], 'port não muda texto; PR de conteúdo atualiza a base (node scripts/port-texto.js --atualizar-base ' + f + ')');
   });
 }
+
+// O /comecar entrou no desenho novo só no visual (06/12/2026): o texto, os links, a meta e o JSON-LD
+// seguem a base do main. As duas únicas diferenças: o nome "Aura" ao lado do orbe e a bolha do
+// WhatsApp (antes injetada pelo js/chrome.js, agora no HTML).
+teste('comecar.html: só o nome "Aura" e a bolha do WhatsApp diferem da base do main', () => {
+  const r = P.comparar(P.lerBase('comecar.html'), P.extrairArquivo('comecar.html'));
+  const problemas = r.problemas.filter((p) => !/entrou "Aura"/.test(p) && !/^href\[\d+\]: era undefined, está "https:\/\/wa\.me\/5511956305269\?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20criar%20conta/.test(p));
+  assert.deepEqual(problemas, []);
+  assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
+});
 
 // ───────────── a base é a do main ─────────────
 // A base das páginas não redesenhadas é o conteúdo da origin/main no commit
@@ -150,8 +162,8 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<div class="hud-p"/g) || []).length                     // home: tela de comando
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
-    // o /planos não tem tela do produto (o plano do Léo proíbe)
-    if (f !== 'planos.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
+    // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro
+    if (f !== 'planos.html' && f !== 'comecar.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });
