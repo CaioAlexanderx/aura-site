@@ -24,12 +24,9 @@
 /planos.html /planos 301
 /segmentos.html /segmentos 301
 /contato.html /contato 301
-/produto.html /produto 301
 /sobre.html /sobre 301
 /privacidade.html /privacidade 301
 /dpa.html /dpa 301
-/negocio.html /negocio 301
-/studio.html /studio 301
 /dojo.html /dojo 301
 /termos.html /termos 301
 /comecar.html /comecar 301
@@ -91,3 +88,13 @@
 # 08/11/2026: pagina da Black Friday 2026 (BLACK50, ate 30/11). Em 01/12 a
 # URL continua no ar com o aviso de encerramento (nao apagar).
 /black-friday.html /black-friday 301
+
+# 07/12/2026: /studio virou /graficas-e-personalizados; /produto e /negocio
+# sairam e levam para a home.
+/graficas-e-personalizados.html /graficas-e-personalizados 301
+/studio /graficas-e-personalizados 301
+/studio.html /graficas-e-personalizados 301
+/produto / 301
+/produto.html / 301
+/negocio / 301
+/negocio.html / 301

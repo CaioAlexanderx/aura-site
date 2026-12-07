@@ -73,7 +73,7 @@
       </div>
       <div>
         <h5>Produto</h5>
-        <a href="/negocio">Aura Negócio</a><a href="/studio">Gráfica e personalizados</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
       </div>
       <div>
         <h5>Contato</h5>
@@ -127,6 +127,7 @@
     'planos': 'página de planos',
     'produto': 'página do produto',
     'quanto-custa-sistema-para-loja': 'página de quanto custa um sistema para loja',
+    'graficas-e-personalizados': 'página de gráfica e personalizados',
     'segmentos': 'página de segmentos',
     'sistema-de-crediario': 'página de crediário',
     'sistema-para-autopecas': 'página de lojas de autopeças',
@@ -139,7 +140,6 @@
     'sistema-para-otica': 'página de óticas',
     'sistema-para-papelaria': 'página de papelarias',
     'sobre': 'página sobre a Aura',
-    'studio': 'página de gráfica e personalizados',
   };
   const mensagemWhatsApp = (p) => NOMES_DAS_PAGINAS[p]
     ? 'Oi! Vim pela ' + NOMES_DAS_PAGINAS[p] + ' do site da Aura e queria falar com alguém da equipe.'

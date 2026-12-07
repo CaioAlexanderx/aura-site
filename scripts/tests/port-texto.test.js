@@ -89,17 +89,19 @@ const REDESENHADAS = [
   'contato.html',
   // 07/12/2026: /sistema-de-crediario, layout novo e texto final do Léo (travado em texto-aprovado/sistema-de-crediario.json)
   'sistema-de-crediario.html',
+  // 07/12/2026: página nova (substitui /studio), texto do Léo travado em texto-aprovado/graficas-e-personalizados.json
+  'graficas-e-personalizados.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 15);
-  assert.equal(new Set(REDESENHADAS).size, 15);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 16);
+  assert.equal(new Set(REDESENHADAS).size, 16);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
-teste('36 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
-  assert.equal(PAGINAS.length, 36, PAGINAS.join(', '));
+teste('34 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
+  assert.equal(PAGINAS.length, 34, PAGINAS.join(', '));
   for (const f of PAGINAS) assert.ok(fs.existsSync(P.caminhoBase(f)), 'sem base: ' + f);
   const bases = fs.readdirSync(P.BASE_DIR).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '.html')).sort();
   assert.deepEqual(bases, PAGINAS);
@@ -225,6 +227,17 @@ teste('sistema-de-crediario.html: texto, links, título, descrição e JSON-LD i
   const r = P.comparar(aprovado, P.extrairArquivo('sistema-de-crediario.html'));
   assert.deepEqual(r.problemas, []);
   assert.equal(r.palavras, 0);
+});
+
+// /graficas-e-personalizados (07/12/2026): texto do Léo. Para regravar, como nas de cima,
+// trocando o nome do arquivo.
+teste('graficas-e-personalizados.html: texto igual ao aprovado, sem Studio, Dojô, verticais ou PDF', () => {
+  const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/graficas-e-personalizados.json'), 'utf8'));
+  const r = P.comparar(aprovado, P.extrairArquivo('graficas-e-personalizados.html'));
+  assert.deepEqual(r.problemas, []);
+  assert.equal(r.palavras, 0);
+  const visivel = aprovado.texto + ' ' + JSON.stringify(aprovado.meta) + ' ' + JSON.stringify(aprovado.jsonld);
+  for (const proibido of [/\bStudio\b/, /Dojô|dojo/i, /vertical|verticais/i, /\bPDF\b/]) assert.ok(!proibido.test(visivel), String(proibido));
 });
 
 // Nas redesenhadas, toda tela real (capítulo .fig e tela de comando da home,

@@ -61,7 +61,6 @@ Preço fixo por plano. Não há cobrança por pedido, por nota ou por volume de 
 - [Planos e preços](https://www.getaura.com.br/planos): tabela Essencial × Negócio, o plano Expansão para quem tem mais de uma loja e perguntas sobre cobrança.
 - [Começar grátis](https://www.getaura.com.br/comecar): criar conta de teste de 15 dias.
 - [Comparativo](https://www.getaura.com.br/comparativo): Aura vs Bling, Kyte e Nex com dados públicos.
-- [Produto](https://www.getaura.com.br/produto): tour pelas funcionalidades.
 - [Segmentos](https://www.getaura.com.br/segmentos): lista de ramos atendidos.
 - [Sobre](https://www.getaura.com.br/sobre): manifesto e pilares da empresa.
 - [Contato](https://www.getaura.com.br/contato): WhatsApp e formulário.
@@ -77,6 +76,7 @@ Preço fixo por plano. Não há cobrança por pedido, por nota ou por volume de 
 - [Sistema para loja de semijoias](https://www.getaura.com.br/sistema-para-loja-de-semijoias): estoque por modelo e banho, parcelado e fiado.
 - [Sistema para perfumaria e cosméticos](https://www.getaura.com.br/sistema-para-loja-de-perfumaria): estoque por marca e linha, loja virtual.
 - [Sistema para ótica](https://www.getaura.com.br/sistema-para-otica): ordem de serviço da lente, armações por modelo e cor.
+- [Sistema para gráfica e personalizados](https://www.getaura.com.br/graficas-e-personalizados): orçamento com mockup, aprovação da arte por link e quadro de produção, no plano Negócio.
 - [Frente de caixa (PDV)](https://www.getaura.com.br/frente-de-caixa): PDV com NFC-e, PIX e troca no caixa.
 - [Emissor de NFC-e e NF-e](https://www.getaura.com.br/emissor-de-nfce): nota fiscal em 1 clique no PDV.
 - [Sistema de crediário (fiado)](https://www.getaura.com.br/sistema-de-crediario): carnê, limite e cobrança no WhatsApp.
@@ -88,11 +88,6 @@ Preço fixo por plano. Não há cobrança por pedido, por nota ou por volume de 
 - [ERP para pequenas empresas](https://www.getaura.com.br/erp-para-pequenas-empresas): o que é um ERP, módulos essenciais, ERP tradicional × ERP em nuvem para comércio, quanto custa. A Aura é um ERP em nuvem para comércio e varejo.
 - [Quanto custa um sistema para loja em 2026](https://www.getaura.com.br/quanto-custa-sistema-para-loja): faixas de preço, o que faz a mensalidade subir, perguntas antes de assinar.
 - [Melhores sistemas para loja de roupas em 2026](https://www.getaura.com.br/melhores-sistemas-para-loja-de-roupas): Aura, Bling, Tiny, Nex e Kyte comparados por grade, troca, NFC-e, fiado e preço fixo.
-
-## Verticais
-
-- [Aura Negócio](https://www.getaura.com.br/negocio): varejo geral, a identidade-mãe.
-- [Gráfica e personalizados](https://www.getaura.com.br/studio): personalizados, impressão, ateliês.
 
 ## Empresa e contato
 

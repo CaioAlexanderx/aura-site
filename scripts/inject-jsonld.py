@@ -231,8 +231,13 @@ def build_graph(fname, src):
     if funcao:
         name = name.split(":")[0].strip()
 
+    if fname == "graficas-e-personalizados.html":
+        name = "Gráfica e personalizados"
+
     crumbs = [("Início", SITE + "/")]
-    if not funcao and (fname.startswith("sistema-") or fname in ("frente-de-caixa.html", "emissor-de-nfce.html")):
+    if fname == "graficas-e-personalizados.html":
+        crumbs.append(("Segmentos", SITE + "/segmentos"))
+    elif not funcao and (fname.startswith("sistema-") or fname in ("frente-de-caixa.html", "emissor-de-nfce.html")):
         crumbs.append(("Segmentos", SITE + "/segmentos"))
     elif fname.startswith("aura-vs-"):
         crumbs.append(("Comparativo", SITE + "/comparativo"))

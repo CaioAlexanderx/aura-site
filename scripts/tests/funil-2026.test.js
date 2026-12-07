@@ -80,7 +80,17 @@ for (const [slug, seg] of SEGMENTOS) PREFIXO[slug + '.html'] = seg + '-';
 const DE_SEGMENTO = Object.keys(PAGINAS).filter((f) => f !== 'index.html').map((f) => [f, PREFIXO[f].slice(0, -1)]);
 
 // Páginas só do plano Negócio (07/12/2026): um cartão de preço só.
-const SO_NEGOCIO = [['sistema-de-crediario.html', 'crediario']];
+const SO_NEGOCIO = [['sistema-de-crediario.html', 'crediario'], ['graficas-e-personalizados.html', 'graficas']];
+PAGINAS['graficas-e-personalizados.html'] = {
+  blocos: ['1-topo', '2-tela', '3-funcoes', '4-ativacao', '5-plano', '6-diferencial', '7-faq', '8-fecho'].map((b) => 'graficas-' + b),
+  comecar: '/comecar?ramo=studio&de=graficas-e-personalizados',
+  whatsapp: {
+    'graficas-1-whatsapp': 'Oi! Vim pela página de gráfica e personalizados do site da Aura e queria entender como funciona o orçamento com mockup.',
+    'graficas-8-whatsapp': 'Oi! Vim pela página de gráfica e personalizados do site da Aura e queria tirar uma dúvida antes de criar a conta.',
+    'graficas-whatsapp': 'Oi! Vim pela página de gráfica e personalizados do site da Aura e queria falar com alguém da equipe.',
+  },
+};
+PREFIXO['graficas-e-personalizados.html'] = 'graficas-';
 PAGINAS['sistema-de-crediario.html'] = {
   blocos: ['1-topo', '2-tela', '3-funcoes', 'n-numeros', '4-regras', '5-plano', '7-faq', '8-fecho'].map((b) => 'crediario-' + b),
   comecar: '/comecar?ramo=varejo&de=sistema-de-crediario',
@@ -223,7 +233,7 @@ teste('home: cartões de segmento na ordem do Léo, sem o Dojô', () => {
   const html = read('index.html');
   const bloco = html.slice(html.indexOf('id="home-segmentos"'), html.indexOf('id="home-dentro"'));
   const hrefs = [...bloco.matchAll(/<a class="seg[^"]*" href="([^"]+)"/g)].map((m) => m[1]);
-  assert.deepEqual(hrefs, ['/sistema-para-loja-de-roupas', '/sistema-para-loja-de-calcados', '/sistema-para-loja-de-perfumaria', '/sistema-para-loja-de-semijoias', '/sistema-para-otica', '/sistema-para-loja-de-material-de-construcao', '/sistema-para-loja-de-celular', '/sistema-para-papelaria', '/studio']);
+  assert.deepEqual(hrefs, ['/sistema-para-loja-de-roupas', '/sistema-para-loja-de-calcados', '/sistema-para-loja-de-perfumaria', '/sistema-para-loja-de-semijoias', '/sistema-para-otica', '/sistema-para-loja-de-material-de-construcao', '/sistema-para-loja-de-celular', '/sistema-para-papelaria', '/graficas-e-personalizados']);
   for (const h of hrefs) assert.ok(fs.existsSync(path.join(ROOT, h.slice(1) + '.html')), 'sem página ' + h);
   assert.ok(!/dojo|Doj[ôo]/i.test(bloco));
 });
