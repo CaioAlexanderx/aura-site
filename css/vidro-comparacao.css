@@ -42,11 +42,11 @@
 .pg-comp .comp-l{grid-column:1 / -1;margin-top:14px}
 .pg-comp .comp{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
 
-/* ---------- quando cada um faz sentido ---------- */
-.pg-comp .quando{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(14px,2vw,24px);margin:clamp(30px,4vw,52px) 0 0}
-.qd{padding:clamp(22px,3vw,36px);border-radius:24px;border:1px solid var(--gb);background:linear-gradient(160deg,var(--g1),var(--g2));box-shadow:var(--sh),inset 0 1px 0 var(--hi)}
-.qd.a{border-color:rgba(167,139,250,.55);background:linear-gradient(160deg,rgba(124,58,237,.36),rgba(124,58,237,.1))}
-.qd h3{font-size:clamp(21px,2.2vw,27px);letter-spacing:-.03em;line-height:1.18}
-.qd p{margin-top:14px;font-size:16px;line-height:1.62;color:var(--ink2)}
-.qd.a p{color:var(--ink)}
-@media (max-width:760px){.pg-comp .quando{grid-template-columns:1fr}}
+/* ---------- para qual loja: um painel só, título de um lado e resposta do outro ---------- */
+.pg-comp .paraquem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:clamp(20px,4vw,64px);align-items:center;margin-top:clamp(24px,3vw,40px);padding:clamp(24px,5vw,64px);border-radius:28px;border:1px solid rgba(167,139,250,.5);background:radial-gradient(90% 120% at 100% 0%,rgba(167,139,250,.28),transparent 60%),linear-gradient(150deg,rgba(124,58,237,.34),rgba(124,58,237,.08));box-shadow:var(--sh),inset 0 1px 0 var(--hi)}
+.pg-comp .paraquem h2{margin:0}
+.pg-comp .paraquem p{font-size:clamp(17px,1.65vw,22px);line-height:1.62;color:var(--ink)}
+@media (max-width:860px){.pg-comp .paraquem{grid-template-columns:1fr}}
+
+/* no celular a data acompanha a letra miúda, centrada */
+@container (max-width:700px){.pg-comp .conferido{margin-top:8px;text-align:center;text-wrap:balance;letter-spacing:.02em}}
