@@ -206,11 +206,24 @@ const { spawnSync } = require('node:child_process');
 const MAIN = '6953f3d';
 const git = (...args) => spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 
-teste(`a base das páginas não redesenhadas = conteúdo do main ${MAIN}`, () => {
+// Trechos que o Léo trocou nesta branch em página ainda no desenho antigo: [do main, novo].
+const TEXTO_DO_LEO = {
+  // 07/12/2026: a lista de "30, 60 ou 90 dias" não é o que a tela mostra
+  'aura-ou-gestaoclick.html': [[
+    'A Aura lista quem não compra há 30, 60 ou 90 dias, dos que mais gastaram para os que menos, e chama cada um pelo WhatsApp da loja, com um clique.',
+    'A Aura mostra quem faz tempo que não compra, começando por quem comprava mais, com a mensagem pronta para você enviar pelo WhatsApp da loja.',
+  ]],
+};
+
+teste(`a base das páginas não redesenhadas = conteúdo do main ${MAIN}, fora os trechos do Léo`, () => {
   const tem = git('cat-file', '-e', MAIN + '^{commit}');
   if (tem.status !== 0) { console.log(`       (sem o commit ${MAIN} no histórico: pulado)`); return; }
   for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
     const main = P.paraBase(f, P.extrair(git('show', `${MAIN}:${f}`).stdout));
+    for (const [antes, depois] of TEXTO_DO_LEO[f] || []) {
+      assert.ok(main.texto.includes(antes), f + ': o trecho antigo não está no main');
+      main.texto = main.texto.replace(antes, depois);
+    }
     assert.deepEqual(P.lerBase(f), main, f + ': a base não é a do main');
   }
 });
