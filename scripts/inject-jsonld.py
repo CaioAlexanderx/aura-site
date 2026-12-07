@@ -204,6 +204,9 @@ def extract_faq(src):
     return items
 
 
+FUNCAO = ("sistema-de-crediario.html",)
+
+
 def build_graph(fname, src):
     canonical = get(r'<link rel="canonical" href="([^"]+)"', src) or SITE + "/" + fname.replace(".html", "")
     title = get(r"<title>(.*?)</title>", src)
@@ -222,8 +225,14 @@ def build_graph(fname, src):
     elif fname == "planos.html":
         graph.append(software())
 
+    # Paginas de funcao ja no texto novo (07/12/2026): nao sao um segmento, e o titulo
+    # "Sistema de crediario para loja: carne, ..." vira a migalha antes dos dois-pontos.
+    funcao = fname in FUNCAO
+    if funcao:
+        name = name.split(":")[0].strip()
+
     crumbs = [("Início", SITE + "/")]
-    if fname.startswith("sistema-") or fname in ("frente-de-caixa.html", "emissor-de-nfce.html"):
+    if not funcao and (fname.startswith("sistema-") or fname in ("frente-de-caixa.html", "emissor-de-nfce.html")):
         crumbs.append(("Segmentos", SITE + "/segmentos"))
     elif fname.startswith("aura-vs-"):
         crumbs.append(("Comparativo", SITE + "/comparativo"))

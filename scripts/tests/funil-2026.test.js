@@ -79,6 +79,19 @@ const PREFIXO = { 'index.html': 'home-', 'sistema-para-loja-de-roupas.html': 'ro
 for (const [slug, seg] of SEGMENTOS) PREFIXO[slug + '.html'] = seg + '-';
 const DE_SEGMENTO = Object.keys(PAGINAS).filter((f) => f !== 'index.html').map((f) => [f, PREFIXO[f].slice(0, -1)]);
 
+// Páginas só do plano Negócio (07/12/2026): um cartão de preço só.
+const SO_NEGOCIO = [['sistema-de-crediario.html', 'crediario']];
+PAGINAS['sistema-de-crediario.html'] = {
+  blocos: ['1-topo', '2-tela', '3-funcoes', 'n-numeros', '4-regras', '5-plano', '7-faq', '8-fecho'].map((b) => 'crediario-' + b),
+  comecar: '/comecar?ramo=varejo&de=sistema-de-crediario',
+  whatsapp: {
+    'crediario-1-whatsapp': 'Oi! Vim pela página de crediário do site da Aura e queria entender como funcionam o carnê e a cobrança.',
+    'crediario-8-whatsapp': 'Oi! Vim pela página de crediário do site da Aura e queria tirar uma dúvida antes de criar a conta.',
+    'crediario-whatsapp': 'Oi! Vim pela página de crediário do site da Aura e queria falar com alguém da equipe.',
+  },
+};
+PREFIXO['sistema-de-crediario.html'] = 'crediario-';
+
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
 // o menu e o rodapé vêm do js/chrome.js (iguais em 31 páginas): ficam fora das regras de botão
@@ -178,6 +191,21 @@ for (const [pag, seg] of DE_SEGMENTO) teste(`${seg}: "Quanto custa" com Essencia
   }
   assert.match(semTags(bloco), /O anual é cobrado mês a mês, sem fidelidade\./);
   assert.ok(bloco.includes('<a class="comp" href="/planos" data-texto="' + seg + '-5-link">Comparar os planos →</a>'), 'link de comparar os planos');
+});
+
+for (const [pag, pref] of SO_NEGOCIO) teste(`${pref}: "Quanto custa" só com o Negócio, preço do js/plans-data.js`, () => {
+  const ctx = { window: {} };
+  vm.runInNewContext(read('js/plans-data.js'), ctx);
+  const p = ctx.window.AURA_PLANS.negocio;
+  const br = (n) => 'R$ ' + (Number.isInteger(n) ? String(n) : n.toFixed(2).replace('.', ','));
+  const html = read(pag);
+  const ini = html.indexOf('id="' + pref + '-5-plano"');
+  const bloco = html.slice(ini, html.indexOf('</section>', ini));
+  assert.deepEqual([...bloco.matchAll(/data-plano="([a-z]+)"/g)].map((m) => m[1]), ['negocio']);
+  const preco = semTags(bloco.match(new RegExp('data-texto="' + pref + '-5-negocio-preco">([^]*?)</p>'))[1]);
+  assert.equal(preco, br(Math.round(p.price * (5 / 6) * 100) / 100) + '/mês no plano anual, ou ' + br(p.price) + ' no mensal');
+  assert.match(semTags(bloco), /O anual é cobrado mês a mês, sem fidelidade\./);
+  assert.ok(bloco.includes('<a class="comp" href="/planos" data-texto="' + pref + '-5-link">Comparar os planos →</a>'), 'link de comparar os planos');
 });
 
 teste('home: os dois preços do topo da seção de preço batem com o js/plans-data.js', () => {

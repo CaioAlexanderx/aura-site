@@ -131,7 +131,7 @@ def bloco_llms(p, d):
 DESTINOS = {
     "home": ("index.html", "home-numeros", lambda p, d: bloco_lista(p, d, "faixa")),
     "sobre": ("sobre.html", "sobre-4", lambda p, d: bloco_lista(p, d, "faixa")),
-    "crediario": ("sistema-de-crediario.html", "crediario-4", lambda p, d: bloco_lista(p, d, "crediario")),
+    "crediario": ("sistema-de-crediario.html", "crediario-n", lambda p, d: bloco_lista(p, d, "crediario")),
     "roupas": ("sistema-para-loja-de-roupas.html", "roupas-6", bloco_roupas),
     "llms": ("llms.txt", "", bloco_llms),
 }

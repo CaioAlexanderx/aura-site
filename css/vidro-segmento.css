@@ -173,6 +173,10 @@
 .planos .comp-l{grid-column:1 / -1}
 .planos .comp{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
 @media (max-width:860px){.planos .pc{grid-column:1 / -1}}
+/* plano único (só Negócio): o preço à esquerda, o que inclui à direita */
+.planos.um .pc{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(24px,4vw,64px);align-items:start}
+.planos.um .pc ul{margin-top:0}
+@media (max-width:860px){.planos.um .pc{grid-template-columns:1fr}.planos.um .pc ul{margin-top:22px}}
 
 /* =====================================================================
    6 · DIFERENCIAL (FUNIL, novo): honesto e sem nome de concorrente.
