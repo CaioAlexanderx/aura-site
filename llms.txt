@@ -24,11 +24,11 @@ Em 06/12/2026, as lojas da Aura tinham registrado R$ 1,7 milhão em vendas no Ca
 ## Principais funcionalidades
 
 - **PDV (frente de caixa)**: venda rápida com leitor de código de barras, atalhos de teclado, troca no caixa e registro do pagamento em dinheiro, Pix, cartão ou crediário. Roda no celular, tablet ou computador.
-- **Fiscal**: NFC-e direto do caixa em 1 clique com QR Code da SEFAZ; NF-e e NFS-e no mesmo sistema; sem módulo fiscal cobrado à parte. Apoio contábil guiado para MEI e Simples Nacional, cálculo de DAS-MEI.
+- **Fiscal**: NFC-e direto do caixa em 1 clique com QR Code da SEFAZ; NF-e e NFS-e no mesmo sistema; sem módulo fiscal cobrado à parte.
 - **Estoque**: grade de variantes (tamanho, cor, modelo, numeração, voltagem) com estoque por variante; entrada via XML do fornecedor; importação por CSV; etiquetas com código de barras.
 - **Troca e devolução no caixa**: saldo automático aplicado na venda nova, sem estorno manual.
 - **Crediário (fiado)**: carnê por cliente, limite de crédito, score, régua de cobrança que monta a mensagem de WhatsApp com valor, data e PIX.
-- **Financeiro**: contas a pagar e receber, conciliação bancária via OFX, DRE, fluxo de caixa projetado, categorização automática de despesas.
+- **Financeiro**: contas a pagar e receber, conciliação bancária via OFX, DRE, fluxo de caixa projetado.
 - **Clientes e CRM**: ranking por LTV, clientes em risco e perdidos, aniversariantes com cupom, avaliações pós-venda, reativação de clientes.
 - **Equipe**: cadastro, comissões automáticas, ranking de vendedores, folha de pagamento com holerite (INSS, IRRF, FGTS).
 - **Canais digitais**: loja online inclusa (Canal Digital), WhatsApp Business com templates, HUB Social (Instagram + WhatsApp em automação).

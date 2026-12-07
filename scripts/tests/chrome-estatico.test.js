@@ -108,7 +108,7 @@ const SEGMENTOS = [
 const linksComTexto = (html) => [...html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]*)<\/a>/g)].map((m) => [m[1], m[2].trim()]);
 
 teste('o HTML bruto dessas páginas traz os links do menu e do rodapé', () => {
-  const noRodape = ['/negocio', '/studio', '/planos', '/comparativo', '/erp-para-pequenas-empresas', '/sobre', '/privacidade', '/dpa', ...SEGMENTOS.map((s) => s[0])];
+  const noRodape = ['/negocio', '/studio', '/planos', '/comparativo', '/erp-para-pequenas-empresas', '/sobre', '/contato', '/privacidade', '/dpa', ...SEGMENTOS.map((s) => s[0])];
   for (const f of COMPARTILHADAS) {
     const html = read(f);
     const hNav = hrefs(blocos(html, 'nav')[0] || ''), hFoot = hrefs(blocos(html, 'footer')[0] || '');
@@ -116,9 +116,9 @@ teste('o HTML bruto dessas páginas traz os links do menu e do rodapé', () => {
     for (const h of noMenu) assert.ok(hNav.includes(h), f + ': menu sem ' + h);
     for (const h of ['/negocio', '/studio', '/#contato']) assert.ok(!hNav.includes(h), f + ': menu ainda leva a ' + h);
     assert.ok(!hFoot.includes('/#contato'), f + ': rodapé ainda leva a /#contato');
-    // 06/12/2026 (decisões do Caio): sem "Quero que me chamem" (/contato), sem a coluna "Verticais" e sem "Três produtos especialistas"
-    assert.ok(!hFoot.includes('/contato'), f + ': rodapé ainda leva a /contato');
+    // 06/12/2026 (decisões do Caio): link "Fale com a gente" para /contato (07/12), sem o texto "Quero que me chamem", sem a coluna "Verticais" e sem "Três produtos especialistas"
     assert.ok(!/Verticais|Quero que me chamem|Três produtos especialistas/.test(blocos(html, 'footer')[0] || ''), f + ': rodapé com texto que saiu');
+    assert.ok(linksComTexto(blocos(html, 'footer')[0] || '').some(([h, t]) => h === '/contato' && t === 'Fale com a gente'), f + ': rodapé sem o link Fale com a gente');
     for (const h of noRodape) assert.ok(hFoot.includes(h), f + ': rodapé sem ' + h);
   }
 });
