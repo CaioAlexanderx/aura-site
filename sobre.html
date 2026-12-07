@@ -16,163 +16,16 @@
 
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
-<link rel="stylesheet" href="/css/tokens.css?v=2">
-<link rel="stylesheet" href="/css/site.css?v=2">
-<link rel="stylesheet" href="/css/verticals.css?v=2">
-<style>
-  .sobre-hero {
-    padding: 160px 0 100px;
-    position: relative;
-    overflow: hidden;
-  }
-  .sobre-hero h1 {
-    font-family: var(--font-heading);
-    font-size: clamp(56px, 9vw, 140px);
-    line-height: 0.92;
-    letter-spacing: -0.04em;
-    font-weight: 400;
-    color: white;
-    margin: 0;
-  }
-  .sobre-hero h1 em { font-style: italic; color: #a78bfa; }
-
-  .sobre-manifest {
-    padding: 100px 0;
-    background: #f4f1ec;
-    position: relative;
-  }
-  .manifest-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.6fr;
-    gap: 80px;
-    align-items: start;
-  }
-  @media (max-width: 900px) { .manifest-grid { grid-template-columns: 1fr; gap: 32px; } }
-  .manifest-text p {
-    font-family: var(--font-heading);
-    font-size: 28px;
-    line-height: 1.4;
-    letter-spacing: -0.01em;
-    color: #1a1330;
-    font-weight: 400;
-    margin-bottom: 32px;
-  }
-  .manifest-text p em { color: #7c3aed; font-style: italic; }
-  .manifest-text p:last-child { margin-bottom: 0; }
-  .manifest-eyebrow {
-    position: sticky; top: 120px;
-  }
-
-  .pillars-section {
-    padding: 120px 0 140px;
-    background: #0B0B0B;
-    color: white;
-    position: relative;
-    overflow: hidden;
-  }
-  .pillars-list {
-    max-width: 1080px;
-    margin: 80px auto 0;
-    display: flex;
-    flex-direction: column;
-  }
-  .pillar-row {
-    display: grid;
-    grid-template-columns: 180px 1fr;
-    gap: 48px;
-    align-items: start;
-    padding: 56px 0;
-    border-top: 1px solid rgba(255,255,255,0.08);
-    position: relative;
-  }
-  .pillar-row:last-child { border-bottom: 1px solid rgba(255,255,255,0.08); }
-  @media (max-width: 768px) {
-    .pillar-row { grid-template-columns: 1fr; gap: 16px; padding: 40px 0; }
-  }
-  .pillar-num {
-    font-family: var(--font-heading);
-    font-style: italic;
-    font-size: clamp(80px, 10vw, 140px);
-    line-height: 0.85;
-    color: #a78bfa;
-    letter-spacing: -0.04em;
-    font-weight: 400;
-    transition: transform 0.6s var(--ease), color 0.4s ease;
-  }
-  .pillar-row:hover .pillar-num {
-    transform: translateX(8px);
-    color: #c4b5fd;
-  }
-  .pillar-body { padding-top: 12px; }
-  .pillar-body h3 {
-    font-family: var(--font-heading);
-    font-size: clamp(32px, 4vw, 44px);
-    font-weight: 400;
-    letter-spacing: -0.02em;
-    line-height: 1.05;
-    margin: 0 0 20px;
-    color: white;
-    max-width: 600px;
-  }
-  .pillar-body h3 em {
-    font-style: italic;
-    color: #c4b5fd;
-  }
-  .pillar-body p {
-    font-size: 17px;
-    line-height: 1.6;
-    color: rgba(230,225,255,0.82);
-    margin: 0;
-    max-width: 620px;
-  }
-
-  .nums-section {
-    padding: 80px 0;
-    background: linear-gradient(180deg, #0B0B0B, #150a26);
-    color: white;
-  }
-  .nums-grid {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 24px;
-    text-align: center;
-  }
-  @media (max-width: 768px) { .nums-grid { grid-template-columns: repeat(2, 1fr); } }
-  .num-cell .n {
-    font-family: var(--font-heading);
-    font-size: clamp(56px, 8vw, 96px);
-    line-height: 1;
-    letter-spacing: -0.04em;
-    color: #a78bfa;
-    font-weight: 400;
-  }
-  .num-cell .l {
-    font-family: var(--font-mono);
-    font-size: 11px;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: rgba(220,215,255,0.6);
-    margin-top: 8px;
-  }
-
-  .closing-section {
-    padding: 120px 0;
-    background: #0B0B0B;
-    color: white;
-    text-align: center;
-    position: relative;
-    overflow: hidden;
-  }
-  .closing-section h2 {
-    font-family: var(--font-heading);
-    font-size: clamp(56px, 8vw, 120px);
-    line-height: 0.95;
-    letter-spacing: -0.04em;
-    font-weight: 400;
-    margin: 0 0 24px;
-  }
-  .closing-section h2 em { font-style: italic; color: #a78bfa; }
-</style>
+<!--
+  /SOBRE na linguagem Vidro (mock de 06/12/2026). SÓ O VISUAL: o texto, os links, o título, a descrição
+  e o JSON-LD são os de antes (o Léo reescreve o texto depois). 5 blocos:
+    sobre-1-topo · sobre-2-manifesto · sobre-3-pilares · sobre-4-numeros · sobre-5-fecho
+  Cada título, parágrafo e botão tem data-texto. O ponto final violeta dos títulos do fecho é o do próprio texto.
+  A ordem dos links no HTML (WhatsApp, depois "Criar conta") é a de antes; a ordem na tela é CSS (order).
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-sobre.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -221,9 +74,17 @@
 }
 </script>
 <!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="Sobre">
+<body class="pg-seg pg-sobre" data-screen-label="Sobre">
 <!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
   <a href="/" class="brand">
@@ -252,121 +113,142 @@
 </nav>
 <!-- chrome:nav:end -->
 
-<!-- HERO -->
-<section class="section dark deep sobre-hero" data-screen-label="hero">
-  <div class="orbs">
-    <div class="orb violet" style="width: 700px; height: 700px; top: -100px; left: -200px;"></div>
-    <div class="orb indigo" style="width: 500px; height: 500px; top: 50%; right: -150px; opacity: 0.4;"></div>
-  </div>
-  <div class="grain"></div>
-  <div class="container">
-    <div style="max-width: 920px;" data-reveal>
-      <div class="eyebrow" style="margin-bottom: 32px;">Sobre · Aura</div>
-      <h1 data-typein>A tecnologia mora <em>no detalhe.</em></h1>
-      <p class="lead" style="margin-top: 32px; max-width: 680px;" data-reveal data-reveal-delay="2">
-        A Aura nasceu de uma convicção simples: software empresarial não precisa ser feio, lento e genérico. Cada negócio tem seu jeito — e a tecnologia tem que ter alma pra isso.
-      </p>
-    </div>
-  </div>
-</section>
-
-<!-- MANIFESTO -->
-<section class="sobre-manifest" data-screen-label="Manifesto">
-  <div class="container">
-    <div class="manifest-grid">
-      <div class="manifest-eyebrow" data-reveal>
-        <div class="eyebrow" style="color: #7c3aed; margin-bottom: 16px;">Manifesto</div>
-        <h2 class="h2" style="color: #1a1330; margin: 0;">O que move<br>a Aura.</h2>
-      </div>
-      <div class="manifest-text" data-reveal data-reveal-delay="1">
-        <p>A gente acredita que <em>operar um negócio não pode ser uma tortura.</em> Que planilha não substitui sistema. Que ERP de 2008 não cabe em 2026.</p>
-        <p>A gente acredita que <em>cada setor merece um produto pensado pra ele</em> — não um genérico maquiado. A loja quer cobrar o fiado sem perder o cliente. O ateliê quer aprovar a arte antes de produzir. A federação de Karatê quer controlar graduações. Cada um, do seu jeito.</p>
-        <p>A gente acredita que <em>tecnologia bonita é tecnologia que respeita.</em> Respeita o tempo de quem usa. Respeita o dinheiro que custa. Respeita a inteligência de quem confia.</p>
-        <p>Por isso a Aura é três. Mas é uma só.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- PILARES -->
-<section class="pillars-section" data-screen-label="Pilares">
-  <div class="orbs">
-    <div class="orb violet" style="width: 600px; height: 600px; top: 80px; right: -150px; opacity: 0.25;"></div>
-    <div class="orb violet" style="width: 400px; height: 400px; bottom: 100px; left: -120px; opacity: 0.18;"></div>
-  </div>
-  <div class="container">
-    <div class="text-center stack-md" style="max-width: 720px; margin: 0 auto;" data-reveal>
-      <div class="eyebrow center">Pilares</div>
-      <h2 class="h1">Três coisas que <em style="color:#a78bfa;">não negociamos</em>.</h2>
-    </div>
-    <div class="pillars-list">
-      <div class="pillar-row" data-reveal>
-        <div class="pillar-num">01</div>
-        <div class="pillar-body">
-          <h3>Especialização <em>real</em>.</h3>
-          <p>Cada vertical é construída com pessoas do setor. Lojista, dono de ateliê, sensei de dojô — eles desenham, a gente programa. Nada de feature genérica empurrada pra todo mundo.</p>
+<main>
+<!-- 1 · TOPO · escuro -->
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="sobre-1-topo" data-bloco="sobre-1-topo"><div class="vf">
+  <div class="site" id="site">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="hero sem-amostra">
+      <div class="txt">
+        <div class="marca">
+          <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+          <span class="nome" translate="no">Aura</span>
+          <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="etq" data-texto="sobre-1-rotulo"><i aria-hidden="true"></i>Sobre · Aura</p>
         </div>
+        <h1 data-texto="sobre-1-titulo">A tecnologia mora <em>no detalhe.</em></h1>
+        <p class="frase" data-texto="sobre-1-frase">A Aura nasceu de uma convicção simples: software empresarial não precisa ser feio, lento e genérico. Cada negócio tem seu jeito — e a tecnologia tem que ter alma pra isso.</p>
       </div>
-      <div class="pillar-row" data-reveal data-reveal-delay="1">
-        <div class="pillar-num">02</div>
-        <div class="pillar-body">
-          <h3>Identidade <em>sentida</em>.</h3>
-          <p>Cada Aura tem paleta, tom de voz, mood, micro-interações próprias. Não é skin trocada — é produto inteiro pensado pra quem usa, pra que a ferramenta encaixe na rotina sem atrito.</p>
-        </div>
-      </div>
-      <div class="pillar-row" data-reveal data-reveal-delay="2">
-        <div class="pillar-num">03</div>
-        <div class="pillar-body">
-          <h3>Plataforma <em>única</em>.</h3>
-          <p>Atrás dos três produtos, uma única plataforma: financeiro, fiscal, infraestrutura compartilhada. Você cresce, troca, escala — sem migrar de sistema, sem perder histórico, sem retreinar time.</p>
-        </div>
+    </div>
+  </div>
+</div></section>
+
+<!-- 2 · MANIFESTO · claro -->
+<section class="sec vis" data-tone="light" data-eff="light" id="sobre-2-manifesto" data-bloco="sobre-2-manifesto">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g como">
+      <header class="cap">
+        <p class="eb" data-texto="sobre-2-rotulo">Manifesto</p>
+        <h2 class="rv" data-texto="sobre-2-titulo">O que move<br>a Aura.</h2>
+      </header>
+      <div class="manif">
+        <p class="rv" data-texto="sobre-2-p1">A gente acredita que <em>operar um negócio não pode ser uma tortura.</em> Que planilha não substitui sistema. Que ERP de 2008 não cabe em 2026.</p>
+        <p class="rv" data-texto="sobre-2-p2">A gente acredita que <em>cada setor merece um produto pensado pra ele</em> — não um genérico maquiado. A loja quer cobrar o fiado sem perder o cliente. O ateliê quer aprovar a arte antes de produzir. A federação de Karatê quer controlar graduações. Cada um, do seu jeito.</p>
+        <p class="rv" data-texto="sobre-2-p3">A gente acredita que <em>tecnologia bonita é tecnologia que respeita.</em> Respeita o tempo de quem usa. Respeita o dinheiro que custa. Respeita a inteligência de quem confia.</p>
+        <p class="rv" data-texto="sobre-2-p4">Por isso a Aura é três. Mas é uma só.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- NUMBERS -->
-<section class="nums-section" data-screen-label="Números">
-  <div class="container">
-    <div class="nums-grid">
-      <div class="num-cell" data-reveal>
-        <div class="n">3</div>
-        <div class="l">Produtos especialistas</div>
-      </div>
-      <div class="num-cell" data-reveal data-reveal-delay="1">
-        <div class="n">100%</div>
-        <div class="l">Feita no Brasil</div>
-      </div>
-      <div class="num-cell" data-reveal data-reveal-delay="2">
-        <div class="n">0</div>
-        <div class="l">Fidelidade · multas</div>
-      </div>
-      <div class="num-cell" data-reveal data-reveal-delay="3">
-        <div class="n">15 dias</div>
-        <div class="l">de teste grátis, sem cartão</div>
-      </div>
+<!-- 3 · PILARES · escuro -->
+<section class="sec atv vis" data-tone="dark" data-eff="dark" id="sobre-3-pilares" data-bloco="sobre-3-pilares">
+  <i class="luzf" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g como">
+      <header class="cap">
+        <p class="eb" data-texto="sobre-3-rotulo">Pilares</p>
+        <h2 class="rv" data-texto="sobre-3-titulo">Três coisas que <em>não negociamos</em>.</h2>
+      </header>
+      <ol class="fio">
+        <li>
+          <span class="conta" data-n="01">01</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="sobre-3-1-titulo">Especialização <em>real</em>.</h3>
+            <p data-texto="sobre-3-1-texto">Cada vertical é construída com pessoas do setor. Lojista, dono de ateliê, sensei de dojô — eles desenham, a gente programa. Nada de feature genérica empurrada pra todo mundo.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="02">02</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="sobre-3-2-titulo">Identidade <em>sentida</em>.</h3>
+            <p data-texto="sobre-3-2-texto">Cada Aura tem paleta, tom de voz, mood, micro-interações próprias. Não é skin trocada — é produto inteiro pensado pra quem usa, pra que a ferramenta encaixe na rotina sem atrito.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="03">03</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="sobre-3-3-titulo">Plataforma <em>única</em>.</h3>
+            <p data-texto="sobre-3-3-texto">Atrás dos três produtos, uma única plataforma: financeiro, fiscal, infraestrutura compartilhada. Você cresce, troca, escala — sem migrar de sistema, sem perder histórico, sem retreinar time.</p>
+          </div>
+        </li>
+      </ol>
     </div>
   </div>
 </section>
 
-<!-- CLOSING -->
-<section class="closing-section" data-screen-label="CTA Final">
-  <div class="orbs">
-    <div class="orb violet" style="width: 600px; height: 600px; top: -100px; left: 50%; transform: translateX(-50%);"></div>
-  </div>
-  <div class="container">
-    <div data-reveal>
-      <h2>Bora <em>começar?</em></h2>
-      <p class="lead" style="max-width: 540px; margin: 0 auto 40px;">Sem fidelidade, sem letras miúdas. Falamos com você pra entender seu negócio antes de qualquer coisa.</p>
-      <div class="row" style="justify-content: center;">
-        <a href="https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">Falar no WhatsApp <span class="arrow">→</span></a>
-        <a href="/comecar" class="btn btn-outline btn-lg">Criar conta grátis</a>
-      </div>
+<!-- 4 · NÚMEROS · claro -->
+<section class="sec vis" data-tone="light" data-eff="light" id="sobre-4-numeros" data-bloco="sobre-4-numeros">
+  <i class="luz e" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="nums">
+      <div class="num rv"><div class="n" data-texto="sobre-4-1-numero">3</div><div class="l" data-texto="sobre-4-1-rotulo">Produtos especialistas</div></div>
+      <div class="num rv"><div class="n" data-texto="sobre-4-2-numero">100%</div><div class="l" data-texto="sobre-4-2-rotulo">Feita no Brasil</div></div>
+      <div class="num rv"><div class="n" data-texto="sobre-4-3-numero">0</div><div class="l" data-texto="sobre-4-3-rotulo">Fidelidade · multas</div></div>
+      <div class="num rv"><div class="n" data-texto="sobre-4-4-numero">15 dias</div><div class="l" data-texto="sobre-4-4-rotulo">de teste grátis, sem cartão</div></div>
     </div>
-    <p style="margin: 56px auto 0; font-size: 13px; line-height: 1.6; color: rgba(220,215,255,0.55);">AURA LTDA, CNPJ 66.088.450/0001-96. Marca: Aura. Tecnologia para Negócios.</p>
   </div>
 </section>
 
+<!-- 5 · FECHO · escuro: os dois botões e o rodapé -->
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="sobre-5-fecho" data-bloco="sobre-5-fecho">
+  <div class="wrap">
+    <div class="chegada">
+      <i class="fiof" aria-hidden="true"></i>
+      <div class="logo logo-fecho" aria-hidden="true">
+        <div class="rg r1" style="--d:.3s"></div><div class="rg r2" style="--d:.38s"></div><div class="rg r3" style="--d:.46s"></div>
+        <div class="orb"><span></span></div>
+        <svg class="orb2" viewBox="0 0 120 120">
+          <defs>
+            <radialGradient id="lf-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+            <linearGradient id="lf-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="lf-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+            <radialGradient id="lf-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#lf-sph)"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="url(#lf-rimg)" stroke-width="2"/>
+          <g class="as-arc as-a1"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a2"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a3"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a4"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g>
+          <g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#lf-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g>
+        </svg>
+      </div>
+      <div class="fecho" id="fecho">
+        <h2 data-texto="sobre-5-titulo">Bora <em>começar?</em></h2>
+        <p class="sub" data-texto="sobre-5-texto">Sem fidelidade, sem letras miúdas. Falamos com você pra entender seu negócio antes de qualquer coisa.</p>
+        <div class="stage"><div class="ctas">
+          <a class="lnk" href="https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura" target="_blank" rel="noopener" data-texto="sobre-5-whatsapp">Falar no WhatsApp <span class="ic"><span class="arrow">→</span></span></a>
+          <a class="btn1" href="/comecar" data-texto="sobre-5-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+        </div></div>
+        <p class="cnpj" data-texto="sobre-5-empresa">AURA LTDA, CNPJ 66.088.450/0001-96. Marca: Aura. Tecnologia para Negócios.</p>
+      </div>
+    </div>
 <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
@@ -409,9 +291,14 @@
   </div>
 </footer>
 <!-- chrome:footer:end -->
-<div data-mount="wa"></div>
-<script src="/js/chrome.js"></script>
-<script src="/js/site.js"></script>
+  </div>
+</section>
+</main>
+
+<!-- WhatsApp do canto, com a origem no texto da mensagem -->
+<a class="wa" target="_blank" rel="noopener" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20sobre%20a%20Aura%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="sobre-whatsapp" aria-label="Chamar no WhatsApp"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+
+<script src="/js/vidro.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

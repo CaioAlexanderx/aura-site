@@ -83,12 +83,14 @@ const REDESENHADAS = [
   'planos.html',
   // 06/12/2026: /comecar, só o visual (campos, passos e js/comecar.js iguais); ganhou o nome "Aura." e a bolha do WhatsApp
   'comecar.html',
+  // 06/12/2026: /sobre, só o visual (texto de hoje; o Léo reescreve depois); ganhou o nome "Aura." e a bolha do WhatsApp
+  'sobre.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 12);
-  assert.equal(new Set(REDESENHADAS).size, 12);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 13);
+  assert.equal(new Set(REDESENHADAS).size, 13);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -138,6 +140,15 @@ teste('comecar.html: só o nome "Aura", a bolha do WhatsApp e as exceções decl
   assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
 });
 
+// /sobre (06/12/2026): só o visual. O texto, os links, o título e o JSON-LD são os do main;
+// o topo ganhou o nome "Aura." ao lado do orbe e a página, a bolha do WhatsApp.
+teste('sobre.html: só o nome "Aura" e a bolha do WhatsApp diferem da base do main', () => {
+  const r = P.comparar(P.lerBase('sobre.html'), P.extrairArquivo('sobre.html'));
+  const problemas = r.problemas.filter((p) => !/entrou "Aura"/.test(p) && !/^href\[\d+\]: era undefined, está "https:\/\/wa\.me\/5511956305269\?text=Oi!%20Vim%20pela%20p%C3%A1gina%20sobre%20a%20Aura/.test(p));
+  assert.deepEqual(problemas, []);
+  assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
+});
+
 // ───────────── a base é a do main ─────────────
 // A base das páginas não redesenhadas é o conteúdo da origin/main no commit
 // MAIN (merge de 05/12/2026: #53, campanha vencida, e #54, teste de 15 dias).
@@ -177,7 +188,7 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
     // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro
-    if (f !== 'planos.html' && f !== 'comecar.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
+    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });
