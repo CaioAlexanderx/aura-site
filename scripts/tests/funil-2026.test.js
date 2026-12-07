@@ -33,7 +33,7 @@ const PAGINAS = {
     whatsapp: { 'home-whatsapp': 'Oi! Vim pela página inicial do site da Aura e queria conhecer o sistema.' },
   },
   'sistema-para-loja-de-roupas.html': {
-    blocos: ['roupas-1-topo', 'roupas-2-tela', 'roupas-3-funcoes', 'roupas-4-ativacao', 'roupas-5-plano', 'roupas-6-diferencial', 'roupas-7-faq', 'roupas-8-fecho'],
+    blocos: ['roupas-1-topo', 'roupas-2-tela', 'roupas-3-funcoes', 'roupas-wa', 'roupas-4-ativacao', 'roupas-5-plano', 'roupas-6-diferencial', 'roupas-7-faq', 'roupas-8-fecho'],
     comecar: '/comecar?ramo=varejo&de=sistema-para-loja-de-roupas',
     whatsapp: {
       'roupas-1-whatsapp': 'Oi! Vim pela página de lojas de roupas do site da Aura e queria entender como funciona a grade.',
