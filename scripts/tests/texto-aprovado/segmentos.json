@@ -1,0 +1,79 @@
+{
+ "pagina": "segmentos.html",
+ "meta": {
+  "title": "Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura",
+  "description": "Sistema de gestão por ramo: loja de roupas, calçados, material de construção, papelaria, celular e assistência, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida — grade, troca, fiado, orçamento, ordem de serviço.",
+  "canonical": "https://www.getaura.com.br/segmentos",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura",
+  "og:description": "Sistema de gestão por ramo: roupas, calçados, construção, papelaria, celular, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida.",
+  "og:url": "https://www.getaura.com.br/segmentos",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/segmentos#webpage",
+     "url": "https://www.getaura.com.br/segmentos",
+     "name": "Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura",
+     "description": "Sistema de gestão por ramo: loja de roupas, calçados, material de construção, papelaria, celular e assistência, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida — grade, troca, fiado, orçamento, ordem de serviço.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/segmentos#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/segmentos#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Sistema por ramo",
+       "item": "https://www.getaura.com.br/segmentos"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Segmentos Feito para o seu tipo de negócio. Cada ramo tem sua dor — grade, troca, fiado, orçamento, ordem de serviço. Veja a Aura configurada pro seu. 01Loja de roupasGrade de tamanho e cor, troca no caixa e o fiado das clientes.→ 02Loja de calçadosGrade por número e cor, troca de número e crediário.→ 03Perfumaria e cosméticosEstoque por cor e tom, e o relatório do que mais sai e do que está parado.→ 04Semijoias e bijuteriaVenda condicional, estoque por cor e etiqueta com código de barras.→ 05ÓticaReceituário, esteira do laboratório e a mensagem de óculos prontos para você enviar pelo WhatsApp.→ 06Material de construçãoOrçamento que vai para o caixa, venda por metro e quilo, controle de entregas.→ 07Celular e assistênciaOrdem de serviço do conserto, PDV e estoque de acessórios.→ 08PapelariaEstoque com código de barras, entrada pela nota do fornecedor e etiquetas em massa.→ 09Gráfica e personalizadosNova no NegócioOrçamento com prévia da arte, fila de produção e loja online com personalizador.→ 10AutopeçasA peça aparece pelo nome, pelo código ou pelo leitor.→ Não encontrou seu segmento? Fale com a equipe — podemos adaptar a Aura para o seu tipo de negócio. Falar com a equipe Por recurso: Frente de caixa (PDV) · Emissor de NFC-e",
+ "hrefs": [
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-loja-de-perfumaria",
+  "/sistema-para-loja-de-semijoias",
+  "/sistema-para-otica",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-loja-de-celular",
+  "/sistema-para-papelaria",
+  "/graficas-e-personalizados",
+  "/sistema-para-autopecas",
+  "/contato",
+  "/frente-de-caixa",
+  "/emissor-de-nfce",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20segmentos%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}

@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura</title>
-  <meta name="description" content="Sistema de gestão por ramo: loja de roupas, calçados, material de construção, papelaria, celular e assistência, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida — grade, troca, fiado, orçamento, ordem de serviço.">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema por ramo — roupas, calçados, construção, ótica e mais | Aura</title>
+<meta name="description" content="Sistema de gestão por ramo: loja de roupas, calçados, material de construção, papelaria, celular e assistência, autopeças, semijoias, perfumaria e ótica. Cada ramo com a sua dor resolvida — grade, troca, fiado, orçamento, ordem de serviço.">
 <link rel="canonical" href="https://www.getaura.com.br/segmentos">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aura">
@@ -16,48 +16,15 @@
 
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
-<link rel="stylesheet" href="/css/tokens.css?v=2">
-<link rel="stylesheet" href="/css/site.css?v=2">
-<style>
-  .pg-hero { padding-top: 140px; padding-bottom: 80px; }
-  .pg-head { max-width: 760px; margin: 0 auto; text-align: center; }
-  .pg-head .lead { margin: 0 auto; }
-  .pg-head h1 em { font-style: italic; color: #a78bfa; }
-  .pg-sec-head { max-width: 640px; margin: 0 auto 40px; text-align: center; }
-  .pg-sec-head .eyebrow { justify-content: center; }
-  .pg-sec-head .lead { margin: 0 auto; }
-
-  .seg-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
-  .seg-full-card { background: var(--section-card); border: 1px solid var(--section-border); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; align-items: flex-start; transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease); }
-  .seg-full-card.highlighted { border-color: rgba(167,139,250,0.55); box-shadow: 0 0 40px rgba(124,58,237,0.18); }
-  .seg-full-card[data-reveal]:hover { border-color: rgba(167,139,250,0.55); transform: translateY(-4px); box-shadow: 0 16px 40px rgba(124,58,237,0.22); }
-  .seg-full-card .icon { font-size: 40px; line-height: 1; margin-bottom: 16px; }
-  .seg-full-card h3 { margin-bottom: 8px; }
-  .seg-full-card .desc { margin-bottom: 16px; }
-  .seg-full-card ul { list-style: none; padding: 0; margin: 0 0 24px; flex: 1; }
-  .seg-full-card ul li { display: flex; align-items: flex-start; gap: 8px; font-size: 13px; line-height: 1.45; color: var(--section-ink-2); padding: 5px 0; }
-  .seg-full-card ul li::before { content: '✓'; color: var(--green); font-weight: 600; }
-  .plano-req { font-family: var(--font-mono); font-size: 11px; line-height: 1.4; color: var(--violet-3); background: var(--violet-wash); padding: 5px 12px; border-radius: 999px; display: inline-block; margin-bottom: 12px; }
-  .destaque-badge { font-family: var(--font-body); font-size: 11px; font-weight: 600; color: #fff; background: linear-gradient(135deg, #7c3aed, #6d28d9); padding: 4px 10px; border-radius: 999px; display: inline-block; margin-left: 8px; vertical-align: middle; letter-spacing: 0; }
-
-  .seg-ramos { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; max-width: 1100px; margin: 0 auto; }
-  .seg-ramo { display: block; background: var(--section-card); border: 1px solid var(--section-border); border-radius: 16px; padding: 18px 20px; text-decoration: none; color: inherit; transition: border-color 0.25s var(--ease), transform 0.25s var(--ease), box-shadow 0.25s var(--ease); }
-  .seg-ramo:hover { border-color: rgba(124,58,237,0.55); box-shadow: 0 12px 28px rgba(124,58,237,0.14); }
-  .seg-ramo[data-reveal]:hover { transform: translateY(-3px); }
-  .seg-ramo b { font-family: var(--font-heading); font-weight: 400; font-size: 20px; display: block; margin-bottom: 4px; color: var(--section-ink); }
-  .seg-ramo span { font-size: 14px; color: var(--section-ink-2); line-height: 1.5; }
-  .seg-recursos { text-align: center; margin-top: 24px; color: var(--section-ink-2); font-size: 14px; }
-  .seg-recursos a { color: var(--violet-deep); font-weight: 600; }
-
-  .pg-cta { max-width: 640px; margin: 0 auto; text-align: center; align-items: center; }
-  .pg-cta .lead { margin: 0 auto; }
-
-  @media (max-width: 880px) { .seg-grid { grid-template-columns: 1fr; } }
-  @media (max-width: 600px) {
-    .pg-hero { padding-top: 104px; padding-bottom: 56px; }
-    .seg-full-card { padding: 24px; }
-  }
-</style>
+<!--
+  /SEGMENTOS no desenho Vidro (07/12/2026). Índice dos ramos, sem tela do app.
+  Blocos: segmentos-1-ramos · segmentos-2-rodape
+  Cada cartão repete, palavra por palavra, o cartão do mesmo ramo na home (o teste confere):
+  mudou o texto lá, mude aqui. Autopeças não está na home e usa a frase da própria página.
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-segmentos.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -106,9 +73,17 @@
 }
 </script>
 <!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="Segmentos">
+<body class="pg-seg pg-segmentos" data-screen-label="Segmentos">
 <!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
   <a href="/" class="brand">
@@ -139,69 +114,39 @@
 </nav>
 <!-- chrome:nav:end -->
 
-<section class="section dark deep pg-hero" data-screen-label="Segmentos">
-  <div class="orbs">
-    <div class="orb violet" style="width: 600px; height: 600px; top: -120px; right: -160px;"></div>
-    <div class="orb indigo" style="width: 420px; height: 420px; bottom: -80px; left: -140px; opacity: 0.35;"></div>
-  </div>
-  <div class="grain"></div>
-  <div class="container">
-    <div class="pg-head stack-md" data-reveal>
-      <div class="eyebrow center">Segmentos</div>
-      <h1 class="h1">Feito para o seu<br><em>tipo de negócio.</em></h1>
-      <p class="lead">Módulos específicos que se adaptam ao que você faz. Varejo já vem completo no Essencial. As especializações (Studio e Dojô) já vêm incluídas nos planos Negócio e Expansão — sem custo à parte.</p>
-    </div>
-  </div>
-</section>
-
-<section class="section dark" data-screen-label="Verticais" style="padding-top: 0;">
-  <div class="container">
-    <div class="seg-grid">
-      <div class="seg-full-card highlighted" data-reveal data-reveal-delay="1"><div class="icon">🛍️</div><h3 class="h3">Aura Negócio<span class="destaque-badge">Carro-chefe</span></h3><span class="plano-req">Incluso desde o Essencial · a partir de R$ 74,17/mês no anual (R$ 89 no mensal)</span><p class="body desc">Operação completa pra loja física e online. PDV com NFC-e, crediário próprio, troca de mercadoria, multi-CNPJ e curva ABC — sem precisar amarrar 5 sistemas.</p><ul><li>PDV com NFC-e em 1 clique</li><li>Crediário próprio sem maquininha (semanal/quinzenal/mensal)</li><li>Troca de mercadoria com saldo automático</li><li>Multi-pagamento na mesma venda (Pix + cartão + dinheiro)</li><li>Estoque com código de barras + curva ABC automática</li><li>Variantes (tamanho, cor, modelo)</li><li>Importação DANFE XML do fornecedor</li><li>Multi-CNPJ consolidado (matriz + filiais)</li><li>Etiquetas customizadas 33×21mm</li></ul><a href="/negocio" class="btn btn-primary btn-sm">Ver Aura Negócio →</a></div>
-      <div class="seg-full-card" data-reveal data-reveal-delay="2"><div class="icon">🎨</div><h3 class="h3">Aura Studio</h3><span class="plano-req">Incluída no Negócio e Expansão</span><p class="body desc">Para ateliês de customização, gráficas e personalização: configurador, aprovação de arte e produção em kanban.</p><ul><li>Configurador de produto (texto, cor, imagem)</li><li>Aprovação de arte por WhatsApp</li><li>KDS de produção em kanban</li><li>Orçamentos, insumos e loja digital</li></ul><a href="/studio" class="btn btn-ghost btn-sm">Ver Aura Studio →</a></div>
-      <div class="seg-full-card" data-reveal data-reveal-delay="1"><div class="icon">🥋</div><h3 class="h3">Aura Dojô<span class="destaque-badge" style="background:#b8463a">Karatê · FPKT</span></h3><span class="plano-req">Incluída no Negócio e Expansão</span><p class="body desc">Federações e academias de artes marciais. Aura Karate é parceira oficial da FPKT (JKA em breve).</p><ul><li>Praticantes e graduações (kyu/dan)</li><li>Eventos e exames de faixa</li><li>Certificados digitais de graduação</li><li>Anuidades e mensalidades com PIX</li><li>Inadimplência, financeiro e dojôs filiados</li></ul><a href="/dojo" class="btn btn-ghost btn-sm">Ver Aura Dojô →</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="section light" data-screen-label="Por ramo">
-  <div class="container">
-    <div class="pg-sec-head stack-md" data-reveal>
-      <div class="eyebrow center">Por ramo</div>
-      <h2 class="h2">A Aura no balcão do seu ramo</h2>
-      <p class="lead">Cada ramo tem sua dor — grade, troca, fiado, orçamento, ordem de serviço. Veja a Aura configurada pro seu.</p>
-    </div>
-    <div class="seg-ramos">
-      <a class="seg-ramo" href="/sistema-para-loja-de-roupas" data-reveal data-reveal-delay="1"><b>Loja de roupas</b><span>Grade de tamanho e cor, troca no caixa e fiado da freguesia.</span></a>
-      <a class="seg-ramo" href="/sistema-para-loja-de-calcados" data-reveal data-reveal-delay="2"><b>Loja de calçados</b><span>Grade por número e modelo, troca de número e crediário.</span></a>
-      <a class="seg-ramo" href="/sistema-para-loja-de-material-de-construcao" data-reveal data-reveal-delay="3"><b>Material de construção</b><span>Orçamento que vira venda, estoque item a item e conta de obra.</span></a>
-      <a class="seg-ramo" href="/sistema-para-papelaria" data-reveal data-reveal-delay="1"><b>Papelaria</b><span>Orçamento de lista escolar, estoque e fiado de convênio.</span></a>
-      <a class="seg-ramo" href="/sistema-para-loja-de-celular" data-reveal data-reveal-delay="2"><b>Celular &amp; assistência</b><span>Ordem de serviço do conserto, PDV e estoque de acessórios.</span></a>
-      <a class="seg-ramo" href="/sistema-para-autopecas" data-reveal data-reveal-delay="3"><b>Autopeças</b><span>Estoque-catálogo na loja virtual e conta de oficina.</span></a>
-      <a class="seg-ramo" href="/sistema-para-loja-de-semijoias" data-reveal data-reveal-delay="1"><b>Semijoias &amp; bijuteria</b><span>Estoque por modelo, cor e banho, parcelado e loja virtual.</span></a>
-      <a class="seg-ramo" href="/sistema-para-loja-de-perfumaria" data-reveal data-reveal-delay="2"><b>Perfumaria &amp; cosméticos</b><span>Estoque por marca e linha, fiado e catálogo na loja virtual.</span></a>
-      <a class="seg-ramo" href="/sistema-para-otica" data-reveal data-reveal-delay="3"><b>Ótica</b><span>Receituário, esteira do laboratório na OS, sinal na abertura e aviso de óculos prontos no WhatsApp.</span></a>
-    </div>
-    <p class="seg-recursos" data-reveal>Por recurso: <a href="/frente-de-caixa">Frente de caixa (PDV)</a> &nbsp;·&nbsp; <a href="/emissor-de-nfce">Emissor de NFC-e</a></p>
+<main>
+<section class="sec vis" data-tone="dark" data-eff="dark" id="segmentos-1-ramos" data-bloco="segmentos-1-ramos">
+  <div class="bgfx" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+  <div class="wrap">
+    <header class="topo">
+      <p class="eb" data-texto="segmentos-1-rotulo">Segmentos</p>
+      <h1 data-texto="segmentos-1-titulo">Feito para o <em>seu tipo de negócio.</em></h1>
+      <p class="lead" data-texto="segmentos-1-texto">Cada ramo tem sua dor — grade, troca, fiado, orçamento, ordem de serviço. Veja a Aura configurada pro seu.</p>
+    </header>
+    <ul class="segs">
+      <li><a class="ramo glass" href="/sistema-para-loja-de-roupas"><span class="no">01</span><span class="nm" data-texto="segmentos-roupas-nome">Loja de roupas</span><span class="de" data-texto="segmentos-roupas-texto">Grade de tamanho e cor, troca no caixa e o fiado das clientes.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-loja-de-calcados"><span class="no">02</span><span class="nm" data-texto="segmentos-calcados-nome">Loja de calçados</span><span class="de" data-texto="segmentos-calcados-texto">Grade por número e cor, troca de número e crediário.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-loja-de-perfumaria"><span class="no">03</span><span class="nm" data-texto="segmentos-perfumaria-nome">Perfumaria e cosméticos</span><span class="de" data-texto="segmentos-perfumaria-texto">Estoque por cor e tom, e o relatório do que mais sai e do que está parado.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-loja-de-semijoias"><span class="no">04</span><span class="nm" data-texto="segmentos-semijoias-nome">Semijoias e bijuteria</span><span class="de" data-texto="segmentos-semijoias-texto">Venda condicional, estoque por cor e etiqueta com código de barras.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-otica"><span class="no">05</span><span class="nm" data-texto="segmentos-otica-nome">Ótica</span><span class="de" data-texto="segmentos-otica-texto">Receituário, esteira do laboratório e a mensagem de óculos prontos para você enviar pelo WhatsApp.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-loja-de-material-de-construcao"><span class="no">06</span><span class="nm" data-texto="segmentos-matcon-nome">Material de construção</span><span class="de" data-texto="segmentos-matcon-texto">Orçamento que vai para o caixa, venda por metro e quilo, controle de entregas.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-loja-de-celular"><span class="no">07</span><span class="nm" data-texto="segmentos-celular-nome">Celular e assistência</span><span class="de" data-texto="segmentos-celular-texto">Ordem de serviço do conserto, PDV e estoque de acessórios.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-papelaria"><span class="no">08</span><span class="nm" data-texto="segmentos-papelaria-nome">Papelaria</span><span class="de" data-texto="segmentos-papelaria-texto">Estoque com código de barras, entrada pela nota do fornecedor e etiquetas em massa.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/graficas-e-personalizados"><span class="no">09</span><span class="nm" data-texto="segmentos-studio-nome">Gráfica e personalizados<span class="tg">Nova no Negócio</span></span><span class="de" data-texto="segmentos-studio-texto">Orçamento com prévia da arte, fila de produção e loja online com personalizador.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="ramo glass" href="/sistema-para-autopecas"><span class="no">10</span><span class="nm" data-texto="segmentos-autopecas-nome">Autopeças</span><span class="de" data-texto="segmentos-autopecas-texto">A peça aparece pelo nome, pelo código ou pelo leitor.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li class="outro"><div class="glass">
+        <h2 data-texto="segmentos-outro-titulo">Não encontrou seu segmento?</h2>
+        <p data-texto="segmentos-outro-texto">Fale com a equipe — podemos adaptar a Aura para o seu tipo de negócio.</p>
+        <a class="btn1" href="/contato" data-texto="segmentos-outro-botao">Falar com a equipe<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+      </div></li>
+    </ul>
+    <p class="recursos" data-texto="segmentos-1-recursos">Por recurso: <a href="/frente-de-caixa">Frente de caixa (PDV)</a> <span aria-hidden="true">·</span> <a href="/emissor-de-nfce">Emissor de NFC-e</a></p>
   </div>
 </section>
 
-<section class="section dark deep" data-screen-label="Falar com a equipe">
-  <div class="orbs">
-    <div class="orb violet" style="width: 600px; height: 600px; top: -120px; right: -160px;"></div>
-    <div class="orb indigo" style="width: 420px; height: 420px; bottom: -80px; left: -140px; opacity: 0.35;"></div>
-  </div>
-  <div class="grain"></div>
-  <div class="container">
-    <div class="pg-cta stack-md" data-reveal>
-      <h2 class="h2">Não encontrou seu segmento?</h2>
-      <p class="lead">Fale com a equipe — podemos adaptar a Aura para o seu tipo de negócio.</p>
-      <div><a href="/contato" class="btn btn-primary btn-lg">Falar com a equipe</a></div>
-    </div>
-  </div>
-</section>
-
-<!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="segmentos-2-rodape" data-bloco="segmentos-2-rodape">
+  <div class="wrap">
+    <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
@@ -239,9 +184,13 @@
   </div>
 </footer>
 <!-- chrome:footer:end -->
-<div data-mount="wa"></div>
-<script src="/js/chrome.js"></script>
-<script src="/js/site.js"></script>
+  </div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20segmentos%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="segmentos-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+
+<script src="js/vidro.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

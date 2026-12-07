@@ -93,12 +93,14 @@ const REDESENHADAS = [
   'graficas-e-personalizados.html',
   // 07/12/2026: página nova, texto do Léo travado em texto-aprovado/whatsapp-para-lojas.json
   'whatsapp-para-lojas.html',
+  // 07/12/2026: /segmentos, índice dos ramos com o texto dos cartões da home (travado em texto-aprovado/segmentos.json)
+  'segmentos.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 17);
-  assert.equal(new Set(REDESENHADAS).size, 17);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 18);
+  assert.equal(new Set(REDESENHADAS).size, 18);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -252,6 +254,30 @@ teste('whatsapp-para-lojas.html: texto igual ao aprovado, sem prometer envio soz
   for (const proibido of [/autom[áa]tic/i, /rob[ôo]/i, /\bMeta\b/, /template/i, /janela de 24/i, /\bAPI\b/, /em fase de teste/i]) assert.ok(!proibido.test(visivel), String(proibido));
 });
 
+// /segmentos (07/12/2026). Para regravar o texto aprovado, como nas de cima, trocando o nome do arquivo.
+teste('segmentos.html: texto igual ao aprovado, só ramos (sem Studio, Dojô, verticais ou três produtos)', () => {
+  const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/segmentos.json'), 'utf8'));
+  const r = P.comparar(aprovado, P.extrairArquivo('segmentos.html'));
+  assert.deepEqual(r.problemas, []);
+  assert.equal(r.palavras, 0);
+  const visivel = aprovado.texto + ' ' + JSON.stringify(aprovado.meta) + ' ' + JSON.stringify(aprovado.jsonld);
+  for (const proibido of [/Aura Studio/i, /Aura Neg[óo]cio/i, /Doj[ôo]/i, /vertica/i, /tr[êe]s produtos/i]) assert.ok(!proibido.test(visivel), String(proibido));
+});
+
+teste('segmentos.html: cada cartão repete o texto do mesmo cartão na home, e todo ramo tem o seu', () => {
+  const home = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+  const html = fs.readFileSync(path.join(ROOT, 'segmentos.html'), 'utf8');
+  const cartoes = (h) => new Map([...h.matchAll(/<a class="(?:seg|ramo) glass" href="([^"]+)">([^]*?)<\/a>/g)]
+    .map((m) => [m[1], m[2].replace(/data-texto="[^"]*"/g, '').replace(/<span class="no">\d+<\/span>/, '')]));
+  const daHome = cartoes(home.slice(home.indexOf('id="home-segmentos"')));
+  const daPagina = cartoes(html);
+  assert.equal(daHome.size, 9);
+  for (const [href, miolo] of daHome) assert.equal(daPagina.get(href), miolo, href);
+  const ramos = fs.readdirSync(ROOT).filter((f) => /^sistema-para-.*\.html$/.test(f)).map((f) => '/' + f.replace(/\.html$/, ''));
+  for (const r of [...ramos, '/graficas-e-personalizados']) assert.ok(daPagina.has(r), 'sem cartão: ' + r);
+  assert.equal(daPagina.size, ramos.length + 1);
+});
+
 // Nas redesenhadas, toda tela real (capítulo .fig e tela de comando da home,
 // .tela da página de segmento) leva o selo "Conta de demonstração". Página sem a
 // captura pronta tem o espaço reservado (data-tela-em-captura), sem imagem e sem selo.
@@ -264,8 +290,8 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<div class="hud-p"/g) || []).length                     // home: tela de comando
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
-    // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro
-    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html' && f !== 'contato.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
+    // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro, nem o índice de ramos
+    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html' && f !== 'contato.html' && f !== 'segmentos.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });
