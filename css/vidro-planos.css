@@ -268,4 +268,3 @@ html:not(.js) .so-muda{display:none}
 /* ---------- quedas ---------- */
 @media (prefers-reduced-motion:reduce){.plano,.funil{animation:none!important}}
 html[data-motion="off"] .plano,html[data-motion="off"] .funil{animation:none}
-

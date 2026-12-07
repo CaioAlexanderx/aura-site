@@ -9,7 +9,7 @@
 //   - WhatsApp com a origem no texto da mensagem; na home, só no botão do canto;
 //   - preço do plano indicado igual ao js/plans-data.js (anual = mensal x 5/6);
 //   - FAQ do HTML = FAQPage do JSON-LD;
-//   - as faixas de texto provisório só existem pelo css/previa.css (dá para tirar);
+//   - nenhuma página no ar leva marca de texto provisório;
 //   - todo arquivo relativo que as páginas pedem existe, e nada vem do Google Fonts.
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
@@ -255,7 +255,7 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
     assert.ok(faq.length >= (cfg.faqMinimo || 4));
   });
 
-  teste(`${f}: arquivos relativos existem; sem Google Fonts; faixas provisórias só pelo css/previa.css`, () => {
+  teste(`${f}: arquivos relativos existem; sem Google Fonts; sem marca de texto provisório`, () => {
     const rel = [...html.matchAll(/(?:href|src)="((?:css|js|assets)\/[^"?#]+)"/g)].map((m) => m[1]);
     assert.ok(rel.length >= 3);
     for (const r of rel) assert.ok(fs.existsSync(path.join(ROOT, r)), 'falta ' + r);
@@ -268,11 +268,9 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
     for (const c of css) {
       for (const m of read(c).matchAll(/url\("?\.\.\/([^")]+)"?\)/g)) assert.ok(fs.existsSync(path.join(ROOT, m[1])), c + ' pede ' + m[1]);
       assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(read(c)), c + ' puxa fonte do Google');
-      if (c !== 'css/previa.css') assert.ok(!/data-provisorio/.test(read(c)), c + ' estiliza a faixa provisória');
     }
     assert.ok(!/fonts\.googleapis|fonts\.gstatic/.test(html));
-    // a página só liga o css/previa.css enquanto tiver faixa de texto provisório
-    assert.equal(css.includes('css/previa.css'), /data-provisorio/.test(html), 'css/previa.css ligado sem faixa, ou faixa sem o css');
+    assert.ok(!/data-provisorio/.test(html), 'marca de texto provisório na página');
   });
 }
 
@@ -365,7 +363,7 @@ teste('funil: nenhuma mensagem "automática", que "dispara" ou por "WhatsApp ofi
 });
 
 teste('arquivos do funil com fim de linha LF', () => {
-  for (const f of [...Object.keys(PAGINAS), 'css/vidro.css', 'css/vidro-home.css', 'css/vidro-segmento.css', 'css/previa.css', 'js/vidro.js', 'js/vidro-home.js', 'scripts/tests/funil-2026.test.js']) {
+  for (const f of [...Object.keys(PAGINAS), 'css/vidro.css', 'css/vidro-home.css', 'css/vidro-segmento.css', 'js/vidro.js', 'js/vidro-home.js', 'scripts/tests/funil-2026.test.js']) {
     assert.ok(!read(f).includes('\r'), f + ' com CRLF');
   }
 });

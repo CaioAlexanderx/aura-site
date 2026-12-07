@@ -41,12 +41,19 @@ Todos de uma vez: `node --test scripts/tests/*.test.js`.
 
 `css/skin-2026.css` só vale para a página com `data-skin="2026"` (no `<html>`); hoje nenhuma página pública a carrega. Fontes em `assets/fonts/` (woff2 do Fontsource, licença OFL ao lado), logo em `assets/brand/`. Demonstração interna, fora do sitemap e com noindex: `/_skin-2026-demo`. Arquivos `_*.html` são páginas internas de revisão: o `inject-jsonld.py` e o teste de origem os pulam. O menu e o rodapé usam a mesma marcação nas duas peles (`.site-nav`, `.site-footer`); sob `data-skin="2026"` o `skin-2026.css` os redesenha no molde (logo PNG a 28 px, cortes em 900, 860 e 700 px, frase do rodapé em Instrument Serif itálico). O `inject-chrome.py` grava o menu e o rodapé também na demo.
 
-## Desenho de funil (01/12/2026, prévia local)
+## Desenho de funil (dezembro de 2026)
 
-A home (`index.html`) e a página piloto `/sistema-para-loja-de-roupas` estão na linguagem Vidro (home v2 e molde de segmento aprovados), na estrutura de funil do Léo: botão principal "Criar conta grátis" para `/comecar?ramo=<seg>&de=<página>` (na home, `de=home`) e WhatsApp com a origem no texto da mensagem. Desenho em `css/vidro.css` (base, menu e rodapé do `js/chrome.js` redesenhados), `css/vidro-home.css` e `css/vidro-segmento.css`; comportamento em `js/vidro.js` e `js/vidro-home.js`; capturas em `assets/capturas/`. Caminhos relativos, para a prévia abrir fora do domínio.
+A home, as páginas de segmento, de função, de comparação, os guias, `/planos`, `/comecar`, `/sobre` e `/contato` usam a linguagem Vidro. Ficam com o desenho anterior: `privacidade`, `termos`, `dpa`, `black-friday` e `dojo`. Base em `css/vidro.css` (com o menu e o rodapé do `js/chrome.js`), um `css/vidro-<família>.css` por família, comportamento em `js/vidro.js` e telas do sistema em `assets/capturas/` (conta de demonstração, 1x e 2x). Os caminhos de CSS e JS são relativos.
 
-Cada bloco tem `id` e `data-bloco` (`home-topo`, `roupas-1-topo`...) e cada título, parágrafo e botão tem `data-texto`, para o Léo achar e trocar o texto. As faixas "Texto provisório" vêm só do `css/previa.css` (atributos `data-provisorio` e `data-provisorio-trecho`): tirar o `<link>` dele das duas páginas apaga as faixas. As duas páginas saem da comparação de texto do teste de port (lista `REDESENHADAS` em `scripts/tests/port-texto.test.js`); as outras continuam travadas.
+**Para trocar um texto:** o HTML é a fonte. Cada bloco tem `id` e `data-bloco`, e cada título, parágrafo e botão tem `data-texto`. Depois:
 
-05/12: as outras 7 páginas de segmento (perfumaria, semijoias, ótica, material de construção, celular, papelaria e autopeças) entraram no mesmo molde, com os textos finais do Léo; só o bloco 2 espera a captura, com o espaço reservado marcado como provisório (`data-tela-em-captura`, arquivos `assets/capturas/<segmento>-tela[-cel]-{1x,2x}.webp`).
+1. `python scripts/inject-jsonld.py` (o JSON-LD acompanha a página);
+2. nas páginas com texto travado em `scripts/tests/texto-aprovado/`, regrave o arquivo da página:
+   `node -e "const P=require('./scripts/port-texto.js');const n=process.argv[1];require('fs').writeFileSync('scripts/tests/texto-aprovado/'+n+'.json',JSON.stringify(P.paraBase(n+'.html',P.extrairArquivo(n+'.html')),null,1)+String.fromCharCode(10))" <nome-sem-.html>`
+3. `node --test scripts/tests/*.test.js`.
 
-Pacote do piloto (01/12, aprovado pelo Caio): textos finais nas duas páginas, bloco 5 de roupas virou "Quanto custa" (Essencial e Negócio lado a lado), e o menu das 31 páginas ficou Segmentos · Planos · Sobre · Entrar · "Criar conta grátis" (o botão leva a `/comecar?de=<página>`: no `js/chrome.js` o lugar é `__PAGINA__`, que o `inject-chrome.py` troca pelo nome do arquivo, "home" na index). "Verticais" saiu do menu; "Quero que me chamem" no rodapé leva a `/contato`. O teste de port deixa o menu e o rodapé gravados pelo `inject-chrome.py` fora da base (mudar o menu não mexe na base) e prova que a regravação de 01/12 só tirou o menu e o rodapé.
+No texto visível, escreva `R$&nbsp;89`, para o número não cair na linha de baixo. Nas tabelas, `data-r` repete o nome da coluna (é o rótulo no celular). Os números da Aura vêm só de `data/numeros.json` (`python scripts/inject-numeros.py`; o teste falha com a posição mais velha que 40 dias).
+
+O botão principal "Criar conta grátis" leva a `/comecar?de=<página>` (nas de segmento, com `ramo=`) e cada link de WhatsApp leva a origem no texto da mensagem. No `js/chrome.js`, `__PAGINA__` é trocado pelo `inject-chrome.py` com o nome do arquivo.
+
+O teste de port (`scripts/tests/port-texto.test.js`) compara as páginas fora da lista `REDESENHADAS` com a base em `scripts/tests/port-base/`.
