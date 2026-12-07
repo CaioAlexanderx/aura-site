@@ -117,8 +117,22 @@ for (const f of PAGINAS.filter((x) => !REDESENHADAS.includes(x))) {
 // O /comecar entrou no desenho novo só no visual (06/12/2026): o texto, os links, a meta e o JSON-LD
 // seguem a base do main. As duas únicas diferenças: o nome "Aura" ao lado do orbe e a bolha do
 // WhatsApp (antes injetada pelo js/chrome.js, agora no HTML).
-teste('comecar.html: só o nome "Aura" e a bolha do WhatsApp diferem da base do main', () => {
-  const r = P.comparar(P.lerBase('comecar.html'), P.extrairArquivo('comecar.html'));
+// Exceções declaradas do /comecar (Léo, 06/12, por decisão do Caio e regra de voz):
+// o ramo "Personalizados" vira "Gráfica e personalizados" e o título perde o travessão.
+// A base continua a do main; as trocas são aplicadas nela aqui, uma a uma.
+const EXCECOES_COMECAR = [
+  ['Começar grátis · Aura — 15 dias do Negócio, sem cartão.', 'Começar grátis · Aura. 15 dias do Negócio, sem cartão.'],
+  ['Começar grátis · Aura — 15 dias do plano Negócio', 'Começar grátis · Aura, 15 dias do plano Negócio'],
+  ['Personalizados', 'Gráfica e personalizados'],
+];
+teste('comecar.html: só o nome "Aura", a bolha do WhatsApp e as exceções declaradas diferem da base do main', () => {
+  const base = P.lerBase('comecar.html');
+  let txt = JSON.stringify({ meta: base.meta, jsonld: base.jsonld, texto: base.texto });
+  for (const [de, para] of EXCECOES_COMECAR) {
+    assert.ok(txt.includes(JSON.stringify(de).slice(1, -1)), 'a base não tem: ' + de);
+    txt = txt.split(JSON.stringify(de).slice(1, -1)).join(JSON.stringify(para).slice(1, -1));
+  }
+  const r = P.comparar({ ...base, ...JSON.parse(txt) }, P.extrairArquivo('comecar.html'));
   const problemas = r.problemas.filter((p) => !/entrou "Aura"/.test(p) && !/^href\[\d+\]: era undefined, está "https:\/\/wa\.me\/5511956305269\?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20criar%20conta/.test(p));
   assert.deepEqual(problemas, []);
   assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
