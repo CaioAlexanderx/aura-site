@@ -38,7 +38,7 @@ function bloco(nome) {
   assert.ok(m, 'faltam os marcadores numeros:' + nome + ' em ' + ARQUIVOS[nome]);
   return m[1];
 }
-const semTags = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const semTags = (h) => h.replace(/<[^>]+>/g, ' ').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const dataBr = (iso) => iso.split('-').reverse().join('/');
 
 teste('data/numeros.json: a data de referencia tem no maximo 40 dias', () => {

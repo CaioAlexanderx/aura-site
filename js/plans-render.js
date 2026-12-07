@@ -27,11 +27,11 @@
     var an = annualMonthly(mo).toFixed(2).split('.'); // ex.: ["140","83"]
     return '<span class="plan-badge-annual">2 meses grátis</span>' +
       '<span class="plan-price-main">' +
-        '<span class="amt">R$ ' + an[0] + '</span>' +
+        '<span class="amt">R$&nbsp;' + an[0] + '</span>' +
         '<span class="cents">,' + an[1] + '</span>' +
         '<span class="per">/mês</span>' +
       '</span>' +
-      '<span class="plan-price-ref">no plano anual · ou R$ ' + mo + '/mês no mensal</span>';
+      '<span class="plan-price-ref">no plano anual · ou R$&nbsp;' + mo + '/mês no mensal</span>';
   }
 
   function featuresHTML(features) {

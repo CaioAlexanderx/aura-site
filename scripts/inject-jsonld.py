@@ -170,7 +170,7 @@ def software():
 
 def strip_tags(s):
     s = re.sub(r"<[^>]+>", "", s)
-    return html.unescape(re.sub(r"\s+", " ", s)).strip()
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()  # o &nbsp; da tela vira espaço comum
 
 
 def get(pattern, src, flags=re.S):

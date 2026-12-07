@@ -137,9 +137,17 @@ DESTINOS = {
 }
 
 
+def sem_quebra(bloco):
+    """Na tela, "R$" nunca fica numa linha e o numero na outra (so no texto, nao nos atributos)."""
+    partes = re.split(r"(<[^>]*>)", bloco)
+    partes[::2] = [re.sub(r"R\$[ \t\r\n]+", "R$&nbsp;", t) for t in partes[::2]]
+    return "".join(partes)
+
+
 def monta(nome, d):
     arq, p, fn = DESTINOS[nome]
-    return arq, fn(p, d)
+    bloco = fn(p, d)
+    return arq, bloco if arq.endswith(".txt") else sem_quebra(bloco)
 
 
 def aplica(texto, nome, bloco):

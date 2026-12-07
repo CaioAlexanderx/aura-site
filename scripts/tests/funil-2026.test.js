@@ -195,7 +195,7 @@ for (const [pag, pref, blocos, fim, veio] of GUIAS) {
   PREFIXO[pag] = pref + '-';
 }
 
-const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
 // o menu e o rodapé vêm do js/chrome.js (iguais em 31 páginas): ficam fora das regras de botão
 const semChrome = (html) => corpo(html)
@@ -334,7 +334,7 @@ teste('whatsapp: cada exemplo de mensagem vem marcado como exemplo, e a nota diz
 teste('home: os dois preços do topo da seção de preço batem com o js/plans-data.js', () => {
   const ctx = { window: {} };
   vm.runInNewContext(read('js/plans-data.js'), ctx);
-  const html = read('index.html');
+  const html = read('index.html').replace(/&nbsp;/g, ' ');
   for (const k of ['essencial', 'negocio']) {
     const p = ctx.window.AURA_PLANS[k];
     const an = (Math.round(p.price * (5 / 6) * 100) / 100).toFixed(2).replace('.', ',');

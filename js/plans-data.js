@@ -98,6 +98,6 @@ window.AURA_PLANS = {
 };
 
 window.AURA_ADDONS = [
-  { name: 'Usuário adicional', price: 'R$ 19/mês', desc: 'Para cada pessoa a mais com login no app, por mês.' },
+  { name: 'Usuário adicional', price: 'R$\u00a019/mês', desc: 'Para cada pessoa a mais com login no app, por mês.' },
   { name: 'Consultoria sob medida', price: 'Sob consulta', desc: 'Configuração, treinamento, automações e integrações personalizadas pro seu negócio.', cta: true },
 ];

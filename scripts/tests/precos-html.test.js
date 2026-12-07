@@ -105,6 +105,15 @@ teste('llms.txt: frase aprovada, alternativas e data de revisão', () => {
   assert.ok(t.includes('No plano anual você paga 10 meses e usa 12 (2 meses grátis).'), 'falta a frase dos 2 meses grátis');
 });
 
+// 07/12/2026 (Caio): "R$" no fim de uma linha e o número na outra. No texto visível, sempre R$&nbsp;.
+teste('nenhuma página solta o "R$" do número no texto visível', () => {
+  const fora = /<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<head\b[\s\S]*?<\/head>|<[^>]*>/gi;
+  const dir = require('path').join(__dirname, '..', '..');
+  for (const f of require('fs').readdirSync(dir).filter((x) => x.endsWith('.html') && !x.startsWith('_'))) {
+    assert.doesNotMatch(read(f).replace(fora, '|'), /R\$[ \t\r\n]/, f);
+  }
+});
+
 teste('arquivos com fim de linha LF', () => {
   for (const f of ['planos.html', 'index.html', 'llms.txt', 'scripts/inject-jsonld.py']) {
     assert.ok(!read(f).includes('\r'), f + ' com CRLF');

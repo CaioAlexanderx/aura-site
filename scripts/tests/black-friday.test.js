@@ -39,7 +39,7 @@ function teste(nome, fn) {
   catch (e) { falhas++; console.log('FAIL - ' + nome + '\n       ' + String(e.message).replace(/\n/g, '\n       ')); }
 }
 
-const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
+const decode = (s) => s.replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>');
 // Texto como o leitor vê: tag de trecho (em, b, s, small, strong, i) some; as outras viram espaço.
 const texto = (s) => decode(s.replace(/<\/?(?:em|b|s|small|strong|i)\b[^>]*>/g, '').replace(/<[^>]+>/g, ' ')).replace(/\s+/g, ' ').replace(/ ([,.;:?])/g, '$1').trim();
 const MAIN = HTML.slice(HTML.indexOf('<main'), HTML.indexOf('</main>'));
