@@ -21,7 +21,6 @@
     1-topo · 2-tela · 3-funcoes · n-numeros · 4-regras · 5-plano · 7-faq · 8-fecho
   Cada título, parágrafo e botão tem data-texto. O texto aprovado está travado em
   scripts/tests/texto-aprovado/sistema-de-crediario.json.
-  PROVISÓRIO (sai antes do PR): as duas telas (capturas novas).
   Números do bloco n: data/numeros.json + python scripts/inject-numeros.py.
   FAQ do bloco 7: o mesmo texto vai para o JSON-LD (python scripts/inject-jsonld.py).
 -->
@@ -29,7 +28,6 @@
 <link rel="stylesheet" href="css/vidro-segmento.css">
 <link rel="stylesheet" href="css/vidro-numeros.css">
 <link rel="stylesheet" href="css/vidro-crediario.css">
-<link rel="stylesheet" href="css/previa.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -222,8 +220,8 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
       <p class="lead rv" data-texto="crediario-2-texto">Na tela do Crediário você vê quanto tem para receber, o que já venceu e quem atrasou, separado por faixa de atraso. Em Clientes, a Aura lista quem não compra há 30, 60 ou 90 dias, com uma mensagem pronta para você enviar pelo WhatsApp.</p>
     </header>
     <div class="g figs">
-      <figure class="reserva rv" data-tela-em-captura="crediario" data-provisorio="Provisório: captura nova da carteira do Crediário"><div class="vazio" role="img" aria-label="Tela do Crediário da Aura: total em aberto, parcelas vencidas, carteira por faixa de atraso e a lista de clientes com o botão de cobrar no WhatsApp">captura nova da carteira do Crediário</div><figcaption><span class="leg" data-texto="crediario-2-1-legenda">A carteira por faixa de atraso e o botão de cobrar</span></figcaption></figure>
-      <figure class="reserva rv" data-tela-em-captura="clientes" data-provisorio="Provisório: captura nova de Clientes"><div class="vazio" role="img" aria-label="Tela de Clientes da Aura: lista de quem não compra há 30, 60 ou 90 dias e o botão de chamar cada cliente pelo WhatsApp">captura nova de Clientes</div><figcaption><span class="leg" data-texto="crediario-2-2-legenda">Quem parou de comprar, com a mensagem pronta para enviar</span></figcaption></figure>
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/crediario-carteira-cel-1x.webp 1x, assets/capturas/crediario-carteira-cel-2x.webp 2x" width="376" height="538"><img src="assets/capturas/crediario-carteira-1x.webp" srcset="assets/capturas/crediario-carteira-1x.webp 1x, assets/capturas/crediario-carteira-2x.webp 2x" width="784" height="452" alt="Tela do Crediário da Aura: carteira por faixa de atraso e a lista de clientes atrasados, cada um com o botão de cobrar no WhatsApp" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="crediario-2-1-legenda">A carteira por faixa de atraso e o botão de cobrar</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/fila-do-dia-cel-1x.webp 1x, assets/capturas/fila-do-dia-cel-2x.webp 2x" width="376" height="506"><img src="assets/capturas/fila-do-dia-1x.webp" srcset="assets/capturas/fila-do-dia-1x.webp 1x, assets/capturas/fila-do-dia-2x.webp 2x" width="784" height="411" alt="Fila do dia da Aura: cliente que faz tempo que não compra, com a mensagem pronta e o botão de enviar" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="crediario-2-2-legenda">Quem parou de comprar, com a mensagem pronta para enviar</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
   </div>
 </section>

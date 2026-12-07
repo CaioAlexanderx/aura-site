@@ -6,7 +6,6 @@
 
 /* as duas telas, uma embaixo da outra */
 .pg-crediario .figs{row-gap:clamp(36px,4.4vw,60px)}
-.pg-crediario .reserva .vazio{max-width:784px;aspect-ratio:784/300}
 
 /* o fiado em números: dois números lado a lado, do mesmo tamanho */
 #crediario-n-numeros .num-lista .num{grid-column:span 6}
