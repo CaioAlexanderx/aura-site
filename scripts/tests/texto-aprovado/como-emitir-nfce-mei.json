@@ -1,0 +1,130 @@
+{
+ "pagina": "como-emitir-nfce-mei.html",
+ "meta": {
+  "title": "Como emitir NFC-e sendo MEI: o que precisa e o que muda em 2027 | Aura",
+  "description": "MEI pode emitir NFC-e. Veja quando a nota é exigida, o que a Secretaria da Fazenda pede (inscrição estadual, credenciamento, CSC e certificado digital) e como a nota sai direto do Caixa na Aura.",
+  "canonical": "https://www.getaura.com.br/como-emitir-nfce-mei",
+  "og:type": "article",
+  "og:site_name": "Aura",
+  "og:title": "Como emitir NFC-e sendo MEI: o que muda em 2027",
+  "og:description": "MEI pode emitir NFC-e. Veja quando a nota é exigida, o que a Secretaria da Fazenda pede (inscrição estadual, credenciamento, CSC e certificado digital) e como a nota sai direto do Caixa na Aura.",
+  "og:url": "https://www.getaura.com.br/como-emitir-nfce-mei",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/como-emitir-nfce-mei#webpage",
+     "url": "https://www.getaura.com.br/como-emitir-nfce-mei",
+     "name": "Como emitir NFC-e sendo MEI: o que precisa e o que muda em 2027 | Aura",
+     "description": "MEI pode emitir NFC-e. Veja quando a nota é exigida, o que a Secretaria da Fazenda pede (inscrição estadual, credenciamento, CSC e certificado digital) e como a nota sai direto do Caixa na Aura.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/como-emitir-nfce-mei#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     },
+     "dateModified": "2026-12-07"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/como-emitir-nfce-mei#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Como emitir NFC-e sendo MEI",
+       "item": "https://www.getaura.com.br/como-emitir-nfce-mei"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/como-emitir-nfce-mei#faq",
+     "url": "https://www.getaura.com.br/como-emitir-nfce-mei",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "MEI é obrigado a emitir NFC-e em toda venda?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Até 31 de dezembro de 2026, a regra geral do MEI dispensa a nota na venda para consumidor pessoa física e exige nota quando o comprador é uma empresa. A partir de 2027, o MEI passa a documentar todas as vendas, e a declaração anual (DASN-Simei) pode valer como documento fiscal das vendas para pessoa física. Como a NFC-e é um documento estadual, confirme também na Secretaria da Fazenda do seu estado."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O que o MEI precisa para emitir NFC-e?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Inscrição estadual, credenciamento como emissor na Secretaria da Fazenda do estado, o código de segurança (CSC) gerado no portal da Sefaz, um certificado digital e um sistema emissor. As regras de cadastro mudam de estado para estado."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa emitir NFC-e sendo MEI?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você paga o certificado digital, que é comprado de uma certificadora, e o sistema emissor. Na Aura, a emissão faz parte do plano: até 50 notas por mês no Essencial, de R$ 89 por mês, e sem limite no Negócio, de R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "MEI que presta serviço emite qual nota?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A NFS-e. Desde 1º de setembro de 2023, o MEI prestador de serviço emite a NFS-e no padrão nacional. A Aura também emite NFS-e, nos dois planos."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A Aura configura a nota para mim?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você envia o certificado A1 pela própria Aura, em poucos passos. A equipe termina a configuração fiscal com você, com o CSC e a inscrição estadual, e avisa quando a loja está pronta para emitir."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá para mandar a nota para o cliente pelo WhatsApp?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá. Depois de emitir a NFC-e no Caixa, você envia o link da nota pelo WhatsApp do cliente. Isso vale nos dois planos."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Guia da Aura Como emitir NFC-e sendo MEI O MEI pode emitir NFC-e. Até o fim de 2026, pela regra geral, a nota é exigida na venda para empresa e dispensada na venda para consumidor pessoa física. Em 2027 essa regra muda. Para emitir, a loja precisa de inscrição estadual, credenciamento na Secretaria da Fazenda do estado, o código de segurança (CSC), um certificado digital e um sistema emissor. Na Aura, a NFC-e sai direto do Caixa nos dois planos, a partir de R$ 89 por mês. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Atualizado em 07/12/2026. As regras de cadastro mudam de estado para estado. A regra Quando o MEI precisa emitir nota Venda para consumidor pessoa física Até 31 de dezembro de 2026, o MEI é dispensado de emitir nota nessa venda e pode emitir se o cliente pedir. A partir de 1º de janeiro de 2027, o MEI passa a documentar todas as vendas, e a declaração anual (DASN-Simei) pode valer como documento fiscal das vendas para pessoa física. A norma não detalha como isso funciona na declaração, então confirme com o seu contador. Venda de mercadoria para empresa Até 31 de dezembro de 2026, a nota é obrigatória, a não ser que a empresa compradora emita nota fiscal de entrada. A partir de 2027, o MEI emite o documento fiscal em todas as vendas para empresa. Serviço prestado para empresa A nota é obrigatória. Desde 1º de setembro de 2023, o MEI prestador de serviço emite a NFS-e no padrão nacional. Emitir em toda venda já resolve as duas fases: o cliente recebe o comprovante e o caixa fecha com tudo registrado. Fontes, lidas em 07/12/2026: Resoluções CGSN 140/2018, 190/2026 e 195/2026 no portal de normas da Receita Federal, portal da NFS-e do governo federal, Ministério do Desenvolvimento, Indústria, Comércio e Serviços, portal Empresas e Negócios do governo federal, Receita Estadual do Rio Grande do Sul e Secretaria da Fazenda de São Paulo. Ver a página de nota fiscal do MEI no gov.br Os três documentos NFC-e, NF-e e NFS-e: qual é qual Documento Para que serve Quem autoriza NFC-e Venda no balcão para o consumidor. Secretaria da Fazenda do estado NF-e Venda de mercadoria para outra empresa. Secretaria da Fazenda do estado NFS-e Prestação de serviço. Sistema nacional da NFS-e, no caso do MEI O que você precisa Cinco itens para emitir a primeira NFC-e 1 Inscrição estadual A NFC-e é um documento estadual. Veja na Secretaria da Fazenda do seu estado se a inscrição estadual da loja está ativa. 2 Credenciamento como emissor É feito no portal da Secretaria da Fazenda do estado, por você ou pelo seu contador. 3 Código de segurança (CSC) Depois do credenciamento, você obtém o código de segurança (CSC) com a Sefaz do seu estado e informa no sistema emissor. 4 Certificado digital A nota é assinada com um certificado digital emitido por uma certificadora credenciada à ICP-Brasil. A Aura trabalha com o certificado do tipo A1, que é um arquivo. 5 Um sistema emissor É o programa que monta a nota, assina, envia para a Sefaz e entrega o comprovante ao cliente. Quando o emissor é o próprio caixa, a nota sai junto com a venda. Na Aura Como a nota sai do Caixa Você envia o certificado Na tela de Nota Fiscal, você envia o arquivo do certificado A1 e a senha. A equipe da Aura termina a configuração fiscal com você, com o CSC e a inscrição estadual. A Aura sugere o NCM No cadastro do produto, a Aura sugere o NCM a partir do nome e da categoria. Você confere e salva. A nota sai na venda Você vende no Caixa e emite a NFC-e ali mesmo, sem digitar a venda de novo em outro lugar. O cliente recebe pelo WhatsApp Depois de emitir, você envia o link da nota pelo WhatsApp do cliente, ou imprime. A NFC-e está nos dois planos da Aura. O Essencial, de R$ 89 por mês, emite até 50 notas por mês. O Negócio, de R$ 169 por mês, não tem limite. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês, cobrados mês a mês e sem fidelidade. Ver o emissor de NFC-e da Aura → Para não travar Três conferências antes da primeira nota Este guia é informativo e resume regras gerais lidas em fontes oficiais em 07/12/2026. Inscrição estadual, credenciamento e obrigatoriedade mudam de estado para estado. Confirme com o seu contador ou na Secretaria da Fazenda do seu estado. Veja a data de validade do certificado digital e anote para renovar antes. Confirme com a Sefaz ou com o contador se o credenciamento para NFC-e foi concluído. Confira o NCM dos produtos que você mais vende. Dúvidas de quem vai emitir a primeira nota Perguntas sobre NFC-e para MEI Ler quanto custa um sistema para loja → MEI é obrigado a emitir NFC-e em toda venda? Até 31 de dezembro de 2026, a regra geral do MEI dispensa a nota na venda para consumidor pessoa física e exige nota quando o comprador é uma empresa. A partir de 2027, o MEI passa a documentar todas as vendas, e a declaração anual (DASN-Simei) pode valer como documento fiscal das vendas para pessoa física. Como a NFC-e é um documento estadual, confirme também na Secretaria da Fazenda do seu estado. O que o MEI precisa para emitir NFC-e? Inscrição estadual, credenciamento como emissor na Secretaria da Fazenda do estado, o código de segurança (CSC) gerado no portal da Sefaz, um certificado digital e um sistema emissor. As regras de cadastro mudam de estado para estado. Quanto custa emitir NFC-e sendo MEI? Você paga o certificado digital, que é comprado de uma certificadora, e o sistema emissor. Na Aura, a emissão faz parte do plano: até 50 notas por mês no Essencial, de R$ 89 por mês, e sem limite no Negócio, de R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. MEI que presta serviço emite qual nota? A NFS-e. Desde 1º de setembro de 2023, o MEI prestador de serviço emite a NFS-e no padrão nacional. A Aura também emite NFS-e, nos dois planos. A Aura configura a nota para mim? Você envia o certificado A1 pela própria Aura, em poucos passos. A equipe termina a configuração fiscal com você, com o CSC e a inscrição estadual, e avisa quando a loja está pronta para emitir. Dá para mandar a nota para o cliente pelo WhatsApp? Dá. Depois de emitir a NFC-e no Caixa, você envia o link da nota pelo WhatsApp do cliente. Isso vale nos dois planos. Emita a primeira NFC-e pelo Caixa da Aura São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=como-emitir-nfce-mei",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20NFC-e%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
+  "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal",
+  "/emissor-de-nfce",
+  "/quanto-custa-sistema-para-loja",
+  "/comecar?de=como-emitir-nfce-mei",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20NFC-e%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20NFC-e%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}

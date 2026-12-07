@@ -210,7 +210,10 @@ FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html", "frente-de-ca
 # migalha escrita pelo Leo, quando o comeco do titulo nao serve
 MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.html": "Emissor de NFC-e"}
 # guias no desenho novo (07/12/2026): a migalha e a do Leo
-GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja"}
+GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja",
+         "como-cobrar-fiado.html": "Como cobrar fiado",
+         "como-emitir-nfce-mei.html": "Como emitir NFC-e sendo MEI",
+         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio"}
 
 
 def build_graph(fname, src):

@@ -174,9 +174,12 @@ for (const [pag, pref, blocos, fim, veio, onde] of DA_FAMILIA) {
   PREFIXO[pag] = pref + '-';
 }
 
-// Guias no desenho novo (07/12/2026). Modelo: /quanto-custa-sistema-para-loja. O topo tem só o botão principal.
+// Guias no desenho novo (07/12/2026). Modelo: /quanto-custa-sistema-para-loja. O topo tem os dois botões, como nas comparações.
 const GUIAS = [
   ['quanto-custa-sistema-para-loja.html', 'custa', ['1-topo', '2-tabela', '3-muda', '4-perguntas', '5-plano', 'faq', '6-fecho'], '6', 'Li o guia de preços no site da Aura'],
+  ['como-emitir-nfce-mei.html', 'mei', ['1-topo', '2-regra', '3-documentos', '4-itens', '5-caixa', '6-conferir', 'faq', '7-fecho'], '7', 'Li o guia de NFC-e para MEI no site da Aura'],
+  ['como-cobrar-fiado.html', 'fiado', ['1-topo', '2-combinados', '3-sequencia', '4-mensagens', '5-lei', '6-aura', 'faq', '7-fecho'], '7', 'Li o guia de como cobrar fiado no site da Aura'],
+  ['erp-para-pequenas-empresas.html', 'erp', ['1-topo', '2-oque', '3-partes', '4-nuvem', '5-custo', '6-testes', 'faq', '7-fecho'], '7', 'Li o guia de ERP no site da Aura'],
 ];
 for (const [pag, pref, blocos, fim, veio] of GUIAS) {
   const base = 'Oi! ' + veio + ' e queria ';
@@ -184,6 +187,7 @@ for (const [pag, pref, blocos, fim, veio] of GUIAS) {
     blocos: blocos.map((b) => pref + '-' + b),
     comecar: '/comecar?de=' + pag.replace('.html', ''),
     whatsapp: {
+      [pref + '-1-whatsapp']: base + 'tirar uma dúvida.',
       [pref + '-' + fim + '-whatsapp']: base + 'tirar uma dúvida antes de criar a conta.',
       [pref + '-whatsapp']: base + 'falar com alguém da equipe.',
     },
