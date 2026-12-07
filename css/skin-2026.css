@@ -346,7 +346,7 @@ html[data-skin="2026"] body {
 }
 [data-skin="2026"] .site-footer::before { content: none; }
 [data-skin="2026"] .site-footer .container { max-width: 1180px; margin: 0 auto; padding: 0; }
-[data-skin="2026"] .site-footer .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.1fr 1fr 1fr; gap: 32px; }
+[data-skin="2026"] .site-footer .footer-grid { display: grid; grid-template-columns: 1.5fr 1.1fr 1.2fr 1fr; gap: 32px; }
 [data-skin="2026"] .site-footer .footer-grid h5 { margin: 0 0 12px; font-family: var(--s26-mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--s26-t3); }
 [data-skin="2026"] .site-footer .footer-grid a { display: block; padding: 5px 0; font-size: 14px; color: var(--s26-t2); opacity: 1; transform: none; transition: color .2s; }
 [data-skin="2026"] .site-footer .footer-grid a:hover { color: #fff; transform: none; }

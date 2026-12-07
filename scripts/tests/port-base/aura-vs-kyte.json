@@ -1,0 +1,116 @@
+{
+ "pagina": "aura-vs-kyte.html",
+ "meta": {
+  "title": "Aura vs Kyte: nota fiscal, grade e fiado, lado a lado",
+  "description": "Aura vs Kyte pela página de planos de cada um (27/10/2026): a página do Kyte não menciona emissão de nota fiscal, tem até 2 variações por produto nos planos GROW e PRIME (1 no PRO) e controle de fiado com saldo em aberto. A Aura emite nota desde R$ 74,17/mês, tem grade completa, troca no caixa e crediário com cobrança no WhatsApp.",
+  "canonical": "https://www.getaura.com.br/aura-vs-kyte",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Aura vs Kyte: nota fiscal, grade e fiado, lado a lado",
+  "og:description": "Aura vs Kyte pela página de planos de cada um (27/10/2026): a página do Kyte não menciona emissão de nota fiscal, tem até 2 variações por produto nos planos GROW e PRIME (1 no PRO) e controle de fiado com saldo em aberto. A Aura emite nota desde R$ 74,17/mês, tem grade completa, troca no caixa e crediário com cobrança no WhatsApp.",
+  "og:url": "https://www.getaura.com.br/aura-vs-kyte",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/aura-vs-kyte#webpage",
+     "url": "https://www.getaura.com.br/aura-vs-kyte",
+     "name": "Aura vs Kyte: nota fiscal, grade e fiado, lado a lado",
+     "description": "Aura vs Kyte pela página de planos de cada um (27/10/2026): a página do Kyte não menciona emissão de nota fiscal, tem até 2 variações por produto nos planos GROW e PRIME (1 no PRO) e controle de fiado com saldo em aberto. A Aura emite nota desde R$ 74,17/mês, tem grade completa, troca no caixa e crediário com cobrança no WhatsApp.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/aura-vs-kyte#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/aura-vs-kyte#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Comparativo",
+       "item": "https://www.getaura.com.br/comparativo"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Aura vs Kyte",
+       "item": "https://www.getaura.com.br/aura-vs-kyte"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/aura-vs-kyte#faq",
+     "url": "https://www.getaura.com.br/aura-vs-kyte",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "O Kyte emite nota fiscal?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A página de planos do Kyte não menciona emissão de nota fiscal. Na Aura, a NFC-e sai direto do caixa em 1 clique desde o plano Essencial."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quantas variações de produto cabem no Kyte e na Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pela página de planos, o Kyte tem até 2 variações por produto nos planos GROW e PRIME (1 no PRO). A Aura trabalha com grade completa: tamanho, cor, modelo, numeração, cada variação com seu próprio estoque."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O fiado da Aura é diferente do Kyte?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O Kyte tem controle de fiado com saldo em aberto. A Aura tem carnê por cliente, limite de crédito e a cobrança pronta no WhatsApp com valor, data e PIX."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa a Aura comparada ao Kyte?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os planos pagos do Kyte são PRO R$ 49,90/mês, GROW R$ 69,90/mês e PRIME R$ 99,90/mês, além do FREE, gratuito. A Aura começa em R$ 74,17/mês no plano anual (R$ 89 no mensal) já com NFC-e (até 50 notas por mês). O plano Negócio, com grade, troca, crediário, financeiro e loja online, custa R$ 140,83/mês no anual (R$ 169 no mensal). Os níveis não se equivalem: o Kyte separa os planos por variações e usuários; a Aura, por recursos como nota fiscal e crediário. 15 dias grátis, sem cartão."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura × Kyte · comparativo sem enrolação Aura vs Kyte: nota fiscal, grade e fiado, lado a lado. Comparação com os dados públicos da página de planos do Kyte, conferidos em 27/10/2026. Os preços são revisados todo mês, no dia 1. Mudou antes disso? Avisa que a gente corrige no mesmo dia. Em uma frase: Pela página de planos do Kyte, os planos vão do FREE, gratuito, ao PRIME, de R$ 99,90/mês. A página não menciona emissão de nota fiscal nem troca no caixa, tem até 2 variações por produto nos planos GROW e PRIME (1 no PRO) e oferece controle de fiado com saldo em aberto. A Aura emite NFC-e desde o plano de R$ 74,17/mês no anual (R$ 89 no mensal), tem grade inteira de tamanho, cor e modelo com estoque por variação, troca no caixa com saldo automático, crediário com carnê, limite e cobrança por PIX no WhatsApp, e financeiro com DRE pro contador. 01 · Aura × Kyte — lado a lado KyteAura Nota fiscal (NFC-e)a página de planos não menciona emissão de nota fiscaldesde o plano de R$ 74,17/mês no anual Grade de tamanho e coraté 2 variações por produto nos planos GROW e PRIME (1 no PRO)grade inteira: tamanho, cor e modelo, cada um com seu estoque Fiadocontrole de fiado com saldo em abertofiado de verdade: carnê, limite por cliente e cobrança com PIX Troca no caixaa página não menciona troca no caixanativa, com saldo automático Financeirorelatório de fluxo de caixa e lembrete de contas a pagar; a página não cita DRErelatório pro contador (DRE) e extrato do banco conferido sozinho Os planos do Kyte mudam pelo número de variações por produto e de usuários: FREE com 1 usuário, PRO até 3, GROW até 10 e PRIME sem limite. 02 · Pra ser justo Quando o Kyte faz sentido: você ainda não emite nota fiscal, usa no máximo 2 variações por produto e quer começar pelo plano FREE, que é gratuito. Quando a Aura faz mais sentido: a loja precisa de cupom fiscal, vende roupa ou calçado (grade), aceita troca e vive de crediário. Dúvidas de quem está comparando Perguntas frequentes O Kyte emite nota fiscal? A página de planos do Kyte não menciona emissão de nota fiscal. Na Aura, a NFC-e sai direto do caixa em 1 clique desde o plano Essencial. Quantas variações de produto cabem no Kyte e na Aura? Pela página de planos, o Kyte tem até 2 variações por produto nos planos GROW e PRIME (1 no PRO). A Aura trabalha com grade completa: tamanho, cor, modelo, numeração, cada variação com seu próprio estoque. O fiado da Aura é diferente do Kyte? Sim. O Kyte tem controle de fiado com saldo em aberto. A Aura tem carnê por cliente, limite de crédito e a cobrança pronta no WhatsApp com valor, data e PIX. Quanto custa a Aura comparada ao Kyte? Os planos pagos do Kyte são PRO R$ 49,90/mês, GROW R$ 69,90/mês e PRIME R$ 99,90/mês, além do FREE, gratuito. A Aura começa em R$ 74,17/mês no plano anual (R$ 89 no mensal) já com NFC-e (até 50 notas por mês). O plano Negócio, com grade, troca, crediário, financeiro e loja online, custa R$ 140,83/mês no anual (R$ 169 no mensal). Os níveis não se equivalem: o Kyte separa os planos por variações e usuários; a Aura, por recursos como nota fiscal e crediário. 15 dias grátis, sem cartão. Não acredita em tabela? A gente também não. Teste o plano Negócio completo por 15 dias, grátis e sem cartão — e compare na prática. Começar grátis → Chamar no WhatsApp Tudo daqui saiu da página pública de planos de Kyte, em 27/10/2026. Veja também o comparativo completo com Bling, Kyte e Nex. As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo velho aqui? Avisa a gente que corrigimos.",
+ "hrefs": [
+  "/comecar",
+  "https://wa.me/5511956305269?text=Vim%20pela%20p%C3%A1gina%20Aura%20vs%20Kyte",
+  "https://www.kyteapp.com/pt/planos",
+  "/comparativo",
+  "https://wa.me/5511956305269?text=Achei%20algo%20desatualizado%20no%20comparativo"
+ ],
+ "alts": []
+}

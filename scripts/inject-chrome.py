@@ -24,9 +24,9 @@ Idempotente: o bloco fica entre <!-- chrome:nav:start ... --> e
 
 Quais paginas: as que tem o data-mount (ou o bloco ja gravado). Ficam de fora,
 como no inject-jsonld.py: termos, privacidade, dpa, Casamento* e _*. A home
-ja tem menu e rodape proprios escritos no HTML; studio e dojo tem os seus; as
-paginas legais nao tem menu nem rodape do site. Nenhuma delas tem data-mount,
-entao nenhuma muda. A excecao e a demonstracao da pele 2026
+usa o bloco desde o desenho de funil (01/12/2026). Studio e dojo tem menu e
+rodape proprios; as paginas legais nao tem menu nem rodape do site. Nenhuma
+dessas tem data-mount, entao nenhuma muda. A excecao e a demonstracao da pele 2026
 (_skin-2026-demo.html), pagina interna de revisao que mostra o menu e o
 rodape na pele nova.
 """
@@ -34,6 +34,7 @@ import glob
 import os
 import re
 import sys
+from urllib.parse import quote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 CHROME_JS = os.path.join(ROOT, "js", "chrome.js")
@@ -82,17 +83,56 @@ def block_re(part):
     return re.compile(r"<!-- chrome:" + part + r":start\b.*?-->.*?" + re.escape(end_marker(part)), re.S)
 
 
-def render(part, tpl):
+# 01/12/2026 (funil): o botao "Criar conta gratis" do menu leva a
+# /comecar?de=<pagina atual>. No template ele esta como __PAGINA__; aqui vira o
+# nome do arquivo sem .html ("home" na index), o mesmo que o js/chrome.js
+# calcula do endereco na injecao de reserva.
+PAGINA = "__PAGINA__"
+
+
+def nome_pagina(fname):
+    nome = os.path.basename(fname)
+    if nome.endswith(".html"):
+        nome = nome[:-5]
+    return "home" if nome in ("", "index") else nome
+
+
+# Revisao do Leo (01/12): o WhatsApp do rodape (icone e telefone) leva a
+# mensagem com o nome legivel da pagina. A tabela fica no js/chrome.js
+# (NOMES_DAS_PAGINAS, fonte unica); no template o lugar e __WHATSAPP__.
+WHATSAPP = "__WHATSAPP__"
+
+
+def nomes_das_paginas():
+    src = open(CHROME_JS, encoding="utf-8").read()
+    m = re.search(r"const NOMES_DAS_PAGINAS = \{(.*?)\};", src, re.S)
+    if not m:
+        sys.exit("js/chrome.js: nao achei `const NOMES_DAS_PAGINAS = {...};`")
+    return dict(re.findall(r"'([^']+)':\s*'([^']+)'", m.group(1)))
+
+
+def mensagem_whatsapp(fname):
+    nome = nomes_das_paginas().get(nome_pagina(fname))
+    if nome:
+        texto = "Oi! Vim pela " + nome + " do site da Aura e queria falar com alguém da equipe."
+    else:
+        texto = "Oi! Vim pelo site da Aura e queria falar com alguém da equipe."
+    # igual ao encodeURIComponent do navegador
+    return quote(texto, safe="!'()*-._~")
+
+
+def render(part, tpl, fname=""):
     # O template comeca com "\n" e termina na tag de fechamento, como no
     # outerHTML que o chrome.js faz: a arvore fica a mesma de antes.
+    tpl = tpl.replace(PAGINA, nome_pagina(fname)).replace(WHATSAPP, mensagem_whatsapp(fname))
     return start_marker(part) + tpl + "\n" + end_marker(part)
 
 
-def apply(src, tpls):
+def apply(src, tpls, fname=""):
     """Devolve o HTML com os blocos gravados (ou o mesmo HTML, se nao for o caso)."""
     new = src
     for part, _ in PARTS:
-        block = render(part, tpls[part])
+        block = render(part, tpls[part], fname)
         rx = block_re(part)
         if rx.search(new):
             new = rx.sub(lambda _: block, new, count=1)
@@ -120,7 +160,7 @@ def main():
     for f in files:
         path = os.path.join(ROOT, f)
         src = open(path, encoding="utf-8", newline="").read()
-        new = apply(src, tpls)
+        new = apply(src, tpls, f)
         has = all(block_re(p).search(new) for p, _ in PARTS)
         done += has
         if new != src:

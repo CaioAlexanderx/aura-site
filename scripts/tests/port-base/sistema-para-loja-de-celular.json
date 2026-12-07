@@ -1,0 +1,118 @@
+{
+ "pagina": "sistema-para-loja-de-celular.html",
+ "meta": {
+  "title": "Sistema para loja de celular e assistência técnica — OS, PDV e estoque | Aura",
+  "description": "Sistema para loja de celular e assistência técnica: ordem de serviço de conserto com status e aviso no WhatsApp, PDV rápido, estoque de aparelhos e acessórios, fiado e NFC-e em 1 clique. Teste 15 dias grátis.",
+  "canonical": "https://www.getaura.com.br/sistema-para-loja-de-celular",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Sistema para loja de celular e assistência técnica — OS, PDV e estoque",
+  "og:description": "Ordem de serviço de conserto com aviso no WhatsApp, PDV, estoque de aparelhos e acessórios, fiado e NFC-e. Teste 15 dias grátis.",
+  "og:url": "https://www.getaura.com.br/sistema-para-loja-de-celular",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/sistema-para-loja-de-celular#webpage",
+     "url": "https://www.getaura.com.br/sistema-para-loja-de-celular",
+     "name": "Sistema para loja de celular e assistência técnica — OS, PDV e estoque | Aura",
+     "description": "Sistema para loja de celular e assistência técnica: ordem de serviço de conserto com status e aviso no WhatsApp, PDV rápido, estoque de aparelhos e acessórios, fiado e NFC-e em 1 clique. Teste 15 dias grátis.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/sistema-para-loja-de-celular#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/sistema-para-loja-de-celular#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Segmentos",
+       "item": "https://www.getaura.com.br/segmentos"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Sistema para loja de celular e assistência técnica",
+       "item": "https://www.getaura.com.br/sistema-para-loja-de-celular"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/sistema-para-loja-de-celular#faq",
+     "url": "https://www.getaura.com.br/sistema-para-loja-de-celular",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Controla a ordem de serviço do conserto, do orçamento à entrega?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim — entrada do aparelho, defeito, orçamento, status e retirada, com o histórico de cada OS por cliente."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá pra avisar o cliente quando o aparelho fica pronto?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A mensagem sai pronta com os dados da OS; você revisa e envia no WhatsApp. Nada é disparado automaticamente — você mantém o controle do que vai pro cliente."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vendo aparelho e acessório também. Emite nota?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim: PDV com NFC-e em 1 clique, estoque por item e o financeiro juntando venda e serviço, desde o plano de R$ 74,17/mês no anual."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: ordem de serviço, PDV, estoque, crediário e financeiro. 15 dias grátis pra provar."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Sistema para loja de celular e assistência técnica Vende aparelho e conserta? A loja e a assistência num sistema só. Ordem de serviço pro conserto com status e aviso no WhatsApp, PDV rápido pra venda de aparelhos e acessórios, estoque, fiado e NFC-e. Da bancada ao balcão, tudo no mesmo lugar. Criar conta grátis → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um sistema para loja de celular e assistência técnica: ordem de serviço com status e aviso automático no WhatsApp, PDV para aparelhos e acessórios, estoque, fiado e NFC-e, tudo no mesmo app. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Loja e bancada no mesmo sistema A venda do balcão e o conserto da bancada conversando. 1 Ordem de serviço pra cada conserto Deu entrada no aparelho, registrou o defeito, montou o orçamento e acompanhou o status até a retirada. Cada OS com seu histórico — sem aparelho esquecido na gaveta e sem cliente perguntando \"tá pronto?\". 2 Aviso pro cliente no WhatsApp, no seu tempo \"Orçamento aprovado?\", \"seu celular ficou pronto\" — a mensagem sai pronta com os dados da OS pra você revisar e enviar no WhatsApp. Nada dispara sozinho: você manda, no seu tom. 3 Venda, estoque e nota no balcão PDV rápido pra aparelhos, capinhas e acessórios, com estoque por item e NFC-e em 1 clique direto do caixa. A venda e o conserto somam no mesmo financeiro. 4 Parcelado da casa e fiado, organizados Conserto caro ou aparelho no crediário próprio: carnê por cliente, limite e a cobrança pronta no WhatsApp com PIX. Veja o crediário da Aura. Veja por dentro O balcão e os clientes, como estão no sistema. No balcão, cada venda passa pelo caixa com a foto e o estoque de cada item, do acessório ao aparelho. E o cliente que sumiu depois da última compra aparece numa lista própria, pronto para receber um cupom no WhatsApp. app.getaura.com.br · Caixa Venda em poucos toques, com foto do produto app.getaura.com.br · Clientes Cliente parado volta com um cupom no WhatsApp Dúvidas de quem tem loja e assistência Perguntas que ouvimos no balcão Controla a ordem de serviço do conserto, do orçamento à entrega? Sim — entrada do aparelho, defeito, orçamento, status e retirada, com o histórico de cada OS por cliente. Dá pra avisar o cliente quando o aparelho fica pronto? A mensagem sai pronta com os dados da OS; você revisa e envia no WhatsApp. Nada é disparado automaticamente — você mantém o controle do que vai pro cliente. Vendo aparelho e acessório também. Emite nota? Sim: PDV com NFC-e em 1 clique, estoque por item e o financeiro juntando venda e serviço, desde o plano de R$ 74,17/mês no anual. Quanto custa? A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: ordem de serviço, PDV, estoque, crediário e financeiro. 15 dias grátis pra provar. Começar grátis →",
+ "hrefs": [
+  "/comecar?ramo=assistencia",
+  "https://wa.me/5511956305269?text=Tenho%20loja%20de%20celular%2Fassist%C3%AAncia%20e%20quero%20conhecer%20a%20Aura",
+  "/sistema-de-crediario",
+  "/comecar?ramo=assistencia"
+ ],
+ "alts": [
+  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário",
+  "Tela de Clientes da Aura: reativação por WhatsApp com 24 clientes sem comprar há 60 dias ou mais, que já gastaram R$ 12.673,10, e o botão de mandar cupom"
+ ]
+}

@@ -32,6 +32,7 @@ node scripts/tests/chrome-estatico.test.js        # menu e rodapé no HTML bruto
 node scripts/tests/faixa-bf.test.js               # faixa da Black Friday (home e /planos): textos, janela 02/11–30/11 em Brasília, fechar
 node scripts/tests/black-friday.test.js           # página /black-friday: textos aprovados, FAQ = JSON-LD, links com UTM, encerramento em 01/12, sitemap
 node scripts/tests/sitemap-lastmod.test.js        # lastmod pela data do último commit da página: só para a frente, data de Brasília, build do wrangler
+node scripts/tests/funil-2026.test.js             # home e páginas de segmento no desenho de funil: blocos, data-texto, botões, WhatsApp, preço = plans-data.js, FAQ = JSON-LD
 ```
 
 Todos de uma vez: `node --test scripts/tests/*.test.js`.
@@ -39,3 +40,20 @@ Todos de uma vez: `node --test scripts/tests/*.test.js`.
 ## Pele 2026 (fase 2, em construção)
 
 `css/skin-2026.css` só vale para a página com `data-skin="2026"` (no `<html>`); hoje nenhuma página pública a carrega. Fontes em `assets/fonts/` (woff2 do Fontsource, licença OFL ao lado), logo em `assets/brand/`. Demonstração interna, fora do sitemap e com noindex: `/_skin-2026-demo`. Arquivos `_*.html` são páginas internas de revisão: o `inject-jsonld.py` e o teste de origem os pulam. O menu e o rodapé usam a mesma marcação nas duas peles (`.site-nav`, `.site-footer`); sob `data-skin="2026"` o `skin-2026.css` os redesenha no molde (logo PNG a 28 px, cortes em 900, 860 e 700 px, frase do rodapé em Instrument Serif itálico). O `inject-chrome.py` grava o menu e o rodapé também na demo.
+
+## Desenho de funil (dezembro de 2026)
+
+A home, as páginas de segmento, de função, de comparação, os guias, `/planos`, `/comecar`, `/sobre` e `/contato` usam a linguagem Vidro. Ficam com o desenho anterior: `privacidade`, `termos`, `dpa`, `black-friday` e `dojo`. Base em `css/vidro.css` (com o menu e o rodapé do `js/chrome.js`), um `css/vidro-<família>.css` por família, comportamento em `js/vidro.js` e telas do sistema em `assets/capturas/` (conta de demonstração, 1x e 2x). Os caminhos de CSS e JS são relativos.
+
+**Para trocar um texto:** o HTML é a fonte. Cada bloco tem `id` e `data-bloco`, e cada título, parágrafo e botão tem `data-texto`. Depois:
+
+1. `python scripts/inject-jsonld.py` (o JSON-LD acompanha a página);
+2. nas páginas com texto travado em `scripts/tests/texto-aprovado/`, regrave o arquivo da página:
+   `node -e "const P=require('./scripts/port-texto.js');const n=process.argv[1];require('fs').writeFileSync('scripts/tests/texto-aprovado/'+n+'.json',JSON.stringify(P.paraBase(n+'.html',P.extrairArquivo(n+'.html')),null,1)+String.fromCharCode(10))" <nome-sem-.html>`
+3. `node --test scripts/tests/*.test.js`.
+
+No texto visível, escreva `R$&nbsp;89`, para o número não cair na linha de baixo. Nas tabelas, `data-r` repete o nome da coluna (é o rótulo no celular). Os números da Aura vêm só de `data/numeros.json` (`python scripts/inject-numeros.py`; o teste falha com a posição mais velha que 40 dias).
+
+O botão principal "Criar conta grátis" leva a `/comecar?de=<página>` (nas de segmento, com `ramo=`) e cada link de WhatsApp leva a origem no texto da mensagem. No `js/chrome.js`, `__PAGINA__` é trocado pelo `inject-chrome.py` com o nome do arquivo.
+
+O teste de port (`scripts/tests/port-texto.test.js`) compara as páginas fora da lista `REDESENHADAS` com a base em `scripts/tests/port-base/`.

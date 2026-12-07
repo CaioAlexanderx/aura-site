@@ -3,38 +3,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sistema de crediário para loja — fiado com carnê e cobrança no WhatsApp | Aura</title>
-<meta name="description" content="Controle o fiado da sua loja com carnê, limite por cliente e cobrança pronta no WhatsApp com PIX. Crediário semanal, quinzenal ou mensal. Teste 15 dias grátis, sem cartão.">
+<title>Sistema de crediário para loja: carnê, limite por cliente e cobrança pronta | Aura</title>
+<meta name="description" content="Sistema de crediário (fiado) para loja: carnê semanal, quinzenal ou mensal, limite e score por cliente e mensagem de cobrança pronta para você enviar pelo WhatsApp. No plano Negócio. Teste 15 dias grátis, sem cartão.">
 <link rel="canonical" href="https://www.getaura.com.br/sistema-de-crediario">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aura">
-<meta property="og:title" content="Sistema de crediário para loja — o caderninho se aposentou">
-<meta property="og:description" content="Carnê, limite por cliente e cobrança pronta no WhatsApp com PIX. Teste 15 dias grátis.">
+<meta property="og:title" content="Sistema de crediário para loja: carnê, limite por cliente e cobrança pronta">
+<meta property="og:description" content="Sistema de crediário (fiado) para loja: carnê semanal, quinzenal ou mensal, limite e score por cliente e mensagem de cobrança pronta para você enviar pelo WhatsApp. No plano Negócio. Teste 15 dias grátis, sem cartão.">
 <meta property="og:url" content="https://www.getaura.com.br/sistema-de-crediario">
 <meta property="og:image" content="https://www.getaura.com.br/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
-<link rel="stylesheet" href="/css/tokens.css?v=2">
-<link rel="stylesheet" href="/css/site.css?v=3">
-<link rel="stylesheet" href="/css/verticals.css?v=2">
-<style>
-  .lp-hero { padding: 150px 0 70px; position: relative; overflow: hidden; }
-  .lp-blocks { max-width: 880px; margin: 0 auto; display: grid; gap: 16px; }
-  .lp-block { display: grid; grid-template-columns: 56px 1fr; gap: 20px; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 18px; padding: 26px 28px; align-items: start; }
-  @media (max-width: 600px) { .lp-block { grid-template-columns: 1fr; gap: 12px; } }
-  .lp-num { width: 56px; height: 56px; border-radius: 16px; background: linear-gradient(135deg, #7c3aed, #a78bfa); display: grid; place-items: center; font-family: var(--font-heading); font-size: 22px; color: #fff; box-shadow: 0 8px 20px rgba(124,58,237,0.4); }
-  .lp-block h3 { font-family: var(--font-heading); font-size: 22px; color: #f5f1ff; margin: 4px 0 8px; letter-spacing: -0.01em; }
-  .lp-block p { font-size: 15px; line-height: 1.65; color: rgba(220,215,255,0.78); margin: 0; }
-  .lp-faq { max-width: 720px; margin: 0 auto; }
-  .lp-faq-item { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 14px; padding: 20px 24px; margin-bottom: 10px; }
-  .lp-faq-item h3 { font-size: 16px; color: #f5f1ff; margin: 0 0 6px; font-weight: 600; }
-  .lp-faq-item p { font-size: 14px; line-height: 1.6; color: rgba(220,215,255,0.72); margin: 0; }
-  /* GEO 14/09/2026: resposta direta (pra IA e pra quem tem pressa) */
-  .lp-answer { padding: 40px 0 0; }
-  .lp-answer-text { font-size: 17px; line-height: 1.7; color: rgba(232,224,255,0.88); border-left: 3px solid #7c3aed; padding-left: 18px; margin: 0; }
-  .lp-answer-text strong { color: #c4b5fd; font-weight: 600; }
-</style>
+<!--
+  /SISTEMA-DE-CREDIARIO na linguagem Vidro, no molde das páginas de segmento (07/12/2026).
+  Texto final do Léo. Blocos:
+    1-topo · 2-tela · 3-funcoes · n-numeros · 4-regras · 5-plano · 7-faq · 8-fecho
+  Cada título, parágrafo e botão tem data-texto. O texto aprovado está travado em
+  scripts/tests/texto-aprovado/sistema-de-crediario.json.
+  Números do bloco n: data/numeros.json + python scripts/inject-numeros.py.
+  FAQ do bloco 7: o mesmo texto vai para o JSON-LD (python scripts/inject-jsonld.py).
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-numeros.css">
+<link rel="stylesheet" href="css/vidro-crediario.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -44,8 +37,8 @@
    "@type": "WebPage",
    "@id": "https://www.getaura.com.br/sistema-de-crediario#webpage",
    "url": "https://www.getaura.com.br/sistema-de-crediario",
-   "name": "Sistema de crediário para loja — fiado com carnê e cobrança no WhatsApp | Aura",
-   "description": "Controle o fiado da sua loja com carnê, limite por cliente e cobrança pronta no WhatsApp com PIX. Crediário semanal, quinzenal ou mensal. Teste 15 dias grátis, sem cartão.",
+   "name": "Sistema de crediário para loja: carnê, limite por cliente e cobrança pronta | Aura",
+   "description": "Sistema de crediário (fiado) para loja: carnê semanal, quinzenal ou mensal, limite e score por cliente e mensagem de cobrança pronta para você enviar pelo WhatsApp. No plano Negócio. Teste 15 dias grátis, sem cartão.",
    "inLanguage": "pt-BR",
    "isPartOf": {
     "@id": "https://www.getaura.com.br/#website"
@@ -74,12 +67,6 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Segmentos",
-     "item": "https://www.getaura.com.br/segmentos"
-    },
-    {
-     "@type": "ListItem",
-     "position": 3,
      "name": "Sistema de crediário para loja",
      "item": "https://www.getaura.com.br/sistema-de-crediario"
     }
@@ -93,34 +80,50 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "Funciona pra fiado semanal, quinzenal e mensal?",
+     "name": "Em qual plano da Aura entra o crediário?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim — você escolhe o ritmo por cliente. Tem freguesia que paga toda sexta e cliente que paga todo dia 5? Cada um no seu carnê."
+      "text": "No plano Negócio, que custa R$ 169/mês, ou R$ 140,83/mês no plano anual. O anual é cobrado mês a mês, sem fidelidade. O teste grátis de 15 dias já é no Negócio, sem cartão, então dá para usar o crediário antes de assinar."
      }
     },
     {
      "@type": "Question",
-     "name": "Preciso de maquininha pra usar o crediário?",
+     "name": "Dá para fazer carnê semanal, quinzenal e mensal?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Não. O crediário é seu, na sua conta. O cliente paga em dinheiro, PIX ou como você combinar — sem taxa de cartão no meio."
+      "text": "Dá. Na Aura o carnê pode ser semanal, quinzenal ou mensal. É um carnê por compra, e você imprime em A4 com a marca da loja ou na bobina."
      }
     },
     {
      "@type": "Question",
-     "name": "E se o cliente não pagar?",
+     "name": "A Aura manda a cobrança sozinha para o cliente?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A Aura te mostra quem está em atraso, calcula juros e multa dentro do limite legal e deixa a mensagem de cobrança pronta no WhatsApp. Constância cobra mais que grito."
+      "text": "A Aura prepara a mensagem de cobrança e você envia pelo WhatsApp da loja. Nenhuma mensagem sai sem o seu toque."
      }
     },
     {
      "@type": "Question",
-     "name": "Quanto custa?",
+     "name": "A mensagem de cobrança já vai com o Pix?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "O crediário completo está no plano Negócio: R$ 140,83/mês no anual (R$ 169 no mensal), preço fixo — não sobe porque você vendeu mais. E os primeiros 15 dias são grátis, sem cartão."
+      "text": "Vai, desde que a chave Pix da loja esteja cadastrada na Aura. A mensagem leva o valor, a data da parcela e o Pix para o cliente pagar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O limite de crédito bloqueia a venda quando o cliente passa do valor?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O limite e o score aparecem no Caixa na hora da venda a prazo, para você decidir. A Aura só barra a venda para cliente bloqueado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Posso cobrar multa e juros de quem atrasa a parcela?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pode. Na Aura a multa por atraso vai até 2% e os juros até 1% ao mês, e esse teto fica travado no sistema."
      }
     }
    ]
@@ -129,9 +132,17 @@
 }
 </script>
 <!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="LP Crediario">
+<body class="pg-seg pg-crediario">
 <!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
   <a href="/" class="brand">
@@ -139,179 +150,256 @@
     <span class="brand-name">Aura</span>
   </a>
   <div class="nav-links">
-    <a href="/">Início</a>
-    <div class="nav-dropdown">
-      <button>Verticais ▾</button>
-      <div class="nav-dropdown-panel">
-        <a class="nav-dropdown-item" href="/negocio" style="--v-accent:#7c3aed; --v-glow:rgba(124,58,237,0.4)"><span class="v-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4l8 16H4z"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/></svg></span><span><div class="v-name">Aura Negócio</div><div class="v-tag">Carro-chefe · varejo geral</div></span></a>
-        <a class="nav-dropdown-item" href="/studio" style="--v-accent:#E11D74; --v-glow:rgba(225,29,116,0.4)"><span class="v-mark v-mark-img"><img src="/assets/studio/app-icon.svg" alt="" width="34" height="34"></span><span><div class="v-name">Aura Studio</div><div class="v-tag">Customização, impressão, ateliês</div></span></a>
-      </div>
-    </div>
     <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
-    <a href="/#contato">Contato</a>
     <span class="nav-cta-row">
       <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Entrar</a>
-      <a href="/comecar" class="btn btn-primary btn-sm">Começar grátis</a>
+      <a href="/comecar?de=sistema-de-crediario" class="btn btn-primary btn-sm">Criar conta grátis</a>
     </span>
   </div>
   <button class="nav-mobile-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
   <div class="nav-mobile-panel">
-    <a href="/">Início</a>
-    <div class="nav-mobile-section">Verticais</div>
-    <a href="/negocio" class="nav-mobile-vert"><span class="vdot" style="background:#7c3aed"></span>Aura Negócio</a>
-    <a href="/studio" class="nav-mobile-vert"><span class="vdot" style="background:#E11D74"></span>Aura Studio</a>
     <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
-    <a href="/#contato">Contato</a>
     <div class="nav-mobile-ctas">
       <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Entrar</a>
-      <a href="/comecar" class="btn btn-primary btn-lg">Começar grátis</a>
+      <a href="/comecar?de=sistema-de-crediario" class="btn btn-primary btn-lg">Criar conta grátis</a>
     </div>
   </div>
 </nav>
 <!-- chrome:nav:end -->
 
-<section class="section dark deep lp-hero" data-screen-label="hero">
-  <div class="orbs">
-    <div class="orb violet" style="width: 560px; height: 560px; top: -120px; right: -140px; opacity: 0.45;"></div>
-    <div class="orb indigo" style="width: 420px; height: 420px; bottom: -140px; left: -120px; opacity: 0.35;"></div>
-  </div>
-  <div class="grain"></div>
-  <div class="container text-center" style="position: relative; max-width: 760px;">
-    <div class="eyebrow center" style="margin-bottom: 16px;" data-reveal>Sistema de crediário para loja</div>
-    <h1 class="display" data-typein>O caderninho de fiado <em>se aposentou.</em></h1>
-    <p class="lead" style="margin: 16px auto 28px;" data-reveal data-reveal-delay="2">A Aura controla o crediário da sua loja: carnê, limite por cliente e a cobrança já pronta no WhatsApp — com valor, data e PIX. Você só aperta o botão.</p>
-    <div class="row" style="justify-content: center;" data-reveal data-reveal-delay="3">
-      <a href="/comecar?ramo=varejo" class="btn btn-primary btn-lg">Criar conta grátis <span class="arrow">→</span></a>
-      <a href="https://wa.me/5511956305269?text=Quero%20saber%20do%20credi%C3%A1rio%20da%20Aura" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">Chamar no WhatsApp</a>
-    </div>
-    <p style="font-size: 13px; color: rgba(220,215,255,0.5); margin-top: 14px;" data-reveal data-reveal-delay="4">Sem cartão de crédito. Sem fidelidade. Sem pegadinha.</p>
-  </div>
-</section>
-<!-- resposta direta -->
-<section class="section dark lp-answer" data-screen-label="resposta">
-  <div class="container" style="max-width: 760px;">
-    <p class="lp-answer-text"><strong>Em uma frase:</strong> A Aura é um sistema de crediário (fiado) para lojas: carnê por cliente, limite de crédito, score e cobrança pronta no WhatsApp com valor, data e PIX — você só aperta o botão. Está no plano Negócio, por R$ 140,83/mês no anual (R$ 169/mês no mensal), junto com PDV, estoque, NFC-e e financeiro. 15 dias grátis, sem cartão. Leia o guia <a href="/como-cobrar-fiado" style="color:#c4b5fd; text-decoration: underline;">como cobrar fiado sem perder o cliente</a>.</p>
-  </div>
-</section>
-
-
-<section class="section dark" data-screen-label="como">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 56px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">Como funciona</div>
-      <h2 class="h1">Vender fiado é bom.<br><em style="color:#a78bfa;">Receber é melhor.</em></h2>
-    </div>
-    <div class="lp-blocks">
-      <div class="lp-block" data-reveal>
-        <div class="lp-num">1</div>
-        <div>
-          <h3>Cada cliente com sua conta, sem rasura</h3>
-          <p>Saldo, parcelas e vencimento de cada cliente, organizados sozinhos. Carnê semanal, quinzenal ou mensal — do jeito que a sua freguesia já paga. Nada se perde, nada "fica pra depois".</p>
+<main>
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="crediario-1-topo" data-bloco="crediario-1-topo"><div class="vf">
+  <div class="site" id="site">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="hero sem-amostra">
+      <div class="txt">
+        <div class="marca">
+          <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+          <span class="nome" translate="no">Aura</span>
+          <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="etq" data-texto="crediario-1-rotulo"><i aria-hidden="true"></i>Sistema de crediário para loja</p>
         </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="1">
-        <div class="lp-num">2</div>
-        <div>
-          <h3>Cobrar sem briga e sem vergonha</h3>
-          <p>Venceu a parcela, a Aura monta a mensagem com o valor, a data e a sua chave PIX. Você toca em "Cobrar" e ela vai pro WhatsApp do cliente — educada, profissional, sem constrangimento. O cliente paga e continua cliente.</p>
-        </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="2">
-        <div class="lp-num">3</div>
-        <div>
-          <h3>Saiba pra quem vale a pena vender fiado</h3>
-          <p>Limite por cliente e um aviso quando alguém é risco — antes de você liberar a compra. Quem paga em dia, compra mais. Quem some, você fica sabendo.</p>
-        </div>
-      </div>
-      <div class="lp-block" data-reveal data-reveal-delay="3">
-        <div class="lp-num">4</div>
-        <div>
-          <h3>Juros e multa dentro da lei, calculados sozinhos</h3>
-          <p>Mora e multa por atraso com limite do Código de Defesa do Consumidor já travado no sistema. Você cobra o que é justo — sem virar vilão e sem fazer conta de cabeça.</p>
-        </div>
+        <h1 class="pf" data-texto="crediario-1-titulo">A parcela vence na sexta e a mensagem de cobrança <em>já está pronta</em></h1>
+        <p class="frase" data-texto="crediario-1-promessa">Na Aura, cada cliente tem a sua conta, com carnê, limite e score. Venceu a parcela, a mensagem sai pronta com valor, data e Pix, e você envia pelo WhatsApp da loja. O crediário faz parte do plano Negócio.</p>
+        <div class="stage"><div class="slab">
+          <div class="ctas">
+            <a class="btn1" id="acao" href="/comecar?ramo=varejo&amp;de=sistema-de-crediario" data-texto="crediario-1-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+            <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funcionam%20o%20carn%C3%AA%20e%20a%20cobran%C3%A7a." data-texto="crediario-1-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+          </div>
+          <p class="fino" data-texto="crediario-1-fino">15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade.</p>
+        </div></div>
       </div>
     </div>
-    <div class="text-center" style="margin-top: 40px;" data-reveal>
-      <p style="font-size: 14px; color: rgba(220,215,255,0.6);">Quer ver como isso se compara com Kyte, Nex e Bling? <a href="/comparativo" style="color: #a78bfa; text-decoration: underline;">A gente fez a tabela por você.</a></p>
+  </div>
+</div></section>
+
+<section class="sec vis" data-tone="light" data-eff="light" id="crediario-2-tela" data-bloco="crediario-2-tela">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="crediario-2-rotulo">Veja por dentro</p>
+      <h2 class="rv pf" data-texto="crediario-2-titulo">O fiado, <em>como está no sistema</em></h2>
+      <p class="lead rv" data-texto="crediario-2-texto">Na tela do Crediário você vê quanto tem para receber, o que já venceu e quem atrasou, separado por faixa de atraso. Na Fila do dia, dentro do WhatsApp, a Aura mostra quem faz tempo que não compra, começando por quem comprava mais, com a mensagem pronta para você enviar.</p>
+    </header>
+    <div class="g figs">
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/crediario-carteira-cel-1x.webp 1x, assets/capturas/crediario-carteira-cel-2x.webp 2x" width="376" height="538"><img src="assets/capturas/crediario-carteira-1x.webp" srcset="assets/capturas/crediario-carteira-1x.webp 1x, assets/capturas/crediario-carteira-2x.webp 2x" width="784" height="452" alt="Tela do Crediário da Aura: carteira por faixa de atraso e a lista de clientes atrasados, cada um com o botão de cobrar no WhatsApp" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="crediario-2-1-legenda">A carteira por faixa de atraso e o botão de cobrar</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/fila-do-dia-cel-1x.webp 1x, assets/capturas/fila-do-dia-cel-2x.webp 2x" width="376" height="506"><img src="assets/capturas/fila-do-dia-1x.webp" srcset="assets/capturas/fila-do-dia-1x.webp 1x, assets/capturas/fila-do-dia-2x.webp 2x" width="784" height="411" alt="Fila do dia da Aura: cliente que faz tempo que não compra, com a mensagem pronta e o botão de enviar" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="crediario-2-2-legenda">Quem parou de comprar, com a mensagem pronta para enviar</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
   </div>
 </section>
 
-<!-- VEJA POR DENTRO: capturas reais do app (mesmos arquivos da home, /assets/home/) -->
-<section class="section dark shots-section" data-screen-label="por-dentro">
-  <div class="container">
-    <div class="shots-intro" data-reveal>
-      <div class="eyebrow center">Veja por dentro</div>
-      <h2 class="h2">O fiado, <em>como está no sistema.</em></h2>
-      <p>Quanto você tem para receber, o que já venceu e quem atrasou, separado por faixa de atraso, numa tela só. Em Clientes, quem parou de comprar aparece com quanto já gastou na loja e uma mensagem pronta para mandar no WhatsApp.</p>
+<section class="sec vis" data-tone="light" data-eff="light" id="crediario-3-funcoes" data-bloco="crediario-3-funcoes">
+  <i class="luz e" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g como">
+      <header class="cap">
+        <p class="eb" data-texto="crediario-3-rotulo">O dia a dia de quem vende fiado</p>
+        <h2 class="rv pf" data-texto="crediario-3-titulo">A venda no carnê, a cobrança da parcela <em>e o cliente que sumiu</em></h2>
+      </header>
+      <ol class="fio">
+        <li>
+          <span class="conta" data-n="1">1</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="crediario-3-1-titulo">A venda a prazo sai do Caixa com o carnê</h3>
+            <p data-texto="crediario-3-1-texto">O cliente escolhe as peças e pede para parcelar. No Caixa você fecha a venda no crediário e o carnê sai semanal, quinzenal ou mensal. É um carnê por compra, impresso em A4 com a marca da loja ou na bobina. <a class="txtlnk" href="/frente-de-caixa">Ver a frente de caixa da Aura →</a></p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="2">2</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="crediario-3-2-titulo">Venceu a parcela, a mensagem já está escrita</h3>
+            <p data-texto="crediario-3-2-texto">A Aura mostra quem está com parcela vencida e monta a mensagem com o valor, a data e o Pix. Você toca em cobrar, o WhatsApp da loja abre com o texto pronto e você envia. O Pix entra na mensagem quando a chave Pix da loja está cadastrada.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="3">3</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="crediario-3-3-titulo">Limite e score na tela, antes de fechar a venda</h3>
+            <p data-texto="crediario-3-3-texto">Na venda a prazo, o Caixa mostra o limite de crédito e o score do cliente. Com essa informação na tela, você decide se vende. A venda só é barrada para cliente bloqueado.</p>
+          </div>
+        </li>
+        <li>
+          <span class="conta" data-n="4">4</span><i class="seg" aria-hidden="true"></i>
+          <div class="rv">
+            <h3 data-texto="crediario-3-4-titulo">Quem parou de comprar aparece na lista</h3>
+            <p data-texto="crediario-3-4-texto">A Aura mostra quem faz tempo que não compra e deixa uma mensagem pronta. Você envia pelo WhatsApp da loja. Isso vale em todos os planos.</p>
+          </div>
+        </li>
+      </ol>
     </div>
-    <div class="shots-grid">
-      <figure class="shot-fig" data-reveal>
-        <div class="app-shot">
-          <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getaura.com.br · Crediário</span></div>
-          <picture>
-            <source type="image/webp" srcset="/assets/home/crediario.webp">
-            <img src="/assets/home/crediario.jpg" width="1568" height="744" loading="lazy" decoding="async" alt="Tela do Crediário da Aura: R$ 2.289,50 em aberto, parcelas vencidas, carteira por faixa de atraso e a lista de clientes com o botão de cobrar no WhatsApp">
-          </picture>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="crediario-n-numeros" data-bloco="crediario-n-numeros">
+  <div class="wrap">
+<!-- numeros:crediario:start (gerado por scripts/inject-numeros.py a partir de data/numeros.json; edite la) -->
+<div class="numeros">
+  <h2 class="rv pf" data-texto="crediario-n-titulo">O fiado na Aura, em números</h2>
+  <div class="num-lista">
+      <div class="num rv">
+        <p class="na" data-texto="crediario-n-1-antes">Mais de</p>
+        <p class="n" data-texto="crediario-n-1-numero">R$&nbsp;670 mil</p>
+        <p class="l" data-texto="crediario-n-1-legenda">em pagamentos de crediário registrados pelas lojas na Aura.</p>
+      </div>
+      <div class="num rv">
+        <p class="na" data-texto="crediario-n-2-antes">Mais de</p>
+        <p class="n" data-texto="crediario-n-2-numero">R$&nbsp;350 mil</p>
+        <p class="l" data-texto="crediario-n-2-legenda">em vendas no crediário feitas pelo Caixa.</p>
+      </div>
+  </div>
+  <p class="num-nota" data-texto="crediario-n-nota">Posição de 06/12/2026, a partir dos registros das lojas.</p>
+</div>
+<!-- numeros:crediario:end -->
+    <p class="num-acao" data-texto="crediario-n-acao"><a class="btn1" href="/comecar?ramo=varejo&amp;de=sistema-de-crediario" data-texto="crediario-n-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a></p>
+  </div>
+</section>
+
+<section class="sec dif vis" data-tone="light" data-eff="light" id="crediario-4-regras" data-bloco="crediario-4-regras">
+  <div class="wrap">
+    <div class="g">
+      <p class="eb" style="grid-column:1 / -1" data-texto="crediario-4-rotulo">O que vale saber antes</p>
+      <h2 class="rv pf" data-texto="crediario-4-titulo">Quatro regras do crediário na Aura</h2>
+      <div class="fatos">
+        <div class="fato rv"><h3 data-texto="crediario-4-1-titulo">Multa e juros com teto</h3><p data-texto="crediario-4-1-texto">A multa por atraso vai até 2% e os juros até 1% ao mês. Esse teto fica travado no sistema.</p></div>
+        <div class="fato rv"><h3 data-texto="crediario-4-2-titulo">Quem envia a cobrança é você</h3><p data-texto="crediario-4-2-texto">A Aura prepara a mensagem e abre o WhatsApp da loja. Ela só sai quando você toca em enviar.</p></div>
+        <div class="fato rv"><h3 data-texto="crediario-4-3-titulo">Pix na cobrança, com a chave da loja</h3><p data-texto="crediario-4-3-texto">Para a mensagem levar o Pix, a chave Pix da loja precisa estar cadastrada na Aura. Sem a chave, a cobrança vai sem o Pix.</p></div>
+        <div class="fato rv"><h3 data-texto="crediario-4-4-titulo">Crediário no plano Negócio</h3><p data-texto="crediario-4-4-texto">O crediário faz parte do plano Negócio, o mesmo do teste de 15 dias. Caixa, estoque, financeiro e NFC-e já vêm no Essencial. <a class="txtlnk" href="/emissor-de-nfce">Ver o emissor de NFC-e →</a></p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="crediario-5-plano" data-bloco="crediario-5-plano">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="crediario-5-rotulo">Quanto custa</p>
+      <h2 class="rv pf" data-texto="crediario-5-titulo">O crediário faz parte do plano Negócio</h2>
+      <p class="lead rv" data-texto="crediario-5-frase">Você testa o Negócio completo por 15 dias, já com o crediário, e decide depois.</p>
+    </header>
+    <div class="g planos um">
+      <div class="pc rv" data-plano="negocio">
+        <div>
+          <p class="nm" data-texto="crediario-5-negocio-nome">Negócio</p>
+          <p class="v" data-texto="crediario-5-negocio-preco"><span class="pv">R$&nbsp;140,83</span><small>/mês no plano anual, ou R$&nbsp;169 no mensal</small></p>
         </div>
-        <figcaption class="shot-tag">Cobrança pronta no WhatsApp, em um toque</figcaption>
-      </figure>
-      <figure class="shot-fig" data-reveal data-reveal-delay="1">
-        <div class="app-shot">
-          <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getaura.com.br · Clientes</span></div>
-          <picture>
-            <source type="image/webp" srcset="/assets/home/clientes.webp">
-            <img src="/assets/home/clientes.jpg" width="1568" height="698" loading="lazy" decoding="async" alt="Tela de Clientes da Aura: reativação por WhatsApp com 24 clientes sem comprar há 60 dias ou mais, que já gastaram R$ 12.673,10, e o botão de mandar mensagem">
-          </picture>
-        </div>
-        <figcaption class="shot-tag">Quem parou de comprar, com a mensagem pronta para o WhatsApp</figcaption>
-      </figure>
+        <ul data-texto="crediario-5-negocio-inclui"><li>Crediário (fiado) com carnê</li><li>notas ilimitadas</li><li>até 3 usuários</li><li>loja online</li><li>e tudo do Essencial: caixa, estoque, financeiro e NFC-e</li></ul>
+      </div>
+      <p class="obs" data-texto="crediario-5-preco-obs">O anual é cobrado mês a mês, sem fidelidade. O plano Essencial (R$&nbsp;74,17/mês no anual, ou R$&nbsp;89 no mensal) não tem crediário.</p>
+      <p class="comp-l"><a class="comp" href="/planos" data-texto="crediario-5-link">Comparar os planos →</a></p>
     </div>
   </div>
 </section>
 
-<section class="section dark deep" data-screen-label="faq">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 40px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">Dúvidas de quem vende fiado</div>
-      <h2 class="h2" style="color: white;">Perguntas que todo lojista faz</h2>
-    </div>
-    <div class="lp-faq" data-reveal>
-      <div class="lp-faq-item"><h3>Funciona pra fiado semanal, quinzenal e mensal?</h3><p>Sim — você escolhe o ritmo por cliente. Tem freguesia que paga toda sexta e cliente que paga todo dia 5? Cada um no seu carnê.</p></div>
-      <div class="lp-faq-item"><h3>Preciso de maquininha pra usar o crediário?</h3><p>Não. O crediário é seu, na sua conta. O cliente paga em dinheiro, PIX ou como você combinar — sem taxa de cartão no meio.</p></div>
-      <div class="lp-faq-item"><h3>E se o cliente não pagar?</h3><p>A Aura te mostra quem está em atraso, calcula juros e multa dentro do limite legal e deixa a mensagem de cobrança pronta no WhatsApp. Constância cobra mais que grito.</p></div>
-      <div class="lp-faq-item"><h3>Quanto custa?</h3><p>O crediário completo está no plano Negócio: R$ 140,83/mês no anual (R$ 169 no mensal), preço fixo — não sobe porque você vendeu mais. E os primeiros 15 dias são grátis, sem cartão.</p></div>
-    </div>
-    <div class="text-center" style="margin-top: 40px;" data-reveal>
-      <a href="/comecar?ramo=varejo" class="btn btn-primary btn-lg">Começar grátis <span class="arrow">→</span></a>
+<section class="sec vis" data-tone="light" data-eff="light" id="crediario-7-faq" data-bloco="crediario-7-faq">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g faq">
+      <header class="cap">
+        <p class="eb" data-texto="crediario-7-rotulo">Dúvidas de quem vende fiado</p>
+        <h2 class="rv pf" data-texto="crediario-7-titulo">Perguntas que ouvimos no balcão</h2>
+        <p class="resp" data-texto="crediario-7-resumo">A Aura é um sistema de crediário (fiado) para lojas. Cada cliente tem a sua conta, com carnê semanal, quinzenal ou mensal, limite de crédito e score. Quando a parcela vence, a Aura prepara a mensagem de cobrança com valor, data e Pix, e a loja envia pelo próprio WhatsApp. O crediário faz parte do plano Negócio, que custa R$&nbsp;140,83/mês no plano anual (R$&nbsp;169/mês no mensal) e tem 15 dias grátis, sem cartão. <a class="txtlnk" href="/como-cobrar-fiado">Ler o guia de como cobrar fiado →</a></p>
+      </header>
+      <div class="qs">
+        <details class="faq" open><summary><h3 data-texto="crediario-7-1-pergunta">Em qual plano da Aura entra o crediário?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="crediario-7-1-resposta">No plano Negócio, que custa R$&nbsp;169/mês, ou R$&nbsp;140,83/mês no plano anual. O anual é cobrado mês a mês, sem fidelidade. O teste grátis de 15 dias já é no Negócio, sem cartão, então dá para usar o crediário antes de assinar.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="crediario-7-2-pergunta">Dá para fazer carnê semanal, quinzenal e mensal?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="crediario-7-2-resposta">Dá. Na Aura o carnê pode ser semanal, quinzenal ou mensal. É um carnê por compra, e você imprime em A4 com a marca da loja ou na bobina.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="crediario-7-3-pergunta">A Aura manda a cobrança sozinha para o cliente?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="crediario-7-3-resposta">A Aura prepara a mensagem de cobrança e você envia pelo WhatsApp da loja. Nenhuma mensagem sai sem o seu toque.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="crediario-7-4-pergunta">A mensagem de cobrança já vai com o Pix?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="crediario-7-4-resposta">Vai, desde que a chave Pix da loja esteja cadastrada na Aura. A mensagem leva o valor, a data da parcela e o Pix para o cliente pagar.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="crediario-7-5-pergunta">O limite de crédito bloqueia a venda quando o cliente passa do valor?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="crediario-7-5-resposta">O limite e o score aparecem no Caixa na hora da venda a prazo, para você decidir. A Aura só barra a venda para cliente bloqueado.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="crediario-7-6-pergunta">Posso cobrar multa e juros de quem atrasa a parcela?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="crediario-7-6-resposta">Pode. Na Aura a multa por atraso vai até 2% e os juros até 1% ao mês, e esse teto fica travado no sistema.</p></div></details>
+      </div>
     </div>
   </div>
 </section>
 
-<!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="crediario-8-fecho" data-bloco="crediario-8-fecho">
+  <div class="wrap">
+    <div class="chegada">
+      <i class="fiof" aria-hidden="true"></i>
+      <div class="logo logo-fecho" aria-hidden="true">
+        <div class="rg r1" style="--d:.3s"></div><div class="rg r2" style="--d:.38s"></div><div class="rg r3" style="--d:.46s"></div>
+        <div class="orb"><span></span></div>
+        <svg class="orb2" viewBox="0 0 120 120">
+          <defs>
+            <radialGradient id="lf-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+            <linearGradient id="lf-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="lf-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+            <radialGradient id="lf-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#lf-sph)"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="url(#lf-rimg)" stroke-width="2"/>
+          <g class="as-arc as-a1"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a2"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a3"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a4"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g>
+          <g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#lf-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g>
+        </svg>
+      </div>
+      <div class="fecho" id="fecho">
+        <h2 class="pf" data-texto="crediario-8-titulo">Abra a conta e lance o primeiro carnê</h2>
+        <p class="sub" data-texto="crediario-8-texto">São 15 dias grátis do plano Negócio, com o crediário incluído. Sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos.</p>
+        <div class="stage"><div class="ctas">
+          <a class="btn1" href="/comecar?ramo=varejo&amp;de=sistema-de-crediario" data-texto="crediario-8-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+          <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta." data-texto="crediario-8-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+        </div></div>
+      </div>
+    </div>
+    <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
         <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
-          <img src="/Icon.png" alt="Aura" style="width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.5);" />
+          <img src="/Icon.png" alt="Aura" loading="lazy" style="width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.5);" />
           <span style="font-family: var(--font-heading); font-size: 26px; color: white; letter-spacing: -0.02em;">Aura<span style="color: #a78bfa;">.</span></span>
         </div>
-        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil.</p>
+        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Feita no Brasil.</p>
         <p style="font-family: var(--font-heading); font-style: italic; font-size: 17px; line-height: 1.4; color: #fff; max-width: 300px; margin-top: 20px; letter-spacing: -0.01em;">"Aura, a plataforma do empreendedor brasileiro."</p>
         <div style="margin-top: 24px; display: flex; gap: 10px;">
           <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
           <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg></a>
-          <a href="https://wa.me/5511956305269" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+          <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
         </div>
-      </div>
-      <div>
-        <h5>Verticais</h5>
-        <a href="/negocio">Aura Negócio</a><a href="/studio">Aura Studio</a>
       </div>
       <div class="footer-seg">
         <h5>Segmentos</h5>
@@ -320,11 +408,11 @@
       </div>
       <div>
         <h5>Produto</h5>
-        <a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para varejo e comércio</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=sistema-de-crediario">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
       </div>
       <div>
         <h5>Contato</h5>
-        <a href="https://wa.me/5511956305269" target="_blank" rel="noopener">(11) 95630-5269</a><a href="/#contato">Quero que me chamem</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+        <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener">(11) 95630-5269</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -334,9 +422,13 @@
   </div>
 </footer>
 <!-- chrome:footer:end -->
-<div data-mount="wa"></div>
-<script src="/js/chrome.js"></script>
-<script src="/js/site.js"></script>
+  </div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="crediario-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+
+<script src="js/vidro.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

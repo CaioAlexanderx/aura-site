@@ -1,0 +1,67 @@
+{
+ "pagina": "sobre.html",
+ "meta": {
+  "title": "Sobre · Aura — A tecnologia mora no detalhe.",
+  "description": "A Aura nasceu de uma convicção: software empresarial não precisa ser feio, lento e genérico. Três produtos especialistas, uma plataforma única.",
+  "canonical": "https://www.getaura.com.br/sobre",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Sobre · Aura — A tecnologia mora no detalhe.",
+  "og:description": "A Aura nasceu de uma convicção: software empresarial não precisa ser feio, lento e genérico. Três produtos especialistas, uma plataforma única.",
+  "og:url": "https://www.getaura.com.br/sobre",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/sobre#webpage",
+     "url": "https://www.getaura.com.br/sobre",
+     "name": "Sobre · Aura — A tecnologia mora no detalhe.",
+     "description": "A Aura nasceu de uma convicção: software empresarial não precisa ser feio, lento e genérico. Três produtos especialistas, uma plataforma única.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/sobre#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/sobre#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Sobre",
+       "item": "https://www.getaura.com.br/sobre"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Sobre · Aura A tecnologia mora no detalhe. A Aura nasceu de uma convicção simples: software empresarial não precisa ser feio, lento e genérico. Cada negócio tem seu jeito — e a tecnologia tem que ter alma pra isso. Manifesto O que move a Aura. A gente acredita que operar um negócio não pode ser uma tortura. Que planilha não substitui sistema. Que ERP de 2008 não cabe em 2026. A gente acredita que cada setor merece um produto pensado pra ele — não um genérico maquiado. A loja quer cobrar o fiado sem perder o cliente. O ateliê quer aprovar a arte antes de produzir. A federação de Karatê quer controlar graduações. Cada um, do seu jeito. A gente acredita que tecnologia bonita é tecnologia que respeita. Respeita o tempo de quem usa. Respeita o dinheiro que custa. Respeita a inteligência de quem confia. Por isso a Aura é três. Mas é uma só. Pilares Três coisas que não negociamos. 01 Especialização real. Cada vertical é construída com pessoas do setor. Lojista, dono de ateliê, sensei de dojô — eles desenham, a gente programa. Nada de feature genérica empurrada pra todo mundo. 02 Identidade sentida. Cada Aura tem paleta, tom de voz, mood, micro-interações próprias. Não é skin trocada — é produto inteiro pensado pra quem usa, pra que a ferramenta encaixe na rotina sem atrito. 03 Plataforma única. Atrás dos três produtos, uma única plataforma: financeiro, fiscal, infraestrutura compartilhada. Você cresce, troca, escala — sem migrar de sistema, sem perder histórico, sem retreinar time. 3 Produtos especialistas 100% Feita no Brasil 0 Fidelidade · multas 15 dias de teste grátis, sem cartão Bora começar? Sem fidelidade, sem letras miúdas. Falamos com você pra entender seu negócio antes de qualquer coisa. Falar no WhatsApp → Criar conta grátis AURA LTDA, CNPJ 66.088.450/0001-96. Marca: Aura. Tecnologia para Negócios.",
+ "hrefs": [
+  "https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura",
+  "/comecar"
+ ],
+ "alts": []
+}

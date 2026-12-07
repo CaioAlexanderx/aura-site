@@ -1,0 +1,134 @@
+{
+ "pagina": "sistema-de-crediario.html",
+ "meta": {
+  "title": "Sistema de crediário para loja: carnê, limite por cliente e cobrança pronta | Aura",
+  "description": "Sistema de crediário (fiado) para loja: carnê semanal, quinzenal ou mensal, limite e score por cliente e mensagem de cobrança pronta para você enviar pelo WhatsApp. No plano Negócio. Teste 15 dias grátis, sem cartão.",
+  "canonical": "https://www.getaura.com.br/sistema-de-crediario",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Sistema de crediário para loja: carnê, limite por cliente e cobrança pronta",
+  "og:description": "Sistema de crediário (fiado) para loja: carnê semanal, quinzenal ou mensal, limite e score por cliente e mensagem de cobrança pronta para você enviar pelo WhatsApp. No plano Negócio. Teste 15 dias grátis, sem cartão.",
+  "og:url": "https://www.getaura.com.br/sistema-de-crediario",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/sistema-de-crediario#webpage",
+     "url": "https://www.getaura.com.br/sistema-de-crediario",
+     "name": "Sistema de crediário para loja: carnê, limite por cliente e cobrança pronta | Aura",
+     "description": "Sistema de crediário (fiado) para loja: carnê semanal, quinzenal ou mensal, limite e score por cliente e mensagem de cobrança pronta para você enviar pelo WhatsApp. No plano Negócio. Teste 15 dias grátis, sem cartão.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/sistema-de-crediario#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/sistema-de-crediario#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Sistema de crediário para loja",
+       "item": "https://www.getaura.com.br/sistema-de-crediario"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/sistema-de-crediario#faq",
+     "url": "https://www.getaura.com.br/sistema-de-crediario",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Em qual plano da Aura entra o crediário?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No plano Negócio, que custa R$ 169/mês, ou R$ 140,83/mês no plano anual. O anual é cobrado mês a mês, sem fidelidade. O teste grátis de 15 dias já é no Negócio, sem cartão, então dá para usar o crediário antes de assinar."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá para fazer carnê semanal, quinzenal e mensal?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá. Na Aura o carnê pode ser semanal, quinzenal ou mensal. É um carnê por compra, e você imprime em A4 com a marca da loja ou na bobina."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A Aura manda a cobrança sozinha para o cliente?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura prepara a mensagem de cobrança e você envia pelo WhatsApp da loja. Nenhuma mensagem sai sem o seu toque."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A mensagem de cobrança já vai com o Pix?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Vai, desde que a chave Pix da loja esteja cadastrada na Aura. A mensagem leva o valor, a data da parcela e o Pix para o cliente pagar."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O limite de crédito bloqueia a venda quando o cliente passa do valor?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O limite e o score aparecem no Caixa na hora da venda a prazo, para você decidir. A Aura só barra a venda para cliente bloqueado."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Posso cobrar multa e juros de quem atrasa a parcela?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pode. Na Aura a multa por atraso vai até 2% e os juros até 1% ao mês, e esse teto fica travado no sistema."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Sistema de crediário para loja A parcela vence na sexta e a mensagem de cobrança já está pronta Na Aura, cada cliente tem a sua conta, com carnê, limite e score. Venceu a parcela, a mensagem sai pronta com valor, data e Pix, e você envia pelo WhatsApp da loja. O crediário faz parte do plano Negócio. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro O fiado, como está no sistema Na tela do Crediário você vê quanto tem para receber, o que já venceu e quem atrasou, separado por faixa de atraso. Na Fila do dia, dentro do WhatsApp, a Aura mostra quem faz tempo que não compra, começando por quem comprava mais, com a mensagem pronta para você enviar. A carteira por faixa de atraso e o botão de cobrar Conta de demonstração Quem parou de comprar, com a mensagem pronta para enviar Conta de demonstração O dia a dia de quem vende fiado A venda no carnê, a cobrança da parcela e o cliente que sumiu 1 A venda a prazo sai do Caixa com o carnê O cliente escolhe as peças e pede para parcelar. No Caixa você fecha a venda no crediário e o carnê sai semanal, quinzenal ou mensal. É um carnê por compra, impresso em A4 com a marca da loja ou na bobina. Ver a frente de caixa da Aura → 2 Venceu a parcela, a mensagem já está escrita A Aura mostra quem está com parcela vencida e monta a mensagem com o valor, a data e o Pix. Você toca em cobrar, o WhatsApp da loja abre com o texto pronto e você envia. O Pix entra na mensagem quando a chave Pix da loja está cadastrada. 3 Limite e score na tela, antes de fechar a venda Na venda a prazo, o Caixa mostra o limite de crédito e o score do cliente. Com essa informação na tela, você decide se vende. A venda só é barrada para cliente bloqueado. 4 Quem parou de comprar aparece na lista A Aura mostra quem faz tempo que não compra e deixa uma mensagem pronta. Você envia pelo WhatsApp da loja. Isso vale em todos os planos. O fiado na Aura, em números Mais de R$ 670 mil em pagamentos de crediário registrados pelas lojas na Aura. Mais de R$ 350 mil em vendas no crediário feitas pelo Caixa. Posição de 06/12/2026, a partir dos registros das lojas. Criar conta grátis O que vale saber antes Quatro regras do crediário na Aura Multa e juros com teto A multa por atraso vai até 2% e os juros até 1% ao mês. Esse teto fica travado no sistema. Quem envia a cobrança é você A Aura prepara a mensagem e abre o WhatsApp da loja. Ela só sai quando você toca em enviar. Pix na cobrança, com a chave da loja Para a mensagem levar o Pix, a chave Pix da loja precisa estar cadastrada na Aura. Sem a chave, a cobrança vai sem o Pix. Crediário no plano Negócio O crediário faz parte do plano Negócio, o mesmo do teste de 15 dias. Caixa, estoque, financeiro e NFC-e já vêm no Essencial. Ver o emissor de NFC-e → Quanto custa O crediário faz parte do plano Negócio Você testa o Negócio completo por 15 dias, já com o crediário, e decide depois. Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online e tudo do Essencial: caixa, estoque, financeiro e NFC-e O anual é cobrado mês a mês, sem fidelidade. O plano Essencial (R$ 74,17/mês no anual, ou R$ 89 no mensal) não tem crediário. Comparar os planos → Dúvidas de quem vende fiado Perguntas que ouvimos no balcão A Aura é um sistema de crediário (fiado) para lojas. Cada cliente tem a sua conta, com carnê semanal, quinzenal ou mensal, limite de crédito e score. Quando a parcela vence, a Aura prepara a mensagem de cobrança com valor, data e Pix, e a loja envia pelo próprio WhatsApp. O crediário faz parte do plano Negócio, que custa R$ 140,83/mês no plano anual (R$ 169/mês no mensal) e tem 15 dias grátis, sem cartão. Ler o guia de como cobrar fiado → Em qual plano da Aura entra o crediário? No plano Negócio, que custa R$ 169/mês, ou R$ 140,83/mês no plano anual. O anual é cobrado mês a mês, sem fidelidade. O teste grátis de 15 dias já é no Negócio, sem cartão, então dá para usar o crediário antes de assinar. Dá para fazer carnê semanal, quinzenal e mensal? Dá. Na Aura o carnê pode ser semanal, quinzenal ou mensal. É um carnê por compra, e você imprime em A4 com a marca da loja ou na bobina. A Aura manda a cobrança sozinha para o cliente? A Aura prepara a mensagem de cobrança e você envia pelo WhatsApp da loja. Nenhuma mensagem sai sem o seu toque. A mensagem de cobrança já vai com o Pix? Vai, desde que a chave Pix da loja esteja cadastrada na Aura. A mensagem leva o valor, a data da parcela e o Pix para o cliente pagar. O limite de crédito bloqueia a venda quando o cliente passa do valor? O limite e o score aparecem no Caixa na hora da venda a prazo, para você decidir. A Aura só barra a venda para cliente bloqueado. Posso cobrar multa e juros de quem atrasa a parcela? Pode. Na Aura a multa por atraso vai até 2% e os juros até 1% ao mês, e esse teto fica travado no sistema. Abra a conta e lance o primeiro carnê São 15 dias grátis do plano Negócio, com o crediário incluído. Sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?ramo=varejo&de=sistema-de-crediario",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funcionam%20o%20carn%C3%AA%20e%20a%20cobran%C3%A7a.",
+  "/frente-de-caixa",
+  "/comecar?ramo=varejo&de=sistema-de-crediario",
+  "/emissor-de-nfce",
+  "/planos",
+  "/como-cobrar-fiado",
+  "/comecar?ramo=varejo&de=sistema-de-crediario",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20credi%C3%A1rio%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": [
+  "Tela do Crediário da Aura: carteira por faixa de atraso e a lista de clientes atrasados, cada um com o botão de cobrar no WhatsApp",
+  "Fila do dia da Aura: cliente que faz tempo que não compra, com a mensagem pronta e o botão de enviar"
+ ]
+}

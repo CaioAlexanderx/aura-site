@@ -1,0 +1,108 @@
+{
+ "pagina": "black-friday.html",
+ "meta": {
+  "title": "Black Friday na Aura: 50% na primeira mensalidade",
+  "description": "A Black Friday 2026 da Aura terminou em 30/11. Veja os planos e crie sua conta para testar.",
+  "canonical": "https://www.getaura.com.br/black-friday",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Black Friday na Aura: 50% na primeira mensalidade",
+  "og:description": "A Black Friday 2026 da Aura terminou em 30/11. Veja os planos e crie sua conta para testar.",
+  "og:url": "https://www.getaura.com.br/black-friday",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/black-friday#webpage",
+     "url": "https://www.getaura.com.br/black-friday",
+     "name": "Black Friday na Aura: 50% na primeira mensalidade",
+     "description": "A Black Friday 2026 da Aura terminou em 30/11. Veja os planos e crie sua conta para testar.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/black-friday#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/black-friday#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Black Friday na Aura: 50% na primeira mensalidade",
+       "item": "https://www.getaura.com.br/black-friday"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/black-friday#faq",
+     "url": "https://www.getaura.com.br/black-friday",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "O código vale no plano anual?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, na primeira mensalidade; o anual é cobrado mês a mês."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Perco os dias de teste se assinar antes do fim?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim: ao assinar, o teste termina e a primeira cobrança é feita; por isso, assine quando já tiver visto a Aura funcionar na sua loja. O teste dura 15 dias desde o cadastro."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Posso juntar o BLACK50 com outro código?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não: o pagamento aceita um código por vez."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Até quando vale?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Até 30/11/2026 ou enquanto houver cupons; depois disso o preço volta ao de lista."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Black Friday · até 30/11 Black Friday na Aura: 50% na primeira mensalidade Crie sua conta, teste a Aura e, na hora de assinar, digite o código BLACK50 no pagamento. A primeira mensalidade sai com 50% de desconto, em qualquer plano. Vale até 30/11 ou enquanto houver cupons. Seu códigoBLACK50 Copiar Começar grátisVer as regras Sem cartão para começar o teste. O desconto vale ao assinar. Quanto fica a primeira mensalidade Plano mensal. Depois da primeira, o preço é o de lista e não sobe quando você vende mais. Plano Essencial de R$ 89 por R$ 44,50 na primeira mensalidade Plano Negócio de R$ 169 por R$ 84,50 na primeira mensalidade No plano anual, o desconto vale na primeira das mensalidades. Como usar, em 3 passos 1 Crie a conta e use a Aura no teste Sem cartão. O teste dura 15 dias desde o cadastro. 2 Na hora de assinar, escolha o plano Essencial ou Negócio, mensal ou anual. 3 Digite BLACK50 no pagamento Use o campo de cupom do pagamento; o valor com desconto aparece antes de confirmar. Regras, sem letra miúda O desconto é só da primeira mensalidade. Vale para uma assinatura nova, uma vez por conta. O código tem um número limitado de usos e pode acabar antes de 30/11. Ao assinar, o período de teste termina e a primeira mensalidade é cobrada. Não há fidelidade mínima. E quem já assina a Aura? O desconto é da primeira mensalidade de uma assinatura nova, então não muda a mensalidade de quem já paga. Para quem já assina, a campanha tem outro presente: indique um lojista e ganhe 1 mensalidade grátis quando ele pagar a primeira. Quem você indicar também ganha os 50% com o BLACK50. Valem até 3 indicações por ano, para contas em dia; se muitas indicações pagarem no mesmo mês, o mês grátis pode ficar para o mês seguinte. Perguntas e respostas O código vale no plano anual? Sim, na primeira mensalidade; o anual é cobrado mês a mês. Perco os dias de teste se assinar antes do fim? Sim: ao assinar, o teste termina e a primeira cobrança é feita; por isso, assine quando já tiver visto a Aura funcionar na sua loja. O teste dura 15 dias desde o cadastro. Posso juntar o BLACK50 com outro código? Não: o pagamento aceita um código por vez. Até quando vale? Até 30/11/2026 ou enquanto houver cupons; depois disso o preço volta ao de lista. Veja a Aura funcionando na sua loja antes de assinar Começar grátis BLACK50 até 30/11 ou enquanto houver cupons.",
+ "hrefs": [
+  "/comecar?utm_source=site&utm_campaign=bf2026",
+  "#regras",
+  "/comecar?utm_source=site&utm_campaign=bf2026"
+ ],
+ "alts": []
+}

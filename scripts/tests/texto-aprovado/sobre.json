@@ -1,0 +1,68 @@
+{
+ "pagina": "sobre.html",
+ "meta": {
+  "title": "Sobre · Aura. Feita pro dia a dia de quem tem loja.",
+  "description": "A Aura é um sistema de gestão feito no Brasil para lojas pequenas e médias: Caixa, estoque, crediário e financeiro no mesmo lugar.",
+  "canonical": "https://www.getaura.com.br/sobre",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Sobre · Aura. Feita pro dia a dia de quem tem loja.",
+  "og:description": "A Aura é um sistema de gestão feito no Brasil para lojas pequenas e médias: Caixa, estoque, crediário e financeiro no mesmo lugar.",
+  "og:url": "https://www.getaura.com.br/sobre",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/sobre#webpage",
+     "url": "https://www.getaura.com.br/sobre",
+     "name": "Sobre · Aura. Feita pro dia a dia de quem tem loja.",
+     "description": "A Aura é um sistema de gestão feito no Brasil para lojas pequenas e médias: Caixa, estoque, crediário e financeiro no mesmo lugar.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/sobre#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/sobre#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Sobre",
+       "item": "https://www.getaura.com.br/sobre"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Sobre · Aura Feita pro dia a dia de quem tem loja. A Aura é um sistema de gestão feito no Brasil para lojas pequenas e médias. Caixa, estoque, crediário e financeiro ficam no mesmo lugar, no computador do balcão e no celular. Manifesto O que move a Aura. A gente acredita que sistema de loja tem que acompanhar o ritmo do balcão. Tem cliente esperando com a sacola na mão. Vender, emitir a nota e fazer uma troca precisa caber em poucos toques. A gente acredita que cada loja tem o seu jeito de vender. Uma controla peça por cor e tamanho. Outra vende no fiado e precisa lembrar da parcela sem constranger ninguém: a Aura deixa a mensagem pronta e você manda pelo WhatsApp. A gente acredita que ninguém deveria pagar por um sistema antes de ver ele funcionando na própria loja. Por isso o teste é de 15 dias corridos, sem cartão, já no plano Negócio. Dá tempo de cadastrar os produtos e fazer as primeiras vendas. Nosso compromisso: levar à loja pequena a tecnologia que antes só empresa grande tinha. Isso quer dizer tecnologia de ponta, na nuvem e sempre atualizada. Preço acessível e fixo, sem fidelidade. Uma experiência premium, do primeiro cadastro ao atendimento. E um design bonito, porque quem passa o dia na frente do sistema merece uma tela que dá gosto de usar. Pilares Três coisas que não negociamos. 01 Balcão primeiro. Tudo começa no Caixa: vender, emitir a NFC-e, trocar uma peça, imprimir a etiqueta. Estoque e financeiro com DRE e relatórios ficam no mesmo sistema. No plano Negócio entram também o crediário e a loja online. 02 Preço fixo. Cada plano tem uma mensalidade fixa, a partir de R$ 74,17 por mês no anual ou R$ 89 por mês no mensal. Ela não sobe quando a loja vende mais. O pagamento é mensal e sem fidelidade. 03 Gente perto. A Aura é feita no Brasil e fala português, na tela e no atendimento. O suporte responde no mesmo dia útil. Cada ramo tem a sua página aqui no site: roupas, calçados, perfumaria, semijoias, ótica, papelaria, material de construção, celular e autopeças. A Aura em números Presença em 21 estados Lojas cadastradas nas cinco regiões do país. Estados com lojas cadastradas: Acre, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Pará, Pernambuco, Rio Grande do Norte, Rio Grande do Sul, Rio de Janeiro, Rondônia, Roraima, Santa Catarina, São Paulo e Tocantins. R$ 1,7 milhão em vendas registradas no Caixa desde abril. Mais de 140 mil peças controladas no estoque. Mais de R$ 670 mil em pagamentos de crediário registrados pelas lojas na Aura. Posição de 06/12/2026, a partir dos registros das lojas na Aura. Atualizado todo mês. Bora começar? Crie a conta, cadastre os primeiros produtos e faça as primeiras vendas. São 15 dias grátis no plano Negócio, sem cartão. Se preferir conversar antes, chama a gente no WhatsApp. Falar no WhatsApp Criar conta grátis Aura. Sistema de gestão para lojas, feito no Brasil.",
+ "hrefs": [
+  "https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura",
+  "/comecar",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20sobre%20a%20Aura%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}

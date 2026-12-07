@@ -1,0 +1,50 @@
+/* /segmentos (07/12/2026). Soma ao vidro.css e ao vidro-segmento.css.
+   Os cartões de ramo repetem os da home (vidro-home.css, "02 · SEGMENTOS"). */
+
+.pg-segmentos .sec:first-of-type{padding:clamp(112px,12vw,156px) 0 clamp(88px,9vw,128px);background-image:radial-gradient(ellipse 70% 520px at 18% 0,rgba(124,58,237,.3),transparent 72%),radial-gradient(ellipse 54% 560px at 96% 62%,rgba(79,70,229,.2),transparent 72%)}
+.pg-segmentos .topo .eb{margin-bottom:26px}
+.pg-segmentos .topo h1{font-size:clamp(38px,6.4vw,76px);font-weight:800;letter-spacing:-.045em;line-height:1.02;text-wrap:balance;max-width:14ch}
+.pg-segmentos .topo h1 em{font-style:normal;color:var(--acc)}
+.pg-segmentos .topo .lead{margin-top:22px;max-width:56ch}
+
+.pg-segmentos .segs{list-style:none;margin:clamp(36px,5vw,60px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.pg-segmentos .segs li{display:flex;min-width:0}
+.pg-segmentos .ramo{position:relative;flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto;grid-template-rows:auto auto 1fr;gap:10px 16px;align-items:start;min-height:168px;padding:22px 22px 24px;border-radius:24px;color:var(--ink);transition:translate .35s cubic-bezier(.2,.7,.2,1)}
+.pg-segmentos .ramo .no{grid-column:1;grid-row:1;font:500 12px/1.4 var(--mono);letter-spacing:.14em;color:var(--ink3)}
+.pg-segmentos .ramo .nm{grid-column:1;grid-row:2;font-size:clamp(22px,2.1vw,28px);font-weight:800;letter-spacing:-.035em;line-height:1.08}
+.pg-segmentos .ramo .de{grid-column:1 / -1;grid-row:3;align-self:end;color:var(--ink2);font-size:15px;line-height:1.5;max-width:34ch}
+.pg-segmentos .ramo .ar{grid-column:2;grid-row:1 / span 2;align-self:start;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid var(--rule);color:var(--acc);font-size:17px;transition:background-color .25s,transform .25s,color .25s}
+.pg-segmentos .ramo .tg{display:block;width:max-content;margin-top:8px;padding:3px 10px;border-radius:999px;font:500 12px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase;background:rgba(139,92,246,.4);color:#f3efff}
+@media (hover:hover){.pg-segmentos .ramo:hover{translate:0 -4px}.pg-segmentos .ramo:hover .ar{background:var(--acc2);color:#fff;transform:rotate(-45deg)}}
+
+/* "Não encontrou seu segmento?" fecha a grade, no lugar das duas vagas que sobram */
+.pg-segmentos .segs .outro{grid-column:span 2}
+.pg-segmentos .outro>div{flex:1;display:grid;grid-template-columns:minmax(0,1fr) auto;align-content:center;align-items:center;gap:8px 28px;padding:26px 28px;border-radius:24px;border-color:rgba(167,139,250,.5);background:linear-gradient(135deg,rgba(124,58,237,.34),rgba(79,70,229,.12))}
+.pg-segmentos .outro h2{grid-column:1;font-size:clamp(22px,2.1vw,28px);font-weight:800;letter-spacing:-.035em;line-height:1.12}
+.pg-segmentos .outro p{grid-column:1;color:var(--ink2);font-size:15px;line-height:1.5;max-width:44ch}
+.pg-segmentos .outro .btn1{grid-column:2;grid-row:1 / span 2}
+
+.pg-segmentos .recursos{margin-top:30px;color:var(--ink2);font-size:15px;display:flex;flex-wrap:wrap;align-items:center;column-gap:14px}
+.pg-segmentos .recursos a{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
+.pg-segmentos .sec.fim{padding-top:28px}
+
+@media (max-width:1000px){
+  .pg-segmentos .segs{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+  .pg-segmentos .outro>div{grid-template-columns:1fr}
+  .pg-segmentos .outro .btn1{grid-column:1;grid-row:auto;justify-self:start;margin-top:12px}
+}
+@media (max-width:620px){
+  .pg-segmentos .segs{grid-template-columns:1fr;gap:10px}
+  .pg-segmentos .segs .outro{grid-column:auto}
+  .pg-segmentos .ramo{min-height:0;padding:16px 16px 18px;border-radius:20px;gap:6px 14px}
+  .pg-segmentos .ramo .no{display:none}
+  .pg-segmentos .ramo .nm{grid-row:1;align-self:center;font-size:22px}
+  .pg-segmentos .ramo .de{grid-row:2;font-size:15px}
+  .pg-segmentos .ramo .ar{grid-row:1;width:40px;height:40px}
+  .pg-segmentos .outro>div{padding:20px 18px;border-radius:20px}
+  .pg-segmentos .outro .btn1{justify-self:stretch;justify-content:space-between}
+  .pg-segmentos .recursos{column-gap:10px}
+  .pg-segmentos .recursos span{display:none}
+}

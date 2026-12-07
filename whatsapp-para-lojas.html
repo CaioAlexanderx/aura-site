@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>WhatsApp para lojas: a mensagem pronta em cada parte do sistema | Aura</title>
+<meta name="description" content="WhatsApp para lojas na Aura: a nota, a cobrança do crediário com Pix, o aviso do pedido e o recado para quem sumiu saem prontos para você enviar. No plano Negócio, as conversas ficam dentro do sistema. Teste 15 dias grátis.">
+<link rel="canonical" href="https://www.getaura.com.br/whatsapp-para-lojas">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Aura">
+<meta property="og:title" content="WhatsApp para lojas: a mensagem pronta em cada parte do sistema">
+<meta property="og:description" content="WhatsApp para lojas na Aura: a nota, a cobrança do crediário com Pix, o aviso do pedido e o recado para quem sumiu saem prontos para você enviar. No plano Negócio, as conversas ficam dentro do sistema. Teste 15 dias grátis.">
+<meta property="og:url" content="https://www.getaura.com.br/whatsapp-para-lojas">
+<meta property="og:image" content="https://www.getaura.com.br/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/Icon.png">
+<link rel="apple-touch-icon" href="/Icon.png">
+<!--
+  PÁGINA "WhatsApp para lojas" (07/12/2026), no desenho Vidro.
+  Blocos: wa-1-topo · 2-centro · 3-sem-conectar · 4-conversas · 5-numero · 6-planos · 7-faq · 8-fecho
+  Texto do Léo, travado em scripts/tests/texto-aprovado/whatsapp-para-lojas.json.
+  Regra do texto: a Aura prepara, a pessoa envia. Os exemplos de mensagem sempre marcados como exemplo.
+  FAQ do bloco 7: o mesmo texto vai para o JSON-LD (python scripts/inject-jsonld.py).
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-whatsapp.css">
+<!-- jsonld:start -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.getaura.com.br/whatsapp-para-lojas#webpage",
+   "url": "https://www.getaura.com.br/whatsapp-para-lojas",
+   "name": "WhatsApp para lojas: a mensagem pronta em cada parte do sistema | Aura",
+   "description": "WhatsApp para lojas na Aura: a nota, a cobrança do crediário com Pix, o aviso do pedido e o recado para quem sumiu saem prontos para você enviar. No plano Negócio, as conversas ficam dentro do sistema. Teste 15 dias grátis.",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://www.getaura.com.br/#website"
+   },
+   "about": {
+    "@id": "https://www.getaura.com.br/#software"
+   },
+   "breadcrumb": {
+    "@id": "https://www.getaura.com.br/whatsapp-para-lojas#breadcrumb"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.getaura.com.br/og-image.png"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.getaura.com.br/whatsapp-para-lojas#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://www.getaura.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "WhatsApp para lojas",
+     "item": "https://www.getaura.com.br/whatsapp-para-lojas"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.getaura.com.br/whatsapp-para-lojas#faq",
+   "url": "https://www.getaura.com.br/whatsapp-para-lojas",
+   "inLanguage": "pt-BR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "A Aura manda mensagem sozinha para o meu cliente?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A Aura prepara a mensagem e quem envia é você. Nenhuma mensagem sai sem o seu toque."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso de outro número para usar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Para os avisos que abrem o WhatsApp, você usa o WhatsApp que já tem. Para ter as conversas dentro da Aura, dá para manter o número de hoje, desde que ele esteja no WhatsApp Business e tenha algum tempo de uso. Ele continua funcionando no celular. Se preferir, você conecta um número novo."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso ter Facebook?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Só para conectar o número e ter as conversas dentro da Aura. Nessa hora você entra com um Facebook, que pode ser o pessoal de quem cuida da loja. A conexão é feita pelo computador. Os avisos que abrem o seu WhatsApp não pedem Facebook."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O que muda no meu celular depois de conectar o número de hoje?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No celular, o número continua funcionando e os grupos ficam só nele. É preciso abrir o WhatsApp no celular pelo menos a cada 14 dias, e as listas de transmissão param. Quando o cliente passa um dia sem mandar mensagem, a conversa é retomada pelo celular."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Funciona sem conectar nada?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Funciona. Sem conectar, a Aura abre o seu WhatsApp com a mensagem pronta e você envia. No Essencial isso vale para o link da nota, o recado para quem faz tempo que não compra, a venda condicional, o aviso de óculos prontos e, em material de construção, o orçamento ao cliente e o pedido de compra ao fornecedor. No Negócio entram também a cobrança do crediário com Pix, o aniversário com cupom, os avisos de pedido da loja online e, em gráfica e personalizados, o orçamento e a aprovação da arte."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Tem limite de respostas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Dentro da Aura, são até cerca de mil respostas por mês em cada número. Pelo celular continua sem limite. Se a loja chegar ao limite, você responde pelo celular até o dia 1º."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Em qual plano entram as conversas dentro da Aura, e quanto custa ligar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "As conversas dentro da Aura fazem parte do plano Negócio e do teste grátis de 15 dias. Quem assina o Essencial ganha 15 dias das conversas, uma vez. Ligar o WhatsApp não tem custo."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
+<script src="/js/origem.js" defer></script>
+</head>
+<body class="pg-seg pg-wa">
+<!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<nav class="site-nav" data-cursor="hover">
+  <a href="/" class="brand">
+    <span class="glyph"></span>
+    <span class="brand-name">Aura</span>
+  </a>
+  <div class="nav-links">
+    <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
+    <a href="/planos">Planos</a>
+    <a href="/sobre">Sobre</a>
+    <span class="nav-cta-row">
+      <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Entrar</a>
+      <a href="/comecar?de=whatsapp-para-lojas" class="btn btn-primary btn-sm">Criar conta grátis</a>
+    </span>
+  </div>
+  <button class="nav-mobile-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <div class="nav-mobile-panel">
+    <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
+    <a href="/planos">Planos</a>
+    <a href="/sobre">Sobre</a>
+    <div class="nav-mobile-ctas">
+      <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Entrar</a>
+      <a href="/comecar?de=whatsapp-para-lojas" class="btn btn-primary btn-lg">Criar conta grátis</a>
+    </div>
+  </div>
+</nav>
+<!-- chrome:nav:end -->
+
+<main>
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="wa-1-topo" data-bloco="wa-1-topo"><div class="vf">
+  <div class="site" id="site">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="hero sem-amostra">
+      <div class="txt">
+        <div class="marca">
+          <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+          <span class="nome" translate="no">Aura</span>
+          <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="etq" data-texto="wa-1-rotulo"><i aria-hidden="true"></i>WhatsApp para lojas</p>
+        </div>
+        <h1 class="pf" data-texto="wa-1-titulo">O WhatsApp da sua loja, ligado <em>a cada parte do sistema</em></h1>
+        <p class="frase" data-texto="wa-1-promessa">Na Aura, o Caixa, o Crediário, os Clientes e a Loja online deixam a mensagem escrita. Você confere e envia pelo WhatsApp da loja. No plano Negócio, as conversas também ficam dentro da Aura, com a ficha do cliente ao lado.</p>
+        <div class="stage"><div class="slab">
+          <div class="ctas">
+            <a class="btn1" id="acao" href="/comecar?de=whatsapp-para-lojas" data-texto="wa-1-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+            <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20WhatsApp%20para%20lojas%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona." data-texto="wa-1-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+          </div>
+          <p class="fino" data-texto="wa-1-fino">15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Ligar o WhatsApp não tem custo.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec centro vis" data-tone="dark" data-eff="dark" id="wa-2-centro" data-bloco="wa-2-centro">
+  <i class="luzf" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="wa-2-rotulo">O WhatsApp no centro</p>
+      <h2 class="rv pf" data-texto="wa-2-titulo">Cada parte da loja <em>puxa a sua mensagem</em></h2>
+      <p class="lead rv" data-texto="wa-2-texto">O WhatsApp fica no meio e as telas da Aura em volta. Em cada uma, a Aura prepara a mensagem e você envia.</p>
+    </header>
+    <div class="hub">
+      <div class="meio" aria-hidden="true"><span class="zap"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></div>
+      <ul class="partes">
+      <li class="parte rv p1">
+        <div class="topo-parte"><h3 data-texto="wa-2-1-nome">Caixa</h3><p class="tag" data-texto="wa-2-1-plano">Plano Essencial</p></div>
+        <p class="frase-parte" data-texto="wa-2-1-frase">A nota da venda vai por link para o cliente</p>
+        <div class="balao"><p class="ex" data-texto="wa-2-1-exemplo-rotulo">Exemplo de mensagem</p><p class="msg" data-texto="wa-2-1-exemplo">Oi, Ana! Aqui é da Loja Central. Segue o link da nota da sua compra de hoje: [link da nota]</p></div>
+      </li>
+      <li class="parte rv p2">
+        <div class="topo-parte"><h3 data-texto="wa-2-2-nome">Crediário</h3><p class="tag" data-texto="wa-2-2-plano">Plano Negócio</p></div>
+        <p class="frase-parte" data-texto="wa-2-2-frase">A cobrança da parcela sai com o Pix copia e cola</p>
+        <div class="balao"><p class="ex" data-texto="wa-2-2-exemplo-rotulo">Exemplo de mensagem</p><p class="msg" data-texto="wa-2-2-exemplo">Oi, Carlos! Sua parcela de R$&nbsp;85,00 vence no dia 10. Para pagar por Pix, é só copiar o código: [Pix copia e cola]</p></div>
+      </li>
+      <li class="parte rv p3">
+        <div class="topo-parte"><h3 data-texto="wa-2-3-nome">Clientes</h3><p class="tag" data-texto="wa-2-3-plano">Plano Essencial</p></div>
+        <p class="frase-parte" data-texto="wa-2-3-frase">Um recado para quem faz tempo que não compra</p>
+        <div class="balao"><p class="ex" data-texto="wa-2-3-exemplo-rotulo">Exemplo de mensagem</p><p class="msg" data-texto="wa-2-3-exemplo">Oi, Marina! Faz tempo que você não passa aqui na loja. Quando quiser, é só chamar. Vai ser bom te ver de novo.</p></div>
+      </li>
+      <li class="parte rv p4">
+        <div class="topo-parte"><h3 data-texto="wa-2-4-nome">Loja online</h3><p class="tag" data-texto="wa-2-4-plano">Plano Negócio</p></div>
+        <p class="frase-parte" data-texto="wa-2-4-frase">O aviso de pedido aceito, a caminho ou entregue</p>
+        <div class="balao"><p class="ex" data-texto="wa-2-4-exemplo-rotulo">Exemplo de mensagem</p><p class="msg" data-texto="wa-2-4-exemplo">Oi, Júlia! Seu pedido saiu para entrega.</p></div>
+      </li>
+      <li class="parte rv p5">
+        <div class="topo-parte"><h3 data-texto="wa-2-5-nome">Ótica</h3><p class="tag" data-texto="wa-2-5-plano">Plano Essencial</p></div>
+        <p class="frase-parte" data-texto="wa-2-5-frase">O aviso de que os óculos estão prontos</p>
+        <div class="balao"><p class="ex" data-texto="wa-2-5-exemplo-rotulo">Exemplo de mensagem</p><p class="msg" data-texto="wa-2-5-exemplo">Oi, Paulo! Seus óculos estão prontos. Pode passar na loja para buscar.</p></div>
+      </li>
+      <li class="parte rv p6">
+        <div class="topo-parte"><h3 data-texto="wa-2-6-nome">Gráfica</h3><p class="tag" data-texto="wa-2-6-plano">Plano Negócio</p></div>
+        <p class="frase-parte" data-texto="wa-2-6-frase">O orçamento e a aprovação da arte</p>
+        <div class="balao"><p class="ex" data-texto="wa-2-6-exemplo-rotulo">Exemplo de mensagem</p><p class="msg" data-texto="wa-2-6-exemplo">Oi, Renata! Segue a arte dos seus convites. Pode conferir e me dizer se está aprovada?</p></div>
+      </li>
+      </ul>
+    </div>
+    <p class="nota" data-texto="wa-2-nota">As mensagens são exemplos, com nomes e valores ilustrativos. A Aura prepara o texto e quem envia é você.</p>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="light" data-eff="light" id="wa-3-sem-conectar" data-bloco="wa-3-sem-conectar">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="wa-3-rotulo">Sem conectar nada</p>
+      <h2 class="rv pf" data-texto="wa-3-titulo">O que funciona abrindo o WhatsApp <em>que você já usa</em></h2>
+      <p class="lead rv" data-texto="wa-3-texto">Nestes momentos a Aura abre o seu WhatsApp com a mensagem pronta e você envia. Não precisa conectar o número.</p>
+    </header>
+    <div class="fatos">
+      <div class="fato rv"><h3 data-texto="wa-3-1-titulo">A nota vai por link</h3><p data-texto="wa-3-1-texto">Emitiu a NFC-e no Caixa, você envia o link da nota para o cliente pelo WhatsApp. Com a NFS-e é igual. Faz parte do Essencial.</p></div>
+      <div class="fato rv"><h3 data-texto="wa-3-2-titulo">Um oi para quem sumiu</h3><p data-texto="wa-3-2-texto">A Aura mostra quem faz tempo que não compra e deixa o recado pronto. Também dá para mandar uma saudação ou pedir uma avaliação. Faz parte do Essencial.</p></div>
+      <div class="fato rv"><h3 data-texto="wa-3-3-titulo">A parcela com o Pix</h3><p data-texto="wa-3-3-texto">A cobrança do crediário sai com o Pix copia e cola ou o QR, e o aviso do lançamento também vai pelo WhatsApp. Faz parte do plano Negócio.</p></div>
+      <div class="fato rv"><h3 data-texto="wa-3-4-titulo">O aniversário com cupom</h3><p data-texto="wa-3-4-texto">No cartão de aniversários do Painel, a Aura cria o cupom e abre a mensagem para você enviar. Faz parte do plano Negócio.</p></div>
+    </div>
+    <p class="tambem rv" data-texto="wa-3-tambem">Também abrem o seu WhatsApp: a venda condicional, para enviar e lembrar, o aviso de óculos prontos na ótica e, em material de construção, o orçamento ao cliente e o pedido de compra ao fornecedor, todos no Essencial. No Negócio, os avisos de pedido da loja online (aceito, recusado, saiu para entrega e entregue) e, em gráfica e personalizados, o orçamento e a aprovação da arte.</p>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="wa-4-conversas" data-bloco="wa-4-conversas">
+  <i class="luzf" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="wa-4-rotulo">Plano Negócio</p>
+      <h2 class="rv pf" data-texto="wa-4-titulo">As conversas <em>dentro da Aura</em></h2>
+      <p class="lead rv" data-texto="wa-4-texto">Com o número conectado, você lê e responde pela Aura, com foto e áudio. Quando duas ou mais pessoas têm acesso, a loja atende com mais de um atendente, e as conversas ganham etiquetas. As conversas fazem parte do plano Negócio e do teste grátis de 15 dias.</p>
+    </header>
+    <div class="figs">
+      <figure class="recorte rv"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/fila-do-dia-cel-1x.webp 1x, assets/capturas/fila-do-dia-cel-2x.webp 2x" width="376" height="506"><img src="assets/capturas/fila-do-dia-1x.webp" srcset="assets/capturas/fila-do-dia-1x.webp 1x, assets/capturas/fila-do-dia-2x.webp 2x" width="784" height="411" alt="Fila do dia da Aura: cliente que faz tempo que não compra, com a mensagem pronta e o botão de enviar" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="wa-4-legenda">A fila do dia</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
+    </div>
+    <div class="fatos">
+      <div class="fato rv"><h3 data-texto="wa-4-1-titulo">A ficha do cliente ao lado da conversa</h3><p data-texto="wa-4-1-texto">Com a conversa ligada ao cadastro, você vê o nome, o telefone, a última compra, o total comprado, o limite livre no crediário e o aniversário enquanto responde.</p></div>
+      <div class="fato rv"><h3 data-texto="wa-4-2-titulo">O produto com os tamanhos que têm estoque</h3><p data-texto="wa-4-2-texto">Você envia o produto com foto e preço e escolhe a cor, as fotos e os tamanhos que têm estoque. O link da loja também vai pela conversa.</p></div>
+      <div class="fato rv"><h3 data-texto="wa-4-3-titulo">A fila do dia</h3><p data-texto="wa-4-3-texto">A Aura junta numa fila as parcelas a vencer ou vencidas há até 5 dias, os aniversários, quem sumiu e os itens avulsos. Você passa por ela e envia cada mensagem pelo WhatsApp da loja.</p></div>
+      <div class="fato rv"><h3 data-texto="wa-4-4-titulo">Comprovante, carnê e vale-troca na conversa</h3><p data-texto="wa-4-4-texto">Com o cliente ligado à conversa, o comprovante, o carnê e o vale-troca vão como imagem. O Pix vai em texto, no copia e cola.</p></div>
+    </div>
+    <p class="tambem rv" data-texto="wa-4-nota">Para o cliente começar a conversa, a Aura gera um cartaz com QR para a vitrine, em A4 ou A5.</p>
+  </div>
+</section>
+
+<section class="sec numero vis" data-tone="light" data-eff="light" id="wa-5-numero" data-bloco="wa-5-numero">
+  <i class="luz e" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="wa-5-rotulo">O número</p>
+      <h2 class="rv pf" data-texto="wa-5-titulo">O número <em>continua o seu</em></h2>
+      <p class="lead rv" data-texto="wa-5-texto">Para conectar, você mantém o número que a loja já usa, desde que ele esteja no WhatsApp Business e tenha algum tempo de uso. Ele continua funcionando no celular. Se preferir, dá para conectar um número novo.</p>
+    </header>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="wa-6-planos" data-bloco="wa-6-planos">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="wa-6-rotulo">Quanto custa</p>
+      <h2 class="rv pf" data-texto="wa-6-titulo">O que vem em cada plano</h2>
+      <p class="lead rv" data-texto="wa-6-frase">Ligar o WhatsApp não tem custo. O que muda de um plano para o outro são as mensagens que a Aura prepara e as conversas dentro do sistema.</p>
+    </header>
+    <div class="g planos">
+      <div class="pc rv" data-plano="essencial">
+        <p class="nm" data-texto="wa-6-essencial-nome">Essencial</p>
+        <p class="v" data-texto="wa-6-essencial-preco"><span class="pv">R$&nbsp;74,17</span><small>/mês no plano anual, ou R$&nbsp;89 no mensal</small></p>
+        <ul data-texto="wa-6-essencial-inclui"><li>Link da NFC-e e da NFS-e para o cliente</li><li>recado para quem faz tempo que não compra</li><li>saudação e pedido de avaliação</li><li>venda condicional</li><li>aviso de óculos prontos</li><li>orçamento ao cliente e pedido de compra ao fornecedor em material de construção</li></ul>
+        <p class="obs-plano" data-texto="wa-6-essencial-obs">Quem assina o Essencial ganha 15 dias das conversas dentro da Aura, uma vez.</p>
+      </div>
+      <div class="pc rv" data-plano="negocio">
+        <p class="nm" data-texto="wa-6-negocio-nome">Negócio</p>
+        <p class="v" data-texto="wa-6-negocio-preco"><span class="pv">R$&nbsp;140,83</span><small>/mês no plano anual, ou R$&nbsp;169 no mensal</small></p>
+        <ul data-texto="wa-6-negocio-inclui"><li>Conversas dentro da Aura com a ficha do cliente ao lado</li><li>fila do dia</li><li>cobrança do crediário com Pix</li><li>aniversário com cupom</li><li>avisos de pedido da loja online</li><li>orçamento e aprovação da arte em gráfica e personalizados</li><li>e as mensagens do Essencial</li></ul>
+      </div>
+      <p class="obs" data-texto="wa-6-preco-obs">O anual é cobrado mês a mês, sem fidelidade. O teste grátis de 15 dias é no plano Negócio.</p>
+      <p class="comp-l"><a class="comp" href="/planos" data-texto="wa-6-link">Comparar os planos →</a></p>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="light" data-eff="light" id="wa-7-faq" data-bloco="wa-7-faq">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g faq">
+      <header class="cap">
+        <p class="eb" data-texto="wa-7-rotulo">Dúvidas sobre o WhatsApp</p>
+        <h2 class="rv pf" data-texto="wa-7-titulo">O que os lojistas perguntam antes de ligar</h2>
+        <p class="resp" data-texto="wa-7-resumo">Na Aura, o WhatsApp fica ligado a cada parte da loja. O sistema prepara a mensagem da nota, da cobrança do crediário, do pedido e do recado para quem sumiu, e a loja envia. Parte disso funciona sem conectar nada, abrindo o WhatsApp que a loja já usa. No plano Negócio, que custa R$&nbsp;140,83/mês no plano anual (R$&nbsp;169/mês no mensal) e tem 15 dias de teste grátis, as conversas ficam dentro da Aura, com a ficha do cliente ao lado.</p>
+      </header>
+      <div class="qs">
+        <details class="faq" open><summary><h3 data-texto="wa-7-1-pergunta">A Aura manda mensagem sozinha para o meu cliente?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="wa-7-1-resposta">A Aura prepara a mensagem e quem envia é você. Nenhuma mensagem sai sem o seu toque.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="wa-7-2-pergunta">Preciso de outro número para usar?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="wa-7-2-resposta">Para os avisos que abrem o WhatsApp, você usa o WhatsApp que já tem. Para ter as conversas dentro da Aura, dá para manter o número de hoje, desde que ele esteja no WhatsApp Business e tenha algum tempo de uso. Ele continua funcionando no celular. Se preferir, você conecta um número novo.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="wa-7-3-pergunta">Preciso ter Facebook?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="wa-7-3-resposta">Só para conectar o número e ter as conversas dentro da Aura. Nessa hora você entra com um Facebook, que pode ser o pessoal de quem cuida da loja. A conexão é feita pelo computador. Os avisos que abrem o seu WhatsApp não pedem Facebook.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="wa-7-4-pergunta">O que muda no meu celular depois de conectar o número de hoje?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="wa-7-4-resposta">No celular, o número continua funcionando e os grupos ficam só nele. É preciso abrir o WhatsApp no celular pelo menos a cada 14 dias, e as listas de transmissão param. Quando o cliente passa um dia sem mandar mensagem, a conversa é retomada pelo celular.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="wa-7-5-pergunta">Funciona sem conectar nada?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="wa-7-5-resposta">Funciona. Sem conectar, a Aura abre o seu WhatsApp com a mensagem pronta e você envia. No Essencial isso vale para o link da nota, o recado para quem faz tempo que não compra, a venda condicional, o aviso de óculos prontos e, em material de construção, o orçamento ao cliente e o pedido de compra ao fornecedor. No Negócio entram também a cobrança do crediário com Pix, o aniversário com cupom, os avisos de pedido da loja online e, em gráfica e personalizados, o orçamento e a aprovação da arte.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="wa-7-6-pergunta">Tem limite de respostas?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="wa-7-6-resposta">Dentro da Aura, são até cerca de mil respostas por mês em cada número. Pelo celular continua sem limite. Se a loja chegar ao limite, você responde pelo celular até o dia 1º.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="wa-7-7-pergunta">Em qual plano entram as conversas dentro da Aura, e quanto custa ligar?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="wa-7-7-resposta">As conversas dentro da Aura fazem parte do plano Negócio e do teste grátis de 15 dias. Quem assina o Essencial ganha 15 dias das conversas, uma vez. Ligar o WhatsApp não tem custo.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="wa-8-fecho" data-bloco="wa-8-fecho">
+  <div class="wrap">
+    <div class="chegada">
+      <i class="fiof" aria-hidden="true"></i>
+      <div class="logo logo-fecho" aria-hidden="true">
+        <div class="rg r1" style="--d:.3s"></div><div class="rg r2" style="--d:.38s"></div><div class="rg r3" style="--d:.46s"></div>
+        <div class="orb"><span></span></div>
+        <svg class="orb2" viewBox="0 0 120 120">
+          <defs>
+            <radialGradient id="lf-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+            <linearGradient id="lf-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="lf-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+            <radialGradient id="lf-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#lf-sph)"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="url(#lf-rimg)" stroke-width="2"/>
+          <g class="as-arc as-a1"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a2"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a3"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a4"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g>
+          <g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#lf-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g>
+        </svg>
+      </div>
+      <div class="fecho" id="fecho">
+        <h2 class="pf" data-texto="wa-8-titulo">Abra a conta e envie a primeira mensagem pela Aura</h2>
+        <p class="sub" data-texto="wa-8-texto">São 15 dias grátis do plano Negócio, com as conversas dentro da Aura, sem cartão de crédito e sem fidelidade. Os avisos que abrem o seu WhatsApp funcionam sem conectar nada.</p>
+        <div class="stage"><div class="ctas">
+          <a class="btn1" href="/comecar?de=whatsapp-para-lojas" data-texto="wa-8-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+          <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20WhatsApp%20para%20lojas%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta." data-texto="wa-8-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+        </div></div>
+      </div>
+    </div>
+    <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+          <img src="/Icon.png" alt="Aura" loading="lazy" style="width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.5);" />
+          <span style="font-family: var(--font-heading); font-size: 26px; color: white; letter-spacing: -0.02em;">Aura<span style="color: #a78bfa;">.</span></span>
+        </div>
+        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Feita no Brasil.</p>
+        <p style="font-family: var(--font-heading); font-style: italic; font-size: 17px; line-height: 1.4; color: #fff; max-width: 300px; margin-top: 20px; letter-spacing: -0.01em;">"Aura, a plataforma do empreendedor brasileiro."</p>
+        <div style="margin-top: 24px; display: flex; gap: 10px;">
+          <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
+          <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg></a>
+          <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20WhatsApp%20para%20lojas%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-seg">
+        <h5>Segmentos</h5>
+        <div class="footer-seg-list"><a href="/sistema-para-loja-de-roupas">Loja de roupas</a><a href="/sistema-para-loja-de-material-de-construcao">Material de construção</a><a href="/sistema-para-loja-de-celular">Celular e assistência técnica</a><a href="/sistema-para-loja-de-calcados">Loja de calçados</a><a href="/sistema-para-otica">Ótica</a><a href="/sistema-para-papelaria">Papelaria</a><a href="/sistema-para-loja-de-perfumaria">Perfumaria e cosméticos</a><a href="/sistema-para-loja-de-semijoias">Semijoias e bijuteria</a></div>
+        <a href="/segmentos" class="footer-seg-all">Todos os ramos →</a>
+      </div>
+      <div>
+        <h5>Produto</h5>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para varejo e comércio</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=whatsapp-para-lojas">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20WhatsApp%20para%20lojas%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener">(11) 95630-5269</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96</div>
+      <div class="row" style="gap: 24px;"><a href="/privacidade" style="opacity: 0.6;">Privacidade</a><a href="/dpa" style="opacity: 0.6;">DPA</a></div>
+    </div>
+  </div>
+</footer>
+<!-- chrome:footer:end -->
+  </div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20WhatsApp%20para%20lojas%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="wa-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+
+<script src="js/vidro.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

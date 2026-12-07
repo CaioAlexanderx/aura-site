@@ -1,0 +1,25 @@
+/* =========================================================
+   AURA: linguagem Vidro, /sistema-de-crediario (07/12/2026).
+   Usa o molde das páginas de segmento (vidro-segmento.css) e a faixa de
+   números (vidro-numeros.css). Aqui só o que é desta página.
+   ========================================================= */
+
+/* as duas telas, uma embaixo da outra */
+.pg-crediario .figs{row-gap:clamp(36px,4.4vw,60px)}
+
+/* o fiado em números: dois números lado a lado, do mesmo tamanho */
+#crediario-n-numeros .num-lista .num{grid-column:span 6}
+#crediario-n-numeros .num .n{font-size:clamp(36px,4.8vw,72px)}
+#crediario-n-numeros .num .l{font-size:clamp(17px,1.5vw,20px)}
+#crediario-n-numeros .num-acao{margin:clamp(28px,3.4vw,44px) 0 0}
+
+/* quatro regras: duas por linha */
+.pg-crediario .fatos{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px);row-gap:clamp(28px,3.4vw,44px)}
+.pg-crediario .fato p{max-width:46ch}
+
+@media (max-width:860px){
+  .pg-crediario .fatos{grid-template-columns:1fr;row-gap:22px}
+}
+@media (max-width:700px){
+  #crediario-n-numeros .num-lista .num{grid-column:1 / -1}
+}

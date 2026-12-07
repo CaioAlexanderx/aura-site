@@ -599,7 +599,7 @@ img, svg { display: block; max-width: 100%; }
 }
 .footer-grid {
   display: grid;
-  grid-template-columns: 1.4fr repeat(4, 1fr);
+  grid-template-columns: 1.4fr repeat(3, 1fr);
   gap: 48px;
   position: relative;
   z-index: 2;
@@ -622,7 +622,7 @@ img, svg { display: block; max-width: 100%; }
 /* Coluna "Segmentos" do rodapé (28/10/2026): a lista vira duas colunas no celular */
 .footer-grid .footer-seg-all { color: #c4b5fd; font-weight: 600; opacity: 1; margin-top: 4px; }
 @media (max-width: 1100px) {
-  .footer-grid { grid-template-columns: repeat(4, 1fr); }
+  .footer-grid { grid-template-columns: repeat(3, 1fr); }
   .footer-grid > div:first-child { grid-column: 1 / -1; }
 }
 @media (max-width: 768px) {

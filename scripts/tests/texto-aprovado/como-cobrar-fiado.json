@@ -1,0 +1,129 @@
+{
+ "pagina": "como-cobrar-fiado.html",
+ "meta": {
+  "title": "Como cobrar fiado sem perder o cliente: regras, mensagens e quando cobrar | Aura",
+  "description": "Como cobrar fiado na loja: o que combinar antes de vender, quando mandar cada mensagem, três textos prontos para o WhatsApp e o que o Código de Defesa do Consumidor permite na cobrança.",
+  "canonical": "https://www.getaura.com.br/como-cobrar-fiado",
+  "og:type": "article",
+  "og:site_name": "Aura",
+  "og:title": "Como cobrar fiado sem perder o cliente",
+  "og:description": "Como cobrar fiado na loja: o que combinar antes de vender, quando mandar cada mensagem, três textos prontos para o WhatsApp e o que o Código de Defesa do Consumidor permite na cobrança.",
+  "og:url": "https://www.getaura.com.br/como-cobrar-fiado",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/como-cobrar-fiado#webpage",
+     "url": "https://www.getaura.com.br/como-cobrar-fiado",
+     "name": "Como cobrar fiado sem perder o cliente: regras, mensagens e quando cobrar | Aura",
+     "description": "Como cobrar fiado na loja: o que combinar antes de vender, quando mandar cada mensagem, três textos prontos para o WhatsApp e o que o Código de Defesa do Consumidor permite na cobrança.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/como-cobrar-fiado#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     },
+     "dateModified": "2026-12-07"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/como-cobrar-fiado#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Como cobrar fiado",
+       "item": "https://www.getaura.com.br/como-cobrar-fiado"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/como-cobrar-fiado#faq",
+     "url": "https://www.getaura.com.br/como-cobrar-fiado",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Posso cobrar multa e juros de quem atrasa o fiado?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pode, desde que isso esteja combinado e informado ao cliente antes da venda. O Código de Defesa do Consumidor limita a multa por atraso a 2% do valor da parcela. No crediário da Aura, que faz parte do plano Negócio, a multa vai até 2% e os juros até 1% ao mês, e esse teto fica travado no sistema."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O que a loja não pode fazer na hora de cobrar?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O Código de Defesa do Consumidor diz que o cliente em atraso não pode ser exposto ao ridículo nem sofrer constrangimento ou ameaça. A lei não traz uma lista, mas expor a dívida para outras pessoas, como numa lista de devedores à vista na loja, num recado para parente ou vizinho ou numa publicação em rede social, pode ser tratado como constrangimento. Cobre em conversa privada, com educação."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quando devo mandar a primeira mensagem de cobrança?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Uns dias antes do vencimento, como lembrete. Depois, no dia em que a parcela vence. Quem recebe o aviso antes tem tempo de se organizar, e a conversa do dia do vencimento fica mais leve."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Como a Aura ajuda a cobrar pelo WhatsApp?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura junta as parcelas que estão para vencer e as vencidas e prepara a mensagem com o nome do cliente, o valor, a data e o Pix. Você toca em cobrar, o WhatsApp da loja abre com o texto pronto e você envia. O Pix entra na mensagem quando a chave Pix da loja está cadastrada."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A Aura envia a cobrança sozinha?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quem envia é você. A Aura deixa a mensagem escrita e abre o WhatsApp da loja, e a conversa continua sendo sua com o seu cliente."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Em qual plano da Aura está o crediário?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No plano Negócio, que custa R$ 169 por mês, ou R$ 140,83 no plano anual, cobrado mês a mês e sem fidelidade. O teste grátis de 15 dias já é no Negócio, sem cartão."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Guia da Aura Como cobrar fiado sem perder o cliente Cobrar fiado funciona quando vira rotina: combine limite e data antes de vender, registre a venda e cobre sempre do mesmo jeito, com um lembrete antes do vencimento e uma mensagem curta no dia, já com o valor e o Pix. Este guia mostra o passo a passo, traz três mensagens prontas e explica o que a lei permite na cobrança. Criar conta grátis Chamar no WhatsApp Atualizado em 07/12/2026. Antes de vender Quatro combinados que evitam a cobrança difícil Cadastro completo Nome, CPF, WhatsApp e endereço. Com o cadastro feito, você sabe para quem vendeu e por onde falar com a pessoa. Limite por cliente Comece com um valor baixo para cliente novo e aumente conforme ele paga em dia. Data certa Toda sexta, todo dia 10 ou em 30 dias. O cliente precisa sair da loja sabendo quando vence. Tudo por escrito Entregue o carnê ou mande uma mensagem com o que foi comprado, o valor de cada parcela, as datas e o total. Se a loja cobra multa ou juros por atraso, isso também precisa estar informado antes da venda. Quando cobrar Uma sequência igual para todo cliente Cobrar sempre do mesmo jeito tira o peso pessoal da conversa. Uma sequência que cabe numa loja pequena: Quando O que enviar Tom Alguns dias antes Lembrete com valor, data e Pix Aviso amigável No dia do vencimento Cobrança com o Pix Direto e educado Poucos dias depois Segunda mensagem, perguntando se houve imprevisto Sem julgamento Uma semana depois Proposta de nova data ou de dividir o valor Aberto a acordo Se o atraso continuar Ligação em horário comercial ou conversa na loja Pessoal e reservado Mensagens prontas Três textos para copiar e adaptar Lembrete, antes do vencimento Oi, Ana! Tudo bem? Passando para lembrar que a sua parcela de R$ 85,00 vence na sexta, dia 12. Se quiser adiantar, o Pix da loja é [chave Pix]. Qualquer coisa é só me chamar. Obrigada! Cobrança, no dia Oi, Ana! Hoje vence a sua parcela de R$ 85,00 aqui na Loja Central. O Pix para pagamento é [chave Pix]. Assim que cair eu confirmo por aqui. Obrigada pela confiança! Acordo, uma semana depois Oi, Ana, tudo bem? Vi que a parcela de R$ 85,00 do dia 12 ainda está em aberto. Aconteceu algum imprevisto? Se ajudar, dá para dividir em duas vezes ou escolher uma data nova. Me fala o que fica melhor para você. As mensagens são exemplos, com nome e valores ilustrativos. Mantenha o texto curto, com nome, valor, data e uma saída para o cliente. O que a lei permite Cobrança dentro do Código de Defesa do Consumidor Sem expor nem ameaçar O artigo 42 do Código de Defesa do Consumidor diz que o cliente em atraso não pode ser exposto ao ridículo nem sofrer constrangimento ou ameaça. O artigo 71 trata como crime a cobrança com ameaça, coação, constrangimento ou informação falsa, e a que expõe a pessoa ao ridículo ou atrapalha, sem justificativa, o trabalho, o descanso ou o lazer dela. Multa de até 2% Na venda a prazo, a multa por atraso não pode passar de 2% do valor da parcela (artigo 52, parágrafo 1º). Informação antes da venda Antes de vender a prazo, a loja informa o preço à vista, os juros por atraso e a taxa de juros ao ano (se houver), outros acréscimos, quantas parcelas são, de quanto em quanto tempo e o total a pagar (artigo 52). A loja identificada na cobrança O documento de cobrança leva o nome, o endereço e o CPF ou CNPJ da loja (artigo 42-A). Este trecho resume a Lei 8.078, de 1990, lida no site do Planalto em 07/12/2026. Ele é informativo e não substitui a orientação de um advogado ou do seu contador. Fonte das regras de cobrança: Código de Defesa do Consumidor (Lei 8.078, de 1990), artigos 42, 42-A, 52 e 71, no site do Planalto, lido em 07/12/2026. Ler o Código de Defesa do Consumidor Como a Aura ajuda O crediário da Aura faz essa rotina com você Carnê com a data combinada A venda a prazo sai do Caixa com o carnê semanal, quinzenal ou mensal. É um carnê por compra. Limite e score na hora da venda O Caixa mostra o limite de crédito e o score do cliente antes de você fechar a venda. Quando você bloqueia um cliente, o Caixa não deixa vender a prazo para ele. A mensagem de cobrança pronta A Aura mostra as parcelas que estão para vencer e as vencidas e monta a mensagem com o valor, a data e o Pix. Você envia pelo WhatsApp da loja. Multa e juros com teto A multa vai até 2% e os juros até 1% ao mês. O sistema não aceita valor acima disso. O crediário faz parte do plano Negócio, de R$ 169 por mês, ou R$ 140,83 no plano anual. É o mesmo plano do teste grátis de 15 dias. Ver o sistema de crediário da Aura → Dúvidas de quem vende fiado Perguntas sobre cobrança de fiado Posso cobrar multa e juros de quem atrasa o fiado? Pode, desde que isso esteja combinado e informado ao cliente antes da venda. O Código de Defesa do Consumidor limita a multa por atraso a 2% do valor da parcela. No crediário da Aura, que faz parte do plano Negócio, a multa vai até 2% e os juros até 1% ao mês, e esse teto fica travado no sistema. O que a loja não pode fazer na hora de cobrar? O Código de Defesa do Consumidor diz que o cliente em atraso não pode ser exposto ao ridículo nem sofrer constrangimento ou ameaça. A lei não traz uma lista, mas expor a dívida para outras pessoas, como numa lista de devedores à vista na loja, num recado para parente ou vizinho ou numa publicação em rede social, pode ser tratado como constrangimento. Cobre em conversa privada, com educação. Quando devo mandar a primeira mensagem de cobrança? Uns dias antes do vencimento, como lembrete. Depois, no dia em que a parcela vence. Quem recebe o aviso antes tem tempo de se organizar, e a conversa do dia do vencimento fica mais leve. Como a Aura ajuda a cobrar pelo WhatsApp? A Aura junta as parcelas que estão para vencer e as vencidas e prepara a mensagem com o nome do cliente, o valor, a data e o Pix. Você toca em cobrar, o WhatsApp da loja abre com o texto pronto e você envia. O Pix entra na mensagem quando a chave Pix da loja está cadastrada. A Aura envia a cobrança sozinha? Quem envia é você. A Aura deixa a mensagem escrita e abre o WhatsApp da loja, e a conversa continua sendo sua com o seu cliente. Em qual plano da Aura está o crediário? No plano Negócio, que custa R$ 169 por mês, ou R$ 140,83 no plano anual, cobrado mês a mês e sem fidelidade. O teste grátis de 15 dias já é no Negócio, sem cartão. Abra a conta e lance o primeiro carnê São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade.",
+ "hrefs": [
+  "/comecar?de=como-cobrar-fiado",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20como%20cobrar%20fiado%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
+  "https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm",
+  "/sistema-de-crediario",
+  "/comecar?de=como-cobrar-fiado",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20como%20cobrar%20fiado%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20como%20cobrar%20fiado%20no%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}

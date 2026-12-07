@@ -1,0 +1,382 @@
+{
+ "pagina": "index.html",
+ "meta": {
+  "title": "Aura — ERP e sistema de gestão para loja: PDV, estoque, fiscal e fiado no WhatsApp",
+  "description": "ERP e sistema de gestão completo para sua loja: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro e crediário (fiado) com cobrança no WhatsApp. Preço fixo — não sobe quando você vende mais. Teste 7 dias grátis.",
+  "canonical": "https://www.getaura.com.br/",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Aura — ERP e sistema de gestão para loja: PDV, estoque, fiscal e fiado no WhatsApp",
+  "og:description": "Sistema completo para sua loja: PDV com NFC-e, estoque com grade, troca no caixa, financeiro e fiado no WhatsApp. Preço fixo. Teste 7 dias grátis.",
+  "og:url": "https://www.getaura.com.br/",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "Organization",
+     "@id": "https://www.getaura.com.br/#organization",
+     "name": "Aura",
+     "legalName": "AURA LTDA",
+     "alternateName": "Aura. Tecnologia para Negócios",
+     "taxID": "66.088.450/0001-96",
+     "url": "https://www.getaura.com.br/",
+     "logo": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/Icon.png"
+     },
+     "image": "https://www.getaura.com.br/og-image.png",
+     "description": "ERP e sistema de gestão em nuvem para lojas: PDV com NFC-e, estoque com grade, troca no caixa, financeiro e crediário com cobrança no WhatsApp. Preço fixo.",
+     "areaServed": "BR",
+     "contactPoint": [
+      {
+       "@type": "ContactPoint",
+       "contactType": "sales",
+       "telephone": "+55-11-95630-5269",
+       "availableLanguage": [
+        "Portuguese"
+       ],
+       "url": "https://wa.me/5511956305269"
+      }
+     ],
+     "sameAs": [
+      "https://www.instagram.com/aura_tecnologia"
+     ]
+    },
+    {
+     "@type": "WebSite",
+     "@id": "https://www.getaura.com.br/#website",
+     "url": "https://www.getaura.com.br/",
+     "name": "Aura",
+     "inLanguage": "pt-BR",
+     "publisher": {
+      "@id": "https://www.getaura.com.br/#organization"
+     }
+    },
+    {
+     "@type": "SoftwareApplication",
+     "@id": "https://www.getaura.com.br/#software",
+     "name": "Aura",
+     "alternateName": [
+      "Aura Negócio",
+      "Aura Studio",
+      "Aura Dojô"
+     ],
+     "url": "https://www.getaura.com.br/",
+     "applicationCategory": "BusinessApplication",
+     "applicationSubCategory": "ERP para pequenas empresas, PDV e gestão para varejo",
+     "operatingSystem": "Web, Android, iOS",
+     "inLanguage": "pt-BR",
+     "description": "ERP em nuvem para comércio e varejo: PDV com NFC-e, estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança automática no WhatsApp. Preço fixo por plano, teste grátis de 7 dias sem cartão.",
+     "keywords": "ERP, ERP para pequenas empresas, ERP para loja, ERP em nuvem, sistema de gestão, PDV, frente de caixa, NFC-e, controle de estoque, crediário, fiado",
+     "featureList": [
+      "PDV (frente de caixa) com NFC-e em 1 clique",
+      "NF-e, NFC-e e NFS-e sem modulo fiscal a parte",
+      "Estoque com grade de tamanho, cor e modelo",
+      "Troca e devolucao no caixa com saldo automatico",
+      "Crediario (fiado) com cobranca automatica pelo WhatsApp e PIX",
+      "Financeiro: contas a pagar/receber, conciliacao OFX, DRE, fluxo de caixa",
+      "CRM com ranking por LTV e retencao de clientes",
+      "Folha de pagamento e comissoes automaticas",
+      "Loja online inclusa e WhatsApp Business",
+      "Multi-CNPJ consolidado e API (plano Expansao)"
+     ],
+     "offers": [
+      {
+       "@type": "Offer",
+       "name": "Plano Essencial",
+       "price": "89.00",
+       "priceCurrency": "BRL",
+       "url": "https://www.getaura.com.br/planos#essencial",
+       "availability": "https://schema.org/InStock",
+       "description": "PDV com NFC-e, até 50 notas fiscais por mês (NF-e e NFC-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio. Preço: R$ 89 por mês no plano mensal; R$ 74,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "priceSpecification": [
+        {
+         "@type": "UnitPriceSpecification",
+         "name": "Plano Essencial mensal",
+         "price": "89.00",
+         "priceCurrency": "BRL",
+         "billingIncrement": 1,
+         "unitCode": "MON"
+        },
+        {
+         "@type": "UnitPriceSpecification",
+         "name": "Plano Essencial anual (valor por mês, cobrado mês a mês, sem fidelidade)",
+         "price": "74.17",
+         "priceCurrency": "BRL",
+         "billingIncrement": 1,
+         "unitCode": "MON"
+        }
+       ]
+      },
+      {
+       "@type": "Offer",
+       "name": "Plano Negócio",
+       "price": "169.00",
+       "priceCurrency": "BRL",
+       "url": "https://www.getaura.com.br/planos#negocio",
+       "availability": "https://schema.org/InStock",
+       "description": "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. Studio ou Dojô incluídos. Preço: R$ 169 por mês no plano mensal; R$ 140,83 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "priceSpecification": [
+        {
+         "@type": "UnitPriceSpecification",
+         "name": "Plano Negócio mensal",
+         "price": "169.00",
+         "priceCurrency": "BRL",
+         "billingIncrement": 1,
+         "unitCode": "MON"
+        },
+        {
+         "@type": "UnitPriceSpecification",
+         "name": "Plano Negócio anual (valor por mês, cobrado mês a mês, sem fidelidade)",
+         "price": "140.83",
+         "priceCurrency": "BRL",
+         "billingIncrement": 1,
+         "unitCode": "MON"
+        }
+       ]
+      },
+      {
+       "@type": "Offer",
+       "name": "Plano Expansão",
+       "price": "269.00",
+       "priceCurrency": "BRL",
+       "url": "https://www.getaura.com.br/planos#expansao",
+       "availability": "https://schema.org/InStock",
+       "description": "Tudo do Negócio (notas ilimitadas e crediário), mais usuários ilimitados, multi-CNPJ, BI, API e Customer Success dedicado. Studio ou Dojô incluídos. Preço: R$ 269 por mês no plano mensal; R$ 224,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "priceSpecification": [
+        {
+         "@type": "UnitPriceSpecification",
+         "name": "Plano Expansão mensal",
+         "price": "269.00",
+         "priceCurrency": "BRL",
+         "billingIncrement": 1,
+         "unitCode": "MON"
+        },
+        {
+         "@type": "UnitPriceSpecification",
+         "name": "Plano Expansão anual (valor por mês, cobrado mês a mês, sem fidelidade)",
+         "price": "224.17",
+         "priceCurrency": "BRL",
+         "billingIncrement": 1,
+         "unitCode": "MON"
+        }
+       ]
+      }
+     ],
+     "publisher": {
+      "@id": "https://www.getaura.com.br/#organization"
+     },
+     "installUrl": "https://app.getaura.com.br",
+     "isAccessibleForFree": false,
+     "audience": {
+      "@type": "BusinessAudience",
+      "audienceType": "Pequenos e medios comercios do Brasil (MEI, Simples Nacional)"
+     },
+     "countriesSupported": "BR"
+    },
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/#webpage",
+     "url": "https://www.getaura.com.br/",
+     "name": "Aura — ERP e sistema de gestão para loja: PDV, estoque, fiscal e fiado no WhatsApp",
+     "description": "ERP e sistema de gestão completo para sua loja: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro e crediário (fiado) com cobrança no WhatsApp. Preço fixo — não sobe quando você vende mais. Teste 7 dias grátis.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/#faq",
+     "url": "https://www.getaura.com.br/",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "O que é a Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura é um sistema de gestão em nuvem para lojas e pequenos comércios: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança automática pelo WhatsApp. Funciona no celular, tablet e computador, com suporte humano."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A Aura é um ERP?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. A Aura é um ERP em nuvem para comércio e varejo: venda, estoque, nota fiscal, financeiro, crediário, clientes e equipe no mesmo sistema, com o mesmo cadastro. Diferente do ERP tradicional, não cobra implantação nem módulo à parte e não tem fidelidade. Entenda o que um ERP de pequena empresa precisa ter."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa a Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Três planos com preço fixo: Essencial por R$ 89/mês, Negócio por R$ 169/mês e Expansão por R$ 269/mês. No plano anual você ganha 2 meses grátis, o que dá R$ 74,17, R$ 140,83 e R$ 224,17 por mês. Não existe cobrança por pedido, por nota ou por volume de vendas. Veja a tabela completa."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Tem teste grátis?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. São 7 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Você cria a conta e já entra; a equipe da Aura te chama no WhatsApp pra ajudar a configurar o sistema do jeito certo desde o primeiro dia."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A Aura emite nota fiscal?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. NFC-e direto do caixa em 1 clique, com QR Code da SEFAZ, desde o plano Essencial (até 50 notas por mês). No plano Negócio, NF-e, NFC-e e NFS-e são ilimitadas, sem módulo fiscal cobrado à parte. Saiba como funciona o emissor."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Pra que tipo de loja a Aura serve?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Loja de roupas, calçados, material de construção, papelaria, celular e assistência técnica, autopeças, semijoias, perfumaria e ótica, entre outros varejos. Também tem versões específicas pra ateliês de personalizados (Aura Studio) e academias e federações de Karatê (Aura Dojô), incluídas sem custo nos planos Negócio e Expansão. Veja todos os segmentos."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Como funciona o crediário (fiado) na Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você define limite por cliente e vende no carnê. A Aura monta a régua de cobrança e prepara a mensagem de WhatsApp com valor, data e PIX. Você cobra em um toque, sem constrangimento, e acompanha quem está em dia e quem atrasou. Veja o crediário em detalhe."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Precisa instalar alguma coisa?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A Aura é 100% em nuvem e roda no navegador do celular, do tablet ou do computador. Impressora térmica e leitor de código de barras são opcionais e funcionam com os modelos comuns do mercado."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Como é o suporte e a migração de outro sistema?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Suporte humano, respondendo no mesmo dia útil pelo WhatsApp e pelo chat, sem chatbot. Produtos e clientes podem ser importados por planilha CSV ou pelo XML dos fornecedores, e a equipe acompanha o onboarding."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Início Verticais ▾ Aura Negócio Carro-chefe · varejo geral Aura Studio Customização, impressão, ateliês Comparar verticais Veja todas lado a lado Segmentos Planos Sobre Contato Entrar Começar grátis Início Aura Negócio Aura Studio Segmentos Planos Sobre Contato Entrar Começar grátis Sistema de gestão para loja Tudo da sua loja em um sistema só. E o preço não sobe quando você vende mais. Caixa com nota fiscal, estoque com grade, troca no balcão, financeiro e o fiado com cobrança no WhatsApp. Testar 7 dias grátis → Chamar no WhatsApp Sem cartão de crédito. Você cria a conta e já entra. Preço fixoa partir de R$ 89/mês Notas ilimitadasno plano Negócio Suporte humanono mesmo dia útil app.getaura.com.br · Crediário Cobrança pronta no WhatsApp, em um toque Pronta para: Roupas Calçados Material de construção Ótica Papelaria Celular e assistência Personalizados (Studio) Karatê (Dojô) Por dentro Veja a Aura funcionando, não uma ilustração. Três telas que você vai usar todo dia. São capturas do sistema, do jeito que ele abre no seu computador. Crediário Caixa Estoque O fiado sob controle Limite por cliente e venda no carnê Quem está em dia e quem atrasou, por faixa Mensagem de cobrança com valor, data e PIX Crediário Venda em poucos toques Leitor de código de barras ou busca PIX, cartão, dinheiro e crediário na mesma venda Troca e devolução direto no caixa Caixa Estoque que avisa Valor em estoque a custo e a venda Alerta de estoque baixo com reposição sugerida Importação por planilha ou XML do fornecedor Estoque “Depois de passar por diversos sistemas, encontrei na Aura tudo o que a Finesse precisa para continuar crescendo.” Eryca · Finesse · Macapá Pra cada tipo de loja A Aura fala a língua do seu balcão. Mesmo sistema, configurado pro jeito que o seu setor vende. Cada loja tem sua dor — grade, troca, fiado, orçamento — e a Aura já vem pronta pra ela. Loja de roupas Grade de tamanho e cor, troca no caixa e o fiado da freguesia. Ver → Calçados Grade por número e modelo, troca de número e crediário. Ver → Material de construção Orçamento que vira venda, estoque item a item e conta de obra. Ver → Frente de caixa PDV rápido com NFC-e, troca no caixa e recebimento por PIX. Ver → Tem também papelaria, celular & assistência, autopeças, semijoias, perfumaria e ótica. Ver todos os segmentos → Tem ateliê de personalizados ou academia de artes marciais? Conheça a Aura Studio e a Aura Dojô. Plataforma Uma gama de funcionalidades que a concorrência não chega nem perto. Três camadas: o que faz você trocar de sistema hoje, o que faz você ficar, e o que faz você crescer. Tudo no mesmo app — sem módulo pago à parte, sem \"fale com o comercial\". 01 · Pra trocar hoje — o que os outros deixam na mão Crediário próprio + cobrança no WhatsApp Venda fiado sem maquininha, com score do cliente e régua de cobrança que monta a mensagem com valor, data e PIX — você cobra em um toque, sem constrangimento. É o motivo nº 1 de quem troca pra Aura. Os outros? Nem têm crediário. Troca no caixa Troca e devolução com saldo automático, direto no PDV. Sem estorno manual, sem caderninho, sem gambiarra. Grade de tamanhos P, M, G, 36 ao 44, cor e modelo — estoque por variante de verdade. Quem vende roupa sabe: sem isso não é sistema, é planilha. Preço fixo, de verdade Vendeu o dobro esse mês? Parabéns — sua mensalidade continua a mesma. Sem cobrança por pedido, por nota ou por \"sucesso\". Suporte humano de verdade Gente de verdade respondendo no mesmo dia útil. Sem chatbot empurrando FAQ, sem chamado que morre na fila. 02 · Pra ficar — a operação inteira no mesmo app PDV / NFC-e Caixa rápido, com atalhos de teclado, leitor de código de barras e cupom fiscal em 1 clique. Fiscal completo NF-e, NFC-e e NFS-e ilimitadas no plano Negócio. No Essencial, até 50 notas fiscais por mês. Apoio contábil guiado pra MEI e Simples. Financeiro DRE, fluxo de caixa projetado, conciliação via OFX. O contador agradece. Estoque Entrada de mercadoria pelo XML do fornecedor, grade de tamanho e cor e aviso do que está acabando. Cada venda no Caixa baixa o estoque na hora. 03 · Pra crescer — quando a operação escalar Loja digital + HUB Social Canal Digital com loja online inclusa e Instagram + WhatsApp em automação. Sua vitrine aberta 24h. Multi-CNPJ consolidado Matriz e filiais num painel só, com DRE por CNPJ e visão agregada. Abriu a segunda loja? A Aura já estava pronta. Receba na loja online A partir do plano Negócio, receba na loja online pelo Mercado Pago, na sua conta. Precisa de outro gateway? Fale com a gente. Planos Seu preço não sobe porque você vendeu mais. Escolha o plano pelo tamanho da operação — e acabou. Sem cobrança por pedido, sem surpresa no fim do mês. Studio e Dojô já vêm incluídos nos planos Negócio e Expansão. Essencial 2 meses grátis R$ 74,17/mês no plano anual · ou R$ 89/mês no mensal Pra começar com o pé direito. Ver detalhes → Negócio 2 meses grátis R$ 140,83/mês no plano anual · ou R$ 169/mês no mensal Operação completa. Studio ou Dojô incluídos, sem custo à parte. Ver detalhes → Expansão 2 meses grátis R$ 224,17/mês no plano anual · ou R$ 269/mês no mensal Multi-loja, multi-CNPJ, integrações. Studio ou Dojô incluídos. Ver detalhes → Essencial: R$ 74,17 por mês no plano anual (R$ 89 no mensal). Negócio: R$ 140,83 por mês no anual (R$ 169 no mensal). Expansão: R$ 224,17 por mês no anual (R$ 269 no mensal). O anual é cobrado mês a mês, sem fidelidade. Comparar todos os planos → Perguntas frequentes O que todo mundo pergunta antes de testar. O que é a Aura? A Aura é um sistema de gestão em nuvem para lojas e pequenos comércios: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança automática pelo WhatsApp. Funciona no celular, tablet e computador, com suporte humano. A Aura é um ERP? Sim. A Aura é um ERP em nuvem para comércio e varejo: venda, estoque, nota fiscal, financeiro, crediário, clientes e equipe no mesmo sistema, com o mesmo cadastro. Diferente do ERP tradicional, não cobra implantação nem módulo à parte e não tem fidelidade. Entenda o que um ERP de pequena empresa precisa ter. Quanto custa a Aura? Três planos com preço fixo: Essencial por R$ 89/mês, Negócio por R$ 169/mês e Expansão por R$ 269/mês. No plano anual você ganha 2 meses grátis, o que dá R$ 74,17, R$ 140,83 e R$ 224,17 por mês. Não existe cobrança por pedido, por nota ou por volume de vendas. Veja a tabela completa. Tem teste grátis? Sim. São 7 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Você cria a conta e já entra; a equipe da Aura te chama no WhatsApp pra ajudar a configurar o sistema do jeito certo desde o primeiro dia. A Aura emite nota fiscal? Sim. NFC-e direto do caixa em 1 clique, com QR Code da SEFAZ, desde o plano Essencial (até 50 notas por mês). No plano Negócio, NF-e, NFC-e e NFS-e são ilimitadas, sem módulo fiscal cobrado à parte. Saiba como funciona o emissor. Pra que tipo de loja a Aura serve? Loja de roupas, calçados, material de construção, papelaria, celular e assistência técnica, autopeças, semijoias, perfumaria e ótica, entre outros varejos. Também tem versões específicas pra ateliês de personalizados (Aura Studio) e academias e federações de Karatê (Aura Dojô), incluídas sem custo nos planos Negócio e Expansão. Veja todos os segmentos. Como funciona o crediário (fiado) na Aura? Você define limite por cliente e vende no carnê. A Aura monta a régua de cobrança e prepara a mensagem de WhatsApp com valor, data e PIX. Você cobra em um toque, sem constrangimento, e acompanha quem está em dia e quem atrasou. Veja o crediário em detalhe. Precisa instalar alguma coisa? Não. A Aura é 100% em nuvem e roda no navegador do celular, do tablet ou do computador. Impressora térmica e leitor de código de barras são opcionais e funcionam com os modelos comuns do mercado. Como é o suporte e a migração de outro sistema? Suporte humano, respondendo no mesmo dia útil pelo WhatsApp e pelo chat, sem chatbot. Produtos e clientes podem ser importados por planilha CSV ou pelo XML dos fornecedores, e a equipe acompanha o onboarding. Fale com a gente Chama a gente no WhatsApp. Atendimento humano. Resposta no mesmo dia útil. WhatsApp (11) 95630-5269 · sem chatbot. Fale com a gente pelo WhatsApp Atendimento humano, sem chatbot. Resposta no mesmo dia útil. Chamar no WhatsApp → ou Prefere que a gente te chame? Deixa seu WhatsApp Quero que me chamem → A gente nunca compartilha seus dados. Aura. Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil. \"Aura, a plataforma do empreendedor brasileiro.\" Verticais Aura Negócio Aura Studio Segmentos Loja de roupas Material de construção Celular e assistência técnica Loja de calçados Ótica Papelaria Perfumaria e cosméticos Semijoias e bijuteria Todos os ramos → Produto Planos Comparativo Entrar Começar grátis Sobre a Aura Contato (11) 95630-5269 Quero que me chamem @aura_tecnologia © 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96 Termos Privacidade LGPD (11) 95630-5269 × 👋 Ó, antes de ir… Deixa seu WhatsApp e a gente te chama pra mostrar a Aura funcionando no seu negócio, sem compromisso. Seu WhatsApp com DDD Quero que me chamem → Agora não Anotado! A gente te chama no WhatsApp em horário comercial.",
+ "hrefs": [
+  "index.html",
+  "index.html",
+  "/negocio",
+  "/studio",
+  "planos.html",
+  "/segmentos",
+  "planos.html",
+  "sobre.html",
+  "#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "index.html",
+  "/negocio",
+  "/studio",
+  "/segmentos",
+  "planos.html",
+  "sobre.html",
+  "#contato",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "/comecar",
+  "https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-otica",
+  "/sistema-para-papelaria",
+  "/sistema-para-loja-de-celular",
+  "/studio",
+  "/dojo",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/frente-de-caixa",
+  "/segmentos",
+  "/studio",
+  "/dojo",
+  "planos.html#essencial",
+  "planos.html#negocio",
+  "planos.html#expansao",
+  "planos.html",
+  "/erp-para-pequenas-empresas",
+  "/planos",
+  "/emissor-de-nfce",
+  "/segmentos",
+  "/sistema-de-crediario",
+  "https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura%20e%20quero%20conhecer%20o%20sistema",
+  "https://instagram.com/aura_tecnologia",
+  "https://tiktok.com/@aura_tecnologia",
+  "https://wa.me/5511956305269",
+  "/negocio",
+  "/studio",
+  "/sistema-para-loja-de-roupas",
+  "/sistema-para-loja-de-material-de-construcao",
+  "/sistema-para-loja-de-celular",
+  "/sistema-para-loja-de-calcados",
+  "/sistema-para-otica",
+  "/sistema-para-papelaria",
+  "/sistema-para-loja-de-perfumaria",
+  "/sistema-para-loja-de-semijoias",
+  "/segmentos",
+  "planos.html",
+  "/comparativo",
+  "https://app.getaura.com.br",
+  "/comecar",
+  "sobre.html",
+  "https://wa.me/5511956305269",
+  "#contato",
+  "https://instagram.com/aura_tecnologia",
+  "#",
+  "#",
+  "#",
+  "https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura"
+ ],
+ "alts": [
+  "",
+  "Tela do Crediário da Aura: R$ 2.289,50 em aberto, parcelas vencidas, carteira por faixa de atraso e a lista de clientes com o botão de cobrar no WhatsApp",
+  "Crediário da Aura: total em aberto, valor vencido, clientes em atraso e a carteira dividida por faixa de atraso",
+  "Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário",
+  "Estoque da Aura: valor em estoque, 23 alertas de estoque baixo e a lista de produtos com código, variante, quantidade, preço e margem",
+  "Logo da Finesse",
+  "Aura"
+ ]
+}

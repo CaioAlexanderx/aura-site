@@ -2,21 +2,31 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Aura — ERP e sistema de gestão para loja: PDV, estoque, fiscal e fiado no WhatsApp</title>
-<meta name="description" content="ERP e sistema de gestão completo para sua loja: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro e crediário (fiado) com cobrança no WhatsApp. Preço fixo — não sobe quando você vende mais. Teste 15 dias grátis.">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Aura: ERP e sistema de gestão para loja. PDV, estoque, nota fiscal e fiado</title>
+<meta name="description" content="ERP para loja pequena: caixa com NFC-e, estoque com grade, troca no caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Mensalidade fixa. Teste 15 dias grátis, sem cartão.">
 <link rel="canonical" href="https://www.getaura.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Aura">
-<meta property="og:title" content="Aura — ERP e sistema de gestão para loja: PDV, estoque, fiscal e fiado no WhatsApp">
-<meta property="og:description" content="Sistema completo para sua loja: PDV com NFC-e, estoque com grade, troca no caixa, financeiro e fiado no WhatsApp. Preço fixo. Teste 15 dias grátis.">
+<meta property="og:title" content="Aura: ERP e sistema de gestão para loja. PDV, estoque, nota fiscal e fiado">
+<meta property="og:description" content="ERP para loja pequena: caixa com NFC-e, estoque com grade, troca no caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Mensalidade fixa. Teste 15 dias grátis, sem cartão.">
 <meta property="og:url" content="https://www.getaura.com.br/">
 <meta property="og:image" content="https://www.getaura.com.br/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="assets/Icon.png">
 <link rel="apple-touch-icon" href="assets/Icon.png">
-<link rel="stylesheet" href="css/tokens.css?v=2">
-<link rel="stylesheet" href="css/site.css?v=3">
+<!--
+  HOME no desenho de funil (estrutura do Léo, aprovada pelo Caio em 01/12/2026):
+  topo com um botão só, cartões de segmento logo abaixo, depois as seções da
+  home v2 e o WhatsApp só no botão do canto.
+  Para o Léo trocar texto: cada bloco tem id e data-bloco (home-topo,
+  home-segmentos, home-dentro, home-preco, home-faq, home-fim) e cada título,
+  parágrafo e botão tem data-texto. O ponto final violeta dos títulos é CSS
+  (classe pf): o texto do título não leva o ponto.
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-home.css">
+<link rel="stylesheet" href="css/vidro-numeros.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -67,9 +77,7 @@
    "@id": "https://www.getaura.com.br/#software",
    "name": "Aura",
    "alternateName": [
-    "Aura Negócio",
-    "Aura Studio",
-    "Aura Dojô"
+    "Aura Negócio"
    ],
    "url": "https://www.getaura.com.br/",
    "applicationCategory": "BusinessApplication",
@@ -79,16 +87,16 @@
    "description": "ERP em nuvem para comércio e varejo: PDV com NFC-e, estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança pronta para enviar pelo WhatsApp. Preço fixo por plano, teste grátis de 15 dias sem cartão.",
    "keywords": "ERP, ERP para pequenas empresas, ERP para loja, ERP em nuvem, sistema de gestão, PDV, frente de caixa, NFC-e, controle de estoque, crediário, fiado",
    "featureList": [
-    "PDV (frente de caixa) com NFC-e em 1 clique",
-    "NF-e, NFC-e e NFS-e sem modulo fiscal a parte",
-    "Estoque com grade de tamanho, cor e modelo",
-    "Troca e devolucao no caixa com saldo automatico",
-    "Crediario (fiado) com cobranca pronta para enviar pelo WhatsApp e PIX",
-    "Financeiro: contas a pagar/receber, conciliacao OFX, DRE, fluxo de caixa",
-    "CRM com ranking por LTV e retencao de clientes",
-    "Folha de pagamento e comissoes automaticas",
-    "Loja online inclusa e WhatsApp Business",
-    "Multi-CNPJ consolidado e API (plano Expansao)"
+    "Caixa no celular, no tablet ou no computador, com NFC-e",
+    "NFC-e e NFS-e nos planos Essencial e Negócio",
+    "Estoque com cor e tamanho",
+    "Troca no caixa e vale-troca no cupom",
+    "Entrada de mercadoria pelo XML da nota do fornecedor",
+    "Crediário (fiado) com limite por cliente e carnê",
+    "Mensagem de cobrança pronta para enviar pelo WhatsApp",
+    "Contas a pagar e a receber, conferência com o extrato e DRE para exportar",
+    "Folha de pagamento, holerite e comissão",
+    "Loja online com link para compartilhar"
    ],
    "offers": [
     {
@@ -98,7 +106,7 @@
      "priceCurrency": "BRL",
      "url": "https://www.getaura.com.br/planos#essencial",
      "availability": "https://schema.org/InStock",
-     "description": "PDV com NFC-e, até 50 notas fiscais por mês (NF-e e NFC-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio. Preço: R$ 89 por mês no plano mensal; R$ 74,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+     "description": "PDV com NFC-e, até 50 notas fiscais por mês (NF-e, NFC-e e NFS-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio. Preço: R$ 89 por mês no plano mensal; R$ 74,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
      "priceSpecification": [
       {
        "@type": "UnitPriceSpecification",
@@ -125,7 +133,7 @@
      "priceCurrency": "BRL",
      "url": "https://www.getaura.com.br/planos#negocio",
      "availability": "https://schema.org/InStock",
-     "description": "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. Studio ou Dojô incluídos. Preço: R$ 169 por mês no plano mensal; R$ 140,83 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+     "description": "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. A parte de gráfica e personalizados vem incluída. Preço: R$ 169 por mês no plano mensal; R$ 140,83 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
      "priceSpecification": [
       {
        "@type": "UnitPriceSpecification",
@@ -152,7 +160,7 @@
      "priceCurrency": "BRL",
      "url": "https://www.getaura.com.br/planos#expansao",
      "availability": "https://schema.org/InStock",
-     "description": "Tudo do Negócio (notas ilimitadas e crediário), mais usuários ilimitados, multi-CNPJ, BI, API e Customer Success dedicado. Studio ou Dojô incluídos. Preço: R$ 269 por mês no plano mensal; R$ 224,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+     "description": "Para quem tem mais de uma loja ou precisa de mais acessos. R$ 269 por mês, ou R$ 224,17 no plano anual.",
      "priceSpecification": [
       {
        "@type": "UnitPriceSpecification",
@@ -188,8 +196,8 @@
    "@type": "WebPage",
    "@id": "https://www.getaura.com.br/#webpage",
    "url": "https://www.getaura.com.br/",
-   "name": "Aura — ERP e sistema de gestão para loja: PDV, estoque, fiscal e fiado no WhatsApp",
-   "description": "ERP e sistema de gestão completo para sua loja: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro e crediário (fiado) com cobrança no WhatsApp. Preço fixo — não sobe quando você vende mais. Teste 15 dias grátis.",
+   "name": "Aura: ERP e sistema de gestão para loja. PDV, estoque, nota fiscal e fiado",
+   "description": "ERP para loja pequena: caixa com NFC-e, estoque com grade, troca no caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Mensalidade fixa. Teste 15 dias grátis, sem cartão.",
    "inLanguage": "pt-BR",
    "isPartOf": {
     "@id": "https://www.getaura.com.br/#website"
@@ -228,7 +236,7 @@
      "name": "O que é a Aura?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A Aura é um sistema de gestão em nuvem para lojas e pequenos comércios: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança pronta para enviar pelo WhatsApp. Funciona no celular, tablet e computador, com suporte humano."
+      "text": "A Aura é um sistema de gestão em nuvem para lojas pequenas. Tem caixa (PDV) com NFC-e, estoque com grade de cor e tamanho, troca no caixa, financeiro com DRE. No plano Negócio entra o crediário (fiado), com a mensagem de cobrança pronta para você enviar pelo WhatsApp. Funciona no navegador do celular, do tablet ou do computador, e o suporte é feito por gente de verdade."
      }
     },
     {
@@ -236,7 +244,7 @@
      "name": "A Aura é um ERP?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim. A Aura é um ERP em nuvem para comércio e varejo: venda, estoque, nota fiscal, financeiro, crediário, clientes e equipe no mesmo sistema, com o mesmo cadastro. Diferente do ERP tradicional, não cobra implantação nem módulo à parte e não tem fidelidade. Entenda o que um ERP de pequena empresa precisa ter."
+      "text": "Sim. A Aura é um ERP em nuvem para lojas: venda, estoque, nota fiscal, financeiro e clientes no mesmo sistema, com o mesmo cadastro. O crediário entra no plano Negócio. Não cobra implantação nem módulo à parte, e a mensalidade é fixa, sem fidelidade. Entenda o que um ERP de pequena empresa precisa ter."
      }
     },
     {
@@ -244,7 +252,7 @@
      "name": "Quanto custa a Aura?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Três planos com preço fixo: Essencial por R$ 89/mês, Negócio por R$ 169/mês e Expansão por R$ 269/mês. No plano anual você ganha 2 meses grátis, o que dá R$ 74,17, R$ 140,83 e R$ 224,17 por mês. Não existe cobrança por pedido, por nota ou por volume de vendas. Veja a tabela completa."
+      "text": "A Aura tem três planos com preço fixo: Essencial por R$ 89/mês, Negócio por R$ 169/mês e Expansão por R$ 269/mês. No plano anual, cobrado mês a mês e sem fidelidade, saem por R$ 74,17, R$ 140,83 e R$ 224,17 por mês, o que equivale a 2 meses grátis. Não existe cobrança por pedido, por nota ou por volume de vendas. Veja a tabela completa."
      }
     },
     {
@@ -252,7 +260,7 @@
      "name": "Tem teste grátis?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim. São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Você cria a conta e já entra; a equipe da Aura te chama no WhatsApp pra ajudar a configurar o sistema do jeito certo desde o primeiro dia."
+      "text": "Sim. São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Você cria a conta e já entra, e a gente te chama no WhatsApp para ajudar a configurar. Se vem de outro sistema, manda a planilha ou o XML da nota do fornecedor que a equipe da Aura cadastra os seus produtos."
      }
     },
     {
@@ -260,7 +268,7 @@
      "name": "A Aura emite nota fiscal?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Sim. NFC-e direto do caixa em 1 clique, com QR Code da SEFAZ, desde o plano Essencial (até 50 notas por mês). No plano Negócio, NF-e, NFC-e e NFS-e são ilimitadas, sem módulo fiscal cobrado à parte. Saiba como funciona o emissor."
+      "text": "Sim. A NFC-e sai direto do caixa desde o plano Essencial, que inclui até 50 notas (NF-e e NFC-e) por mês. No plano Negócio, NF-e, NFC-e e NFS-e são ilimitadas. Saiba como funciona o emissor."
      }
     },
     {
@@ -268,7 +276,7 @@
      "name": "Pra que tipo de loja a Aura serve?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Loja de roupas, calçados, material de construção, papelaria, celular e assistência técnica, autopeças, semijoias, perfumaria e ótica, entre outros varejos. Também tem versões específicas pra ateliês de personalizados (Aura Studio) e academias e federações de Karatê (Aura Dojô), incluídas sem custo nos planos Negócio e Expansão. Veja todos os segmentos."
+      "text": "A Aura atende loja de roupas, calçados, perfumaria e cosméticos, semijoias e bijuteria, ótica, material de construção, celular e assistência, autopeças e papelaria. Para quem faz personalizados, a parte de gráfica e personalizados vem incluída no plano Negócio. Veja todos os segmentos."
      }
     },
     {
@@ -276,7 +284,7 @@
      "name": "Como funciona o crediário (fiado) na Aura?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Você define limite por cliente e vende no carnê. A Aura monta a régua de cobrança e prepara a mensagem de WhatsApp com valor, data e PIX. Você cobra em um toque, sem constrangimento, e acompanha quem está em dia e quem atrasou. Veja o crediário em detalhe."
+      "text": "Você define um limite para cada cliente e vende no carnê. Na hora de cobrar, a Aura prepara a mensagem com valor, data e Pix, e você envia em um toque pelo WhatsApp. Você acompanha quem está em dia e quem atrasou. O crediário faz parte do plano Negócio. Veja o crediário em detalhe."
      }
     },
     {
@@ -284,7 +292,7 @@
      "name": "Precisa instalar alguma coisa?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Não. A Aura é 100% em nuvem e roda no navegador do celular, do tablet ou do computador. Impressora térmica e leitor de código de barras são opcionais e funcionam com os modelos comuns do mercado."
+      "text": "Não. A Aura funciona no navegador do celular, do tablet ou do computador, sem instalar nada. Impressora térmica e leitor de código de barras são opcionais e funcionam com os modelos comuns do mercado."
      }
     },
     {
@@ -292,7 +300,7 @@
      "name": "Como é o suporte e a migração de outro sistema?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Suporte humano, respondendo no mesmo dia útil pelo WhatsApp e pelo chat, sem chatbot. Produtos e clientes podem ser importados por planilha CSV ou pelo XML dos fornecedores, e a equipe acompanha o onboarding."
+      "text": "Quem responde é gente de verdade, pelo WhatsApp, no mesmo dia útil. Para trazer os produtos de outro sistema, você manda a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra para você. Depois é conferir cor e tamanho e começar a vender."
      }
     }
    ]
@@ -301,957 +309,329 @@
 }
 </script>
 <!-- jsonld:end -->
-<style>
-  .lp-faq { max-width: 760px; margin: 0 auto; }
-  .lp-faq-item { background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.09); border-radius: 14px; padding: 20px 24px; margin-bottom: 10px; }
-  .lp-faq-item h3 { font-size: 16px; color: #f5f1ff; margin: 0 0 6px; font-weight: 600; }
-  .lp-faq-item p { font-size: 14px; line-height: 1.6; color: rgba(220,215,255,0.72); margin: 0; }
-  .lp-faq-item a { color: #c4b5fd; text-decoration: underline; }
-
-  /* ---------- Hero ---------- */
-  .home-hero.section { padding-top: clamp(104px, 9vw, 128px); padding-bottom: clamp(56px, 6vw, 88px); }
-  .home-hero-grid { display: grid; grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr); gap: clamp(32px, 4vw, 56px); align-items: center; }
-  .home-hero-copy .eyebrow { margin-bottom: 18px; }
-  .home-hero-title { font-family: var(--font-heading); font-weight: 400; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.04; letter-spacing: -0.025em; color: var(--section-ink); text-wrap: balance; }
-  .home-hero-title .acc { color: var(--violet-3); font-style: italic; }
-  .home-hero-copy .lead { margin-top: 18px; max-width: 34em; }
-  .home-hero-ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
-  .home-hero-micro { margin-top: 12px; font-size: 13px; color: var(--section-ink-3); }
-  .home-hero-micro strong { color: var(--section-ink-2); font-weight: 600; }
-  .home-hero-proof { list-style: none; display: flex; flex-wrap: wrap; gap: 14px 28px; margin-top: 28px; padding-top: 22px; border-top: 1px solid var(--section-border); font-size: 13px; color: var(--section-ink-2); }
-  .home-hero-proof .label { display: block; color: #fff; margin-bottom: 2px; }
-  .home-hero-frame { position: relative; }
-  .home-hero-tag { position: absolute; left: -18px; bottom: 34px; display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-radius: 12px; background: #fff; color: #1a1330; font-size: 13px; font-weight: 600; box-shadow: 0 18px 40px rgba(0,0,0,0.45); z-index: 2; }
-  .home-hero-tag i { width: 9px; height: 9px; border-radius: 50%; background: #25D366; flex: none; }
-
-  /* Moldura .app-shot: css/site.css (compartilhada com as páginas de segmento) */
-
-  /* ---------- Flip das telas no hero (04/10/2026) ----------
-     .hero-flip guarda a inclinação de repouso; .hero-flip-card gira 180° a
-     cada troca (cartão de duas faces). A área da imagem tem proporção fixa
-     (a da 1ª captura): telas mais baixas são cortadas por cima, sem salto. */
-  .home-hero-media { --flip-dur: 760ms; --flip-depth: 140px; --flip-interval: 4.5s; }
-  .hero-flip { transform: perspective(1600px) rotateY(-5deg) rotateX(1.5deg); transform-origin: left center; transform-style: preserve-3d; }
-  .hero-flip-card { position: relative; transform-style: preserve-3d; }
-  .hero-flip-face { position: relative; backface-visibility: hidden; -webkit-backface-visibility: hidden; }
-  .hero-flip-face + .hero-flip-face { position: absolute; inset: 0; transform: rotateY(180deg); }
-  .hero-flip-media { aspect-ratio: 1568 / 744; }
-  .hero-flip-media picture { display: block; height: 100%; }
-  .app-shot .hero-flip-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; transition: opacity 0.15s ease; }
-  /* Brilho que atravessa a tela durante o giro */
-  .hero-flip-face::after { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0; background: linear-gradient(105deg, transparent 30%, rgba(196,181,253,0.32) 48%, rgba(255,255,255,0.18) 52%, transparent 70%); transform: translateX(-100%); }
-  .hero-flip-card.is-flipping .hero-flip-face::after { animation: hero-flip-sheen var(--flip-dur) ease-out; }
-  @keyframes hero-flip-sheen { 0% { opacity: 0; transform: translateX(-100%); } 35% { opacity: 1; } 100% { opacity: 0; transform: translateX(100%); } }
-  /* Etiqueta: troca curta no meio do giro (não gira junto) */
-  .home-hero-tag span { transition: opacity 0.1s ease, transform 0.1s ease; }
-  .home-hero-tag.is-out span { opacity: 0; transform: translateY(5px); }
-  /* Indicadores com progresso (só existem com JS: nascem com [hidden]) */
-  .hero-flip-nav { display: flex; justify-content: center; gap: 4px; margin-top: 18px; }
-  .hero-flip-nav[hidden] { display: none; }
-  .hero-flip-dot { display: flex; align-items: center; width: 44px; height: 28px; padding: 0 6px; border: 0; background: none; cursor: pointer; }
-  .hero-flip-dot span { position: relative; display: block; width: 100%; height: 3px; border-radius: 3px; overflow: hidden; background: rgba(255,255,255,0.16); transition: background 0.2s ease; }
-  .hero-flip-dot:hover span { background: rgba(255,255,255,0.3); }
-  .hero-flip-dot span::after { content: ""; position: absolute; inset: 0; background: var(--violet-3); transform: scaleX(0); transform-origin: left; }
-  .hero-flip-dot[aria-current="true"] span::after { animation: hero-flip-progress var(--flip-interval) linear forwards; }
-  .hero-flip-dot:focus-visible { outline: 2px solid var(--violet-3); outline-offset: 2px; border-radius: 6px; }
-  /* .anim-off (js/site.js) não alcança pseudo-elementos dos filhos: regra própria */
-  .is-paused .hero-flip-dot[aria-current="true"] span::after,
-  .anim-off .hero-flip-dot[aria-current="true"] span::after { animation-play-state: paused; }
-  @keyframes hero-flip-progress { to { transform: scaleX(1); } }
-  @media (prefers-reduced-motion: reduce) {
-    /* Sem giro e sem troca automática: o ativo fica cheio, a troca é por fade */
-    .hero-flip-dot[aria-current="true"] span::after { animation: none; transform: scaleX(1); }
-    .hero-flip-card.is-flipping .hero-flip-face::after { animation: none; }
-  }
-
-  /* ---------- Faixa de segmentos ---------- */
-  .home-segments.section { padding-top: 18px; padding-bottom: 18px; border-top: 1px solid var(--section-border); border-bottom: 1px solid var(--section-border); }
-  .home-segments .container { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; }
-  .home-segments-label { font-size: 13px; color: var(--section-ink-3); }
-  .home-segments-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; }
-  .home-chip { display: inline-block; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--section-border); background: var(--section-card); font-size: 13px; color: var(--section-ink-2); transition: border-color 0.2s var(--ease), color 0.2s var(--ease), background 0.2s var(--ease); }
-  .home-chip:hover, .home-chip:focus-visible { border-color: rgba(167,139,250,0.55); background: rgba(124,58,237,0.12); color: #fff; }
-
-  /* ---------- Por dentro ---------- */
-  .home-tour-intro .eyebrow { margin-bottom: 14px; }
-  .home-tour-intro .h2 em { color: var(--violet-3); }
-  .home-tour-intro .lead { margin-top: 12px; }
-  .home-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 28px 0 22px; }
-  .home-tabs[hidden] { display: none; }
-  .home-tab { padding: 9px 18px; border-radius: 999px; border: 1px solid var(--section-border); background: var(--section-card); color: var(--section-ink-2); font-size: 14px; font-weight: 600; transition: all 0.2s var(--ease); }
-  .home-tab:hover { color: #fff; border-color: rgba(167,139,250,0.45); }
-  .home-tab[aria-selected="true"] { background: var(--violet); border-color: var(--violet); color: #fff; }
-  .home-tab:focus-visible, .home-panel:focus-visible { outline: 2px solid var(--violet-3); outline-offset: 3px; }
-  .home-panel { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 32px; align-items: start; margin-top: 40px; border-radius: 14px; }
-  .home-tabs:not([hidden]) ~ .home-panel { margin-top: 0; }
-  .home-panel[hidden] { display: none; }
-  .home-checks { list-style: none; display: grid; gap: 10px; margin-top: 14px; font-size: 15px; line-height: 1.5; color: var(--section-ink-2); }
-  .home-checks li { position: relative; padding-left: 24px; }
-  .home-checks li::before { content: "✓"; position: absolute; left: 0; color: var(--violet-3); font-weight: 700; }
-
-  /* Depoimento */
-  .home-quote { display: flex; align-items: center; gap: 24px; margin-top: 48px; padding: 22px 24px; border-radius: 16px; border: 1px solid rgba(167,139,250,0.28); background: var(--section-card); }
-  .home-quote-logo { width: 168px; height: 76px; flex: none; border-radius: 12px; background: #fff; overflow: hidden; }
-  /* A logo vem com muito branco em volta: enquadra só a palavra */
-  .home-quote-logo img { width: 100%; height: 100%; object-fit: cover; object-position: 49% 44%; transform: scale(1.5); }
-  .home-quote blockquote p { font-family: var(--font-heading); font-style: italic; font-size: clamp(19px, 1.8vw, 22px); line-height: 1.35; color: var(--section-ink); text-wrap: pretty; }
-  .home-quote figcaption { margin-top: 8px; font-family: var(--font-mono); font-size: 12px; letter-spacing: 0.04em; color: var(--section-ink-3); }
-
-  @media (max-width: 900px) {
-    .home-hero-grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
-    /* Sem inclinação; a perspectiva fica só para o giro, um pouco mais curto */
-    .home-hero-media { --flip-dur: 640ms; --flip-depth: 90px; }
-    .hero-flip { transform: perspective(1100px); }
-    .home-hero-tag { left: 10px; bottom: 10px; font-size: 12px; padding: 8px 12px; }
-    .home-panel { grid-template-columns: minmax(0, 1fr); gap: 20px; }
-    .home-quote { flex-direction: column; align-items: flex-start; }
-  }
-  @media (max-width: 600px) {
-    .home-hero.section { padding-top: 92px; }
-    .home-hero-copy .eyebrow { margin-bottom: 14px; }
-    .home-hero-copy .lead { margin-top: 14px; font-size: 16px; }
-    .home-hero-ctas { margin-top: 22px; gap: 10px; }
-    .home-hero-ctas .btn { flex: 1 1 100%; justify-content: center; }
-    .home-hero-proof { gap: 12px 20px; margin-top: 22px; padding-top: 18px; }
-    .home-segments.section { padding-top: 16px; padding-bottom: 16px; }
-  }
-</style>
+<script>
+/* modo leve decidido ANTES da primeira pintura: aparelho simples, economia de dados ou transparência reduzida (igual à home v2) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="01 Home">
+<body class="pg-home">
 <script src="/js/faixa-bf.js?v=2"></script>
-
-<!-- ============== NAV ============== -->
+<!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
-  <a href="index.html" class="brand">
+  <a href="/" class="brand">
     <span class="glyph"></span>
     <span class="brand-name">Aura</span>
   </a>
   <div class="nav-links">
-    <a href="index.html">Início</a>
-    <div class="nav-dropdown">
-      <button>Verticais ▾</button>
-      <div class="nav-dropdown-panel">
-        <a class="nav-dropdown-item" href="/negocio" style="--v-accent:#7c3aed; --v-glow:rgba(124,58,237,0.4)">
-          <span class="v-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4l8 16H4z"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/></svg></span>
-          <span><div class="v-name">Aura Negócio</div><div class="v-tag">Carro-chefe · varejo geral</div></span>
-        </a>
-        <a class="nav-dropdown-item" href="/studio" style="--v-accent:#E11D74; --v-glow:rgba(225,29,116,0.4)">
-          <span class="v-mark v-mark-img"><img src="/assets/studio/app-icon.svg" alt="" width="34" height="34"></span>
-          <span><div class="v-name">Aura Studio</div><div class="v-tag">Customização, impressão, ateliês</div></span>
-        </a>
-        <a class="nav-dropdown-item" href="planos.html" style="--v-accent:#a78bfa; --v-glow:rgba(167,139,250,0.4)">
-          <span class="v-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="6" width="16" height="14" rx="2"/><path d="M4 11h16M9 6V4M15 6V4"/></svg></span>
-          <span><div class="v-name">Comparar verticais</div><div class="v-tag">Veja todas lado a lado</div></span>
-        </a>
-      </div>
-    </div>
     <a href="/segmentos">Segmentos</a>
-    <a href="planos.html">Planos</a>
-    <a href="sobre.html">Sobre</a>
-    <a href="#contato">Contato</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
+    <a href="/planos">Planos</a>
+    <a href="/sobre">Sobre</a>
     <span class="nav-cta-row">
       <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Entrar</a>
-      <a href="/comecar" class="btn btn-primary btn-sm">Começar grátis</a>
+      <a href="/comecar?de=home" class="btn btn-primary btn-sm">Criar conta grátis</a>
     </span>
   </div>
-  <button class="nav-mobile-toggle" aria-label="Menu">
-    <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg>
-  </button>
+  <button class="nav-mobile-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <div class="nav-mobile-panel">
+    <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
+    <a href="/planos">Planos</a>
+    <a href="/sobre">Sobre</a>
+    <div class="nav-mobile-ctas">
+      <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Entrar</a>
+      <a href="/comecar?de=home" class="btn btn-primary btn-lg">Criar conta grátis</a>
+    </div>
+  </div>
 </nav>
+<!-- chrome:nav:end -->
 
-<!-- Mobile nav panel -->
-<div class="nav-mobile-panel">
-  <button class="nav-mobile-close" aria-label="Fechar menu">
-    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M4 4l14 14M18 4L4 18"/></svg>
-  </button>
-  <a href="index.html">Início</a>
-  <div class="nav-mobile-divider"></div>
-  <a href="/negocio">Aura Negócio</a>
-  <a href="/studio">Aura Studio</a>
-  <div class="nav-mobile-divider"></div>
-  <a href="/segmentos">Segmentos</a>
-  <a href="planos.html">Planos</a>
-  <a href="sobre.html">Sobre</a>
-  <a href="#contato">Contato</a>
-  <div class="nav-mobile-ctas">
-    <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost">Entrar</a>
-    <a href="/comecar" class="btn btn-primary">Começar grátis</a>
+<main>
+<!-- 01 · TOPO · escuro. Quem somos e para quem, com um botão só. -->
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="home-topo" data-bloco="home-topo"><div class="vf">
+  <div class="site" id="site">
+    <div class="bg" aria-hidden="true">
+      <i class="lum l1"></i><i class="lum l2"></i>
+      <canvas class="dots" id="dots"></canvas>
+      <div class="vig"></div>
+    </div>
+    <div class="hero">
+      <div class="logo" id="logo">
+        <div class="rg r1" style="--d:.3s"></div><div class="rg r2" style="--d:.38s"></div><div class="rg r3" style="--d:.46s"></div>
+        <div class="rg rx r4"></div><div class="rg rx r5"></div><div class="rg rx r6"></div><div class="rg rx r7"></div><div class="rg rx r8"></div>
+        <div class="orb" aria-hidden="true"><span></span></div>
+        <button type="button" class="sat l t" data-k="caixa" aria-haspopup="dialog" aria-expanded="false" style="--d:1.2s"><span>Caixa</span><i></i></button>
+        <button type="button" class="sat rr t" data-k="nfce" aria-haspopup="dialog" aria-expanded="false" style="--d:1.29s"><i></i><span>Nota fiscal</span></button>
+        <button type="button" class="sat rr b" data-k="estoque" aria-haspopup="dialog" aria-expanded="false" style="--d:1.38s"><i></i><span>Estoque</span></button>
+        <button type="button" class="sat l b" data-k="crediario" aria-haspopup="dialog" aria-expanded="false" style="--d:1.47s"><span>Crediário</span><i></i></button>
+        <svg class="orb2" viewBox="0 0 120 120" role="img" aria-label="Aura">
+          <defs>
+            <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+            <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+            <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+          <g class="ia" style="--d:.34s"><g class="as-arc as-a1"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g></g>
+          <g class="ia" style="--d:.28s"><g class="as-arc as-a2"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g></g>
+          <g class="ia" style="--d:.22s"><g class="as-arc as-a3"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g></g>
+          <g class="ia" style="--d:.16s"><g class="as-arc as-a4"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g></g>
+          <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+        </svg>
+      </div>
+      <div class="nome-hero" translate="no">Aura</div>
+      <p class="dica" data-texto="home-topo-dica">Toque para ver as telas</p>
+
+      <div class="eyebrow"><i></i><span data-texto="home-topo-rotulo">Moderno. Bonito. <em>Óbvio.</em></span></div>
+      <h1 class="pf" data-texto="home-topo-titulo">A nova geração de ERP</h1>
+      <div class="stage"><div class="slab">
+        <p class="sub" data-texto="home-topo-frase">Tudo o que a sua loja precisa. Você bate o olho e já sabe como usar.</p>
+        <p class="sub2" data-texto="home-topo-frase-2">A gestão do seu negócio não precisa ser complicada, ultrapassada ou desagradável. Existe uma maneira melhor de fazer isso.</p>
+        <div class="ctas">
+          <a class="btn1" id="acao" href="/comecar?de=home" data-texto="home-topo-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+        </div>
+        <div class="strip" data-texto="home-topo-faixa"><span>15 dias grátis</span><span aria-hidden="true">·</span><span>Sem cartão</span><span aria-hidden="true">·</span><span>Preço fixo</span></div>
+      </div></div>
+    </div>
   </div>
+</div></section>
+
+<!-- 01b · NÚMEROS · claro. Prova antes do pedido de cadastro, logo depois da primeira tela (fora da primeira dobra). Dados: data/numeros.json. -->
+<section class="sec vis" data-tone="light" data-eff="light" id="home-numeros" data-bloco="home-numeros">
+  <div class="wrap">
+<!-- numeros:home:start (gerado por scripts/inject-numeros.py a partir de data/numeros.json; edite la) -->
+<div class="numeros">
+  <h2 class="rv pf" data-texto="home-numeros-titulo">A Aura em números</h2>
+  <div class="num-lista">
+      <div class="num num-dest rv">
+        <p class="na" data-texto="home-numeros-1-antes">Presença em</p>
+        <p class="n" data-texto="home-numeros-1-numero">21<span class="nd"> estados</span></p>
+        <p class="l" data-texto="home-numeros-1-legenda">Lojas cadastradas nas cinco regiões do país.</p>
+      </div>
+      <figure class="mapa">
+        <svg class="mapa-svg" viewBox="0 0 428 441" role="img" aria-label="Mapa do Brasil com 21 estados em destaque, onde há lojas cadastradas." focusable="false">
+          <defs><linearGradient id="mapa-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b0ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#5b21b6"/></linearGradient><pattern id="mapa-p" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#fff" fill-opacity=".55"/></pattern><path id="uf-ac" d="M79 170l-4-1-12-5-15-14-27-3-13-5 1 2-2 1-1 0 1 1-1 1 3 2 0 2-1-1 3 6 2 1 0 2 4 3 0 2-3 4 5 0 4 1 1 1 0 1 1 1 0 2 10 0 8-6-1 2 1 1-1 1 0 13 1-1 2 2 4-2 2 1 3-1 8 1 0 2 2-1 3-1 3-4 3 1 1-2 3-2 0-1 1 1 2-1 4-4-2-1z"/><path id="uf-al" d="M388 165l-2 2 0 1 12 5 1 1 2 2 2 1 1 2 1 0 2-2 10-11 2-4-5-1-1 1-2 0-2 0-3 3-3 2-3-1 0 1-3-2-2-2-2 0-1 0-1-2-2 3z"/><path id="uf-am" d="M174 145l0-2-3-3 0-1 0-2 2-2 20-44-1 0 1-2 2-1 1-2-3 2-2 0-1 0-1 0 0-2-1 0-2-1 0-1-2-1-1 0-7-4 0-2-1-1-1 2-1-2-1 1-1-2 0-1-3-3 0-2-1-1-1-7-12 0-4 9 1 2-2 1 0 1-2 0-1-1-1-3-3-1-1 1-2 1-1 1 0 3 0 1-1 2 2 3-1-1-4-1-1-2-5-5 0-1 2 1 0-1 0-1 1-2 0-1 0-1-2-3 0-3-1-1 0-7-1-4-2-2 1-1 0-2-2-1-2 0-1-2-2 0-1 0-1 1-3 1-2 0-1 1 0 3-2 2-1 1 0-2-4 3-1 0-1 0-1 2-1 0 0 2-2 0-1 2-1 1-1-1 1-1-1-2-1 0-3 2-4 1-5-6-3 1 0-6 0-1-2-1-1-4-2 3-2 0-2 2-2-2-1 1 0 1 1 1-13 0-2-1-3 1 0 7 1 0 5 0 1 2 0 2 1 1-3 0-1-1-2 1-4 1 0 8 4 4 1 1-1 1 2 3 1 2-6 34-1 1-1-1-1 1-1-1 0-1-5 0-2 2-3 0 0 1-3 0-1 1-2-1-1 1 0 1-5 2 0 1-5 3-1 5-2 2-1 4 1 2-1 2-1 1-3 1-2 4 13 5 27 3 15 14 19 8 4-2 1-2-1-1 5 1 3 1 0-1 1 0 2 0 0-2 0 1 2-1 1 2 2-3 0-1 1-1 3 0 3-1 0 1 2-1 0-2 2-2-1-1 1-1 0-1 1 1 2-4 8 0 2 1 2 3 1 0 1 3 0-1 1 0 1 3 1 0 0 1 1-1 1-1 1 0 2 1 33 0 1-1-1 0 2-7-1-3 2-2 0-2 0-1z"/><path id="uf-ap" d="M254 40l-3-7-2-7 0-5-2-4-4-3 0 5-1 1-6 10-2 6-1 2-2 1-1 1-4 0 1-1-1-1-2 1-3 0 0-1-2 1-3 1-2 0-3-2-1-1-1 0 1 3 0 2 0 2 4 1 3 1 0 2 6 1 0 2 1-1 1 4 3 3-1 3 3 6 2 1 0 2 1 1 1 0 0 3 1 0 0 3 3 1 2-1 2 1 1-1 0-3 5-8 6-3 2-5 2-1 4-3 0-8-3-1-3 0z"/><path id="uf-ba" d="M374 158l-3 1 0 2-3 0 0 1-1 2-1 0-2 0-1 3-3 1-1 0 1-3-2-1-1-3-2 0 0-1-3 0-1 2-2 1-2 3-5 0-1 2-3 2-2-1 0-1-4 0-1-2-2 0-3 3 1 2 1 1 0 1 0 2-1 0-1 2-1 2-1 1-1 1-2-1-2 1-1 0-1 1-2 2-4-1-1-2-1-1 1-1-2-4-2 1 1 1-2 1 0 1-3 2-1 2-1 1-3 4 0 1 2 2 1 0 2 1-3 0 1 1-1 0 1 1-1 0 1 1-1 2 0 3 1 0 0 2 1 0-1 0 0 4 2 0-2 2 0 2 2 0 1 0-2 2 0 1 1 1-1 1 0 2 0 3 3 2-1 1 0 5 1 1-1 3 1-1 2-1 6-4 1 0 2-1 1-2 3-1 2-1 4 0 2 1-1 3 4 2 2-2 1 0 3 1 7 4 1 0 2 1 2-1 5 4 0 3 2 0 3-1 4 2 3 0 2 2 1 0 1 1-1 2-2 2-1 1-1 0 0 4-2 0-1 5 2 3 2 1 0 3 6 4 1-4 4-3-1-6 3-10 1-5-1-2-1-10 1-9 0-2 1-1-1-1 1-1-1-1 1-2 2-2 2 0 2-1 6-7 4-9-3 1-2 0-2-2 1-2-3-3 0-2 2 0 1 0 1 0 0-3 1-1 0-4-2-1-1 0 0-4-2-1-1-5-1 0-1 0 0-1-1-1 0 2-3-2-1 0-3-1 0-2z"/><path id="uf-ce" d="M363 95l-10 1 1 2-2 3 1 0 0 4 1 0 0 3 1 2-1 4 1 1-1 3 2 2 1 1 0 10 3 6 3 2-1 5 0 1 3-1 0 1 5 0 2 1 1 0 0 1 3 2 1 1 1 0 3-2 1-3-1-3-1-1 0-1 2-1-1-1 2-3-1-2 2-2 1 0 2-2 1-2-1-1 2-2 3-6 4-1-1-1-2-1-6-6-4-4-2-1-6-5-7-3-3-1z"/><path id="uf-df" d="M282 241l7 0 0-2 0-4-2 0-7 0-1 6 3 0z"/><path id="uf-es" d="M354 283l-2 3-4 0-1 2 1 1-1 3 1 1 1 3 8 2 2-4 2-2 2-2 3-8 3-2 1-4 0-6 1-4-8-5-2 0-1 1-1 0-2 0 2 1-3 1-1 3 1 0 0 2 1 1 0 1-3 0 2 1 0 2 1 0 0 2 0 3-2 1-1 3z"/><path id="uf-go" d="M280 236l0-1 7 0 2 0 0 4 0 1 2-1 4 0-2-4 0-1 1-1-1-2 0-1 1-1 3 1 1 0-1-3 1-1 2 1 0 1 1 0 2 0 0-5 1-1-3-2 0-3 0-2 1-1-1-1 0-1 2-2-1 0-2 0 0-2 2-2-3 1 0-2-1 2-3 0-1 1-5 2-2-2-1 1 0 2-1 1-1-1-2-1-1 0-1 0 1-1-4 1 0-1-1 1 0-2-1-1-2-2-1 2-2-2-1 1-1 4-10-5 1-5-3 3-2 8-2 4 0 4-1 1-1 3 1 1-2 4-2 1-4 2 0 3-1 1 0 1-1 2-4 1-1 2-4 2 1 3-1 0 0 1-3 2-1 3-1 2-1 3 0 2 1 0 1 3-1 1 1 2 3 0 1 1-3 2 1 1 4 0 5 3 10 4 2 2 1 0 0-2 1-1 2-1 1-2 2-2 2-1 1 0 2 0 3-1 1 1 2-2 2-1 1-1 6 1 1 0 4 1 2 0 5-5-1-2 1-2-3-2 0-1 4-4-1-3-2-2 0-1 1-3 0-1-10 0 0-3 1-1z"/><path id="uf-ma" d="M282 117l-8 6 2 0 0-1 2-1 2 1 3 0 1 1 3 1 1 2 1 7-2 8-1 2-1 0 1 1 1 0 1 1-2 1 1 0 6 7 4-2 1 1 0 1 0 2-3 1-1 3 0 2-2 3 1 0 2 4 2 0 1 1-2 2 2 1 1 3 1 1 3 0 0 1 1 0 2-9-2-1-1-5 5-8 1-6 7-3 1 0 2-1 2-2 2-3 4-1 3 1 5-1 1-1 1-4-2-2-1-2 0-3 3-4 0-1-1-5 1-3-1-1-1-2 3-3 1-2 2-3 3 0 1-2 1-1 2-2 0-3-5 0-2 0-9-4-2 0 0 1-1 0 0 1-1 0-1-1 1-1 1-1-1 0-1 2-1 0 0 1-3 2-1 0 2-2 0-2-3 1-1 5-1 1-1 0 0-2 3-5-1-2-3 1 2-3-1 0 1 0 0-2-1-1-1 1 0-1-1 0 2-1-1-1-2 1 0-2-1 1 0-1-2 0-1 2 0-3-2 1-1-2-1 0-2-1 0-1-1 1-1-1-1 2 0 1-1 1 1 2-1 1-1 0 0 1 1 0-1 4-1 1-1 4-1 0-1 1 1 1-1 1 0 2-1 2-2 1-1 5-3 3 0 2-3 3-2 1z"/><path id="uf-mg" d="M285 266l-2 1-4-1-1 0-6-1-1 1-2 1-2 2-1-1-3 1-2 0-1 0-2 1-2 2-1 2-2 1-1 1 0 2-1 0 0 1-1 2 0 4 6-3 1 1 3 0 9 1-1 1 1 2 1 0 1-1 1 0 0 2 1 1 0-3 7-1 0-1 1 2 1-2 1 1 1-1 2 1 2-1 2 2 0 3 1 1 1 1-1 1-1 1 3 7 2-1 3 1-2 4 1 2-1 1 1 0-1 2 2 3 1 1-1 1 2 0 0 2 6-1 0-1-1 0 2-2 0 1 2-1 1 1 3-2 5-1 2-1 2 0 5-2 4 0 1-1 2 0 0 1 9-4-1-2 1-1 1-3 1-2-1 0 2-1 1-2 1-3-1-1 1-2 4 0 1-3 1 0 1-3 2-1 0-5-1 0 0-2-2-1 3 0 0-1-1-1 0-2-1 0 0-2 1-1 3-1-2-1 2 0 1 0 1-1 4 1 0-3-2-1-2-3 0-1 0-1 1-3 2 0 0-4 1 0 1-1 2-2 1-2-1-1-1 0-2-2-3 0-2-2-1 1-1-1-3 1-2 0 0-3-5-4-2 1-2-1-1 0-7-4-4-1-2 2-4-2 1-3-2-1-4 0-2 1-3 1-1 2-2 1-1 0-6 4-2 1-1 1 1-3-1-1-2 0-1 0 0-1-2-1-1 1 1 3-1 0-3-1-1 1 0 1 1 2-1 1 0 1 2 4-4 0-2 1 0 2-1 3 0 1 2 2 1 3-4 4 0 1 3 2-1 2 1 2-4 3z"/><path id="uf-ms" d="M225 262l-1 0-2 0-1 0-2-1 1-2 1-1 1-4-2 0-2 2 0 2-3 0-2-2-3 1-1 1-3 0-4-2-1-1-4-1 0-1-5 2-3-1-4 6-3 1-2-1-2-3 0 1 2 5 2 2-1 0-3 7 1 1-1 0-4 8 3 3-3 2 2 3 0 2 1 1-1 1 1 0 0 1 1 0-1 4-1 3 1 2-1 1 1 1-1 2 3 1 1-1 3 2 3 0 2 0 3-1 1-1 1 0 2 2 4 0 2 5 0 1 1 6 0 1 0 2 1 1 0 2 2 1 2 0 4-2 3 1 1 2 2-1 2-6 2-1 2-5 12-8 4-6-1-1 2-1 1-1 0-2 3-3 0-3 3-3 2-1 1-2 0-4 1-2 0-1-2-2-10-4-5-3-4 0-1-1 3-2-1-1-3 0-1-2 1-1-2 0z"/><path id="uf-mt" d="M194 167l-5 0-1-1-2-1 0-1-2-2-4-2-1-4 1-2-2-2-1-4-3-3 0 1 0 2-2 2 1 3-2 7 1 0-1 1-33 0 1 1-1 2 0 2-1 0 2 4-1 1 1 1-1 3 0 2 1 2-1 6 12 0 0 1 5 0 0 3 0 1-2 1 1 3 1 1 1 4 1 1-2 3-1 0-1 4-1 1-2 4-2 1-1 2 3 1 1 2-2 1 1 2 2 4 0 5-4 0 4 4 1 9 18 1 1-1-1 7 1 1 0 2 4 4 1-1 2 2 1 2 2 1 3-1 4-6 3 1 5-2 0 1 4 1 1 1 4 2 3 0 1-1 3-1 2 2 3 0 0-2 2-2 2 0-1 4-1 1-1 2 5 1 1 0 3 0-1-3-1 0 0-2 1-3 1-2 1-3 3-2 0-1 1 0-1-3 4-2 1-2 4-1 1-2 0-1 1-1 0-3 3-2 1 0 2-1 2-4-1-1 1-3 1-1 0-4 2-4 1-6-1 0 0-2 0-2 0-3 0-3-1-2 1-2-1 0 1-5 0-5 2-3 1-2 1-4-63-4z"/><path id="uf-pa" d="M280 118l4-3 2-1 3-3 0-2 3-3 1-5 2-1 1-2 0-2 1-1-1-1 1-1 1 0 1-4 1-1 1-4-1 0 0-1 1 0 1-1-1-2 1-1 0-1 1-2-1-1-1 1 0-2-1 1-2 0 0-1-1 1 0-2-2 1-1-2-1 1 0-1-1 1 0-2-1 1 0-1-2 0-1 0 0 1-2-2 0 2 0-1-3-1-1 2 0-1-3 3-1 0-1-2 1-5 0-1-6 1-2-2-3 1 0-1 1-1-1-1-2 0-1-1 2-2-1-1-3 1-3 0 1-2 0-1-2-1-2 1-2 5-6 3-5 8 0 3-1 1-2-1-2 1-3-1 0-3-1 0 0-3-1 0-1-1 0-2-2-1-3-6 1-3-3-3-1-4-1 1 0-2-6-1 0-2-3-1-4-1 0-2 0-2-2-4-4 0 0 1-4 1-2-2-2 3 1 0 0 2 1 2-1 1-5-1-3 0 0 1-2-1-1 0 0-1-2 1-1-1-3 3-2 0-2 1 0 1-4 0 0 1-2 0 1 1 0 1-3 0-1 1-1-1 1 18 1 1 0 2 3 3 0 1 3 3 1-2 1 1 0 2 7 4 1 0 2 1 0 1 2 1 1 0 0 2 1 0 1 0 2 0 3-2-1 2-2 1-1 2 1 0-6 13-14 31-2 2 0 2 3 4 0 2 3 3 1 4 2 2-1 2 1 4 4 2 2 2 0 1 2 1 1 1 1 0 68 5 2-6 4-5 1 0 4-7 1-4-2-2-1-2 2-3 0-3 6-3 0-2 2-1 1 0-1-2 2-1 0-1 1-1-1-2 1 0 1-1-2-2-1-1-2 1-2-1 6-5z"/><path id="uf-pb" d="M393 146l3-2 3 1 0 1-2 2 0 2-2 1 2 1 0 2 2 1 4-2 0-2 2 0 0-1 2 0 0-1 3 1 3-1 2-1 0-2 2-1 2 0 3 2 0-3-1-9-2 1-6-1-3 0-1 0-2 0-1-2-2 1 0 1 1 2-1 0 0 2-1 1-1 0 0-1-1-1-2 1 0-1-3 1 0-1-2 0 1-4 2-2 0-1-1-1-5 2-2 3-2 1-2 0-1-2-1 0-1 0 1 1-2 3 1 1-2 1 0 1 1 1 0 1 1 1-1 4 1 1 3-1 1 2 1 0 4-2 1-1z"/><path id="uf-pe" d="M353 160l2 0 0 1 3 1 0 2 2 1-1 3 1 0 3-1 1-3 2 0 1 0 1-2 0-1 3 0 0-2 3-1 1 0 0 2 3 1 1 0 3 2 0-2 1 1 0 1 1 0 1 0 1 4 5-6 1 2 1 0 2 0 2 2 3 2 0-1 3 1 3-2 3-3 2 0 2 0 1-1 5 1 3-10 0-5-3-2-2 0-2 1 0 2-2 1-3 1-3-1 0 1-2 0 0 1-2 0 0 2-4 2-2-1 0-2-2-1 2-1 0-2 2-2 0-1-3-1-5 4-4 2-1 0-1-2-3 1-1-1-3 2-1 0-1-1-3-2 0-1-1 0-2-1-5 0 0-1-3 1 0-1-1 1-2 1 1 2 0 1 1 1 0 3-4 4 0-1-3 3z"/><path id="uf-pi" d="M359 155l2-2 0-1 0-2-1-1 0-1-1-2 2-1 2-6-3-2-3-6 0-10-1-1-2-2 1-3-1-1 1-4-1-2 0-3-1 0 0-4-1 0 2-4-6-3 0 3-2 2-1 1-1 2-3 0-2 3-1 2-3 3 1 2 1 1-1 3 1 5 0 1-3 4 0 3 1 2 2 2-1 4-1 1-5 1-3-1-4 1-2 3-2 2-2 1-1 0-2 1-4 1-1 1-1 6-5 8 1 5 2 1-1 1 0 4-1 4-1 0 1 1 0-1 2 0 0-1 2-1 2 4-1 1 1 1 1 2 4 1 2-2 1-1 1 0 2-1 2 1 3-4 1-2 1 0 0-2 0-1-1-1-1-2 1-1 4-2 1 2 4 0 0 1 2 1 3-2 1-2 5 0 2-3 2-1 1-2 2-1 3-3 0 1 2-2z"/><path id="uf-pr" d="M270 335l-2 0 1-4-1-1-3-4 1 0-1-6-4-4-1 0-8 0-1-1-4-2-4 0-5-1 0 1-5-1-2 1-1-1-7 4-2 5-2 1-2 5-2 3 1 2-3 7 1 2-2 3 0 2 2 0 1-1 1 0 1 0 1 0 2 2 0 3 1 0 1 3 3 0 4 1 3 0 9 2 4 0 1 2 0-1 2 0-1-2 1-2 1-1 2 1 2-1 2-2 2 1 1-1 4 0 3 2 4-2 7 0 1-3 4-5-1-3-1 0-1 0-2 1 0-1 0-3 0-1-4 0z"/><path id="uf-rj" d="M318 316l-2 1-1 2 2 2 1 0 1-1-1-1-1 0 0-1 4-2 0 1 2 0 3-1 3 2 3-1 1-1-1-1 1-1 2 0-1 2 1 1 10-1 1-1 0-3 3-3 7-3 0-6 1-2-8-2-1-3-1-1-1 2-2 1 1 0-1 2-1 3-1 1 1 2-9 4 0-1-2 0-1 1-4 0-5 2-2 0-2 1-2 0 2 3 4 0 1 0-2 2-3 1z"/><path id="uf-rn" d="M404 134l2-1 1 2 2 0 1 0 3 0 6 1 2-1-4-10-2-4-4-1-9 0-3-2-2 0-1-1-4 1-3 6-2 2 1 1-1 2-2 2-1 0-2 2 0 1 1 0 1 0 1 2 2 0 2-1 2-3 5-2 1 1 0 1-2 2-1 4 2 0 0 1 3-1 0 1 2-1 1 1 0 1 1 0 1-1 0-2 1 0-1-2z"/><path id="uf-ro" d="M129 208l3 1 0 1 3 3 9 0 3 2 1-2 2-1 2-4 1-1 1-4 1 0 2-3-1-1-1-4-1-1-1-3 2-1 0-1 0-3-5 0 0-1-12 0 1-6-1-2 0-2 1-3-1-1 1-1-2-4 1 0 0-2 1-2-3-2-1 0-1 1-2 0-1-3-1 0 0 1-1-3-1 0-2-3-2-1-8 0-2 4-1-1 0 1-1 1 1 1-2 2 0 2-2 1 0-1-3 1-3 0-1 1 0 1-2 3-1-2-2 1 0-1 0 2-2 0-1 0 0 1-3-1-5-1 1 1-1 2-4 2 2 1 8-2 4 1 1-2 1 1 0 2 0 3-1 3 1 4 1 2-1 2 0 4 1 0 0 2 1 0 1 3 2 0 2 1-1 1 3 0 0 2 1 1 4 1 1-1 2 0 5 2 2 0 1 2 1 0 1 2 1 0 1 0z"/><path id="uf-rr" d="M110 26l1 1-1 3 2 3 0 2-1 1 7 2 0-1 1 1 0 2 2 0 1 2 2 0 2 1 0 2-1 1 2 2 1 4 0 7 1 1 0 3 2 3 0 1 0 1-1 2 0 1 0 1-2-1 0 1 5 5 1 2 4 1 1 1-2-3 1-2 0-1 0-3 1-1 2-1 1-1 3 1 1 3 3 1 0-1 2-1-1-2 4-9 12 0 0-11 0-1-3 0-3-4-2 0 0-1-1 0 0-5-1-1-1-3 0-3 2-5 0-2-1 0 2-2 2-2-2-3-1-1 1-1-1-1-4-1 1-2 1-4-1-1-1-1-6 0 1 3-1 3-2 1-1 1-2 1-1-1-1 1-1 0-1 2-2 0-1 1-2 0-1 1-3-1-2 1 1 0-2 1-1 1 1 1-1 2 0-1-2 1-1-1-1-1 0-1-3-1 0 1-1 1-1-2-1 1-2 0-1 0-2-2-4 0-2-2-1 1 4 4 2 1 1 2z"/><path id="uf-rs" d="M219 415l2 2 1 3 5 3 2-1 0-1 2 0 1-1-1 0 1-2 1 0-1 2 1 1 0 2-1 2-1 1-2-1-1 0-1 2-1 1-1 0-1 2 0 2 0 1-1 2 2 0 8-7 3-8 3-2-1-3-1-1 1-1 1 0 1-5 4 0 0-1 2-1-1-1 0-1 1 0 0-3 1 0 0-2 2 0-2-3 0-1 1 1 2 1 0 1 1 1 0-1 3-1 0-1 1 1 0 2-2-1 0 4 0 1-2 1 0 1-3 1 1 2-1 2-2 1 0-1-3 3-2 1 0 1-2-1 0 1 0 3 2-3 5-2 7-7 4-7 4-8 3-4-3-2-1 1 0 1-1-1 0-1 2 0 0-1 1-4 1 0 0-1 1 0 0-1-3-1-1 0-6-1-4-5-6-4-1-1-2 1-1-2-3 0 0-1-1 0-1 0 0-1-3 1-1-1-2 0 0-1-3 1 0-1-1 0-1 1-5 0-2 1-1 0-1 2-1-1-1 1-1 0 0 1-2 0-3 3-1 0-3 3-3 2 1 1-1 1-1-1-1 1-1 1-3 3-1 3-2 0-1 2-3 4-3 2-1 2-3 2 0 1 2 0 2 0 1-2 3 0 9 8 0 3 1 0 3-2 1-1 2 2 1 3 2 1 0-1 2 2 3 0 1 2 4 3z"/><path id="uf-sc" d="M235 355l-3-1-5 0-2-1-3 0-1 4 1 3-2 3 4 0 1-1 1 0 0 1 3-1 0 1 2 0 1 1 3-1 0 1 1 0 1 0 0 1 3 0 1 2 2-1 1 1 6 4 4 5 6 1 1 0 3 1 0 1-1 0 0 1-1 0-1 5-2 0 0 1 1 1 0-1 1-1 3 2 3-4 7-5 1-7 3-5 0-1-2 0 0-1 0-1 1 0 0-1-1 1-1-5 2-6-1 0 0-2-7 0-4 2-3-2-4 0-1 1-2-1-2 2-2 1-2-1-1 1-1 2 1 2-2 0 0 1-1-2-6 0-1-1z"/><path id="uf-se" d="M400 175l-1-1-1-1-9-4-1 0 0 4 1 0 2 1 0 4-1 1 0 3-1 0-1 0-2 0 0 1 0 1 3 3-1 2 2 2 2 0 3-1 6-8 4-3-1 0-1-2-1 0-2-1z"/><path id="uf-sp" d="M296 304l2-4-3-1-2 1-3-7 1-1 1-1-1-1-1-1 0-3-2-2-2 1-2-1-1 1-1-1-1 2-1-2 0 1-7 1 0 3-1-1 0-2-1 0-1 1-1 0-1-2 1-1-9-1-3 0-1-1-5 2-2 3-2 1-3 3 0 3-3 3 0 2-1 1-2 1 1 1-4 5-7 5 0 1 5-1 5 1 0-1 5 1 4 0 4 2 1 1 8 0 4 3 1 1 1 6-1 0 3 4 1 1-1 4 8 0 0 1 0 3 0 1 2-1 1 0 1 0 1 3 2-1 0-1 2-2 11-8 4-2 1 0 1-2 3-1 3 1 2 0 0-2 3-2 2-1 1 0 1 0-2-2 1-2 3-2 2 0 2-2-1 0-4 0-2-3-6 3-1-1-2 1 0-1-2 2 1 0-1 2-5 0 0-2-2 0 1-1-1-1-2-3 1-2-1 0 1-1z"/><path id="uf-to" d="M288 135l1-2-1-7-1-2-3-1-1-1-3 0-2-1-2 1 0 1-2 0 2 1 2-1 1 1 2 2-1 1-1 0 1 2-1 1 0 1-2 1 1 2-1 0-2 1 0 2-6 3 0 3-2 3 1 2 2 2-2 6-3 5-1 0-4 5 0 3-3 7-1 2-2 3 0 5-1 5 1 0-1 2 1 2 0 3 0 3 0 2 0 2 1 0 1-2 3-3-1 5 10 5 1-4 1-1 2 2 1-2 3 3 0 2 1-1 0 1 4-1-1 1 1 0 1 0 2 1 1 1 1-1 0-2 1-1 2 2 5-2 1-1 3 0 1-2 0 2 3-1-2 0 0-4 1 0-1 0 0-2-1 0 0-3 1-2-1-1 1 0-1-1 1 0-1-1 3 0-2-1-1 0-2-2 0-1 3-4 1-1 1-2 3-2 0-1 2-1-1-1 0 1-2 0 0 1-1-2-3 0-1-1-1-3-2-1 2-2-1-1-2 0-2-4-1 0 2-3 0-2 1-3 3-1 0-2-1-2-4 2-6-7-1 0 2-1-1-1-1 0-1-1 1 0 1-2 1-6z"/></defs>
+          <g class="off"><use href="#uf-al"/><use href="#uf-df"/><use href="#uf-go"/><use href="#uf-pb"/><use href="#uf-pi"/><use href="#uf-se"/></g><g class="on"><use href="#uf-sp" style="--i:0"/><use href="#uf-pr" style="--i:1"/><use href="#uf-rj" style="--i:2"/><use href="#uf-mg" style="--i:3"/><use href="#uf-sc" style="--i:4"/><use href="#uf-ms" style="--i:5"/><use href="#uf-es" style="--i:6"/><use href="#uf-rs" style="--i:7"/><use href="#uf-ba" style="--i:8"/><use href="#uf-mt" style="--i:9"/><use href="#uf-to" style="--i:10"/><use href="#uf-pe" style="--i:11"/><use href="#uf-ma" style="--i:12"/><use href="#uf-ce" style="--i:13"/><use href="#uf-ro" style="--i:14"/><use href="#uf-rn" style="--i:15"/><use href="#uf-pa" style="--i:16"/><use href="#uf-ap" style="--i:17"/><use href="#uf-am" style="--i:18"/><use href="#uf-ac" style="--i:19"/><use href="#uf-rr" style="--i:20"/></g><g class="pt"><use href="#uf-sp" style="--i:0"/><use href="#uf-pr" style="--i:1"/><use href="#uf-rj" style="--i:2"/><use href="#uf-mg" style="--i:3"/><use href="#uf-sc" style="--i:4"/><use href="#uf-ms" style="--i:5"/><use href="#uf-es" style="--i:6"/><use href="#uf-rs" style="--i:7"/><use href="#uf-ba" style="--i:8"/><use href="#uf-mt" style="--i:9"/><use href="#uf-to" style="--i:10"/><use href="#uf-pe" style="--i:11"/><use href="#uf-ma" style="--i:12"/><use href="#uf-ce" style="--i:13"/><use href="#uf-ro" style="--i:14"/><use href="#uf-rn" style="--i:15"/><use href="#uf-pa" style="--i:16"/><use href="#uf-ap" style="--i:17"/><use href="#uf-am" style="--i:18"/><use href="#uf-ac" style="--i:19"/><use href="#uf-rr" style="--i:20"/></g>
+        </svg>
+        <p class="so-leitor" data-texto="home-numeros-mapa-lista">Estados com lojas cadastradas: Acre, Amapá, Amazonas, Bahia, Ceará, Espírito Santo, Maranhão, Mato Grosso, Mato Grosso do Sul, Minas Gerais, Paraná, Pará, Pernambuco, Rio Grande do Norte, Rio Grande do Sul, Rio de Janeiro, Rondônia, Roraima, Santa Catarina, São Paulo e Tocantins.</p>
+      </figure>
+      <div class="num rv">
+        <p class="n" data-texto="home-numeros-2-numero">R$&nbsp;1,7 milhão</p>
+        <p class="l" data-texto="home-numeros-2-legenda">em vendas registradas no Caixa desde abril.</p>
+      </div>
+      <div class="num rv">
+        <p class="na" data-texto="home-numeros-3-antes">Mais de</p>
+        <p class="n" data-texto="home-numeros-3-numero">140 mil</p>
+        <p class="l" data-texto="home-numeros-3-legenda">peças controladas no estoque.</p>
+      </div>
+      <div class="num rv">
+        <p class="na" data-texto="home-numeros-4-antes">Mais de</p>
+        <p class="n" data-texto="home-numeros-4-numero">R$&nbsp;670 mil</p>
+        <p class="l" data-texto="home-numeros-4-legenda">em pagamentos de crediário registrados pelas lojas na Aura.</p>
+      </div>
+  </div>
+  <p class="num-nota" data-texto="home-numeros-nota">Posição de 06/12/2026, a partir dos registros das lojas na Aura. Atualizado todo mês.</p>
 </div>
-
-<!-- ============== HERO ============== -->
-<!-- Texto e botões do hero aparecem na hora (sem animação de entrada): o
-     "Criar conta grátis" precisa estar na primeira tela em 1440x900 e 375x812. -->
-<section class="section dark deep home-hero" data-screen-label="hero">
-  <div class="orbs">
-    <div class="orb violet" style="width: 600px; height: 600px; top: -100px; left: -150px;"></div>
-    <div class="orb indigo" style="width: 500px; height: 500px; top: 200px; right: -100px;"></div>
-  </div>
-  <div class="grain"></div>
-
-  <div class="container">
-    <div class="home-hero-grid">
-      <div class="home-hero-copy">
-        <span class="eyebrow">Sistema de gestão para loja</span>
-        <h1 class="home-hero-title">Tudo da sua loja em um sistema só. E o <span class="acc">preço não sobe</span> quando você vende mais.</h1>
-        <p class="lead">Caixa com nota fiscal, estoque com grade, troca no balcão, financeiro e o fiado com cobrança no WhatsApp.</p>
-        <div class="home-hero-ctas">
-          <a href="/comecar" class="btn btn-primary btn-lg">Criar conta grátis <span class="arrow">→</span></a>
-          <a href="https://wa.me/5511956305269?text=Quero%20conhecer%20a%20Aura" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 14.2c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.4.5.6.2 1.1.2 1.6.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.2.8.8-3.1-.2-.3C3.8 15 3.3 13.5 3.3 12c0-4.8 3.9-8.7 8.7-8.7s8.7 3.9 8.7 8.7-3.9 8.3-8.7 8.3z"/></svg>
-            Chamar no WhatsApp
-          </a>
-        </div>
-        <p class="home-hero-micro"><strong>Sem cartão de crédito.</strong> Você cria a conta e já entra.</p>
-        <ul class="home-hero-proof">
-          <li><strong class="label">Preço fixo</strong>a partir de R$ 89/mês</li>
-          <li><strong class="label">Notas ilimitadas</strong>no plano Negócio</li>
-          <li><strong class="label">Suporte humano</strong>no mesmo dia útil</li>
-        </ul>
-      </div>
-
-      <!-- Moldura que vira e mostra outras telas (script no fim da página).
-           Sem JS: só o Crediário, estático, e os indicadores não aparecem. -->
-      <div class="home-hero-media" data-hero-flip>
-        <div class="home-hero-frame">
-          <div class="hero-flip">
-            <div class="hero-flip-card">
-              <div class="app-shot hero-flip-face">
-                <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>app.getaura.com.br · Crediário</span></div>
-                <div class="hero-flip-media">
-                  <picture>
-                    <source type="image/webp" srcset="/assets/home/crediario.webp">
-                    <img src="/assets/home/crediario.jpg" width="1568" height="744" fetchpriority="high" alt="Tela do Crediário da Aura: R$ 2.289,50 em aberto, parcelas vencidas, carteira por faixa de atraso e a lista de clientes com o botão de cobrar no WhatsApp">
-                  </picture>
-                </div>
-              </div>
-            </div>
-          </div>
-          <p class="home-hero-tag"><i aria-hidden="true"></i><span>Cobrança pronta no WhatsApp, em um toque</span></p>
-        </div>
-        <div class="hero-flip-nav" hidden>
-          <button type="button" class="hero-flip-dot" aria-label="Ver tela do Crediário" aria-current="true" data-shot="crediario" data-name="Crediário" data-tag="Cobrança pronta no WhatsApp, em um toque" data-alt="Tela do Crediário da Aura: R$ 2.289,50 em aberto, parcelas vencidas, carteira por faixa de atraso e a lista de clientes com o botão de cobrar no WhatsApp"><span></span></button>
-          <button type="button" class="hero-flip-dot" aria-label="Ver tela do Caixa" data-shot="caixa" data-name="Caixa" data-tag="Venda em poucos toques, com foto do produto" data-alt="Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário"><span></span></button>
-          <button type="button" class="hero-flip-dot" aria-label="Ver tela do Estoque" data-shot="estoque" data-name="Estoque" data-tag="Estoque que avisa quando está acabando" data-alt="Tela do Estoque da Aura: valor em estoque, 23 alertas de estoque baixo e a lista de produtos com código, variante, quantidade, preço e margem"><span></span></button>
-          <button type="button" class="hero-flip-dot" aria-label="Ver tela da Grade" data-shot="grade" data-name="Grade" data-tag="Cor e tamanho, cada peça com o seu estoque" data-alt="Cadastro de produto na Aura com estoque por cor e tamanho: grade com rosa, preto e marrom nos tamanhos M, P e G, cada combinação com a sua quantidade"><span></span></button>
-          <button type="button" class="hero-flip-dot" aria-label="Ver tela de Clientes" data-shot="clientes" data-name="Clientes" data-tag="Cliente parado volta com um cupom no WhatsApp" data-alt="Tela de Clientes da Aura: reativação por WhatsApp com 24 clientes sem comprar há 60 dias ou mais, que já gastaram R$ 12.673,10, e o botão de mandar cupom"><span></span></button>
-        </div>
-      </div>
-    </div>
+<!-- numeros:home:end -->
   </div>
 </section>
 
-<!-- ============== SEGMENTOS (faixa) ============== -->
-<section class="section dark home-segments" aria-label="Segmentos atendidos">
-  <div class="container">
-    <p class="home-segments-label">Pronta para:</p>
-    <ul class="home-segments-list">
-      <li><a class="home-chip" href="/sistema-para-loja-de-roupas">Roupas</a></li>
-      <li><a class="home-chip" href="/sistema-para-loja-de-calcados">Calçados</a></li>
-      <li><a class="home-chip" href="/sistema-para-loja-de-material-de-construcao">Material de construção</a></li>
-      <li><a class="home-chip" href="/sistema-para-otica">Ótica</a></li>
-      <li><a class="home-chip" href="/sistema-para-papelaria">Papelaria</a></li>
-      <li><a class="home-chip" href="/sistema-para-loja-de-celular">Celular e assistência</a></li>
-      <li><a class="home-chip" href="/studio">Personalizados (Studio)</a></li>
-      <li><a class="home-chip" href="/dojo">Karatê (Dojô)</a></li>
+<!-- 02 · SEGMENTOS · escuro. Cartões de segmento logo abaixo do topo (no lugar do índice "Frentes" da v2). -->
+<section class="sec vis" data-tone="dark" data-eff="dark" id="home-segmentos" data-bloco="home-segmentos">
+  <div class="bgfx" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+  <div class="wrap">
+    <div class="eb"><span data-texto="home-segmentos-rotulo"><b>02</b> · Pra cada tipo de loja</span></div>
+    <div class="part-h"><h2 class="rv pf" data-texto="home-segmentos-titulo">A Aura fala a língua do seu balcão</h2><p class="lead rv" data-texto="home-segmentos-texto">Escolha o seu tipo de loja e veja como a Aura cuida do que mais pesa no seu dia: a grade, a troca, o fiado, o orçamento.</p></div>
+    <ul class="segs">
+      <li><a class="seg glass" href="/sistema-para-loja-de-roupas"><span class="no">01</span><span class="nm" data-texto="home-segmentos-roupas-nome">Loja de roupas</span><span class="de" data-texto="home-segmentos-roupas-texto">Grade de tamanho e cor, troca no caixa e o fiado das clientes.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/sistema-para-loja-de-calcados"><span class="no">02</span><span class="nm" data-texto="home-segmentos-calcados-nome">Loja de calçados</span><span class="de" data-texto="home-segmentos-calcados-texto">Grade por número e cor, troca de número e crediário.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/sistema-para-loja-de-perfumaria"><span class="no">03</span><span class="nm" data-texto="home-segmentos-perfumaria-nome">Perfumaria e cosméticos</span><span class="de" data-texto="home-segmentos-perfumaria-texto">Estoque por cor e tom, e o relatório do que mais sai e do que está parado.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/sistema-para-loja-de-semijoias"><span class="no">04</span><span class="nm" data-texto="home-segmentos-semijoias-nome">Semijoias e bijuteria</span><span class="de" data-texto="home-segmentos-semijoias-texto">Venda condicional, estoque por cor e etiqueta com código de barras.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/sistema-para-otica"><span class="no">05</span><span class="nm" data-texto="home-segmentos-otica-nome">Ótica</span><span class="de" data-texto="home-segmentos-otica-texto">Receituário, esteira do laboratório e a mensagem de óculos prontos para você enviar pelo WhatsApp.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/sistema-para-loja-de-material-de-construcao"><span class="no">06</span><span class="nm" data-texto="home-segmentos-matcon-nome">Material de construção</span><span class="de" data-texto="home-segmentos-matcon-texto">Orçamento que vai para o caixa, venda por metro e quilo, controle de entregas.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/sistema-para-loja-de-celular"><span class="no">07</span><span class="nm" data-texto="home-segmentos-celular-nome">Celular e assistência</span><span class="de" data-texto="home-segmentos-celular-texto">Ordem de serviço do conserto, PDV e estoque de acessórios.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/sistema-para-papelaria"><span class="no">08</span><span class="nm" data-texto="home-segmentos-papelaria-nome">Papelaria</span><span class="de" data-texto="home-segmentos-papelaria-texto">Estoque com código de barras, entrada pela nota do fornecedor e etiquetas em massa.</span><span class="ar" aria-hidden="true">→</span></a></li>
+      <li><a class="seg glass" href="/graficas-e-personalizados"><span class="no">09</span><span class="nm" data-texto="home-segmentos-studio-nome">Gráfica e personalizados<span class="tg">Nova no Negócio</span></span><span class="de" data-texto="home-segmentos-studio-texto">Orçamento com prévia da arte, fila de produção e loja online com personalizador.</span><span class="ar" aria-hidden="true">→</span></a></li>
     </ul>
+    <p class="segs-mais"><a href="/segmentos" data-texto="home-segmentos-todos">Ver todos os segmentos →</a></p>
   </div>
 </section>
 
-<!-- ============== POR DENTRO (abas com capturas reais) ============== -->
-<!-- Sem JS: os três painéis aparecem empilhados e a lista de abas fica escondida.
-     Com JS: abas acessíveis (setas ←/→, Home/End). Script no fim da página. -->
-<section class="section dark home-tour" id="por-dentro" data-screen-label="por-dentro">
-  <div class="container">
-    <div class="home-tour-intro" data-reveal>
-      <span class="eyebrow">Por dentro</span>
-      <h2 class="h2">Veja a Aura <em>funcionando</em>, não uma ilustração.</h2>
-      <p class="lead">Três telas que você vai usar todo dia. São capturas do sistema, do jeito que ele abre no seu computador.</p>
-    </div>
+<!-- 03 · POR DENTRO · claro (seção da home v2) -->
+<section class="sec vis" data-tone="light" data-eff="light" id="home-dentro" data-bloco="home-dentro">
+  <div class="bgfx" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><span class="nz"></span></div>
+  <div class="wrap">
+    <div class="eb"><span data-texto="home-dentro-rotulo"><b>03</b> · Por dentro</span><span data-texto="home-dentro-rotulo-2">Telas reais · conta de demonstração</span></div>
+    <div class="part-h"><h2 class="rv pf" data-texto="home-dentro-titulo">Veja a Aura<br>funcionando</h2><p class="lead rv" data-texto="home-dentro-texto">Quatro telas que você vai usar todo dia, abertas numa conta de demonstração.</p></div>
 
-    <div class="home-tabs" role="tablist" aria-label="Telas da Aura" hidden data-home-tablist>
-      <button type="button" class="home-tab" role="tab" id="tab-crediario" aria-controls="painel-crediario" aria-selected="true">Crediário</button>
-      <button type="button" class="home-tab" role="tab" id="tab-caixa" aria-controls="painel-caixa" aria-selected="false" tabindex="-1">Caixa</button>
-      <button type="button" class="home-tab" role="tab" id="tab-estoque" aria-controls="painel-estoque" aria-selected="false" tabindex="-1">Estoque</button>
+    <div class="g chap">
+      <div class="t rv"><div class="n" data-n="01">01</div><h3 data-texto="home-dentro-1-titulo">Venda em poucos toques.</h3><p data-texto="home-dentro-1-texto">Busque ou bipe, escolha a variante e divida o pagamento.</p><div class="meta mono" data-texto="home-dentro-1-rotulos"><span>Caixa</span><span>Leitor de código</span><span>Pix e crediário</span></div></div>
+      <figure class="recorte"><span class="moldura"><img src="assets/capturas/caixa-total-1x.webp" srcset="assets/capturas/caixa-total-1x.webp 1x, assets/capturas/caixa-total-2x.webp 2x" width="319" height="160" alt="Topo do Caixa da Aura: total da venda de R$ 329,70, com 3 produtos, desconto de R$ 0,00 e pagamento em Pix" loading="lazy" decoding="async"></span><figcaption><span class="leg" data-texto="home-dentro-1-recorte">Total da venda no caixa</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
     </div>
+    <div class="g chap">
+      <div class="t rv"><div class="n" data-n="02">02</div><h3 data-texto="home-dentro-2-titulo">A nota sai do Caixa.</h3><p data-texto="home-dentro-2-texto">Emite a NFC-e direto da venda, sem trocar de tela.</p><div class="meta mono" data-texto="home-dentro-2-rotulos"><span>NFC-e</span><span>Sem trocar de tela</span></div></div>
+      <figure class="recorte"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/nfce-emitir-cel-1x.webp 1x, assets/capturas/nfce-emitir-cel-2x.webp 2x" width="269" height="251"><img src="assets/capturas/nfce-emitir-1x.webp" srcset="assets/capturas/nfce-emitir-1x.webp 1x, assets/capturas/nfce-emitir-2x.webp 2x" width="448" height="399" alt="Tela Emitir nota fiscal da Aura com NFC-e (consumidor) selecionada e o item Camiseta Polo Marinho, 1 unidade, subtotal de R$ 119,90" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="home-dentro-2-legenda">A nota fiscal sai do caixa</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
+    </div>
+    <div class="g chap">
+      <div class="t rv"><div class="n" data-n="03">03</div><h3 data-texto="home-dentro-3-titulo">O fiado numa tela só.</h3><p data-texto="home-dentro-3-texto">Quanto está em aberto, quem atrasou e a mensagem de cobrança pronta para você enviar pelo WhatsApp.</p><div class="meta mono" data-texto="home-dentro-3-rotulos"><span>Crediário</span><span>Carteira por atraso</span><span>Cobrança no WhatsApp</span></div></div>
+      <figure class="recorte"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/crediario-total-cel-1x.webp 1x, assets/capturas/crediario-total-cel-2x.webp 2x" width="295" height="220"><img src="assets/capturas/crediario-total-1x.webp" srcset="assets/capturas/crediario-total-1x.webp 1x, assets/capturas/crediario-total-2x.webp 2x" width="784" height="220" alt="Cartão do Crediário da Aura: R$ 2.289,50 em aberto de 7 clientes, R$ 1.136,32 vencidos em 8 parcelas e 6 clientes em atraso" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="home-dentro-3-recorte">Crediário em aberto, com o que venceu</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
+    </div>
+    <div class="g chap">
+      <div class="t rv"><div class="n" data-n="04">04</div><h3 data-texto="home-dentro-4-titulo">Veja o que está acabando.</h3><p data-texto="home-dentro-4-texto">Quanto vale o seu estoque, quantas peças você tem e o que está pedindo reposição.</p><div class="meta mono" data-texto="home-dentro-4-rotulos"><span>Estoque</span><span>Valor em estoque</span><span>Aviso de baixa</span></div></div>
+      <figure class="recorte"><span class="moldura"><picture><source media="(max-width: 600px)" srcset="assets/capturas/estoque-numeros-cel-1x.webp 1x, assets/capturas/estoque-numeros-cel-2x.webp 2x" width="305" height="140"><img src="assets/capturas/estoque-numeros-1x.webp" srcset="assets/capturas/estoque-numeros-1x.webp 1x, assets/capturas/estoque-numeros-2x.webp 2x" width="784" height="140" alt="Os quatro números do Estoque da Aura: R$ 55.889,89 em estoque a preço de custo, 108 produtos, 13.032 unidades e 23 alertas de estoque baixo" loading="lazy" decoding="async"></picture></span><figcaption><span class="leg" data-texto="home-dentro-4-legenda">Os números do estoque</span> <span class="selo">Conta de demonstração</span></figcaption></figure>
+    </div>
+  </div>
+</section>
 
-    <div class="home-panel" id="painel-crediario" role="tabpanel" aria-labelledby="tab-crediario" tabindex="0">
-      <div class="home-panel-text">
-        <h3 class="h3">O fiado sob controle</h3>
-        <ul class="home-checks">
-          <li>Limite por cliente e venda no carnê</li>
-          <li>Quem está em dia e quem atrasou, por faixa</li>
-          <li>Mensagem de cobrança com valor, data e PIX</li>
+<!-- WHATSAPP · escuro. O WhatsApp no centro, as partes da loja em volta. Texto do Léo. -->
+<section class="sec zh vis" data-tone="dark" data-eff="dark" id="home-wa" data-bloco="home-wa">
+  <div class="bgfx" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+  <div class="wrap">
+    <div class="eb"><span data-texto="home-wa-rotulo"><b>04</b> · WhatsApp</span></div>
+    <div class="part-h"><h2 class="rv pf" data-texto="home-wa-titulo">O WhatsApp no centro da loja</h2><p class="lead rv" data-texto="home-wa-texto">Na Aura, cada parte da loja puxa a sua mensagem: a nota, a parcela, o pedido, o recado para quem sumiu. A Aura deixa o texto pronto e você envia pelo WhatsApp da loja.</p></div>
+    <div class="roda">
+        <ul class="esq">
+          <li class="rv" data-texto="home-wa-rotulo-1"><span>Nota da venda</span></li>
+          <li class="rv" data-texto="home-wa-rotulo-2"><span>Cobrança com Pix</span></li>
+          <li class="rv" data-texto="home-wa-rotulo-3"><span>Quem sumiu</span></li>
         </ul>
-      </div>
-      <div class="app-shot">
-        <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Crediário</span></div>
-        <picture>
-          <source type="image/webp" srcset="/assets/home/crediario.webp">
-          <img src="/assets/home/crediario.jpg" width="1568" height="744" loading="lazy" decoding="async" alt="Crediário da Aura: total em aberto, valor vencido, clientes em atraso e a carteira dividida por faixa de atraso">
-        </picture>
-      </div>
-    </div>
-
-    <div class="home-panel" id="painel-caixa" role="tabpanel" aria-labelledby="tab-caixa" tabindex="0">
-      <div class="home-panel-text">
-        <h3 class="h3">Venda em poucos toques</h3>
-        <ul class="home-checks">
-          <li>Leitor de código de barras ou busca</li>
-          <li>PIX, cartão, dinheiro e crediário na mesma venda</li>
-          <li>Troca e devolução direto no caixa</li>
+      <div class="meio" aria-hidden="true"><svg class="fios" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"><defs><linearGradient id="zh-fio" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="100" y2="0"><stop offset="0" stop-color="#a78bfa" stop-opacity=".65"/><stop offset=".5" stop-color="#25d366"/><stop offset="1" stop-color="#a78bfa" stop-opacity=".65"/></linearGradient></defs><path d="M0 14C28 14 24 50 50 50M0 50H100M0 86C28 86 24 50 50 50M100 14C72 14 76 50 50 50M100 86C72 86 76 50 50 50" fill="none" stroke="url(#zh-fio)" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><span class="centro"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></div>
+        <ul class="dir">
+          <li class="rv" data-texto="home-wa-rotulo-4"><span>Aniversário com cupom</span></li>
+          <li class="rv" data-texto="home-wa-rotulo-5"><span>Pedido da loja online</span></li>
+          <li class="rv" data-texto="home-wa-rotulo-6"><span>Óculos prontos</span></li>
         </ul>
-      </div>
-      <div class="app-shot">
-        <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Caixa</span></div>
-        <picture>
-          <source type="image/webp" srcset="/assets/home/caixa.webp">
-          <img src="/assets/home/caixa.jpg" width="1568" height="744" loading="lazy" decoding="async" alt="Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário">
-        </picture>
-      </div>
     </div>
-
-    <div class="home-panel" id="painel-estoque" role="tabpanel" aria-labelledby="tab-estoque" tabindex="0">
-      <div class="home-panel-text">
-        <h3 class="h3">Estoque que avisa</h3>
-        <ul class="home-checks">
-          <li>Valor em estoque a custo e a venda</li>
-          <li>Alerta de estoque baixo com reposição sugerida</li>
-          <li>Importação por planilha ou XML do fornecedor</li>
-        </ul>
-      </div>
-      <div class="app-shot">
-        <div class="app-shot-bar" aria-hidden="true"><i></i><i></i><i></i><span>Estoque</span></div>
-        <picture>
-          <source type="image/webp" srcset="/assets/home/estoque.webp">
-          <img src="/assets/home/estoque.jpg" width="1568" height="744" loading="lazy" decoding="async" alt="Estoque da Aura: valor em estoque, 23 alertas de estoque baixo e a lista de produtos com código, variante, quantidade, preço e margem">
-        </picture>
-      </div>
-    </div>
-
-    <figure class="home-quote" data-reveal>
-      <div class="home-quote-logo">
-        <picture>
-          <source type="image/webp" srcset="/assets/home/finesse.webp">
-          <img src="/assets/home/finesse.jpg" width="1536" height="1024" loading="lazy" decoding="async" alt="Logo da Finesse">
-        </picture>
-      </div>
-      <div>
-        <blockquote>
-          <p>“Depois de passar por diversos sistemas, encontrei na Aura tudo o que a Finesse precisa para continuar crescendo.”</p>
-        </blockquote>
-        <figcaption>Eryca · Finesse · Macapá</figcaption>
-      </div>
-    </figure>
+    <p class="segs-mais"><a href="/whatsapp-para-lojas" data-texto="home-wa-link">Ver o WhatsApp na Aura →</a></p>
   </div>
 </section>
 
-<!-- ============== VERTICAIS GRID ============== -->
-<section class="section light" data-screen-label="segmentos-loja">
-  <div class="container">
-    <div class="section-intro-grid" style="display: grid; grid-template-columns: 1fr 1.6fr; gap: 64px; align-items: end; margin-bottom: 56px;">
-      <div data-reveal>
-        <div class="eyebrow" style="margin-bottom: 16px;">Pra cada tipo de loja</div>
-        <h2 class="h1" style="margin-bottom: 0;">A Aura fala a língua<br><em style="color:#7c3aed;">do seu balcão.</em></h2>
-      </div>
-      <div data-reveal data-reveal-delay="1">
-        <p class="lead" style="margin-left: auto;">Mesmo sistema, configurado pro jeito que o seu setor vende. Cada loja tem sua dor — grade, troca, fiado, orçamento — e a Aura já vem pronta pra ela.</p>
-      </div>
+<!-- 05 · PREÇO · claro (seção da home v2; preço fora do vidro) -->
+<section class="sec vis" data-tone="light" data-eff="light" id="home-preco" data-bloco="home-preco">
+  <div class="bgfx" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i><span class="nz"></span></div>
+  <svg class="orbl" viewBox="0 0 120 120" aria-hidden="true"><g class="spin" style="transform-origin:60px 60px"><circle cx="60" cy="60" r="56" fill="none" stroke="#7c3aed" stroke-opacity=".28" stroke-width=".5"/><circle cx="60" cy="60" r="46" fill="none" stroke="#7c3aed" stroke-opacity=".32" stroke-width=".6" stroke-dasharray="190 100"/><circle cx="60" cy="60" r="36" fill="none" stroke="#7c3aed" stroke-opacity=".38" stroke-width=".7" stroke-dasharray="120 106"/><circle cx="60" cy="60" r="26" fill="none" stroke="#7c3aed" stroke-opacity=".45" stroke-width=".8" stroke-dasharray="90 74"/></g></svg>
+  <div class="wrap">
+    <div class="eb"><span data-texto="home-preco-rotulo"><b>05</b> · Preço fixo</span><span data-texto="home-preco-rotulo-2">Sem cobrança por pedido</span></div>
+    <div class="g"><h2 class="big rv pf" data-texto="home-preco-titulo">Seu preço não sobe porque você vendeu <em>mais</em></h2></div>
+    <!-- Valores do js/plans-data.js (Essencial 89, Negócio 169; anual = mensal x 5/6, como o js/plans-render.js) -->
+    <div class="g prices">
+      <div class="pr rv"><div class="nm">Essencial</div><div class="v">R$&nbsp;74,17<small> /mês</small></div><p data-texto="home-preco-essencial-texto"><span class="ref">No plano anual, ou R$&nbsp;89/mês no mensal.</span> Caixa, estoque com grade, troca e NFC-e.</p></div>
+      <div class="pr rv"><div class="nm">Negócio</div><div class="v">R$&nbsp;140,83<small> /mês</small></div><p data-texto="home-preco-negocio-texto"><span class="ref">No plano anual, ou R$&nbsp;169/mês no mensal.</span> Notas ilimitadas, crediário, loja online e até 3 usuários. A parte de gráfica e personalizados vem incluída.</p></div>
     </div>
-
-    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(210px, 1fr)); gap:16px;">
-      <a href="/sistema-para-loja-de-roupas" class="tilt" data-cursor="hover" style="display:block; background:#fff; border:1px solid rgba(109,40,217,0.12); border-radius:20px; padding:24px; text-decoration:none;" data-reveal>
-        <div style="width:34px; height:4px; border-radius:2px; background:linear-gradient(90deg,#7c3aed,#a78bfa); margin-bottom:18px;"></div>
-        <h3 style="font-family:var(--font-heading); font-size:20px; color:#1a1330; margin:0 0 6px;">Loja de roupas</h3>
-        <p style="font-size:14px; line-height:1.55; color:#4a3f6b; margin:0 0 14px;">Grade de tamanho e cor, troca no caixa e o fiado da freguesia.</p>
-        <span style="font-size:14px; color:#7c3aed; font-weight:600;">Ver &rarr;</span>
-      </a>
-      <a href="/sistema-para-loja-de-calcados" class="tilt" data-cursor="hover" style="display:block; background:#fff; border:1px solid rgba(109,40,217,0.12); border-radius:20px; padding:24px; text-decoration:none;" data-reveal data-reveal-delay="1">
-        <div style="width:34px; height:4px; border-radius:2px; background:linear-gradient(90deg,#7c3aed,#a78bfa); margin-bottom:18px;"></div>
-        <h3 style="font-family:var(--font-heading); font-size:20px; color:#1a1330; margin:0 0 6px;">Calçados</h3>
-        <p style="font-size:14px; line-height:1.55; color:#4a3f6b; margin:0 0 14px;">Grade por número e modelo, troca de número e crediário.</p>
-        <span style="font-size:14px; color:#7c3aed; font-weight:600;">Ver &rarr;</span>
-      </a>
-      <a href="/sistema-para-loja-de-material-de-construcao" class="tilt" data-cursor="hover" style="display:block; background:#fff; border:1px solid rgba(109,40,217,0.12); border-radius:20px; padding:24px; text-decoration:none;" data-reveal data-reveal-delay="2">
-        <div style="width:34px; height:4px; border-radius:2px; background:linear-gradient(90deg,#7c3aed,#a78bfa); margin-bottom:18px;"></div>
-        <h3 style="font-family:var(--font-heading); font-size:20px; color:#1a1330; margin:0 0 6px;">Material de construção</h3>
-        <p style="font-size:14px; line-height:1.55; color:#4a3f6b; margin:0 0 14px;">Orçamento que vira venda, estoque item a item e conta de obra.</p>
-        <span style="font-size:14px; color:#7c3aed; font-weight:600;">Ver &rarr;</span>
-      </a>
-      <a href="/frente-de-caixa" class="tilt" data-cursor="hover" style="display:block; background:#fff; border:1px solid rgba(109,40,217,0.12); border-radius:20px; padding:24px; text-decoration:none;" data-reveal data-reveal-delay="3">
-        <div style="width:34px; height:4px; border-radius:2px; background:linear-gradient(90deg,#7c3aed,#a78bfa); margin-bottom:18px;"></div>
-        <h3 style="font-family:var(--font-heading); font-size:20px; color:#1a1330; margin:0 0 6px;">Frente de caixa</h3>
-        <p style="font-size:14px; line-height:1.55; color:#4a3f6b; margin:0 0 14px;">PDV rápido com NFC-e, troca no caixa e recebimento por PIX.</p>
-        <span style="font-size:14px; color:#7c3aed; font-weight:600;">Ver &rarr;</span>
-      </a>
-    </div>
-
-    <p style="text-align:center; margin-top:28px; font-size:14px; color:#756a93;" data-reveal>Tem também papelaria, celular &amp; assistência, autopeças, semijoias, perfumaria e ótica. <a href="/segmentos" style="color:#7c3aed; font-weight:600;">Ver todos os segmentos &rarr;</a></p>
-
-    <div style="text-align:center; margin-top:40px; padding-top:32px; border-top:1px solid rgba(109,40,217,0.12);" data-reveal>
-      <p style="font-size:14px; color:#4a3f6b; margin:0;">Tem ateliê de personalizados ou academia de artes marciais? Conheça a <a href="/studio" style="color:#e11d74; font-weight:600;">Aura Studio</a> e a <a href="/dojo" style="color:#b8463a; font-weight:600;">Aura Dojô</a>.</p>
+    <p class="todos-precos" data-texto="home-preco-todos">Essencial: R$&nbsp;74,17 por mês no plano anual (R$&nbsp;89 no mensal). Negócio: R$&nbsp;140,83 por mês no anual (R$&nbsp;169 no mensal). Expansão: R$&nbsp;224,17 por mês no anual (R$&nbsp;269 no mensal). O anual é cobrado mês a mês, sem fidelidade. <a href="/planos">Comparar todos os planos →</a></p>
+    <div class="g facts">
+      <div class="fa rv"><h4 data-texto="home-preco-fato-1-titulo">Mensalidade que não muda</h4><p data-texto="home-preco-fato-1-texto">Se você vender o dobro neste mês, a mensalidade continua a mesma. A Aura não cobra por pedido, por nota nem por volume de vendas.</p></div>
+      <div class="fa rv"><h4 data-texto="home-preco-fato-2-titulo">Gente de verdade</h4><p data-texto="home-preco-fato-2-texto">Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema.</p></div>
+      <div class="fa rv"><h4 data-texto="home-preco-fato-3-titulo">Nota fiscal no plano</h4><p data-texto="home-preco-fato-3-texto">NF-e, NFC-e e NFS-e ilimitadas no plano Negócio. No Essencial, até 50 notas fiscais por mês.</p></div>
     </div>
   </div>
 </section>
 
-<!-- ============== FEATURES — o que tem em todas ============== -->
-<section class="section dark deep" data-screen-label="recursos">
-  <div class="orbs">
-    <div class="orb violet" style="width: 500px; height: 500px; top: 20%; right: -100px;"></div>
-    <div class="orb indigo" style="width: 400px; height: 400px; bottom: 10%; left: -50px; opacity: 0.4;"></div>
-  </div>
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 80px; max-width: 760px;" data-reveal>
-      <div class="eyebrow center">Plataforma</div>
-      <h2 class="h1">Uma gama de funcionalidades que a concorrência<br><span style="color:#a78bfa;">não chega nem perto.</span></h2>
-      <p class="lead" style="margin: 0 auto;">Três camadas: o que faz você trocar de sistema hoje, o que faz você ficar, e o que faz você crescer. Tudo no mesmo app — sem módulo pago à parte, sem "fale com o comercial".</p>
-    </div>
-
-    <!-- CAMADA 1 · CUNHA — por que trocar agora -->
-    <div data-reveal style="margin-bottom: 16px;">
-      <div class="label" style="color:#a78bfa; margin-bottom: 16px;">01 · Pra trocar hoje — o que os outros deixam na mão</div>
-    </div>
-    <div class="features-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 56px;">
-      <div class="tilt feat-wide" data-reveal style="grid-column: span 2; background: linear-gradient(135deg, rgba(124,58,237,0.22), rgba(167,139,250,0.08)); border: 1px solid rgba(167,139,250,0.35); border-radius: 20px; padding: 28px; position: relative; overflow: hidden;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: linear-gradient(135deg, #7c3aed, #a78bfa); display: grid; place-items: center; color: white; margin-bottom: 20px; box-shadow: 0 8px 20px rgba(124,58,237,0.4);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Crediário próprio + cobrança no WhatsApp</h3>
-          <p class="body">Venda fiado sem maquininha, com score do cliente e régua de cobrança que monta a mensagem com valor, data e PIX — você cobra em um toque, sem constrangimento. É o motivo nº 1 de quem troca pra Aura. Os outros? Nem têm crediário.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="1" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #a78bfa; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 9h12l-3-3M20 15H8l3 3"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Troca no caixa</h3>
-          <p class="body">Troca e devolução com saldo automático, direto no PDV. Sem estorno manual, sem caderninho, sem gambiarra.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(251,191,36,0.18); display: grid; place-items: center; color: #fbbf24; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 4h16v6H4zM4 14h7v6H4zM15 14h5v6h-5z"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Grade de tamanhos</h3>
-          <p class="body">P, M, G, 36 ao 44, cor e modelo — estoque por variante de verdade. Quem vende roupa sabe: sem isso não é sistema, é planilha.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="1" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(52,211,153,0.18); display: grid; place-items: center; color: #34d399; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 2v20M17 7H9.5a2.5 2.5 0 000 5h5a2.5 2.5 0 010 5H6"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Preço fixo, de verdade</h3>
-          <p class="body">Vendeu o dobro esse mês? Parabéns — sua mensalidade continua a mesma. Sem cobrança por pedido, por nota ou por "sucesso".</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 01-9 8.4 8.5 8.5 0 01-3.4-.7L3 21l1.8-5.6a8.38 8.38 0 01-.8-3.9 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8z"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Suporte humano de verdade</h3>
-          <p class="body">Gente de verdade respondendo no mesmo dia útil. Sem chatbot empurrando FAQ, sem chamado que morre na fila.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- CAMADA 2 · PROFUNDIDADE — por que ficar -->
-    <div data-reveal style="margin-bottom: 16px;">
-      <div class="label" style="color:#a78bfa; margin-bottom: 16px;">02 · Pra ficar — a operação inteira no mesmo app</div>
-    </div>
-    <div class="features-grid" style="display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 56px;">
-      <div class="tilt" data-reveal style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #a78bfa; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7h18M3 12h18M3 17h12"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">PDV / NFC-e</h3>
-          <p class="body">Caixa rápido, com atalhos de teclado, leitor de código de barras e cupom fiscal em 1 clique.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="1" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(251,191,36,0.18); display: grid; place-items: center; color: #fbbf24; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M14 3v4a1 1 0 001 1h4M5 21V5a2 2 0 012-2h7l5 5v13a2 2 0 01-2 2H7a2 2 0 01-2-2z"/><path d="M9 12h6M9 16h6"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Fiscal completo</h3>
-          <p class="body">NF-e, NFC-e e NFS-e ilimitadas no plano Negócio. No Essencial, até 50 notas fiscais por mês. Apoio contábil guiado pra MEI e Simples.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(52,211,153,0.18); display: grid; place-items: center; color: #34d399; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8M21 7v6h-6"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Financeiro</h3>
-          <p class="body">DRE, fluxo de caixa projetado, conciliação via OFX. O contador agradece.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="3" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(6,182,212,0.18); display: grid; place-items: center; color: #06b6d4; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M21 16V8a2 2 0 00-1-1.7l-7-4a2 2 0 00-2 0l-7 4A2 2 0 003 8v8a2 2 0 001 1.7l7 4a2 2 0 002 0l7-4A2 2 0 0021 16zM3.3 7l8.7 5 8.7-5M12 22V12"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Estoque</h3>
-          <p class="body">Entrada de mercadoria pelo XML do fornecedor, grade de tamanho e cor e aviso do que está acabando. Cada venda no Caixa baixa o estoque na hora.</p>
-        </div>
-      </div>
-    </div>
-
-    <!-- CAMADA 3 · EXPANSÃO — por que crescer -->
-    <div data-reveal style="margin-bottom: 16px;">
-      <div class="label" style="color:#a78bfa; margin-bottom: 16px;">03 · Pra crescer — quando a operação escalar</div>
-    </div>
-    <div class="features-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;">
-      <div class="tilt" data-reveal style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(167,139,250,0.18); display: grid; place-items: center; color: #c4b5fd; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a15 15 0 010 18M12 3a15 15 0 000 18"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Loja digital + HUB Social</h3>
-          <p class="body">Canal Digital com loja online inclusa e Instagram + WhatsApp em automação. Sua vitrine aberta 24h.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="1" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #a78bfa; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Multi-CNPJ consolidado</h3>
-          <p class="body">Matriz e filiais num painel só, com DRE por CNPJ e visão agregada. Abriu a segunda loja? A Aura já estava pronta.</p>
-        </div>
-      </div>
-      <div class="tilt" data-reveal data-reveal-delay="2" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.08); border-radius: 20px; padding: 28px;">
-        <div class="tilt-inner">
-          <div style="width: 44px; height: 44px; border-radius: 12px; background: rgba(225,29,116,0.18); display: grid; place-items: center; color: #f472b6; margin-bottom: 20px;">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20M6 15h4"/></svg>
-          </div>
-          <h3 class="h3" style="margin-bottom: 8px;">Receba na loja online</h3>
-          <p class="body">A partir do plano Negócio, receba na loja online pelo Mercado Pago, na sua conta. Precisa de outro gateway? Fale com a gente.</p>
-        </div>
-      </div>
+<!-- 06 · PERGUNTAS · escuro (variante "com FAQ" da v2; texto de hoje; o mesmo texto vai para o JSON-LD) -->
+<section class="sec faqh vis" data-tone="dark" data-eff="dark" id="home-faq" data-bloco="home-faq">
+  <div class="bgfx" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+  <div class="wrap">
+    <div class="eb"><span data-texto="home-faq-rotulo"><b>06</b> · Perguntas frequentes</span></div>
+    <div class="part-h"><h2 class="rv pf" data-texto="home-faq-titulo">O que todo mundo pergunta<br>antes de testar</h2></div>
+    <div class="qs rv">
+      <details class="faq" open><summary><h3 data-texto="home-faq-1-pergunta">O que é a Aura?</h3></summary><div class="faq-r"><p data-texto="home-faq-1-resposta">A Aura é um sistema de gestão em nuvem para lojas pequenas. Tem caixa (PDV) com NFC-e, estoque com grade de cor e tamanho, troca no caixa, financeiro com DRE. No plano Negócio entra o crediário (fiado), com a mensagem de cobrança pronta para você enviar pelo WhatsApp. Funciona no navegador do celular, do tablet ou do computador, e o suporte é feito por gente de verdade.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-2-pergunta">A Aura é um ERP?</h3></summary><div class="faq-r"><p data-texto="home-faq-2-resposta">Sim. A Aura é um ERP em nuvem para lojas: venda, estoque, nota fiscal, financeiro e clientes no mesmo sistema, com o mesmo cadastro. O crediário entra no plano Negócio. Não cobra implantação nem módulo à parte, e a mensalidade é fixa, sem fidelidade. <a href="/erp-para-pequenas-empresas">Entenda o que um ERP de pequena empresa precisa ter</a>.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-3-pergunta">Quanto custa a Aura?</h3></summary><div class="faq-r"><p data-texto="home-faq-3-resposta">A Aura tem três planos com preço fixo: Essencial por R$&nbsp;89/mês, Negócio por R$&nbsp;169/mês e Expansão por R$&nbsp;269/mês. No plano anual, cobrado mês a mês e sem fidelidade, saem por R$&nbsp;74,17, R$&nbsp;140,83 e R$&nbsp;224,17 por mês, o que equivale a 2 meses grátis. Não existe cobrança por pedido, por nota ou por volume de vendas. <a href="/planos">Veja a tabela completa</a>.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-4-pergunta">Tem teste grátis?</h3></summary><div class="faq-r"><p data-texto="home-faq-4-resposta">Sim. São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Você cria a conta e já entra, e a gente te chama no WhatsApp para ajudar a configurar. Se vem de outro sistema, manda a planilha ou o XML da nota do fornecedor que a equipe da Aura cadastra os seus produtos.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-5-pergunta">A Aura emite nota fiscal?</h3></summary><div class="faq-r"><p data-texto="home-faq-5-resposta">Sim. A NFC-e sai direto do caixa desde o plano Essencial, que inclui até 50 notas (NF-e e NFC-e) por mês. No plano Negócio, NF-e, NFC-e e NFS-e são ilimitadas. <a href="/emissor-de-nfce">Saiba como funciona o emissor</a>.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-6-pergunta">Pra que tipo de loja a Aura serve?</h3></summary><div class="faq-r"><p data-texto="home-faq-6-resposta">A Aura atende loja de roupas, calçados, perfumaria e cosméticos, semijoias e bijuteria, ótica, material de construção, celular e assistência, autopeças e papelaria. Para quem faz personalizados, a parte de gráfica e personalizados vem incluída no plano Negócio. <a href="/segmentos">Veja todos os segmentos</a>.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-7-pergunta">Como funciona o crediário (fiado) na Aura?</h3></summary><div class="faq-r"><p data-texto="home-faq-7-resposta">Você define um limite para cada cliente e vende no carnê. Na hora de cobrar, a Aura prepara a mensagem com valor, data e Pix, e você envia em um toque pelo WhatsApp. Você acompanha quem está em dia e quem atrasou. O crediário faz parte do plano Negócio. <a href="/sistema-de-crediario">Veja o crediário em detalhe</a>.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-8-pergunta">Precisa instalar alguma coisa?</h3></summary><div class="faq-r"><p data-texto="home-faq-8-resposta">Não. A Aura funciona no navegador do celular, do tablet ou do computador, sem instalar nada. Impressora térmica e leitor de código de barras são opcionais e funcionam com os modelos comuns do mercado.</p></div></details>
+      <details class="faq"><summary><h3 data-texto="home-faq-9-pergunta">Como é o suporte e a migração de outro sistema?</h3></summary><div class="faq-r"><p data-texto="home-faq-9-resposta">Quem responde é gente de verdade, pelo WhatsApp, no mesmo dia útil. Para trazer os produtos de outro sistema, você manda a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra para você. Depois é conferir cor e tamanho e começar a vender.</p></div></details>
     </div>
   </div>
 </section>
 
-<!-- ============== PLANOS PREVIEW ============== -->
-<section class="section cream" data-screen-label="planos-preview">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 64px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">Planos</div>
-      <h2 class="h1">Seu preço <em style="color:#7c3aed">não sobe</em><br>porque você vendeu <em style="color:#7c3aed">mais</em>.</h2>
-      <p class="lead" style="margin: 0 auto;">Escolha o plano pelo tamanho da operação — e acabou. Sem cobrança por pedido, sem surpresa no fim do mês. Studio e Dojô já vêm incluídos nos planos Negócio e Expansão.</p>
-    </div>
-
-    <div class="plans-preview-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px;">
-      <!-- Essencial -->
-      <div data-reveal style="background: white; border: 1px solid rgba(109,40,217,0.10); border-radius: 20px; padding: 24px; display: flex; flex-direction: column;">
-        <div class="label" style="margin-bottom: 12px;">Essencial</div>
-        <div style="font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #1f8a5b; background: rgba(31,138,91,0.12); border: 1px solid rgba(31,138,91,0.25); padding: 3px 9px; border-radius: 999px; align-self: flex-start; margin-bottom: 10px;">2 meses grátis</div>
-        <div style="font-family: var(--font-heading); font-size: 40px; line-height: 1; letter-spacing: -0.02em; color: #1a1330;">R$ <span data-count="74">74</span><span style="font-size: 22px;">,17</span><span style="font-size: 16px; color: #756a93;">/mês</span></div>
-        <div style="font-family: var(--font-mono); font-size: 11px; color: #756a93; margin-top: 6px;">no plano anual · ou R$ 89/mês no mensal</div>
-        <div style="font-size: 13px; color: #756a93; margin-top: 8px; line-height: 1.4;">Pra começar com o pé direito.</div>
-        <a href="planos.html#essencial" style="margin-top: auto; padding-top: 24px; color: #7c3aed; font-weight: 600; font-size: 13px;">Ver detalhes →</a>
-      </div>
-
-      <!-- Negócio — destaque -->
-      <div data-reveal data-reveal-delay="1" style="background: linear-gradient(160deg, #7c3aed, #6d28d9); color: white; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; box-shadow: 0 24px 48px rgba(124,58,237,0.3); position: relative; overflow: hidden;">
-        <div style="position: absolute; inset: 0; background: radial-gradient(circle at 100% 0%, rgba(255,255,255,0.18), transparent 50%); pointer-events: none;"></div>
-        <div style="position: relative; display: flex; flex-direction: column; height: 100%;">
-          <div style="display: flex; gap: 6px; margin-bottom: 12px;">
-            <span style="width: 10px; height: 10px; border-radius: 50%; background: #E11D74;"></span>
-            <span style="width: 10px; height: 10px; border-radius: 50%; background: #b8463a;"></span>
-          </div>
-          <div class="label" style="margin-bottom: 8px; color: rgba(255,255,255,0.7);">Negócio</div>
-          <div style="font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #6ee7b7; background: rgba(110,231,183,0.16); border: 1px solid rgba(110,231,183,0.32); padding: 3px 9px; border-radius: 999px; align-self: flex-start; margin-bottom: 10px;">2 meses grátis</div>
-          <div style="font-family: var(--font-heading); font-size: 40px; line-height: 1; letter-spacing: -0.02em;">R$ <span data-count="140">140</span><span style="font-size: 22px;">,83</span><span style="font-size: 16px; opacity: 0.7;">/mês</span></div>
-          <div style="font-family: var(--font-mono); font-size: 11px; color: rgba(255,255,255,0.78); margin-top: 6px;">no plano anual · ou R$ 169/mês no mensal</div>
-          <div style="font-size: 13px; opacity: 0.85; margin-top: 8px; line-height: 1.4;">Operação completa. Studio ou Dojô incluídos, sem custo à parte.</div>
-          <a href="planos.html#negocio" style="margin-top: auto; padding-top: 24px; color: white; font-weight: 600; font-size: 13px;">Ver detalhes →</a>
-        </div>
-      </div>
-
-      <div data-reveal data-reveal-delay="2" style="background: white; border: 1px solid rgba(109,40,217,0.18); border-radius: 20px; padding: 24px; display: flex; flex-direction: column; position: relative;">
-        <div style="display: flex; gap: 6px; margin-bottom: 12px;">
-          <span style="width: 8px; height: 8px; border-radius: 50%; background: #E11D74;"></span>
-          <span style="width: 8px; height: 8px; border-radius: 50%; background: #b8463a;"></span>
-        </div>
-        <div class="label" style="margin-bottom: 8px;">Expansão</div>
-        <div style="font-family: var(--font-mono); font-size: 10px; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; color: #1f8a5b; background: rgba(31,138,91,0.12); border: 1px solid rgba(31,138,91,0.25); padding: 3px 9px; border-radius: 999px; align-self: flex-start; margin-bottom: 10px;">2 meses grátis</div>
-        <div style="font-family: var(--font-heading); font-size: 40px; line-height: 1; letter-spacing: -0.02em; color: #1a1330;">R$ <span data-count="224">224</span><span style="font-size: 22px;">,17</span><span style="font-size: 16px; color: #756a93;">/mês</span></div>
-        <div style="font-family: var(--font-mono); font-size: 11px; color: #756a93; margin-top: 6px;">no plano anual · ou R$ 269/mês no mensal</div>
-        <div style="font-size: 13px; color: #756a93; margin-top: 8px; line-height: 1.4;">Multi-loja, multi-CNPJ, integrações. Studio ou Dojô incluídos.</div>
-        <a href="planos.html#expansao" style="margin-top: auto; padding-top: 24px; color: #7c3aed; font-weight: 600; font-size: 13px;">Ver detalhes →</a>
-      </div>
-    </div>
-
-    <p class="text-center" style="margin: 28px auto 0; max-width: 640px; font-size: 14px; color: #756a93; line-height: 1.5;" data-reveal>Essencial: R$ 74,17 por mês no plano anual (R$ 89 no mensal). Negócio: R$ 140,83 por mês no anual (R$ 169 no mensal). Expansão: R$ 224,17 por mês no anual (R$ 269 no mensal). O anual é cobrado mês a mês, sem fidelidade.</p>
-
-    <div class="text-center" style="margin-top: 48px;" data-reveal>
-      <a href="planos.html" class="btn btn-primary btn-lg">Comparar todos os planos <span class="arrow">→</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============== FAQ (GEO 14/09/2026) ============== -->
-<section class="section dark deep" id="faq" data-screen-label="faq">
-  <div class="container">
-    <div class="text-center stack-md" style="margin: 0 auto 40px; max-width: 720px;" data-reveal>
-      <div class="eyebrow center">Perguntas frequentes</div>
-      <h2 class="h1" style="color: white;">O que todo mundo pergunta<br><em style="color:#a78bfa;">antes de testar.</em></h2>
-    </div>
-    <div class="lp-faq" data-reveal>
-      <div class="lp-faq-item"><h3>O que é a Aura?</h3><p>A Aura é um sistema de gestão em nuvem para lojas e pequenos comércios: PDV com NFC-e, controle de estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança pronta para enviar pelo WhatsApp. Funciona no celular, tablet e computador, com suporte humano.</p></div>
-      <div class="lp-faq-item"><h3>A Aura é um ERP?</h3><p>Sim. A Aura é um ERP em nuvem para comércio e varejo: venda, estoque, nota fiscal, financeiro, crediário, clientes e equipe no mesmo sistema, com o mesmo cadastro. Diferente do ERP tradicional, não cobra implantação nem módulo à parte e não tem fidelidade. <a href="/erp-para-pequenas-empresas">Entenda o que um ERP de pequena empresa precisa ter</a>.</p></div>
-      <div class="lp-faq-item"><h3>Quanto custa a Aura?</h3><p>Três planos com preço fixo: Essencial por R$ 89/mês, Negócio por R$ 169/mês e Expansão por R$ 269/mês. No plano anual você ganha 2 meses grátis, o que dá R$ 74,17, R$ 140,83 e R$ 224,17 por mês. Não existe cobrança por pedido, por nota ou por volume de vendas. <a href="/planos">Veja a tabela completa</a>.</p></div>
-      <div class="lp-faq-item"><h3>Tem teste grátis?</h3><p>Sim. São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Você cria a conta e já entra; a equipe da Aura te chama no WhatsApp pra ajudar a configurar o sistema do jeito certo desde o primeiro dia.</p></div>
-      <div class="lp-faq-item"><h3>A Aura emite nota fiscal?</h3><p>Sim. NFC-e direto do caixa em 1 clique, com QR Code da SEFAZ, desde o plano Essencial (até 50 notas por mês). No plano Negócio, NF-e, NFC-e e NFS-e são ilimitadas, sem módulo fiscal cobrado à parte. <a href="/emissor-de-nfce">Saiba como funciona o emissor</a>.</p></div>
-      <div class="lp-faq-item"><h3>Pra que tipo de loja a Aura serve?</h3><p>Loja de roupas, calçados, material de construção, papelaria, celular e assistência técnica, autopeças, semijoias, perfumaria e ótica, entre outros varejos. Também tem versões específicas pra ateliês de personalizados (Aura Studio) e academias e federações de Karatê (Aura Dojô), incluídas sem custo nos planos Negócio e Expansão. <a href="/segmentos">Veja todos os segmentos</a>.</p></div>
-      <div class="lp-faq-item"><h3>Como funciona o crediário (fiado) na Aura?</h3><p>Você define limite por cliente e vende no carnê. A Aura monta a régua de cobrança e prepara a mensagem de WhatsApp com valor, data e PIX. Você cobra em um toque, sem constrangimento, e acompanha quem está em dia e quem atrasou. <a href="/sistema-de-crediario">Veja o crediário em detalhe</a>.</p></div>
-      <div class="lp-faq-item"><h3>Precisa instalar alguma coisa?</h3><p>Não. A Aura é 100% em nuvem e roda no navegador do celular, do tablet ou do computador. Impressora térmica e leitor de código de barras são opcionais e funcionam com os modelos comuns do mercado.</p></div>
-      <div class="lp-faq-item"><h3>Como é o suporte e a migração de outro sistema?</h3><p>Suporte humano, respondendo no mesmo dia útil pelo WhatsApp e pelo chat, sem chatbot. Produtos e clientes podem ser importados por planilha CSV ou pelo XML dos fornecedores, e a equipe acompanha o onboarding.</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== CONTATO ============== -->
-<section class="section dark deep" id="contato" data-screen-label="contato">
-  <div class="orbs">
-    <div class="orb violet" style="width: 500px; height: 500px; top: -100px; left: 30%;"></div>
-    <div class="orb indigo" style="width: 400px; height: 400px; bottom: -100px; right: 10%; opacity: 0.4;"></div>
-  </div>
-  <div class="container">
-    <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 64px; align-items: start;">
-      <div data-reveal>
-        <div class="eyebrow" style="margin-bottom: 16px;">Fale com a gente</div>
-        <h2 class="h1" style="margin-bottom: 24px;">Chama a gente no <em style="color: #a78bfa;">WhatsApp</em>.</h2>
-        <p class="lead" style="margin-bottom: 32px;">Atendimento humano. Resposta no mesmo dia útil.</p>
-
-        <div style="font-size: 13px; color: rgba(220,215,255,0.55); line-height: 1.6;">
-          WhatsApp <strong style="color: #fff;">(11) 95630-5269</strong> · sem chatbot.
-        </div>
-      </div>
-
-      <!-- Contato só por WhatsApp: botão wa.me (funciona sem JS) + "quero que me chamem" (js/lead-capture.js) -->
-      <div class="form-card wa-lead" data-wa-lead data-turnstile-sitekey="" data-reveal data-reveal-delay="1">
-        <div class="wa-lead-title">Fale com a gente pelo WhatsApp</div>
-        <p class="wa-lead-sub">Atendimento humano, sem chatbot. Resposta no mesmo dia útil.</p>
-        <a href="https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura%20e%20quero%20conhecer%20o%20sistema" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg wa-lead-cta"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 14.2c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.4.5.6.2 1.1.2 1.6.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.2.8.8-3.1-.2-.3C3.8 15 3.3 13.5 3.3 12c0-4.8 3.9-8.7 8.7-8.7s8.7 3.9 8.7 8.7-3.9 8.3-8.7 8.3z"/></svg> Chamar no WhatsApp <span class="arrow">→</span></a>
-        <form class="wa-lead-callback" data-wa-callback hidden novalidate>
-          <div class="wa-lead-or"><span>ou</span></div>
-          <div class="field">
-            <label for="homeWaPhone">Prefere que a gente te chame? Deixa seu WhatsApp</label>
-            <input type="tel" id="homeWaPhone" name="whatsapp" placeholder="(11) 99999-9999" autocomplete="tel-national" inputmode="numeric" aria-describedby="homeWaPhoneErr">
-          </div>
-          <input type="text" name="hp" data-wa-hp tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-          <button type="submit" class="btn btn-primary btn-lg wa-lead-submit">Quero que me chamem <span class="arrow">→</span></button>
-          <div class="lc-err" id="homeWaPhoneErr" data-wa-error role="alert"></div>
-        </form>
-        <div class="lc-success" data-wa-success role="status" tabindex="-1" hidden></div>
-        <div class="lc-micro">A gente nunca compartilha seus dados.</div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============== FOOTER ============== -->
+<!-- 07 · FIM · escuro (seção da home v2) + rodapé -->
+<section class="sec final vis" data-tone="dark" data-eff="dark" id="home-fim" data-bloco="home-fim">
+  <div class="bgfx" aria-hidden="true"><i class="a"></i><i class="b"></i><i class="c"></i></div>
+  <svg class="orbr" viewBox="0 0 120 120" aria-hidden="true"><defs><radialGradient id="g-s" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient><linearGradient id="g-a" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient><radialGradient id="g-c" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#fff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient></defs><circle cx="60" cy="60" r="56" fill="url(#g-s)"/><circle cx="60" cy="60" r="56" fill="none" stroke="#7d66c2" stroke-opacity=".7" stroke-width="2"/><g class="arc" style="--d:7s"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#g-a)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g><g class="arc" style="--d:5.6s"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#g-a)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g><g class="arc" style="--d:4.6s"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#g-a)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g><g class="arc" style="--d:3.8s"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#g-a)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g><circle cx="60" cy="60" r="11" fill="url(#g-c)"/><circle cx="60" cy="60" r="4" fill="#fff"/></svg>
+  <div class="wrap">
+    <div class="eb"><span data-texto="home-fim-rotulo"><b>07</b> · Comece</span></div>
+    <div class="g" id="contato" style="margin-top:44px"><div class="t"><h2 class="rv pf" data-texto="home-fim-titulo">Experimente a Aura na sua loja</h2>
+      <p class="lead rv" style="margin-top:24px" data-texto="home-fim-texto">São 15 dias grátis, sem cartão. Se travar em alguma coisa, me chama no WhatsApp.</p>
+      <div class="ctas rv"><a class="btn p" href="/comecar?de=home" data-texto="home-fim-botao">Criar conta grátis →</a></div></div></div>
+    <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
         <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
-          <img src="assets/Icon.png" alt="Aura" style="width: 36px; height: 36px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.4);" />
+          <img src="/Icon.png" alt="Aura" loading="lazy" style="width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.5);" />
           <span style="font-family: var(--font-heading); font-size: 26px; color: white; letter-spacing: -0.02em;">Aura<span style="color: #a78bfa;">.</span></span>
         </div>
-        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil.</p>
-        <p style="font-family: var(--font-heading); font-style: italic; font-size: 17px; line-height: 1.4; color: #fff; max-width: 300px; margin-top: 20px; letter-spacing: -0.01em;">&quot;Aura, a plataforma do empreendedor brasileiro.&quot;</p>
+        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Feita no Brasil.</p>
+        <p style="font-family: var(--font-heading); font-style: italic; font-size: 17px; line-height: 1.4; color: #fff; max-width: 300px; margin-top: 20px; letter-spacing: -0.01em;">"Aura, a plataforma do empreendedor brasileiro."</p>
         <div style="margin-top: 24px; display: flex; gap: 10px;">
-          <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg>
-          </a>
-          <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg>
-          </a>
-          <a href="https://wa.me/5511956305269" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg>
-          </a>
+          <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
+          <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg></a>
+          <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20inicial%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
         </div>
-      </div>
-      <div>
-        <h5>Verticais</h5>
-        <a href="/negocio">Aura Negócio</a>
-        <a href="/studio">Aura Studio</a>
       </div>
       <div class="footer-seg">
         <h5>Segmentos</h5>
-        <div class="footer-seg-list">
-          <a href="/sistema-para-loja-de-roupas">Loja de roupas</a>
-          <a href="/sistema-para-loja-de-material-de-construcao">Material de construção</a>
-          <a href="/sistema-para-loja-de-celular">Celular e assistência técnica</a>
-          <a href="/sistema-para-loja-de-calcados">Loja de calçados</a>
-          <a href="/sistema-para-otica">Ótica</a>
-          <a href="/sistema-para-papelaria">Papelaria</a>
-          <a href="/sistema-para-loja-de-perfumaria">Perfumaria e cosméticos</a>
-          <a href="/sistema-para-loja-de-semijoias">Semijoias e bijuteria</a>
-        </div>
+        <div class="footer-seg-list"><a href="/sistema-para-loja-de-roupas">Loja de roupas</a><a href="/sistema-para-loja-de-material-de-construcao">Material de construção</a><a href="/sistema-para-loja-de-celular">Celular e assistência técnica</a><a href="/sistema-para-loja-de-calcados">Loja de calçados</a><a href="/sistema-para-otica">Ótica</a><a href="/sistema-para-papelaria">Papelaria</a><a href="/sistema-para-loja-de-perfumaria">Perfumaria e cosméticos</a><a href="/sistema-para-loja-de-semijoias">Semijoias e bijuteria</a></div>
         <a href="/segmentos" class="footer-seg-all">Todos os ramos →</a>
       </div>
       <div>
         <h5>Produto</h5>
-        <a href="planos.html">Planos</a>
-        <a href="/comparativo">Comparativo</a>
-        <a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a>
-        <a href="/comecar">Começar grátis</a>
-        <a href="sobre.html">Sobre a Aura</a>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para varejo e comércio</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=home">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
       </div>
       <div>
         <h5>Contato</h5>
-        <a href="https://wa.me/5511956305269" target="_blank" rel="noopener">(11) 95630-5269</a>
-        <a href="#contato">Quero que me chamem</a>
-        <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+        <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20inicial%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener">(11) 95630-5269</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
       </div>
     </div>
     <div class="footer-bottom">
       <div>© 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96</div>
-      <div class="row" style="gap: 24px;">
-        <a href="#" style="opacity: 0.6;">Termos</a>
-        <a href="#" style="opacity: 0.6;">Privacidade</a>
-        <a href="#" style="opacity: 0.6;">LGPD</a>
-      </div>
+      <div class="row" style="gap: 24px;"><a href="/privacidade" style="opacity: 0.6;">Privacidade</a><a href="/dpa" style="opacity: 0.6;">DPA</a></div>
     </div>
   </div>
 </footer>
+<!-- chrome:footer:end -->
+  </div>
+</section>
+</main>
 
-<!-- ============== WHATSAPP FLOAT ============== -->
-<a href="https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">
-  <span class="wa-icon">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 0 1-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.817 11.817 0 0 1 8.413 3.488 11.824 11.824 0 0 1 3.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 0 1-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 0 0 1.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413z"/></svg>
-  </span>
-  <span class="wa-num">(11) 95630-5269</span>
-</a>
+<!-- WhatsApp: na home, só aqui (botão do canto) -->
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20inicial%20do%20site%20da%20Aura%20e%20queria%20conhecer%20o%20sistema." data-texto="home-whatsapp" aria-label="Chamar no WhatsApp"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
 
-<!-- Exit-intent: captura WhatsApp de quem está saindo (lead parcial) -->
-<div class="lc-modal" id="exitIntentModal" data-turnstile-sitekey="" hidden>
-  <div class="lc-modal-backdrop" data-action="exit-close"></div>
-  <div class="lc-modal-card" role="dialog" aria-modal="true" aria-labelledby="exitIntentTitle">
-    <button type="button" class="lc-modal-x" data-action="exit-close" aria-label="Fechar">&times;</button>
-    <div class="lc-modal-emoji">👋</div>
-    <h3 id="exitIntentTitle" class="h3" data-lc-keep>Ó, antes de ir…</h3>
-    <p class="body" data-lc-keep>Deixa seu WhatsApp e a gente te chama pra mostrar a Aura funcionando no seu negócio, sem compromisso.</p>
-    <label for="exitWhats" class="sr-only" data-lc-keep>Seu WhatsApp com DDD</label>
-    <input type="tel" id="exitWhats" placeholder="(11) 99999-9999" autocomplete="tel-national" inputmode="numeric" aria-describedby="exitWhatsErr" data-lc-keep>
-    <input type="text" name="hp" data-exit-hp tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-    <div class="lc-err" id="exitWhatsErr" data-lc-error="exit" role="alert"></div>
-    <button type="button" class="btn btn-primary btn-lg" data-action="exit-submit" data-lc-keep style="width:100%;justify-content:center;margin-top:6px;">Quero que me chamem <span class="arrow">→</span></button>
-    <button type="button" class="lc-modal-later" data-action="exit-close" data-lc-keep>Agora não</button>
-    <div class="lc-modal-success" role="status" hidden>Anotado! A gente te chama no WhatsApp em horário comercial.</div>
+<!-- a tela de comando fica fora do <main>: é um diálogo modal, acima da barra -->
+<div class="hud" id="hud" aria-hidden="true">
+  <div class="hud-bd" id="hudbd"></div>
+  <div class="hud-p" id="hudp" role="dialog" aria-modal="true" aria-labelledby="hudt">
+    <div class="hh">
+      <div class="tabs" role="tablist" aria-label="Telas do sistema">
+        <button type="button" class="tab" role="tab" id="tab-caixa" data-k="caixa" aria-controls="hudscreen" aria-selected="false" tabindex="-1">Caixa</button>
+        <button type="button" class="tab" role="tab" id="tab-nfce" data-k="nfce" aria-controls="hudscreen" aria-selected="false" tabindex="-1">Nota fiscal</button>
+        <button type="button" class="tab" role="tab" id="tab-estoque" data-k="estoque" aria-controls="hudscreen" aria-selected="false" tabindex="-1">Estoque</button>
+        <button type="button" class="tab" role="tab" id="tab-crediario" data-k="crediario" aria-controls="hudscreen" aria-selected="false" tabindex="-1">Crediário</button>
+      </div>
+      <button type="button" class="hx" id="hudx" aria-label="Fechar a tela">×</button>
+    </div>
+    <div class="screen" id="hudscreen" role="tabpanel">
+      <div class="slide" data-k="caixa"><div class="shot k-caixa" role="img" aria-label="Topo do Caixa da Aura: total da venda de R$ 329,70, com 3 produtos e pagamento em Pix"></div></div>
+      <div class="slide" data-k="nfce"><div class="shot k-nfce" role="img" aria-label="Tela de emissão de nota fiscal NFC-e, com o item e o subtotal"></div></div>
+      <div class="slide" data-k="estoque"><div class="shot k-estoque" role="img" aria-label="Os quatro números do Estoque da Aura: valor em estoque, produtos, unidades e alertas de estoque baixo"></div></div>
+      <div class="slide" data-k="crediario"><div class="shot k-crediario" role="img" aria-label="Crediário da Aura: R$ 2.289,50 em aberto, R$ 1.136,32 vencidos e 6 clientes em atraso"></div></div>
+    </div>
+    <div class="hf"><div><b id="hudt"></b><span class="d" id="hudd"></span></div><em>Conta de demonstração</em></div>
   </div>
 </div>
 
-<script>
-/* Abas do "Por dentro". Sem JS os painéis ficam empilhados; aqui a lista
-   de abas aparece e só o painel escolhido fica visível. Setas ←/→, Home e End. */
-(function () {
-  var list = document.querySelector('[data-home-tablist]');
-  if (!list) return;
-  var tabs = Array.prototype.slice.call(list.querySelectorAll('[role="tab"]'));
-  function select(tab, focus) {
-    tabs.forEach(function (t) {
-      var on = t === tab;
-      t.setAttribute('aria-selected', on ? 'true' : 'false');
-      t.tabIndex = on ? 0 : -1;
-      var panel = document.getElementById(t.getAttribute('aria-controls'));
-      if (panel) panel.hidden = !on;
-    });
-    if (focus) tab.focus();
-  }
-  tabs.forEach(function (tab, i) {
-    tab.addEventListener('click', function () { select(tab, false); });
-    tab.addEventListener('keydown', function (e) {
-      var next = null;
-      if (e.key === 'ArrowRight') next = tabs[(i + 1) % tabs.length];
-      else if (e.key === 'ArrowLeft') next = tabs[(i - 1 + tabs.length) % tabs.length];
-      else if (e.key === 'Home') next = tabs[0];
-      else if (e.key === 'End') next = tabs[tabs.length - 1];
-      if (next) { e.preventDefault(); select(next, true); }
-    });
-  });
-  list.hidden = false;
-  select(tabs[0], false);
-})();
-
-/* Flip das telas do hero. A moldura é um cartão de duas faces: a face
-   escondida recebe a próxima tela e o cartão gira 180°. O tempo de cada tela
-   é a própria animação de progresso do indicador ativo (animationend = próxima),
-   então pausar é só pausar essa animação: hover na moldura, foco nos
-   indicadores, aba oculta (.is-paused) e fora da tela (.anim-off do js/site.js).
-   As outras 4 imagens carregam depois do load; só vira para imagem pronta.
-   Movimento reduzido: sem giro e sem troca automática; clique troca por fade. */
-(function () {
-  var root = document.querySelector('[data-hero-flip]');
-  var nav = root && root.querySelector('.hero-flip-nav');
-  if (!nav || !root.animate) return;
-  var stage = root.querySelector('.hero-flip');
-  var card = root.querySelector('.hero-flip-card');
-  var tag = root.querySelector('.home-hero-tag');
-  var tagText = tag.querySelector('span');
-  var faces = [card.querySelector('.hero-flip-face')];
-  var firstImg = faces[0].querySelector('img');
-  var dots = Array.prototype.slice.call(nav.querySelectorAll('.hero-flip-dot'));
-  var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
-  var shots = dots.map(function (d) { return { key: d.dataset.shot, name: d.dataset.name, tag: d.dataset.tag, alt: d.dataset.alt, img: null, ready: false }; });
-  var cur = 0, side = 0, busy = false, want = -1, pauses = {};
-
-  // Segunda face: cópia da primeira, com espaço para uma <img> simples.
-  faces[1] = faces[0].cloneNode(false);
-  faces[1].innerHTML = faces[0].querySelector('.app-shot-bar').outerHTML + '<div class="hero-flip-media"></div>';
-  faces[1].setAttribute('aria-hidden', 'true');
-  card.appendChild(faces[1]);
-
-  function pause(why, on) {
-    if (on) pauses[why] = 1; else delete pauses[why];
-    root.classList.toggle('is-paused', Object.keys(pauses).length > 0);
-  }
-
-  // Carrega a imagem no mesmo formato que o navegador escolheu para a 1ª (webp ou jpg).
-  function load(i) {
-    var s = shots[i];
-    if (s.img) return;
-    var ext = /\.webp(\?|$)/.test(firstImg.currentSrc) ? '.webp' : '.jpg';
-    s.img = new Image();
-    s.img.width = 1568; s.img.height = 744;
-    s.img.alt = s.alt;
-    s.img.decoding = 'async';
-    s.img.onload = function () {
-      var done = function () { s.ready = true; if (want === i) go(i); };
-      s.img.decode ? s.img.decode().then(done, done) : done();
-    };
-    s.img.src = '/assets/home/' + s.key + ext;
-  }
-  function loadAll() { for (var i = 0; i < shots.length; i++) load(i); }
-
-  function fill(face, s) {
-    face.querySelector('.app-shot-bar span').textContent = 'app.getaura.com.br · ' + s.name;
-    var media = face.querySelector('.hero-flip-media');
-    media.textContent = '';
-    media.appendChild(s.img);
-  }
-  function mark(i) {
-    dots.forEach(function (d, j) {
-      if (j === i) d.setAttribute('aria-current', 'true'); else d.removeAttribute('aria-current');
-    });
-  }
-  function swapTag(s, delay) {
-    setTimeout(function () { tag.classList.add('is-out'); }, Math.max(0, delay - 100));
-    setTimeout(function () { tagText.textContent = s.tag; tag.classList.remove('is-out'); }, delay);
-  }
-
-  function go(i) {
-    if (i === cur || busy) { if (busy) want = i; return; }
-    var s = shots[i];
-    if (!s.ready) { want = i; load(i); return; } // vira quando a imagem estiver pronta
-    want = -1;
-    cur = i;
-    mark(i);
-    if (mq.matches) { // movimento reduzido: fade curto na mesma face
-      var img = faces[side].querySelector('img');
-      busy = true;
-      img.style.opacity = '0';
-      tag.classList.add('is-out');
-      setTimeout(function () {
-        img.style.opacity = '';
-        s.img.style.opacity = '0';
-        fill(faces[side], s);
-        void s.img.offsetWidth; // aplica o 0 antes de voltar ao 1 (transição)
-        s.img.style.opacity = '';
-        tagText.textContent = s.tag; tag.classList.remove('is-out');
-        busy = false;
-        if (want >= 0) go(want);
-      }, 150);
-      return;
-    }
-    var back = faces[1 - side];
-    fill(back, s);
-    var dur = parseFloat(getComputedStyle(stage).getPropertyValue('--flip-dur')) || 760;
-    var depth = getComputedStyle(stage).getPropertyValue('--flip-depth').trim() || '140px';
-    var from = side * 180;
-    busy = true;
-    card.classList.add('is-flipping');
-    var anim = card.animate([
-      { transform: 'translateZ(0) rotateY(' + from + 'deg)' },
-      { transform: 'translateZ(-' + depth + ') rotateY(' + (from + 90) + 'deg)', offset: 0.5 },
-      { transform: 'translateZ(0) rotateY(' + (from + 180) + 'deg)' }
-    ], { duration: dur, easing: 'cubic-bezier(0.65, 0, 0.35, 1)' });
-    side = 1 - side;
-    card.style.transform = 'rotateY(' + side * 180 + 'deg)';
-    swapTag(s, dur / 2);
-    anim.onfinish = anim.oncancel = function () {
-      busy = false;
-      card.classList.remove('is-flipping');
-      faces[side].removeAttribute('aria-hidden');
-      faces[1 - side].setAttribute('aria-hidden', 'true');
-      if (want >= 0) go(want);
-    };
-  }
-
-  // A 1ª tela já está na face da frente.
-  shots[0].ready = true;
-  shots[0].img = firstImg;
-  // Ela vive num <picture>; ao sair dele o navegador escolheria de novo a fonte.
-  // Por isso, na 1ª volta, a 1ª face ganha uma <img> simples com a mesma URL.
-  function adoptFirst() {
-    var img = new Image();
-    img.width = 1568; img.height = 744; img.alt = shots[0].alt; img.src = firstImg.currentSrc || firstImg.src;
-    shots[0].img = img;
-  }
-
-  // Autoplay: fim do progresso do indicador ativo = próxima tela.
-  nav.addEventListener('animationend', function (e) {
-    if (e.animationName !== 'hero-flip-progress' || mq.matches) return;
-    go((cur + 1) % shots.length);
-  });
-  dots.forEach(function (d, i) {
-    d.addEventListener('click', function () {
-      if (i === cur) return;
-      go(i); // marcar o novo ativo reinicia o progresso (temporizador)
-    });
-    d.addEventListener('keydown', function (e) {
-      var n = e.key === 'ArrowRight' ? i + 1 : e.key === 'ArrowLeft' ? i - 1 : null;
-      if (n === null) return;
-      e.preventDefault();
-      dots[(n + dots.length) % dots.length].focus();
-    });
-  });
-  // Hover só com mouse: no toque não há "sair", e a pausa ficaria presa.
-  stage.addEventListener('pointerenter', function (e) { if (e.pointerType === 'mouse') pause('hover', true); });
-  stage.addEventListener('pointerleave', function () { pause('hover', false); });
-  nav.addEventListener('focusin', function () { pause('focus', true); });
-  nav.addEventListener('focusout', function () { pause('focus', false); });
-  document.addEventListener('visibilitychange', function () { pause('hidden', document.hidden); });
-  pause('hidden', document.hidden);
-
-  root.setAttribute('role', 'group');
-  root.setAttribute('aria-roledescription', 'carrossel');
-  root.setAttribute('aria-label', 'Telas do sistema');
-  nav.hidden = false;
-
-  function later() {
-    adoptFirst();
-    if (window.requestIdleCallback) requestIdleCallback(loadAll, { timeout: 1500 });
-    else setTimeout(loadAll, 300);
-  }
-  if (document.readyState === 'complete') later();
-  else window.addEventListener('load', later, { once: true });
-})();
-</script>
-<script src="js/site.js"></script>
-<script src="/js/phone-br.js"></script>
-<script src="/js/lead-capture.js?v=3"></script>
+<script src="js/vidro.js"></script>
+<script src="js/vidro-home.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

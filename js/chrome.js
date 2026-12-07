@@ -6,6 +6,20 @@
    scripts/inject-chrome.py copia os dois para o HTML de cada página
    (buscadores e IAs leem sem rodar JS). Mudou aqui? Rode o script e
    commite os HTML; o teste scripts/tests/chrome-estatico.test.js confere.
+
+   01/12/2026 (funil, aprovado pelo Caio): menu com Segmentos, Planos,
+   Sobre, Entrar e o botão "Criar conta grátis"; "Verticais" saiu (o Studio
+   virou cartão de segmento na home e o Dojô saiu do site). O botão leva a
+   /comecar?de=<página atual>: no HTML o inject-chrome.py troca __PAGINA__
+   pelo nome da página ("home" na home); aqui, na injeção de reserva, a troca
+   sai do endereço. O rodapé não tem mais "Quero que me chamem" (decisão do Caio, 06/12).
+   Revisão do Léo (01/12): no rodapé, o "Criar conta grátis" também leva
+   de=<página>, e o WhatsApp (ícone e telefone) leva a mensagem
+   "Oi! Vim pela <nome> do site da Aura e queria falar com alguém da equipe.",
+   com o <nome> da tabela NOMES_DAS_PAGINAS abaixo (lugar __WHATSAPP__ no
+   template). Página fora da tabela: "Oi! Vim pelo site da Aura e queria
+   falar com alguém da equipe.". A tabela é a fonte única: o
+   inject-chrome.py a lê daqui.
    ========================================================= */
 (function() {
   const navHTML = `
@@ -15,36 +29,24 @@
     <span class="brand-name">Aura</span>
   </a>
   <div class="nav-links">
-    <a href="/">Início</a>
-    <div class="nav-dropdown">
-      <button>Verticais ▾</button>
-      <div class="nav-dropdown-panel">
-        <a class="nav-dropdown-item" href="/negocio" style="--v-accent:#7c3aed; --v-glow:rgba(124,58,237,0.4)"><span class="v-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4l8 16H4z"/><circle cx="12" cy="14" r="1.5" fill="currentColor"/></svg></span><span><div class="v-name">Aura Negócio</div><div class="v-tag">Carro-chefe · varejo geral</div></span></a>
-        <a class="nav-dropdown-item" href="/studio" style="--v-accent:#E11D74; --v-glow:rgba(225,29,116,0.4)"><span class="v-mark v-mark-img"><img src="/assets/studio/app-icon.svg" alt="" width="34" height="34"></span><span><div class="v-name">Aura Studio</div><div class="v-tag">Customização, impressão, ateliês</div></span></a>
-      </div>
-    </div>
     <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
-    <a href="/#contato">Contato</a>
     <span class="nav-cta-row">
       <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Entrar</a>
-      <a href="/comecar" class="btn btn-primary btn-sm">Começar grátis</a>
+      <a href="/comecar?de=__PAGINA__" class="btn btn-primary btn-sm">Criar conta grátis</a>
     </span>
   </div>
   <button class="nav-mobile-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
   <div class="nav-mobile-panel">
-    <a href="/">Início</a>
-    <div class="nav-mobile-section">Verticais</div>
-    <a href="/negocio" class="nav-mobile-vert"><span class="vdot" style="background:#7c3aed"></span>Aura Negócio</a>
-    <a href="/studio" class="nav-mobile-vert"><span class="vdot" style="background:#E11D74"></span>Aura Studio</a>
     <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
-    <a href="/#contato">Contato</a>
     <div class="nav-mobile-ctas">
       <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Entrar</a>
-      <a href="/comecar" class="btn btn-primary btn-lg">Começar grátis</a>
+      <a href="/comecar?de=__PAGINA__" class="btn btn-primary btn-lg">Criar conta grátis</a>
     </div>
   </div>
 </nav>`;
@@ -55,20 +57,16 @@
     <div class="footer-grid">
       <div>
         <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
-          <img src="/Icon.png" alt="Aura" style="width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.5);" />
+          <img src="/Icon.png" alt="Aura" loading="lazy" style="width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.5);" />
           <span style="font-family: var(--font-heading); font-size: 26px; color: white; letter-spacing: -0.02em;">Aura<span style="color: #a78bfa;">.</span></span>
         </div>
-        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil.</p>
+        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Feita no Brasil.</p>
         <p style="font-family: var(--font-heading); font-style: italic; font-size: 17px; line-height: 1.4; color: #fff; max-width: 300px; margin-top: 20px; letter-spacing: -0.01em;">"Aura, a plataforma do empreendedor brasileiro."</p>
         <div style="margin-top: 24px; display: flex; gap: 10px;">
           <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
           <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg></a>
-          <a href="https://wa.me/5511956305269" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+          <a href="https://wa.me/5511956305269?text=__WHATSAPP__" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
         </div>
-      </div>
-      <div>
-        <h5>Verticais</h5>
-        <a href="/negocio">Aura Negócio</a><a href="/studio">Aura Studio</a>
       </div>
       <div class="footer-seg">
         <h5>Segmentos</h5>
@@ -77,11 +75,11 @@
       </div>
       <div>
         <h5>Produto</h5>
-        <a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para varejo e comércio</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
       </div>
       <div>
         <h5>Contato</h5>
-        <a href="https://wa.me/5511956305269" target="_blank" rel="noopener">(11) 95630-5269</a><a href="/#contato">Quero que me chamem</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+        <a href="https://wa.me/5511956305269?text=__WHATSAPP__" target="_blank" rel="noopener">(11) 95630-5269</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -103,13 +101,60 @@
   // <!-- chrome:nav:start --> ... <!-- chrome:nav:end -->). Se a página já
   // tem .site-nav / .site-footer, não injeta de novo: só tira um data-mount
   // que tenha sobrado. A injeção fica de reserva para página sem o bloco.
+  // Nome da página para o de= do botão: "/" -> "home"; "/planos" ou "/planos.html" -> "planos".
+  const paginaAtual = () => {
+    const p = (typeof location !== 'undefined' && location.pathname) || '/';
+    const nome = p.replace(/^.*\//, '').replace(/\.html$/, '');
+    return !nome || nome === 'index' ? 'home' : nome;
+  };
+  const pagina = paginaAtual();
+  // Nome de cada página na mensagem do WhatsApp do rodapé (padrão do Léo). Uma linha por página.
+  const NOMES_DAS_PAGINAS = {
+    'home': 'página inicial',
+    'aura-ou-gestaoclick': 'página de comparação Aura ou GestãoClick',
+    'aura-vs-bling': 'página de comparação Aura vs Bling',
+    'aura-vs-kyte': 'página de comparação Aura vs Kyte',
+    'aura-vs-nex': 'página de comparação Aura vs Nex',
+    'black-friday': 'página da Black Friday',
+    'comecar': 'página de criar conta',
+    'como-cobrar-fiado': 'página de como cobrar fiado',
+    'como-emitir-nfce-mei': 'página de como emitir NFC-e no MEI',
+    'comparativo': 'página do comparativo',
+    'contato': 'página de contato',
+    'emissor-de-nfce': 'página do emissor de NFC-e',
+    'erp-para-pequenas-empresas': 'página de ERP para varejo e comércio',
+    'frente-de-caixa': 'página de frente de caixa',
+    'melhores-sistemas-para-loja-de-roupas': 'página dos melhores sistemas para loja de roupas',
+    'negocio': 'página do Aura Negócio',
+    'planos': 'página de planos',
+    'produto': 'página do produto',
+    'quanto-custa-sistema-para-loja': 'página de quanto custa um sistema para loja',
+    'graficas-e-personalizados': 'página de gráfica e personalizados',
+    'whatsapp-para-lojas': 'página de WhatsApp para lojas',
+    'segmentos': 'página de segmentos',
+    'sistema-de-crediario': 'página de crediário',
+    'sistema-para-autopecas': 'página de lojas de autopeças',
+    'sistema-para-loja-de-calcados': 'página de lojas de calçados',
+    'sistema-para-loja-de-celular': 'página de lojas de celular e assistência técnica',
+    'sistema-para-loja-de-material-de-construcao': 'página de lojas de material de construção',
+    'sistema-para-loja-de-perfumaria': 'página de lojas de perfumaria e cosméticos',
+    'sistema-para-loja-de-roupas': 'página de lojas de roupas',
+    'sistema-para-loja-de-semijoias': 'página de lojas de semijoias',
+    'sistema-para-otica': 'página de óticas',
+    'sistema-para-papelaria': 'página de papelarias',
+    'sobre': 'página sobre a Aura',
+  };
+  const mensagemWhatsApp = (p) => NOMES_DAS_PAGINAS[p]
+    ? 'Oi! Vim pela ' + NOMES_DAS_PAGINAS[p] + ' do site da Aura e queria falar com alguém da equipe.'
+    : 'Oi! Vim pelo site da Aura e queria falar com alguém da equipe.';
+  const preenche = (html) => html.split('__PAGINA__').join(pagina).split('__WHATSAPP__').join(encodeURIComponent(mensagemWhatsApp(pagina)));
   const fill = (mountSel, presentSel, html) => {
     const mount = document.querySelector(mountSel);
     if (!mount) return;
     if (presentSel && document.querySelector(presentSel)) mount.remove();
     else mount.outerHTML = html;
   };
-  fill('[data-mount="nav"]', '.site-nav', navHTML);
-  fill('[data-mount="footer"]', '.site-footer', footerHTML);
+  fill('[data-mount="nav"]', '.site-nav', preenche(navHTML));
+  fill('[data-mount="footer"]', '.site-footer', preenche(footerHTML));
   fill('[data-mount="wa"]', null, waHTML);
 })();

@@ -336,7 +336,9 @@ teste('HTML: js/origem.js em todas as páginas públicas (menos a do casamento),
   assert.ok(paginas.length >= 30);
   for (const f of paginas) {
     const n = (read(f).match(/<script src="\/js\/origem\.js" defer><\/script>/g) || []).length;
-    assert.equal(n, f.startsWith('Casamento') ? 0 : 1, f);
+    // Jogos da festa (forca-combate, lista-gotica): noindex, da mesma família do Casamento*.
+    const festa = f.startsWith('Casamento') || /<meta name="robots" content="noindex/.test(read(f));
+    assert.equal(n, festa ? 0 : 1, f);
   }
 });
 

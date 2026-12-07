@@ -51,24 +51,24 @@ SKIP_PREFIX = ("Casamento", "_")
 # lista) e uma IA lendo a lista corrida podia colar o R$ 89 no pacote de R$ 169.
 PLANS = [
     ("Essencial", "essencial", 89.00, 74.17,
-     "PDV com NFC-e, até 50 notas fiscais por mês (NF-e e NFC-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio."),
+     "PDV com NFC-e, até 50 notas fiscais por mês (NF-e, NFC-e e NFS-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio."),
     ("Negócio", "negocio", 169.00, 140.83,
-     "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. Studio ou Dojô incluídos."),
+     "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. A parte de gráfica e personalizados vem incluída."),
     ("Expansão", "expansao", 269.00, 224.17,
-     "Tudo do Negócio (notas ilimitadas e crediário), mais usuários ilimitados, multi-CNPJ, BI, API e Customer Success dedicado. Studio ou Dojô incluídos."),
+     "Para quem tem mais de uma loja ou precisa de mais acessos. R$ 269 por mês, ou R$ 224,17 no plano anual."),
 ]
 
 FEATURES = [
-    "PDV (frente de caixa) com NFC-e em 1 clique",
-    "NF-e, NFC-e e NFS-e sem modulo fiscal a parte",
-    "Estoque com grade de tamanho, cor e modelo",
-    "Troca e devolucao no caixa com saldo automatico",
-    "Crediario (fiado) com cobranca pronta para enviar pelo WhatsApp e PIX",
-    "Financeiro: contas a pagar/receber, conciliacao OFX, DRE, fluxo de caixa",
-    "CRM com ranking por LTV e retencao de clientes",
-    "Folha de pagamento e comissoes automaticas",
-    "Loja online inclusa e WhatsApp Business",
-    "Multi-CNPJ consolidado e API (plano Expansao)",
+    "Caixa no celular, no tablet ou no computador, com NFC-e",
+    "NFC-e e NFS-e nos planos Essencial e Negócio",
+    "Estoque com cor e tamanho",
+    "Troca no caixa e vale-troca no cupom",
+    "Entrada de mercadoria pelo XML da nota do fornecedor",
+    "Crediário (fiado) com limite por cliente e carnê",
+    "Mensagem de cobrança pronta para enviar pelo WhatsApp",
+    "Contas a pagar e a receber, conferência com o extrato e DRE para exportar",
+    "Folha de pagamento, holerite e comissão",
+    "Loja online com link para compartilhar",
 ]
 
 
@@ -122,7 +122,8 @@ def software():
             "priceCurrency": "BRL",
             "url": f"{SITE}/planos#{anchor}",
             "availability": "https://schema.org/InStock",
-            "description": (
+            # descrição que já traz o preço (texto do Marketing, 05/12) não repete a frase de preço
+            "description": desc if "R$" in desc else (
                 f"{desc} Preço: R$ {mo_txt} por mês no plano mensal; "
                 f"R$ {an_br} por mês no plano anual, cobrado mês a mês, sem fidelidade."
             ),
@@ -149,7 +150,7 @@ def software():
         "@type": "SoftwareApplication",
         "@id": APP_ID,
         "name": "Aura",
-        "alternateName": ["Aura Negócio", "Aura Studio", "Aura Dojô"],
+        "alternateName": ["Aura Negócio"],
         "url": SITE + "/",
         "applicationCategory": "BusinessApplication",
         "applicationSubCategory": "ERP para pequenas empresas, PDV e gestão para varejo",
@@ -169,7 +170,7 @@ def software():
 
 def strip_tags(s):
     s = re.sub(r"<[^>]+>", "", s)
-    return html.unescape(re.sub(r"\s+", " ", s)).strip()
+    return re.sub(r"\s+", " ", html.unescape(s)).strip()  # o &nbsp; da tela vira espaço comum
 
 
 def get(pattern, src, flags=re.S):
@@ -191,7 +192,28 @@ def extract_faq(src):
     for q, a in re.findall(r'<div class="faq-q">(.*?)</div>\s*<div class="faq-a">(.*?)</div>', src, re.S):
         q = re.sub(r'<span class="ic">.*?</span>', "", q, flags=re.S)
         items.append((strip_tags(q), strip_tags(a)))
+    # Linguagem Vidro (funil de 01/12/2026: index e sistema-para-loja-de-roupas):
+    # <details class="faq"><summary><h3>pergunta</h3>...</summary><div class="faq-r">resposta</div></details>.
+    # O h3 e o p levam data-texto (ids do Leo) e a resposta pode ter um trecho
+    # marcado como provisorio (<span data-provisorio-trecho>); as tags saem no strip_tags.
+    for q, a in re.findall(
+        r'<details class="faq"[^>]*>\s*<summary[^>]*>\s*<h3[^>]*>(.*?)</h3>.*?</summary>\s*<div class="faq-r"[^>]*>(.*?)</div>\s*</details>',
+        src, re.S,
+    ):
+        # link de apoio no fim da resposta (.faq-link) nao e parte da resposta
+        a = re.sub(r'\s*<a class="txtlnk faq-link".*?</a>', "", a, flags=re.S)
+        items.append((strip_tags(q), strip_tags(a)))
     return items
+
+
+FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html", "frente-de-caixa.html", "emissor-de-nfce.html")
+# migalha escrita pelo Leo, quando o comeco do titulo nao serve
+MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.html": "Emissor de NFC-e"}
+# guias no desenho novo (07/12/2026): a migalha e a do Leo
+GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja",
+         "como-cobrar-fiado.html": "Como cobrar fiado",
+         "como-emitir-nfce-mei.html": "Como emitir NFC-e sendo MEI",
+         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio"}
 
 
 def build_graph(fname, src):
@@ -203,7 +225,7 @@ def build_graph(fname, src):
     is_home = fname == "index.html"
     name = "Início" if is_home else page_name(title)
     # Comparacoes (27/10): titulo "Aura vs Nex: o que cada plano inclui..." -> migalha "Aura vs Nex"
-    if fname.startswith("aura-vs-"):
+    if fname.startswith(("aura-vs-", "aura-ou-")):
         name = name.split(":")[0].strip()
 
     graph = []
@@ -212,10 +234,27 @@ def build_graph(fname, src):
     elif fname == "planos.html":
         graph.append(software())
 
+    # Paginas de funcao ja no texto novo (07/12/2026): nao sao um segmento, e o titulo
+    # "Sistema de crediario para loja: carne, ..." vira a migalha antes dos dois-pontos.
+    funcao = fname in FUNCAO
+    if funcao:
+        name = MIGALHA.get(fname, name.split(":")[0].strip())
+
+    if fname == "graficas-e-personalizados.html":
+        name = "Gráfica e personalizados"
+    name = GUIAS.get(fname, name)
+
+    # O indice e o guia da familia comparacao (07/12/2026)
+    guia = fname == "melhores-sistemas-para-loja-de-roupas.html"
+    if fname == "comparativo.html" or guia:
+        name = name.split(":")[0].strip()
+
     crumbs = [("Início", SITE + "/")]
-    if fname.startswith("sistema-") or fname in ("frente-de-caixa.html", "emissor-de-nfce.html"):
+    if fname == "graficas-e-personalizados.html":
         crumbs.append(("Segmentos", SITE + "/segmentos"))
-    elif fname.startswith("aura-vs-"):
+    elif not funcao and (fname.startswith("sistema-") or fname in ("frente-de-caixa.html", "emissor-de-nfce.html")):
+        crumbs.append(("Segmentos", SITE + "/segmentos"))
+    elif fname.startswith(("aura-vs-", "aura-ou-")) or guia:
         crumbs.append(("Comparativo", SITE + "/comparativo"))
     if not is_home:
         crumbs.append((name, canonical))
@@ -241,6 +280,10 @@ def build_graph(fname, src):
         "breadcrumb": {"@id": canonical + "#breadcrumb"},
         "primaryImageOfPage": {"@type": "ImageObject", "url": image},
     }
+    # comparacoes e guias: a data da pagina e a da linha visivel, em dd/mm/aaaa
+    conf = re.search(r'data-texto="[a-z]+-1-(?:conferido|data)"[^>]*>[^<]*?(\d{2})/(\d{2})/(\d{4})', src)
+    if conf:
+        webpage["dateModified"] = "%s-%s-%s" % (conf.group(3), conf.group(2), conf.group(1))
     graph += [webpage, breadcrumb]
 
     faq = extract_faq(src)

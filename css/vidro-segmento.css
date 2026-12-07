@@ -1,0 +1,383 @@
+/* =========================================================
+   AURA — linguagem Vidro: PÁGINA DE SEGMENTO (piloto: loja de roupas).
+   Carrega depois do vidro.css.
+
+   É o molde de segmento de 23/11 (topo com a etiqueta do ramo pendurada no
+   orbe, fio dos passos, telas reais com mira, perguntas em <details>,
+   fechamento com a luz chegando ao botão, botão fixo no celular) na ordem
+   do funil de 01/12, em 8 blocos:
+     1 topo · 2 tela · 3 funções · 4 ativação · 5 plano · 6 diferencial
+     7 perguntas · 8 fecho
+   Os blocos 4, 5 e 6 são novos no molde; o resto vem dele. O que é novo
+   está marcado com "FUNIL:".
+   ========================================================= */
+
+/* =====================================================================
+   1 · TOPO. Título, frase e ação visíveis na primeira pintura; toda entrada
+   usa animation-fill-mode:backwards (sem animação vale o estado final).
+   ===================================================================== */
+.vf{container-type:inline-size}
+.sec.lock{padding:0;overflow:visible}
+.site{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;min-height:calc(100vh - 24px);min-height:calc(100svh - 24px);color:#f3efff;font-variant-numeric:tabular-nums;background-color:#04020f;background-image:
+  radial-gradient(ellipse 46% 40% at 24% 34%,rgba(139,92,246,.24) 0%,rgba(124,58,237,.09) 45%,transparent 72%),
+  radial-gradient(ellipse 60% 54% at 0% 100%,#010005 0%,rgba(1,0,5,.9) 32%,transparent 66%),
+  radial-gradient(ellipse 60% 54% at 100% 0%,#010005 0%,rgba(1,0,5,.9) 32%,transparent 66%),
+  radial-gradient(ellipse 90% 70% at 50% 50%,#0b0724 0%,#04020f 72%)}
+.bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden;--sp:30px}
+.bg::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(190,180,240,.2) .9px,transparent 1.5px);background-size:var(--sp) var(--sp);background-position:50% 0;-webkit-mask-image:radial-gradient(ellipse 78% 70% at 56% 42%,#000 0%,rgba(0,0,0,.6) 52%,transparent 84%);mask-image:radial-gradient(ellipse 78% 70% at 56% 42%,#000 0%,rgba(0,0,0,.6) 52%,transparent 84%)}
+.bg .lum{position:absolute;border-radius:50%}
+.bg .l1{width:720px;height:720px;left:calc(50% - 860px);top:-360px;background:radial-gradient(circle,rgba(139,92,246,.28),rgba(124,58,237,0) 68%)}
+.bg .l2{width:560px;height:560px;left:calc(50% + 120px);top:calc(50% - 120px);background:radial-gradient(circle,rgba(192,132,252,.26),rgba(91,33,182,0) 68%)}
+.bg .vig{position:absolute;inset:0;background:radial-gradient(ellipse 100% 90% at 50% 40%,transparent 55%,rgba(4,2,15,.9) 100%)}
+.hero{position:relative;z-index:2;flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-content:center;align-items:center;width:100%;max-width:1240px;margin:0 auto;padding:calc(74px + clamp(8px,2.4vh,34px)) var(--gr) clamp(64px,10vh,96px) var(--gl);--gap:clamp(8px,2vh,22px)}
+@supports (height:1svh){.hero{padding-top:calc(74px + clamp(8px,2.4svh,34px));padding-bottom:clamp(64px,10svh,96px);--gap:clamp(8px,2svh,22px)}}
+.hero .txt{grid-column:1 / span 7;min-width:0}
+.hero .amostra{grid-column:8 / -1;min-width:0}
+.hero.sem-amostra .txt{grid-column:1 / span 10}
+/* guia 1: a etiqueta do ramo, pendurada na marca (orbe + nome) por um cordão */
+.marca{display:flex;align-items:center}
+/* o nome completa a logo, na mesma grafia do menu (o ponto violeta é CSS) */
+.marca .nome{flex:none;margin-left:14px;font:400 clamp(38px,6.6vh,56px)/1 var(--serif);letter-spacing:-.02em;color:#f3efff}
+.marca .nome::after,.nome-hero::after{content:".";color:#9a6cf7}
+.orb2{flex:none;display:block;width:var(--orb);height:var(--orb);--orb:clamp(60px,11vh,88px);overflow:visible}
+@supports (height:1svh){.orb2{--orb:clamp(60px,11svh,88px)}}
+.orb2 .as-core{transform-origin:60px 60px;animation:as-core 3.2s ease-in-out infinite}
+.orb2 .ig{transform-origin:60px 60px;animation:acende .3s .05s cubic-bezier(.2,.8,.2,1) backwards}
+.cordao{flex:none;display:block;width:30px;height:22px;margin:6px -19px 0 3px;position:relative;z-index:1;overflow:visible}
+.etq{position:relative;display:inline-flex;align-items:center;gap:10px;min-height:34px;margin:0;padding:7px 18px 7px 12px;border-radius:9px 999px 999px 9px;font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:rgba(232,226,255,.94);border:1px solid rgba(255,255,255,.22);background:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.05));box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 26px rgba(3,0,20,.5);transform-origin:17px 50%;animation:pende .5s .05s cubic-bezier(.2,.8,.2,1) backwards}
+.etq i{flex:none;display:block;width:10px;height:10px;border-radius:50%;background:#0a0620;box-shadow:0 0 0 1.5px rgba(221,211,255,.95),0 0 10px rgba(167,139,250,.9)}
+/* caminho de luz, passo 2: o brilho atravessa o título, uma vez (a exceção a "só transform e opacity") */
+.site h1{margin:var(--gap) 0 0;padding:.06em 0 .12em;max-width:17em;font-size:clamp(34px,min(4.5cqw,7.7vh),62px);line-height:1;letter-spacing:-.045em;color:transparent;background-image:linear-gradient(176deg,transparent 43%,#fff 50%,transparent 57%),var(--hgrad);background-size:100% 300%,100% 100%;background-position:0 0,0 0;background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;animation:brilho .4s .15s cubic-bezier(.4,0,.2,1) backwards}
+@supports (height:1svh){.site h1{font-size:clamp(34px,min(4.5cqw,7.7svh),62px)}}
+.site h1 em{font-style:normal;color:#b79bff;-webkit-text-fill-color:#b79bff}
+.site h1 em.junto{white-space:nowrap}
+/* a frase fica FORA do vidro: no celular passa de três linhas */
+.frase{margin:calc(var(--gap) * .8) 0 0;max-width:62ch;font-size:clamp(16px,1.42cqw,19px);line-height:1.5;color:rgba(240,235,255,.95);text-wrap:pretty}
+/* a placa de vidro do topo: só a ação */
+.stage{position:relative;isolation:isolate;width:fit-content;max-width:100%;margin-top:var(--gap)}
+.stage::before{content:"";position:absolute;z-index:-1;left:-12%;right:-12%;top:20%;bottom:-40%;border-radius:50%;background:radial-gradient(closest-side,rgba(139,92,246,.55),rgba(124,58,237,0))}
+.slab{position:relative;padding:14px 14px 12px;border-radius:30px;border:1px solid rgba(255,255,255,.16);background:radial-gradient(120% 70% at 6% 0%,rgba(255,255,255,.14),transparent 55%),linear-gradient(155deg,rgba(255,255,255,.15) 0%,rgba(255,255,255,.055) 40%,rgba(196,181,253,.07) 100%);-webkit-backdrop-filter:blur(24px) saturate(165%);backdrop-filter:blur(24px) saturate(165%);box-shadow:0 34px 90px rgba(3,0,20,.6),inset 0 1px 0 rgba(255,255,255,.32),inset 0 0 48px rgba(167,139,250,.07)}
+.slab::after{content:"";position:absolute;left:12%;right:12%;top:-1px;height:1px;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);opacity:.6}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
+/* o único sólido da tela; o contorno claro garante 3:1 contra a placa */
+.btn1{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 8px 0 24px;border-radius:999px;color:#fff;font-size:15px;font-weight:700;white-space:nowrap;background:linear-gradient(135deg,#8b5cf6,#7c3aed 45%,#6d28d9);box-shadow:0 0 0 1.5px rgba(236,228,255,.8),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.25),0 12px 28px rgba(60,20,140,.5);transition:transform .08s ease-out}
+.btn1:active{transform:scale(.98)}
+@media (hover:hover){.btn1:hover{transform:translateY(-2px)}.btn1:active{transform:scale(.98)}}
+/* caminho de luz, passo 3: a luz pousa no botão e fica */
+.btn1::before{content:"";position:absolute;z-index:-1;inset:-18px -30px;border-radius:999px;pointer-events:none;background:radial-gradient(closest-side,rgba(196,181,253,.5),rgba(139,92,246,0));animation:pousa .25s .35s ease-out backwards}
+.btn1 .ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(9,9,11,.28)}
+.btn1 .ic svg{animation:seta .25s .35s ease-in-out}
+.fino{margin:6px 0 0;padding:8px 6px 0;border-top:1px solid rgba(255,255,255,.12);font-size:13px;line-height:1.4;color:rgba(226,219,255,.9)}
+/* amostra da tela na primeira dobra (só onde sobra espaço): a mesma captura do bloco 2, recortada na tabela */
+.amostra{position:relative;isolation:isolate;justify-self:end;width:min(100%,460px)}
+.amostra::before{content:"";position:absolute;z-index:-1;inset:-30% -14% -34%;border-radius:50%;background:radial-gradient(closest-side,rgba(124,58,237,.34),rgba(124,58,237,0))}
+.amostra .selo{margin-top:12px;text-align:right}
+@media (max-width:1099px),(max-height:559px){.hero .amostra{display:none}.hero .txt{grid-column:1 / span 10}}
+/* puxador da folha clara que espia na dobra (guia 2) */
+.pux{position:absolute;z-index:2;left:50%;top:10px;width:40px;height:4px;margin-left:-20px;border-radius:999px;background:rgba(24,23,43,.3)}
+.pux.aceno{animation:aceno .9s ease-in-out}
+
+/* ---------- telas reais: moldura .tela com captura (.t-*) e recorte (.r-*), em pixels da captura ---------- */
+.tela{position:relative;overflow:hidden;aspect-ratio:var(--cw)/var(--ch);border-radius:22px;background:#0b0a10;border:1px solid var(--gb);box-shadow:var(--sh)}
+.tela .img{position:absolute;left:0;top:0;width:calc(100% * var(--nw) / var(--cw));aspect-ratio:var(--nw)/var(--nh);background-image:var(--img);background-size:100% 100%;transform:translate(calc(var(--cx) / var(--nw) * -100%),calc(var(--cy) / var(--nh) * -100%))}
+/* guia 4: a mira, um contorno só no ponto que a legenda descreve */
+.tela .mira{position:absolute;left:calc((var(--mx) - var(--cx)) / var(--cw) * 100%);top:calc((var(--my) - var(--cy)) / var(--ch) * 100%);width:calc(var(--mw) / var(--cw) * 100%);aspect-ratio:var(--mw)/var(--mh);border-radius:12px;border:2px solid #f3efff;box-shadow:0 0 0 4px rgba(139,92,246,.6),0 0 22px rgba(139,92,246,.55);pointer-events:none}
+.r-grade-tabela{--cx:18;--cy:223;--cw:419;--ch:184;--mx:178;--my:224;--mw:196;--mh:27}
+.r-grade{--cx:0;--cy:0;--cw:618;--ch:414;--mx:182;--my:255;--mw:245;--mh:150}
+@media (max-width:700px){.r-grade{--cx:18;--cy:223;--cw:419;--ch:184;--mx:182;--my:255;--mw:245;--mh:150}}
+@media (max-width:560px){
+  /* grade no celular com captura própria, escala 1; mira na tabela M / P / G */
+  .r-grade{--cx:0;--cy:0;--cw:375;--ch:465;--mx:146;--my:313;--mw:180;--mh:150}
+  .tela.s1{aspect-ratio:auto;height:calc(var(--ch) * 1px);max-width:calc(var(--cw) * 1px)}
+  .fig .tela.s1{margin-left:max(calc(var(--gl) * -1),calc((100% - var(--cw) * 1px) / 2));margin-right:max(calc(var(--gr) * -1),calc((100% - var(--cw) * 1px) / 2))}
+  .tela.s1 .img{left:50%;width:calc(var(--nw) * 1px);transform:translate(calc((var(--cx) + var(--cw) / 2) * -1px),calc(var(--cy) * -1px))}
+  .tela.s1 .mira{left:calc(50% + (var(--mx) - var(--cx) - var(--cw) / 2) * 1px);top:calc((var(--my) - var(--cy)) * 1px);width:calc(var(--mw) * 1px)}
+}
+
+/* luz das folhas claras: gradiente radial puro, parado */
+.luz{position:absolute;z-index:0;border-radius:50%;pointer-events:none;width:820px;height:820px;background:radial-gradient(circle,rgba(167,139,250,.3),rgba(167,139,250,0) 66%)}
+.luz.d{left:calc(50% + 40px);top:-220px}
+.luz.e{left:calc(50% - 760px);top:120px}
+
+/* ---- cabeçalho de bloco ---- */
+.cab .eb{grid-column:1 / -1}
+.cab h2{grid-column:1 / span 8;margin-top:28px}
+.cab .lead{grid-column:1 / span 7;margin-top:20px}
+@media (max-width:980px){.cab h2,.cab .lead{grid-column:1 / -1}}
+
+/* =====================================================================
+   2 · TELA: a grade de cor e tamanho, a tela que esse lojista mais usa.
+   ===================================================================== */
+#roupas-2-tela{padding-top:32px}
+#roupas-2-tela .cab{margin-top:clamp(28px,4vw,56px)}
+.figs{margin-top:clamp(36px,5vw,64px)}
+.figs .recorte{grid-column:1 / -1}
+.fig{margin:0;min-width:0}
+.fig.f1{grid-column:1 / span 8}
+.fig figcaption{max-width:calc(var(--cw,618) * 1px);display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 20px;margin-top:14px}
+.fig .leg{display:inline-flex;align-items:center;gap:12px;font-size:16px;font-weight:600;line-height:1.35;color:var(--ink)}
+.fig .mg{flex:none;display:block;width:18px;height:14px;border-radius:5px;border:2px solid var(--acc2);box-shadow:0 0 0 3px rgba(139,92,246,.28)}
+/* a grade fica na escala 1 no computador (nítida): a moldura não passa do tamanho natural do recorte */
+.tela.nat{max-width:calc(var(--cw) * 1px)}
+@media (max-width:980px){.fig.f1{grid-column:1 / -1}}
+@media (max-width:560px){.fig .tela{margin-left:calc(var(--gl) * -1);margin-right:calc(var(--gr) * -1);border-radius:0;border-left:0;border-right:0}}
+
+/* =====================================================================
+   3 · FUNÇÕES: o fio dos passos (numerais contornados que se preenchem).
+   ===================================================================== */
+.como{align-items:start}
+.cap{grid-column:1 / span 5;position:sticky;top:104px;display:flex;flex-direction:column;gap:18px}
+.fio{grid-column:7 / -1;list-style:none;margin:0;padding:0}
+.fio li{position:relative;padding:0 0 clamp(40px,5vw,64px) 84px}
+.fio li:last-child{padding-bottom:24px}
+.conta{position:absolute;left:0;top:-6px;width:56px;text-align:center;font-size:64px;font-weight:800;letter-spacing:-.06em;line-height:1;color:transparent;-webkit-text-stroke:1.5px var(--acc)}
+.conta::after{content:attr(data-n);position:absolute;left:0;right:0;top:0;color:var(--acc);-webkit-text-stroke:0;opacity:0}
+.seg{position:absolute;left:27px;top:72px;bottom:10px;width:2px;border-radius:2px;background:var(--rule)}
+.seg::after{content:"";position:absolute;inset:0;border-radius:2px;background:linear-gradient(180deg,#8b5cf6,#6d28d9);transform-origin:50% 0;transform:scaleY(0)}
+.fio li:last-child .seg{bottom:0}
+.fio li:last-child .seg::before{content:"";position:absolute;left:-4px;bottom:-5px;width:10px;height:10px;border-radius:50%;background:var(--acc2)}
+.fio h3{font-size:clamp(21px,2.1vw,28px);letter-spacing:-.03em;line-height:1.14}
+.fio p{margin-top:10px;max-width:56ch;color:var(--ink2);font-size:16px;line-height:1.6}
+
+/* =====================================================================
+   4 · ATIVAÇÃO (FUNIL, novo): "A gente cadastra seus produtos". Folha escura,
+   frase grande e três passos curtos. Sem botão (os dois botões ficam no topo
+   e no fecho); sem vidro.
+   ===================================================================== */
+.atv h2{grid-column:1 / span 10;margin-top:28px;font-size:clamp(32px,4.6vw,62px);line-height:1.02}
+.passos{grid-column:1 / -1;list-style:none;margin:clamp(36px,5vw,60px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;counter-reset:p}
+.passos li{counter-increment:p;border-top:1px solid var(--rule);padding-top:16px;color:var(--ink2);font-size:17px;line-height:1.55}
+.passos li::before{content:"0" counter(p);display:block;margin-bottom:10px;font:500 12px/1.4 var(--mono);letter-spacing:.14em;color:var(--acc)}
+@media (max-width:860px){.atv h2{grid-column:1 / -1}.passos{grid-template-columns:1fr;gap:18px}}
+.atv .luzf{position:absolute;z-index:0;left:-10%;top:-30%;width:900px;height:900px;border-radius:50%;pointer-events:none;background:radial-gradient(circle,rgba(139,92,246,.24),rgba(139,92,246,0) 66%)}
+
+/* =====================================================================
+   5 · QUANTO CUSTA (pacote do piloto, 01/12): Essencial e Negócio lado a lado.
+   Preço fora do vidro: linhas finas na folha, sem cartão. Preços do
+   js/plans-data.js (o funil-2026.test.js confere).
+   ===================================================================== */
+.planos{margin-top:clamp(36px,5vw,60px);row-gap:20px;align-items:start}
+.planos .pc{grid-column:span 6;border-top:1px solid var(--rule);padding-top:22px}
+.pc .nm{font:500 12px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.pc .v{margin-top:10px;color:var(--ink2);font-size:16px;line-height:1.45}
+.pc .v small{font-size:inherit}
+.pc .v .pv{display:block;margin-bottom:6px;font-size:clamp(48px,6vw,88px);font-weight:800;letter-spacing:-.06em;line-height:1;color:var(--ink)}
+.pc ul{margin:22px 0 0;padding:0;list-style:none;border-top:1px solid var(--rule)}
+.pc li{display:flex;gap:12px;align-items:baseline;padding:11px 0;border-bottom:1px solid var(--rule);font-size:16px;line-height:1.45;color:var(--ink)}
+.pc li::before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:var(--acc2);transform:translateY(-1px)}
+.pc li.tudo{color:var(--ink2);font-weight:600}
+.pc li.tudo::before{display:none}
+.planos .obs{grid-column:1 / -1;margin-top:6px;color:var(--ink2);font-size:15px;line-height:1.55}
+.planos .comp-l{grid-column:1 / -1}
+.planos .comp{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:var(--acc)}
+@media (max-width:860px){.planos .pc{grid-column:1 / -1}}
+/* plano único (só Negócio): o preço à esquerda, o que inclui à direita */
+.planos.um .pc{grid-column:1 / -1;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);column-gap:clamp(24px,4vw,64px);align-items:start}
+.planos.um .pc ul{margin-top:0}
+@media (max-width:860px){.planos.um .pc{grid-template-columns:1fr}.planos.um .pc ul{margin-top:22px}}
+
+/* =====================================================================
+   6 · DIFERENCIAL (FUNIL, novo): honesto e sem nome de concorrente.
+   Folha escura, três fatos que dá para conferir.
+   ===================================================================== */
+.dif h2{grid-column:1 / span 9;margin-top:28px}
+.fatos{grid-column:1 / -1;margin-top:clamp(36px,5vw,64px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.fato{border-top:1px solid var(--rule);padding-top:16px}
+.fato h3{font-size:20px;letter-spacing:-.02em;line-height:1.25}
+.fato p{margin-top:8px;color:var(--ink2);font-size:16px;line-height:1.6;max-width:38ch}
+@media (max-width:860px){.dif h2{grid-column:1 / -1}.fatos{grid-template-columns:1fr;gap:22px}}
+
+/* =====================================================================
+   7 · PERGUNTAS: <details>, sem vidro; a resposta nasce do ponto tocado.
+   ===================================================================== */
+.faq{align-items:start}
+.faq .cap{position:static}
+.resp{margin-top:6px;border-left:3px solid var(--acc2);padding-left:18px;font-size:16px;line-height:1.62;color:var(--ink2);text-wrap:pretty}
+.resp strong{display:block;margin-bottom:6px;font:500 12px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--acc)}
+.qs{grid-column:7 / -1;border-bottom:1px solid var(--rule)}
+.qs details{border-top:1px solid var(--rule)}
+.qs summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px;padding:12px 0;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.qs summary::-webkit-details-marker{display:none}
+.qs summary h3{font-size:clamp(18px,1.6vw,22px);font-weight:700;letter-spacing:-.02em;line-height:1.25;text-wrap:pretty}
+.qs .mais{flex:none;position:relative;width:44px;height:44px;border-radius:50%;border:1px solid var(--gb);background:rgba(255,255,255,.5);transition:transform .24s cubic-bezier(.2,.8,.2,1)}
+.qs .mais::before,.qs .mais::after{content:"";position:absolute;left:14px;right:14px;top:50%;height:2px;margin-top:-1px;border-radius:2px;background:var(--acc)}
+.qs .mais::after{transform:rotate(90deg)}
+.qs details[open] .mais{transform:rotate(45deg)}
+.qs .faq-r{padding:0 60px 24px 0;color:var(--ink2);font-size:16px;line-height:1.62;transform-origin:var(--ox,24px) 0}
+.qs .faq-r p{max-width:60ch}
+.qs details[open] .faq-r{animation:nasce .28s cubic-bezier(.2,.8,.2,1)}
+.qs details.fechando .faq-r{animation:volta .18s ease-in forwards}
+
+/* =====================================================================
+   8 · FECHO + RODAPÉ: a luz chega ao botão.
+   ===================================================================== */
+.sec.fim{padding-bottom:0;background-image:radial-gradient(ellipse 60% 420px at 50% 190px,rgba(124,58,237,.22),transparent 72%)}
+.chegada{position:relative;display:flex;flex-direction:column;align-items:center;gap:18px;padding:8px 0 clamp(72px,9vw,120px)}
+.chegada .fiof{width:2px;height:clamp(56px,9vw,104px);border-radius:2px;background:linear-gradient(180deg,rgba(196,181,253,0),#a78bfa);transform-origin:50% 0}
+/* o logo animado da home (orbe com os anéis e o ponto que orbita), no fecho.
+   Mesmo desenho e mesmas animações do topo da home (só transform e opacity);
+   com movimento reduzido fica parado (regra global do vidro.css). Sem JS. */
+.logo-fecho{position:relative;flex:none;width:clamp(96px,11vw,128px);aspect-ratio:1;margin:18px 0 22px}
+.logo-fecho::after{content:"";position:absolute;z-index:-1;inset:10% -8% -24%;border-radius:50%;background:radial-gradient(closest-side,rgba(124,58,237,.5),rgba(124,58,237,0))}
+.logo-fecho .rg{position:absolute;border-radius:50%;border:1px solid rgba(230,226,244,.10);pointer-events:none;animation:anel .6s var(--d,.3s) cubic-bezier(.2,.8,.2,1) backwards}
+.logo-fecho .r1{inset:-24%;-webkit-mask-image:linear-gradient(180deg,transparent 12%,#000 30%,#000 58%,transparent 76%);mask-image:linear-gradient(180deg,transparent 12%,#000 30%,#000 58%,transparent 76%)}
+.logo-fecho .r2{inset:-64%;border-color:rgba(230,226,244,.09);-webkit-mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 54%,transparent 68%);mask-image:linear-gradient(180deg,transparent 18%,#000 34%,#000 54%,transparent 68%)}
+.logo-fecho .r3{inset:-120%;border-color:rgba(230,226,244,.07);-webkit-mask-image:linear-gradient(180deg,transparent 22%,#000 36%,#000 52%,transparent 64%);mask-image:linear-gradient(180deg,transparent 22%,#000 36%,#000 52%,transparent 64%)}
+.logo-fecho .orb{position:absolute;inset:-64%;border-radius:50%;pointer-events:none;transform:rotate(262deg);animation:orbit 26s linear infinite}
+.logo-fecho .orb span{position:absolute;left:50%;top:-3px;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:#e9e2ff;box-shadow:0 0 10px 2px #a78bfa}
+.logo-fecho .orb2{position:relative;display:block;width:100%;height:100%;overflow:visible}
+.logo-fecho .as-arc{transform-origin:60px 60px;animation:as-sway var(--s) ease-in-out infinite alternate}
+.logo-fecho .as-a1{--s:7s}.logo-fecho .as-a2{--s:5.6s;animation-delay:-1.3s}.logo-fecho .as-a3{--s:4.6s;animation-delay:-2.1s}.logo-fecho .as-a4{--s:3.8s;animation-delay:-.7s}
+.logo-fecho .as-core{transform-origin:60px 60px;animation:as-core 3.2s ease-in-out infinite}
+.sec:not(.vis) .logo-fecho .orb,.sec:not(.vis) .logo-fecho .as-arc,.sec:not(.vis) .logo-fecho .as-core{animation-play-state:paused}
+@keyframes orbit{from{transform:rotate(262deg)}to{transform:rotate(622deg)}}
+@keyframes as-sway{from{rotate:-5deg}to{rotate:5deg}}
+@keyframes anel{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+.fecho{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.fecho h2{font-size:clamp(34px,5vw,64px);color:var(--ink)}
+.fecho .sub{font-size:clamp(16px,1.4vw,18px);line-height:1.5;color:var(--ink2)}
+.fecho .stage{margin-top:10px}
+.fecho .ctas{justify-content:center}
+.chegada .btn1{min-height:56px;padding-left:28px;font-size:16px}
+
+/* ---- botão fixo no celular (até 700 px): aparece quando o botão do topo sai e some quando o fecho entra ---- */
+.fixo{display:none}
+@media (max-width:700px){
+  .btn1.fixo{position:fixed;z-index:54;display:flex;justify-content:space-between;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + 66px);min-height:52px;opacity:0;transform:translateY(14px);visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility 0s .2s}
+  .btn1.fixo::before{display:none}
+  .btn1.fixo.on{opacity:1;transform:none;visibility:visible;pointer-events:auto;transition-delay:0s}
+}
+
+/* ---------- celular ---------- */
+@container (max-width:700px){
+  .bg{--sp:22px}
+  .hero{display:block;padding-top:calc(74px + clamp(6px,1.6vh,28px));padding-bottom:64px}
+  .site h1{max-width:none;font-size:clamp(28px,8.6cqw,40px);text-wrap:pretty}
+  .frase{font-size:clamp(15px,4.3cqw,16px)}
+  .orb2{--orb:clamp(56px,8vh,68px)}
+  /* no celular a etiqueta desce para a linha de baixo da marca */
+  .marca{flex-wrap:wrap}
+  .marca .nome{margin-left:12px;font-size:clamp(34px,5.4vh,44px)}
+  /* o cordão vira a quebra de linha */
+  .marca .cordao{flex-basis:100%;height:0;margin:0;visibility:hidden}
+  .marca .etq{margin-top:10px}
+  .etq{letter-spacing:.06em;padding-right:14px}
+  .stage{width:100%}
+  .slab{padding:10px 10px 9px;border-radius:24px;-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
+  .ctas{flex-direction:column;align-items:stretch;gap:9px}
+  .btn1{justify-content:space-between}
+  a.lnk{justify-content:center;min-height:46px}
+  a.lnk .ic{width:32px;height:32px}
+  .fino{margin-top:2px;padding-top:7px;font-size:12px;text-align:center;text-wrap:balance}
+}
+/* o ornamento cede primeiro: sem altura, o orbe sai e fica o ponto da etiqueta */
+@media (max-height:599px),(max-width:700px) and (max-height:719px){.hero .orb2,.hero .cordao,.hero .marca .nome{display:none}.hero .marca .etq{margin-top:0}}
+@media (max-width:860px){
+  .cap{grid-column:1 / -1;position:static}
+  .fio{grid-column:1 / -1;margin-top:36px}
+  .qs{grid-column:1 / -1;margin-top:28px}
+}
+@media (max-width:560px){
+  .fio li{padding-left:58px}
+  .conta{width:40px;font-size:48px;top:-3px}
+  .seg{left:19px;top:56px}
+  .qs .faq-r{padding-right:0}
+  .qs summary h3{font-size:17px}
+  .fecho .ctas{width:100%}
+}
+
+/* ================= MOVIMENTO (só transform e opacity; exceção: o brilho do título, uma vez) ================= */
+@keyframes as-core{0%,100%{scale:1;opacity:.9}50%{scale:1.18;opacity:1}}
+@keyframes acende{from{opacity:.35;transform:scale(.6)}to{opacity:1;transform:none}}
+@keyframes pende{0%{transform:rotate(-7deg)}55%{transform:rotate(2.5deg)}100%{transform:none}}
+@keyframes brilho{from{background-position:0 100%,0 0}to{background-position:0 0,0 0}}
+@keyframes pousa{from{opacity:0}to{opacity:1}}
+@keyframes seta{0%,100%{transform:none}50%{transform:translateX(4px)}}
+@keyframes aceno{0%,50%,100%{transform:none}25%,75%{transform:translateY(-5px) scaleX(1.25)}}
+@keyframes surge{from{opacity:0}to{opacity:1}}
+@keyframes desce{from{transform:scaleY(0)}to{transform:scaleY(1)}}
+@keyframes foca{from{opacity:0;transform:scale(1.14)}to{opacity:1;transform:none}}
+@keyframes nasce{from{opacity:0;transform:translateY(-8px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes volta{to{opacity:0;transform:translateY(-6px) scale(.97)}}
+@supports (animation-timeline:view()){
+  .conta::after{animation:surge linear both;animation-timeline:view();animation-range:cover 33% cover 41%}
+  .seg::after{animation:desce linear both;animation-timeline:view();animation-range:cover 30% cover 62%;animation-range:cover 40vh cover calc(100% - 60vh)}
+  .tela .mira.m-rol{animation:foca linear both;animation-timeline:view();animation-range:entry 70% cover 34%}
+  .chegada .fiof{animation:desce linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+}
+@supports not (animation-timeline:view()){
+  .js .conta::after{transition:opacity .5s .15s}.js li.go .conta::after{opacity:1}
+  .js .seg::after{transition:transform .9s .2s cubic-bezier(.2,.7,.2,1)}.js li.go .seg::after{transform:none}
+  html:not(.js) .conta::after{opacity:1}html:not(.js) .seg::after{transform:none}
+}
+.sec:not(.vis) .as-core{animation-play-state:paused}
+@media (prefers-reduced-motion:reduce){.conta::after{opacity:1!important}.seg::after{transform:none!important}}
+html[data-motion="off"] .conta::after{opacity:1}
+html[data-motion="off"] .seg::after{transform:none}
+
+/* ---- quedas do topo ---- */
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.slab{background:rgba(22,14,52,.92)}}
+@media (prefers-reduced-transparency:reduce){.slab{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(22,14,52,.94)}}
+html[data-lite] .slab{-webkit-backdrop-filter:none!important;backdrop-filter:none!important;background:rgba(22,14,52,.9)}
+html[data-lite] .site h1{animation:none}
+
+/* espaço da captura que ainda não existe (páginas de segmento sem recorte pronto) */
+.figs .reserva{grid-column:1 / -1;margin:0;min-width:0}
+.reserva .vazio{display:flex;align-items:center;justify-content:center;width:100%;max-width:620px;min-height:180px;aspect-ratio:16/9;padding:20px;border-radius:18px;border:1.5px dashed var(--rule);color:var(--ink2);font-size:15px;text-align:center}
+.reserva figcaption{margin-top:14px}
+.reserva .leg{font-size:15px;font-weight:600;line-height:1.35;color:var(--ink)}
+
+/* fundo vivo: um terceiro blush no lado livre do topo; as luzes das outras folhas andam devagar */
+.pg-seg .bg::after{content:"";position:absolute;right:-140px;top:6%;width:min(660px,120vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(124,58,237,.27),rgba(124,58,237,0) 68%);animation:blush-c 17s ease-in-out infinite alternate}
+@keyframes blush-c{from{transform:translate3d(0,0,0) scale(.9)}to{transform:translate3d(-220px,160px,0) scale(1.15)}}
+.pg-seg .luz,.pg-seg .atv .luzf{animation:blush-a 18s ease-in-out infinite alternate}
+.pg-seg .luz.d{animation-name:blush-b}
+.sec:not(.vis) .luz,.sec:not(.vis) .luzf{animation-play-state:paused}
+html[data-lite] .pg-seg .luz,html[data-lite] .pg-seg .luzf{animation:none!important}
+
+/* passos da ativação: o numeral contornado da home, que acende em sequência (01, 02, 03) */
+.passos li{position:relative}
+.passos li::before,.passos li::after{content:"0" counter(p);display:block;font:800 clamp(56px,6vw,88px)/.8 var(--sans);letter-spacing:-.07em}
+.passos li::before{margin-bottom:18px;color:transparent;-webkit-text-stroke:1.5px var(--acc)}
+.passos li::after{position:absolute;left:0;top:16px;color:var(--acc);opacity:0}
+@supports (animation-timeline:view()){
+  .passos li::after{animation:surge linear both;animation-timeline:view();animation-range:cover 22% cover 30%}
+  .passos li:nth-child(2)::after{animation-range:cover 30% cover 38%}
+  .passos li:nth-child(3)::after{animation-range:cover 38% cover 46%}
+}
+@supports not (animation-timeline:view()){
+  .js .passos li::after{transition:opacity .6s .2s}.js .passos li:nth-child(2)::after{transition-delay:.6s}.js .passos li:nth-child(3)::after{transition-delay:1s}
+  .js .passos li.go::after{opacity:1}
+  html:not(.js) .passos li::after{opacity:1}
+}
+@media (prefers-reduced-motion:reduce){.passos li::after{opacity:1!important}}
+html[data-motion="off"] .passos li::after{opacity:1}
+
+/* ================= WHATSAPP NO RAMO (07/12): o texto de um lado, a conversa do outro =================
+   A conversa é HTML (editável), não imagem: o que a loja envia, como o cliente recebe. */
+.sec.zr{background-image:radial-gradient(ellipse 52% 560px at 82% 40%,rgba(37,211,102,.2),transparent 72%),radial-gradient(ellipse 60% 460px at 8% 6%,rgba(124,58,237,.24),transparent 72%)}
+.zr .g{align-items:center;row-gap:44px}
+.zr-txt{grid-column:1 / span 6}
+.zr-txt .eb{margin-bottom:22px}
+.zr-txt .lead{margin-top:20px;max-width:52ch}
+.zr-txt .comp-l{margin-top:14px}
+.zr-txt .comp{display:inline-flex;align-items:center;min-height:44px;font-weight:700;color:#86efac}
+.zr-fig{grid-column:8 / -1;justify-self:center;width:min(100%,356px);margin:0}
+.fone{overflow:hidden;border-radius:34px;border:7px solid #17132b;background:#efe9e1;box-shadow:0 0 0 1px rgba(214,206,255,.28),0 36px 80px rgba(3,0,20,.65),0 0 60px rgba(37,211,102,.16)}
+.fone .barra{display:flex;align-items:center;gap:11px;padding:13px 14px;background:#0f5c4f;color:#fff}
+.fone .av{display:grid;place-items:center;width:36px;height:36px;border-radius:50%;background:radial-gradient(circle at 32% 26%,#86f4b3,#25d366 48%,#0f8a46)}
+.fone .av svg{width:19px;height:19px}
+.fone .quem{font-size:15px;font-weight:700}
+.fone .papo{display:flex;flex-direction:column;align-items:flex-start;gap:8px;padding:14px 12px 18px;background-image:radial-gradient(rgba(15,92,79,.09) 1px,transparent 1.4px);background-size:18px 18px;color:#111b21}
+.fone .msg{position:relative;max-width:86%;padding:8px 10px 18px;border-radius:12px;font-size:14px;line-height:1.42;box-shadow:0 1px 1px rgba(11,20,26,.16)}
+.fone .msg p+p{margin-top:9px}
+.fone .lnk{color:#027eb5;text-decoration:underline}
+.fone .loja{align-self:flex-start;width:86%;border-top-left-radius:3px;background:#fff}
+.fone .minha{align-self:flex-end;min-width:74px;border-top-right-radius:3px;background:#d9fdd3}
+.fone .hora{position:absolute;right:9px;bottom:4px;font-size:12px;line-height:1;color:#667781}
+.fone .foto{margin:-3px -5px 8px;border-radius:9px;overflow:hidden;aspect-ratio:3/2}
+.fone .foto svg{display:block;width:100%;height:100%}
+.fone .opcoes{list-style:none;display:flex;flex-direction:column;gap:3px;width:86%;margin:-4px 0 0;padding:0}
+.fone .opcoes li{padding:9px;border-radius:10px;background:#fff;text-align:center;font-size:14px;font-weight:700;color:#027a63;box-shadow:0 1px 1px rgba(11,20,26,.16)}
+.zr-fig figcaption{margin-top:16px;text-align:center;font:500 12px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+@media (max-width:900px){.zr-txt,.zr-fig{grid-column:1 / -1}}

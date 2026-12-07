@@ -28,9 +28,7 @@ window.AURA_PLANS = {
       'Cadastro de equipe (até 3 vendedores)',
       'Contas a pagar e a receber',
       'Conciliação bancária via OFX',
-      'DRE básica e categorização automática',
-      'Apoio contábil guiado (MEI e Simples Nacional)',
-      'Cálculo de DAS-MEI e guias fiscais',
+      'DRE básica',
       '1 acesso de usuário',
       'Suporte via chat com Analista de Negócios',
     ],
@@ -64,7 +62,6 @@ window.AURA_PLANS = {
       'WhatsApp Business com templates',
       'Até 3 usuários com login e permissões',
       'Fluxo de caixa projetado',
-      'Categorização automática de despesas',
       'Suporte prioritário com Analista de Negócios',
     ],
   },
@@ -101,6 +98,6 @@ window.AURA_PLANS = {
 };
 
 window.AURA_ADDONS = [
-  { name: 'Usuário adicional', price: 'R$ 19/mês', desc: 'Para cada pessoa a mais com login no app, por mês.' },
+  { name: 'Usuário adicional', price: 'R$\u00a019/mês', desc: 'Para cada pessoa a mais com login no app, por mês.' },
   { name: 'Consultoria sob medida', price: 'Sob consulta', desc: 'Configuração, treinamento, automações e integrações personalizadas pro seu negócio.', cta: true },
 ];

@@ -88,8 +88,9 @@ for (const file of ['planos.html', 'index.html']) {
     assert.match(neg, /notas fiscais ilimitadas/);
     assert.match(neg, /até 3 usuários/);
     assert.match(neg, /crediário/i);
-    assert.match(exp, /usuários ilimitados/);
-    assert.match(exp, /crediário/i);
+    // 05/12/2026 (Léo): o Expansão não promete mais usuários ilimitados, multi-CNPJ, BI nem API
+    assert.match(exp, /mais de uma loja ou precisa de mais acessos/);
+    assert.ok(!/ilimitad|multi-CNPJ|BI|API|Customer Success/.test(exp), 'Expansão voltou a prometer o que o código não sustenta');
   });
 }
 
@@ -97,9 +98,20 @@ teste('llms.txt: frase aprovada, alternativas e data de revisão', () => {
   const t = read('llms.txt');
   assert.ok(t.includes('Essencial: R$ 74,17 por mês no plano anual (R$ 89 no mensal). Negócio: R$ 140,83 por mês no anual (R$ 169 no mensal). Expansão: R$ 224,17 por mês no anual (R$ 269 no mensal). O anual é cobrado mês a mês, sem fidelidade.'));
   assert.ok(/GestãoClick/.test(t) && /Phibo/.test(t));
-  assert.ok(t.includes('Revisado em 15/10/2026'));
+  // A data de revisão anda a cada passada no llms.txt (15/10, 09/11...): o teste
+  // confere que ela existe, no formato dd/mm/aaaa, e não uma data fixa.
+  assert.match(t, /Revisado em \d{2}\/\d{2}\/20\d{2}\./);
   // 15/10/2026 (Caio): a frase dos 10 meses volta, ao lado do "cobrado mês a mês".
   assert.ok(t.includes('No plano anual você paga 10 meses e usa 12 (2 meses grátis).'), 'falta a frase dos 2 meses grátis');
+});
+
+// 07/12/2026 (Caio): "R$" no fim de uma linha e o número na outra. No texto visível, sempre R$&nbsp;.
+teste('nenhuma página solta o "R$" do número no texto visível', () => {
+  const fora = /<!--[\s\S]*?-->|<script\b[\s\S]*?<\/script>|<style\b[\s\S]*?<\/style>|<head\b[\s\S]*?<\/head>|<[^>]*>/gi;
+  const dir = require('path').join(__dirname, '..', '..');
+  for (const f of require('fs').readdirSync(dir).filter((x) => x.endsWith('.html') && !x.startsWith('_'))) {
+    assert.doesNotMatch(read(f).replace(fora, '|'), /R\$[ \t\r\n]/, f);
+  }
 });
 
 teste('arquivos com fim de linha LF', () => {

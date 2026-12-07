@@ -16,3 +16,5 @@ src/
 *.pyc
 __pycache__/
 .github/
+# Fontes dos geradores (os números já vão escritos no HTML)
+data/

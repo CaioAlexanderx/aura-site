@@ -68,7 +68,7 @@
     matcon: { name: "Material de construção", desc: "Orçamento que vira venda, entrega e venda por m², kg e metro já ligados." },
     otica: { name: "Ótica", desc: "Receitas, laboratório e garantia de lente já ligados." },
     assistencia: { name: "Assistência técnica", desc: "Ordem de serviço e garantia já ligadas." },
-    studio: { name: "Personalizados (Aura Studio)", desc: "Orçamento com arte, produção e mockup 3D. Abre no Aura Studio." },
+    studio: { name: "Gráfica e personalizados", desc: "Orçamento com arte, produção e mockup 3D." },
     outro: { name: "Outro", desc: "" },
   };
   // Frentes que já têm OS (ou não usam): sem a pergunta extra.
@@ -256,11 +256,11 @@
           setField("cnae_descricao", state.cnae_descricao);
           if (resultCard) resultCard.hidden = false;
         } else if (r.status === 422) {
-          showError("cnpj", "Esse CNPJ consta como irregular na Receita. Dá pra continuar sem CNPJ pelo link abaixo — a gente resolve junto depois.");
+          showError("cnpj", "Esse CNPJ consta como irregular na Receita. Dá pra continuar sem CNPJ pelo link abaixo, e a gente resolve junto depois.");
         } else if (r.status === 404) {
           showError("cnpj", "CNPJ não encontrado na Receita. Confere os números ou continua sem CNPJ.");
         } else if (r.status === 429) {
-          showError("cnpj", "Muitas consultas agora. Espera uns minutos — ou continua sem CNPJ pelo link abaixo.");
+          showError("cnpj", "Muitas consultas agora. Espera uns minutos ou continua sem CNPJ pelo link abaixo.");
         } else {
           showError("cnpj", (r.data && r.data.error) || "CNPJ inválido. Confere os números?");
         }
@@ -516,16 +516,16 @@
           doRegister();
         } else if (r.status === 400 && r.data && (r.data.code === "SEGMENT_INVALID" || r.data.code === "EXTRAS_INVALID")) {
           showStep("ramo");
-          showError("ramo", "Não deu pra salvar o ramo escolhido. Marca de novo e continua — se repetir, chama a gente no WhatsApp.");
+          showError("ramo", "Não deu pra salvar o ramo escolhido. Marca de novo e continua. Se repetir, chama a gente no WhatsApp.");
         } else if (r.status === 409 && r.data && r.data.code === "STUDIO_PLAN_REQUIRED") {
           showStep("ramo");
-          showError("ramo", "Personalizados abre no Aura Studio, que precisa de outro plano. Escolha outro ramo pra começar agora ou chama a gente no WhatsApp que a gente monta junto.");
+          showError("ramo", "Esse ramo ainda não abre direto no cadastro. Escolha outro ramo pra começar agora, ou chame a gente no WhatsApp que a gente monta junto.");
         } else if (r.status === 409) {
           showError("register", "Esse e-mail já tem conta na Aura. É só entrar: app.getaura.com.br");
         } else if (r.status === 429) {
           showError("register", "Muitas tentativas seguidas. Espera uns minutos e tenta de novo.");
         } else {
-          showError("register", (r.data && r.data.error) || "Não rolou criar a conta agora. Tenta de novo — se persistir, chama no WhatsApp.");
+          showError("register", (r.data && r.data.error) || "Não rolou criar a conta agora. Tenta de novo. Se persistir, chama no WhatsApp.");
         }
       })
       .catch(function () {

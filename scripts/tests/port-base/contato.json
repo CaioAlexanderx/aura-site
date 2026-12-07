@@ -1,0 +1,68 @@
+{
+ "pagina": "contato.html",
+ "meta": {
+  "title": "Contato — Aura. Tecnologia para Negócios",
+  "description": "Fale com a equipe Aura. Solicite uma demonstração ou tire dúvidas pelo WhatsApp.",
+  "canonical": "https://www.getaura.com.br/contato",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Contato — Aura. Tecnologia para Negócios",
+  "og:description": "Fale com a equipe Aura. Solicite uma demonstração ou tire dúvidas pelo WhatsApp.",
+  "og:url": "https://www.getaura.com.br/contato",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/contato#webpage",
+     "url": "https://www.getaura.com.br/contato",
+     "name": "Contato — Aura. Tecnologia para Negócios",
+     "description": "Fale com a equipe Aura. Solicite uma demonstração ou tire dúvidas pelo WhatsApp.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/contato#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/contato#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Contato",
+       "item": "https://www.getaura.com.br/contato"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Fale com a gente Chama a gente no WhatsApp. Atendimento humano. Resposta no mesmo dia útil. Chamar no WhatsApp → ou Prefere que a gente te chame? Deixa seu WhatsApp Quero que me chamem → A gente nunca compartilha seus dados. WhatsApp (11) 95630-5269 Resposta no mesmo dia útil Empresa AURA LTDA CNPJ 66.088.450/0001-96 Já tem conta? Entre direto no app e gerencie seu negócio. →",
+ "hrefs": [
+  "https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura%20e%20quero%20falar%20com%20a%20equipe",
+  "https://wa.me/5511956305269",
+  "https://app.getaura.com.br"
+ ],
+ "alts": []
+}
