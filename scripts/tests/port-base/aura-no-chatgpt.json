@@ -1,0 +1,127 @@
+{
+ "pagina": "aura-no-chatgpt.html",
+ "meta": {
+  "title": "Sistema para loja conectado ao ChatGPT | Aura",
+  "description": "A Aura conecta com o ChatGPT: pergunte quanto vendeu, o que está acabando no estoque, quem está devendo e quais notas foram rejeitadas. Nos planos Essencial e Negócio.",
+  "canonical": "https://www.getaura.com.br/aura-no-chatgpt",
+  "og:type": "article",
+  "og:site_name": "Aura",
+  "og:title": "Pergunte ao ChatGPT sobre a sua loja",
+  "og:description": "A Aura conecta com o ChatGPT: pergunte quanto vendeu, o que está acabando no estoque, quem está devendo e quais notas foram rejeitadas. Nos planos Essencial e Negócio.",
+  "og:url": "https://www.getaura.com.br/aura-no-chatgpt",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/aura-no-chatgpt#webpage",
+     "url": "https://www.getaura.com.br/aura-no-chatgpt",
+     "name": "Sistema para loja conectado ao ChatGPT | Aura",
+     "description": "A Aura conecta com o ChatGPT: pergunte quanto vendeu, o que está acabando no estoque, quem está devendo e quais notas foram rejeitadas. Nos planos Essencial e Negócio.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/aura-no-chatgpt#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     },
+     "dateModified": "2026-12-07"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/aura-no-chatgpt#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Aura no ChatGPT",
+       "item": "https://www.getaura.com.br/aura-no-chatgpt"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/aura-no-chatgpt#faq",
+     "url": "https://www.getaura.com.br/aura-no-chatgpt",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "A Aura funciona com o ChatGPT?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. A Aura tem uma conexão própria com o ChatGPT, no padrão MCP. Você autoriza com o seu login e pergunta sobre vendas, estoque, clientes, financeiro e notas fiscais da sua loja."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Em quais planos a conexão está?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No Essencial, de R$ 89 por mês, e no Negócio, de R$ 169. No Essencial a parte de clientes é a básica, e o crediário é do Negócio. A conexão liga quando a loja assina, então ela fica desligada durante o teste grátis de 15 dias."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O ChatGPT pode mudar alguma coisa na minha loja?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. A conexão serve para consultar. Para mudar preço, estoque, venda ou nota, use a Aura."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Os dados dos meus clientes vão para o ChatGPT?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A resposta é montada com os dados da loja e passa pelo ChatGPT, que é um serviço da OpenAI. O nome do cliente pode aparecer. CPF, CNPJ, telefone e e-mail vão mascarados, e o endereço fica na Aura."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quem da minha equipe pode usar?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Quem tem login na Aura, cada um com o próprio acesso. Quem não tem permissão para o financeiro na Aura continua sem ver essa parte na conversa."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Preciso de uma conta no ChatGPT?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim, a sua conta no ChatGPT e a sua conta na Aura. A conexão não tem cobrança extra na Aura."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Aura no ChatGPT Pergunte ao ChatGPT sobre a sua loja A Aura tem conexão própria com o ChatGPT, feita no padrão MCP. Você autoriza com a sua conta, pergunta do seu jeito e a resposta vem dos dados da sua loja: vendas, estoque, clientes, financeiro e notas fiscais. Está nos planos Essencial e Negócio. Criar conta grátis Chamar no WhatsApp Atualizado em 07/12/2026. Perguntas do dia a dia Pergunte como falaria com alguém da equipe Vendas Quanto eu vendi nos últimos 7 dias, e em quais formas de pagamento? Estoque O que está para acabar no estoque e o que já zerou? Notas fiscais Alguma nota foi rejeitada este mês? Por qual motivo? Contas a receber Quanto tenho a receber esta semana e o que já está atrasado? Relatório Monte um relatório do mês passado com faturamento, despesas e resultado. Os textos são exemplos. A resposta traz os números da sua loja, os mesmos das telas da Aura. O que dá para consultar A loja inteira numa conversa Assunto O que vem na resposta Plano Vendas Faturamento, ticket médio, formas de pagamento, produtos que mais faturaram e a lista das vendas Essencial e Negócio Produtos e estoque O que mais vende, o que menos vende, o que acaba nos próximos 30 dias no ritmo atual e o que já zerou Essencial e Negócio Financeiro Faturamento, custo, lucro bruto, despesas, resultado e o que há a receber Essencial e Negócio Notas fiscais NFC-e e NF-e rejeitadas com o motivo, pendentes, canceladas e produtos sem NCM válido Essencial e Negócio Clientes Total no cadastro, clientes novos, última compra e quanto cada um já gastou. O ranking é do Negócio Essencial e Negócio Crediário Total em aberto, em atraso, o que vence nos próximos 30 dias e quem mais deve Negócio Os seus dados A conversa respeita o acesso de cada pessoa Só consulta O ChatGPT lê e responde. Preço, estoque, venda e nota continuam sendo alterados só dentro da Aura. O acesso de cada pessoa Cada um conecta com o próprio login. Quem não vê o financeiro ou o custo na Aura também não vê pela conversa. Dados dos clientes protegidos CPF, CNPJ, telefone e e-mail chegam mascarados. O endereço não é enviado. Você desconecta quando quiser Em Configurações, Plano e conta, Conexões com IA. O ChatGPT perde o acesso na hora. Como ligar Quatro passos, uma vez só Procure a Aura no ChatGPT Na área de apps e conectores do ChatGPT, escolha Aura e peça para conectar. Entre com a sua conta O login é feito na tela da Aura, e o ChatGPT não recebe a sua senha. Escolha a loja Uma loja ou, para quem tem mais de uma, todas somadas. Pergunte Escreva como falaria com alguém da equipe. Dá para pedir o período que quiser, até um ano por vez. Dúvidas sobre a conexão Perguntas sobre a Aura no ChatGPT A Aura funciona com o ChatGPT? Sim. A Aura tem uma conexão própria com o ChatGPT, no padrão MCP. Você autoriza com o seu login e pergunta sobre vendas, estoque, clientes, financeiro e notas fiscais da sua loja. Em quais planos a conexão está? No Essencial, de R$ 89 por mês, e no Negócio, de R$ 169. No Essencial a parte de clientes é a básica, e o crediário é do Negócio. A conexão liga quando a loja assina, então ela fica desligada durante o teste grátis de 15 dias. O ChatGPT pode mudar alguma coisa na minha loja? Não. A conexão serve para consultar. Para mudar preço, estoque, venda ou nota, use a Aura. Os dados dos meus clientes vão para o ChatGPT? A resposta é montada com os dados da loja e passa pelo ChatGPT, que é um serviço da OpenAI. O nome do cliente pode aparecer. CPF, CNPJ, telefone e e-mail vão mascarados, e o endereço fica na Aura. Quem da minha equipe pode usar? Quem tem login na Aura, cada um com o próprio acesso. Quem não tem permissão para o financeiro na Aura continua sem ver essa parte na conversa. Preciso de uma conta no ChatGPT? Sim, a sua conta no ChatGPT e a sua conta na Aura. A conexão não tem cobrança extra na Aura. Abra a conta e veja a sua loja na Aura São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp A conexão com o ChatGPT liga quando a loja assina o Essencial ou o Negócio.",
+ "hrefs": [
+  "/comecar?de=aura-no-chatgpt",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20a%20p%C3%A1gina%20do%20ChatGPT%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
+  "/comecar?de=aura-no-chatgpt",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20a%20p%C3%A1gina%20do%20ChatGPT%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20a%20p%C3%A1gina%20do%20ChatGPT%20no%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}

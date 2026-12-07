@@ -103,21 +103,23 @@ const REDESENHADAS = [
   'aura-vs-bling.html', 'aura-vs-kyte.html', 'aura-ou-gestaoclick.html', 'comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html',
   // 07/12/2026: os quatro guias (texto do Léo travado em texto-aprovado/)
   'quanto-custa-sistema-para-loja.html', 'como-emitir-nfce-mei.html', 'como-cobrar-fiado.html', 'erp-para-pequenas-empresas.html',
+  // 07/12/2026: página da conexão com o ChatGPT (texto do Léo travado em texto-aprovado/)
+  'aura-no-chatgpt.html',
 ];
-const GUIAS = ['quanto-custa-sistema-para-loja.html', 'como-emitir-nfce-mei.html', 'como-cobrar-fiado.html', 'erp-para-pequenas-empresas.html'];
+const GUIAS = ['quanto-custa-sistema-para-loja.html', 'como-emitir-nfce-mei.html', 'como-cobrar-fiado.html', 'erp-para-pequenas-empresas.html', 'aura-no-chatgpt.html'];
 
 // A família comparação: texto travado, sem tela do produto, e a Aura sem ponto fraco em destaque.
 const COMPARACAO = ['aura-vs-nex.html', 'aura-vs-bling.html', 'aura-vs-kyte.html', 'aura-ou-gestaoclick.html', 'comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html'];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 30);
-  assert.equal(new Set(REDESENHADAS).size, 30);
+  assert.equal(REDESENHADAS.length, 31);
+  assert.equal(new Set(REDESENHADAS).size, 31);
   for (const f of REDESENHADAS) assert.ok(COMPARACAO.includes(f) || GUIAS.includes(f) || f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f === 'aura-vs-nex.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
-teste('35 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
-  assert.equal(PAGINAS.length, 35, PAGINAS.join(', '));
+teste('36 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
+  assert.equal(PAGINAS.length, 36, PAGINAS.join(', '));
   for (const f of PAGINAS) assert.ok(fs.existsSync(P.caminhoBase(f)), 'sem base: ' + f);
   const bases = fs.readdirSync(P.BASE_DIR).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '.html')).sort();
   assert.deepEqual(bases, PAGINAS);

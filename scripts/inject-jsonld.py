@@ -69,6 +69,7 @@ FEATURES = [
     "Contas a pagar e a receber, conferência com o extrato e DRE para exportar",
     "Folha de pagamento, holerite e comissão",
     "Loja online com link para compartilhar",
+    "Conexão com o ChatGPT para consultar vendas, estoque, financeiro e notas (planos Essencial e Negócio)",
 ]
 
 
@@ -213,7 +214,8 @@ MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.htm
 GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja",
          "como-cobrar-fiado.html": "Como cobrar fiado",
          "como-emitir-nfce-mei.html": "Como emitir NFC-e sendo MEI",
-         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio"}
+         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio",
+         "aura-no-chatgpt.html": "Aura no ChatGPT"}
 
 
 def build_graph(fname, src):
