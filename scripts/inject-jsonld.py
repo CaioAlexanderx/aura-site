@@ -209,6 +209,8 @@ def extract_faq(src):
 FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html", "frente-de-caixa.html", "emissor-de-nfce.html")
 # migalha escrita pelo Leo, quando o comeco do titulo nao serve
 MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.html": "Emissor de NFC-e"}
+# guias no desenho novo (07/12/2026): a migalha e a do Leo
+GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja"}
 
 
 def build_graph(fname, src):
@@ -237,6 +239,7 @@ def build_graph(fname, src):
 
     if fname == "graficas-e-personalizados.html":
         name = "Gráfica e personalizados"
+    name = GUIAS.get(fname, name)
 
     # O indice e o guia da familia comparacao (07/12/2026)
     guia = fname == "melhores-sistemas-para-loja-de-roupas.html"
@@ -274,8 +277,8 @@ def build_graph(fname, src):
         "breadcrumb": {"@id": canonical + "#breadcrumb"},
         "primaryImageOfPage": {"@type": "ImageObject", "url": image},
     }
-    # comparacoes: a data da pagina e a da linha visivel "Precos conferidos em dd/mm/aaaa"
-    conf = re.search(r'data-texto="[a-z]+-1-conferido"[^>]*>[^<]*?(\d{2})/(\d{2})/(\d{4})', src)
+    # comparacoes e guias: a data da pagina e a da linha visivel, em dd/mm/aaaa
+    conf = re.search(r'data-texto="[a-z]+-1-(?:conferido|data)"[^>]*>[^<]*?(\d{2})/(\d{2})/(\d{4})', src)
     if conf:
         webpage["dateModified"] = "%s-%s-%s" % (conf.group(3), conf.group(2), conf.group(1))
     graph += [webpage, breadcrumb]

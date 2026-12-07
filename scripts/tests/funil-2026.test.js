@@ -174,6 +174,23 @@ for (const [pag, pref, blocos, fim, veio, onde] of DA_FAMILIA) {
   PREFIXO[pag] = pref + '-';
 }
 
+// Guias no desenho novo (07/12/2026). Modelo: /quanto-custa-sistema-para-loja. O topo tem só o botão principal.
+const GUIAS = [
+  ['quanto-custa-sistema-para-loja.html', 'custa', ['1-topo', '2-tabela', '3-muda', '4-perguntas', '5-plano', 'faq', '6-fecho'], '6', 'Li o guia de preços no site da Aura'],
+];
+for (const [pag, pref, blocos, fim, veio] of GUIAS) {
+  const base = 'Oi! ' + veio + ' e queria ';
+  PAGINAS[pag] = {
+    blocos: blocos.map((b) => pref + '-' + b),
+    comecar: '/comecar?de=' + pag.replace('.html', ''),
+    whatsapp: {
+      [pref + '-' + fim + '-whatsapp']: base + 'tirar uma dúvida antes de criar a conta.',
+      [pref + '-whatsapp']: base + 'falar com alguém da equipe.',
+    },
+  };
+  PREFIXO[pag] = pref + '-';
+}
+
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
 // o menu e o rodapé vêm do js/chrome.js (iguais em 31 páginas): ficam fora das regras de botão
