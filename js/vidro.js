@@ -87,6 +87,19 @@
     $$('.rv,.fio li').forEach(function (x) { x.classList.add('go'); });
   }
 
+  /* ---------- mapa da faixa de números: os estados acendem em sequência quando o mapa entra na tela ---------- */
+  var mapas = $$('.mapa');
+  if (mapas.length) {
+    var acende = function (m) { m.classList.add('acende'); };
+    if (parado() || leve() || !('IntersectionObserver' in window)) mapas.forEach(acende);
+    else {
+      var io5 = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting) { acende(e.target); io5.unobserve(e.target); } });
+      }, { rootMargin: '0px 0px -15% 0px' });
+      mapas.forEach(function (m) { io5.observe(m); });
+    }
+  }
+
   /* ---------- perguntas (página de segmento): a resposta nasce do ponto tocado e volta para ele ---------- */
   $$('.qs details').forEach(function (q) {
     var s = $('summary', q), r = $('.faq-r', q);

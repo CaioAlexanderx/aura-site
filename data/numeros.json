@@ -1,6 +1,7 @@
 {
-  "_leia": "Fonte unica dos numeros da Aura nas paginas (faixa da home e da /sobre, linha da loja de roupas, bloco do crediario, llms.txt). Mudou o mes? Edite so este arquivo e rode: python scripts/inject-numeros.py. Valores sempre arredondados para baixo. Regras (decisao do Caio, 06/12/2026): sempre com a data; 'pagamentos registrados pelas lojas na Aura', nunca 'recebidos pela Aura'; 'em aberto', nunca 'a receber'; sem contagem de lojas, clientes ou assinantes; sem serie por mes; sem travessao. O teste scripts/tests/numeros.test.js trava as palavras proibidas e a data velha (mais de 40 dias).",
+  "_leia": "Fonte unica dos numeros da Aura nas paginas (faixa da home e da /sobre, linha da loja de roupas, bloco do crediario, llms.txt). Mudou o mes? Edite so este arquivo e rode: python scripts/inject-numeros.py. Valores sempre arredondados para baixo. O mapa acende as UFs da lista 'estados' (siglas); o numero dos estados na faixa (primeiro item) tem de bater com o tamanho da lista, o teste confere. Regras (decisao do Caio, 06/12/2026): sempre com a data; 'pagamentos registrados pelas lojas na Aura', nunca 'recebidos pela Aura'; nao citar valor em aberto nem 'a receber'; sem contagem de lojas, clientes ou assinantes; sem serie por mes; sem travessao. O teste scripts/tests/numeros.test.js trava as palavras proibidas e a data velha (mais de 40 dias).",
   "referencia": "2026-12-06",
+  "estados": ["AC", "AM", "AP", "BA", "CE", "ES", "MA", "MG", "MS", "MT", "PA", "PE", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SP", "TO"],
   "faixa": {
     "titulo": "A Aura em números",
     "nota": "Posição de {data}, a partir dos registros das lojas na Aura. Atualizado todo mês.",
@@ -8,7 +9,7 @@
       { "id": "estados", "antes": "Presença em", "numero": "21", "depois": "estados", "legenda": "Lojas cadastradas nas cinco regiões do país." },
       { "id": "vendas", "antes": "", "numero": "R$ 1,7 milhão", "depois": "", "legenda": "em vendas registradas no Caixa desde abril." },
       { "id": "pecas", "antes": "Mais de", "numero": "140 mil", "depois": "", "legenda": "peças controladas no estoque." },
-      { "id": "crediario", "antes": "Mais de", "numero": "R$ 670 mil", "depois": "", "legenda": "em pagamentos de crediário registrados pelas lojas na Aura, e cerca de R$ 950 mil em aberto." }
+      { "id": "crediario", "antes": "Mais de", "numero": "R$ 670 mil", "depois": "", "legenda": "em pagamentos de crediário registrados pelas lojas na Aura." }
     ]
   },
   "crediario": {
@@ -16,7 +17,6 @@
     "nota": "Posição de {data}, a partir dos registros das lojas.",
     "itens": [
       { "antes": "Mais de", "numero": "R$ 670 mil", "legenda": "em pagamentos de crediário registrados pelas lojas na Aura." },
-      { "antes": "Cerca de", "numero": "R$ 950 mil", "legenda": "em carnês e fiados em aberto." },
       { "antes": "Mais de", "numero": "R$ 350 mil", "legenda": "em vendas no crediário feitas pelo Caixa." }
     ]
   },

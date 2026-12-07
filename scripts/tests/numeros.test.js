@@ -5,7 +5,7 @@
 //   - os numeros das paginas e do llms.txt sao os de data/numeros.json (o script
 //     scripts/inject-numeros.py nao mudaria nada);
 //   - a data de referencia tem no maximo 40 dias (o PR mensal do Leo atualiza o JSON);
-//   - as faixas nao tem as palavras proibidas pelo Caio ("recebidos pela Aura",
+//   - as faixas nao tem as palavras proibidas pelo Caio ("recebidos pela Aura", "em aberto",
 //     "recuperamos", "ajudamos a receber", "a receber"), nem travessao, nem contagem
 //     de lojas, clientes ou assinantes;
 //   - todo bloco leva a data "Posicao de dd/mm/aaaa" igual a do JSON.
@@ -63,7 +63,7 @@ for (const nome of NOMES) {
   teste('numeros ' + nome + ': com a data de referencia, sem as palavras proibidas', () => {
     const txt = semTags(bloco(nome));
     assert.ok(txt.includes(dataBr(dados.referencia)), 'sem a data ' + dataBr(dados.referencia));
-    for (const proibido of [/recebidos? pela Aura/i, /recuper/i, /ajud\w+ a receber/i, /a receber/i, /—|–/, /\d+\s+(lojas|clientes|assinantes)/i, /\d+\s+(lojistas|empresas)/i]) {
+    for (const proibido of [/recebidos? pela Aura/i, /recuper/i, /ajud\w+ a receber/i, /a receber/i, /em aberto/i, /aberto/i, /—|–/, /\d+\s+(lojas|clientes|assinantes)/i, /\d+\s+(lojistas|empresas)/i]) {
       assert.ok(!proibido.test(txt), nome + ' tem ' + proibido + ': ' + txt);
     }
   });
@@ -71,7 +71,7 @@ for (const nome of NOMES) {
 
 teste('numeros: o JSON inteiro sem as palavras proibidas', () => {
   const tudo = JSON.stringify({ ...dados, _leia: undefined });
-  for (const proibido of [/recebidos? pela Aura/i, /recuper/i, /ajud\w+ a receber/i, /a receber/i, /—|–/]) {
+  for (const proibido of [/recebidos? pela Aura/i, /recuper/i, /ajud\w+ a receber/i, /a receber/i, /em aberto/i, /aberto/i, /—|–/]) {
     assert.ok(!proibido.test(tudo), 'data/numeros.json tem ' + proibido);
   }
 });
@@ -85,6 +85,31 @@ teste('numeros: a faixa tem quatro itens, o dos estados primeiro e em destaque',
     assert.equal((html.match(/class="num rv"/g) || []).length, 3, nome + ': tres numeros comuns');
     assert.equal((html.match(/class="num num-dest rv"/g) || []).length, 1, nome + ': um destaque');
     assert.ok(html.indexOf('num-dest') < html.indexOf('class="num rv"'), nome + ': o destaque abre a faixa');
+  }
+});
+
+teste('numeros: o mapa acende exatamente as UFs de "estados", e o numero dos estados bate com a lista', () => {
+  const UFS = ['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
+  const acesas = dados.estados;
+  assert.equal(new Set(acesas).size, acesas.length, 'UF repetida em estados');
+  for (const u of acesas) assert.ok(UFS.includes(u), 'UF desconhecida: ' + u);
+  const numero = dados.faixa.itens[0];
+  assert.equal(numero.id, 'estados');
+  assert.equal(String(acesas.length), numero.numero, 'a faixa diz ' + numero.numero + ' estados, mas "estados" tem ' + acesas.length + ' UFs');
+  for (const nome of ['home', 'sobre']) {
+    const html = bloco(nome);
+    const on = [...html.match(/<g class="on">([\s\S]*?)<\/g>/)[1].matchAll(/href="#uf-([a-z]{2})"/g)].map((m) => m[1].toUpperCase()).sort();
+    const off = [...html.match(/<g class="off">([\s\S]*?)<\/g>/)[1].matchAll(/href="#uf-([a-z]{2})"/g)].map((m) => m[1].toUpperCase()).sort();
+    assert.deepEqual(on, [...acesas].sort(), nome + ': UFs acesas diferentes do JSON');
+    assert.deepEqual([...on, ...off].sort(), [...UFS].sort(), nome + ': o mapa tem de ter as 27 UFs');
+    const svg = html.match(/<figure class="mapa">[\s\S]*?<\/figure>/)[0];
+    assert.ok(svg.length < 30 * 1024, nome + ': o mapa passa de 30 KB (' + svg.length + ' bytes)');
+    assert.match(svg, /role="img" aria-label="Mapa do Brasil com 21 estados em destaque/);
+    const lista = semTags(svg.match(/<p class="so-leitor"[^>]*>([\s\S]*?)<\/p>/)[1]);
+    assert.match(lista, /^Estados com lojas cadastradas: /);
+    assert.equal(lista.replace(/^Estados com lojas cadastradas: /, '').replace(/\.$/, '').split(/, | e /).length, acesas.length, nome + ': a lista em texto tem de ter um nome por UF acesa');
+    assert.ok(!/<(title|text)|\d+\s*(lojas|clientes)/i.test(svg), nome + ': sem número nem rótulo por estado no mapa');
+    assert.ok(!/hover|onmouse|tabindex/i.test(svg), nome + ': sem hover com número');
   }
 });
 

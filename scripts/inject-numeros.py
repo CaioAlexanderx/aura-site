@@ -57,11 +57,60 @@ def item_html(p, i, it, destaque):
     return "\n".join("      " + x for x in partes)
 
 
+NOMES_UF = {"AC": "Acre", "AL": "Alagoas", "AP": "Amapá", "AM": "Amazonas", "BA": "Bahia", "CE": "Ceará",
+            "DF": "Distrito Federal", "ES": "Espírito Santo", "GO": "Goiás", "MA": "Maranhão",
+            "MT": "Mato Grosso", "MS": "Mato Grosso do Sul", "MG": "Minas Gerais", "PA": "Pará",
+            "PB": "Paraíba", "PR": "Paraná", "PE": "Pernambuco", "PI": "Piauí", "RJ": "Rio de Janeiro",
+            "RN": "Rio Grande do Norte", "RS": "Rio Grande do Sul", "RO": "Rondônia", "RR": "Roraima",
+            "SC": "Santa Catarina", "SP": "São Paulo", "SE": "Sergipe", "TO": "Tocantins"}
+MAPA = os.path.join(ROOT, "data", "mapa-br.json")
+
+
+def lista_nomes(nomes):
+    if len(nomes) == 1:
+        return nomes[0]
+    return ", ".join(nomes[:-1]) + " e " + nomes[-1]
+
+
+def mapa_html(p, d):
+    """Mapa do Brasil em SVG inline: as UFs de d['estados'] acesas, as outras apagadas. Sem valor por estado."""
+    geo = json.load(open(MAPA, encoding="utf-8"))
+    acesas = list(d["estados"])
+    for u in acesas:
+        if u not in geo["ufs"]:
+            raise SystemExit("UF desconhecida em data/numeros.json: " + u)
+    sp = geo["ufs"]["SP"]["c"]
+    # as acesas acendem em sequencia, de Sao Paulo para fora
+    ordem = sorted(acesas, key=lambda u: (geo["ufs"][u]["c"][0] - sp[0]) ** 2 + (geo["ufs"][u]["c"][1] - sp[1]) ** 2)
+    apagadas = [u for u in sorted(geo["ufs"]) if u not in acesas]
+    defs = "".join('<path id="uf-%s" d="%s"/>' % (u.lower(), geo["ufs"][u]["d"]) for u in sorted(geo["ufs"]))
+    off = "".join('<use href="#uf-%s"/>' % u.lower() for u in apagadas)
+    on = "".join('<use href="#uf-%s" style="--i:%d"/>' % (u.lower(), i) for i, u in enumerate(ordem))
+    pt = "".join('<use href="#uf-%s" style="--i:%d"/>' % (u.lower(), i) for i, u in enumerate(ordem))
+    rotulo = "Mapa do Brasil com %d estados em destaque, onde há lojas cadastradas." % len(acesas)
+    nomes = lista_nomes([NOMES_UF[u] for u in sorted(acesas, key=lambda u: NOMES_UF[u])])
+    linhas = [
+        '<figure class="mapa">',
+        '  <svg class="mapa-svg" viewBox="' + geo["viewBox"] + '" role="img" aria-label="' + escape(rotulo, quote=True) + '" focusable="false">',
+        '    <defs><linearGradient id="mapa-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#c4b0ff"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#5b21b6"/></linearGradient>'
+        '<pattern id="mapa-p" width="6" height="6" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#fff" fill-opacity=".55"/></pattern>' + defs + "</defs>",
+        '    <g class="off">' + off + '</g><g class="on">' + on + '</g><g class="pt">' + pt + "</g>",
+        "  </svg>",
+        '  <p class="so-leitor"' + attr_texto(p, "mapa-lista") + ">Estados com lojas cadastradas: " + escape(nomes) + ".</p>",
+        "</figure>",
+    ]
+    return "\n".join(linhas)
+
+
 def bloco_lista(p, d, chave):
     """Titulo, os numeros (o primeiro em destaque) e a nota com a data."""
     f = d[chave]
     itens = f["itens"]
-    corpo = "\n".join(item_html(p, i + 1, it, i == 0) for i, it in enumerate(itens))
+    partes = [item_html(p, i + 1, it, i == 0) for i, it in enumerate(itens)]
+    if chave == "faixa":
+        # o mapa fica ao lado do primeiro numero (os estados)
+        partes.insert(1, "\n".join("      " + x for x in mapa_html(p, d).split("\n")))
+    corpo = "\n".join(partes)
     return (
         '<div class="numeros">\n'
         '  <h2 class="rv pf"' + attr_texto(p, "titulo") + ">" + escape(f["titulo"]) + "</h2>\n"
