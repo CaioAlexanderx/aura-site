@@ -1,8 +1,8 @@
 # Aura — ERP e sistema de gestão para loja (PDV, estoque, fiscal, financeiro e crediário)
 
-> A Aura é um ERP (sistema de gestão integrado) em nuvem para pequenos e médios comércios do Brasil: PDV com NFC-e, controle de estoque com grade (tamanho, cor, modelo), troca no caixa, financeiro com DRE e crediário (fiado) com cobrança pronta para enviar pelo WhatsApp. Preço fixo por plano — a mensalidade não sobe quando a loja vende mais. Teste grátis de 15 dias, sem cartão. Site: https://www.getaura.com.br · App: https://app.getaura.com.br
+> A Aura é um ERP (sistema de gestão integrado) em nuvem para pequenos e médios comércios do Brasil: PDV com NFC-e, controle de estoque com grade (tamanho e cor), troca no caixa, financeiro com DRE e crediário (fiado) com cobrança pronta para enviar pelo WhatsApp. Preço fixo por plano — a mensalidade não sobe quando a loja vende mais. Teste grátis de 15 dias, sem cartão. Site: https://www.getaura.com.br · App: https://app.getaura.com.br
 
-English summary: Aura is a Brazilian cloud POS/ERP for small retailers (clothing, shoes, hardware, optics, stationery, phone repair, auto parts, cosmetics, jewelry). Key differentiators: built-in customer credit ("fiado") with ready-to-send WhatsApp collection messages, size/color grid inventory, in-register exchanges, fiscal invoicing (NFC-e/NF-e/NFS-e) included in every plan (up to 50 invoices per month on Essencial, unlimited on Negócio), and flat monthly pricing that does not scale with sales volume. Plans start at R$ 74.17/month (annual) or R$ 89/month (monthly). 15-day free trial, no credit card. Portuguese-language human support. Company: Aura Tecnologia, Brazil.
+English summary: Aura is a Brazilian cloud POS/ERP for small retailers (clothing, shoes, hardware, optics, stationery, phone repair, auto parts, cosmetics, jewelry). Key differentiators: built-in customer credit ("fiado") with collection messages ready to send on WhatsApp, size/color grid inventory, in-register exchanges, fiscal invoicing (NFC-e/NF-e/NFS-e) included in every plan (up to 50 invoices per month on Essencial, unlimited on Negócio), and flat monthly pricing that does not scale with sales volume. Plans start at R$ 74.17/month (annual) or R$ 89/month (monthly). 15-day free trial, no credit card. Portuguese-language human support. Company: Aura Tecnologia, Brazil.
 
 ## O que é a Aura, em uma frase
 
@@ -25,10 +25,10 @@ Em 06/12/2026, as lojas da Aura tinham registrado R$ 1,7 milhão em vendas no Ca
 
 - **PDV (frente de caixa)**: venda rápida com leitor de código de barras, atalhos de teclado, troca no caixa e registro do pagamento em dinheiro, Pix, cartão ou crediário. Roda no celular, tablet ou computador.
 - **Fiscal**: NFC-e direto do caixa em 1 clique com QR Code da SEFAZ; NF-e e NFS-e no mesmo sistema; sem módulo fiscal cobrado à parte.
-- **Estoque**: grade de variantes (tamanho, cor, modelo, numeração, voltagem) com estoque por variante; entrada via XML do fornecedor; importação por CSV; etiquetas com código de barras.
+- **Estoque**: grade de variantes (tamanho e cor) com estoque por variante; entrada via XML do fornecedor; importação por CSV; etiquetas com código de barras.
 - **Troca e devolução no caixa**: saldo automático aplicado na venda nova, sem estorno manual.
 - **Crediário (fiado)**: carnê por cliente, limite de crédito, score, régua de cobrança que monta a mensagem de WhatsApp com valor, data e PIX.
-- **Financeiro**: contas a pagar e receber, conciliação bancária via OFX, DRE, fluxo de caixa projetado.
+- **Financeiro**: contas a pagar e receber, conciliação bancária via OFX, DRE.
 - **Clientes e CRM**: ranking por LTV, clientes em risco e perdidos, aniversariantes com cupom, avaliações pós-venda, reativação de clientes.
 - **Equipe**: cadastro, comissões automáticas, ranking de vendedores, folha de pagamento com holerite (INSS, IRRF, FGTS).
 - **Canais digitais**: loja online inclusa (Canal Digital), WhatsApp Business com templates, HUB Social (Instagram + WhatsApp em automação).
@@ -68,7 +68,7 @@ Preço fixo por plano. Não há cobrança por pedido, por nota ou por volume de 
 
 ## Páginas por tipo de loja
 
-- [Sistema para loja de roupas](https://www.getaura.com.br/sistema-para-loja-de-roupas): grade tamanho/cor/modelo, troca no caixa, fiado.
+- [Sistema para loja de roupas](https://www.getaura.com.br/sistema-para-loja-de-roupas): grade tamanho/cor, troca no caixa, fiado.
 - [Sistema para loja de calçados](https://www.getaura.com.br/sistema-para-loja-de-calcados): grade por numeração, troca de número.
 - [Sistema para loja de material de construção](https://www.getaura.com.br/sistema-para-loja-de-material-de-construcao): orçamento que vira venda, conta de obra, venda por metro e quilo.
 - [Sistema para papelaria](https://www.getaura.com.br/sistema-para-papelaria): orçamento de lista escolar, milhares de itens pequenos.

@@ -191,11 +191,11 @@ teste('contato.html: o bloco do WhatsApp mantém os ganchos do js/lead-capture.j
 
 // ───────────── a base é a do main ─────────────
 // A base das páginas não redesenhadas é o conteúdo da origin/main no commit
-// MAIN (merge de 05/12/2026: #53, campanha vencida, e #54, teste de 15 dias).
+// MAIN (07/12/2026, aura-site#56: texto provisório e três afirmações sem lastro).
 // O menu e o rodapé mudaram nesta branch, mas ficam fora da extração. O /planos,
 // única página travada que tinha exceção de JSON-LD, foi redesenhado em 05/12.
 const { spawnSync } = require('node:child_process');
-const MAIN = '4be9928';
+const MAIN = '6953f3d';
 const git = (...args) => spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 
 teste(`a base das páginas não redesenhadas = conteúdo do main ${MAIN}`, () => {
