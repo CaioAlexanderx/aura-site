@@ -83,7 +83,7 @@ const REDESENHADAS = [
   'planos.html',
   // 06/12/2026: /comecar, só o visual (campos, passos e js/comecar.js iguais); ganhou o nome "Aura." e a bolha do WhatsApp
   'comecar.html',
-  // 06/12/2026: /sobre, só o visual (texto de hoje; o Léo reescreve depois); ganhou o nome "Aura." e a bolha do WhatsApp
+  // 06/12/2026: /sobre, visual novo e texto novo do Léo (travado em scripts/tests/texto-aprovado/sobre.json, não na base do main)
   'sobre.html',
 ];
 
@@ -140,13 +140,25 @@ teste('comecar.html: só o nome "Aura", a bolha do WhatsApp e as exceções decl
   assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
 });
 
-// /sobre (06/12/2026): só o visual. O texto, os links, o título e o JSON-LD são os do main;
-// o topo ganhou o nome "Aura." ao lado do orbe e a página, a bolha do WhatsApp.
-teste('sobre.html: só o nome "Aura" e a bolha do WhatsApp diferem da base do main', () => {
-  const r = P.comparar(P.lerBase('sobre.html'), P.extrairArquivo('sobre.html'));
-  const problemas = r.problemas.filter((p) => !/entrou "Aura"/.test(p) && !/^href\[\d+\]: era undefined, está "https:\/\/wa\.me\/5511956305269\?text=Oi!%20Vim%20pela%20p%C3%A1gina%20sobre%20a%20Aura/.test(p));
-  assert.deepEqual(problemas, []);
-  assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
+// /sobre (06/12/2026): o visual é novo e o texto foi reescrito pelo Léo (texto final, conferido contra os
+// fatos do produto). A base do main não vale mais para ela; vale o texto aprovado em
+// scripts/tests/texto-aprovado/sobre.json (título, descrição, JSON-LD, texto, links e alts). Mudar uma
+// frase da /sobre exige regravar o arquivo e é decisão de conteúdo, do Léo. Para regravar, na raiz do site:
+//   node -e "const P=require('./scripts/port-texto.js');require('fs').writeFileSync('scripts/tests/texto-aprovado/sobre.json',JSON.stringify(P.paraBase('sobre.html',P.extrairArquivo('sobre.html')),null,1)+String.fromCharCode(10))"
+// A lista de exceções é vazia: o nome "Aura" do topo e a bolha do WhatsApp já estão no texto aprovado.
+teste('sobre.html: texto, links, título, descrição e JSON-LD iguais ao texto aprovado', () => {
+  const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/sobre.json'), 'utf8'));
+  const r = P.comparar(aprovado, P.extrairArquivo('sobre.html'));
+  assert.deepEqual(r.problemas, []);
+  assert.equal(r.palavras, 0);
+});
+
+teste('sobre.html: nada da história antiga (três produtos, Studio, Dojô, verticais, multas) no texto, na meta ou no JSON-LD', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'sobre.html'), 'utf8');
+  const sem = html.replace(/<!-- chrome:(nav|footer):start[\s\S]*?<!-- chrome:\1:end -->/g, '');
+  for (const proibido of [/três produtos/i, /Studio/, /Dojô|dojo|karatê|sensei/i, /vertical|verticais/i, /multa/i, /mora no detalhe/i, /feio, lento e genérico/i]) {
+    assert.ok(!proibido.test(sem), 'a /sobre ainda tem ' + proibido);
+  }
 });
 
 // ───────────── a base é a do main ─────────────

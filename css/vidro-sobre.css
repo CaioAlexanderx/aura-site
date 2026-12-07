@@ -8,11 +8,15 @@
 /* ---------- 1 · TOPO: título maior que o de segmento (é página de marca, sem botão) ---------- */
 .pg-sobre .site h1{max-width:13em;font-size:clamp(40px,min(7.4cqw,11.5vh),112px);line-height:.98}
 .pg-sobre .frase{max-width:46ch;font-size:clamp(17px,1.6cqw,21px)}
+/* "de quem tem loja." na linha de baixo: a quebra é do CSS, o texto do título é uma frase só */
+.pg-sobre .site h1 em{display:block}
 
 /* ---------- 2 · MANIFESTO ---------- */
 .manif{grid-column:7 / -1;display:flex;flex-direction:column;gap:clamp(22px,2.6vw,34px)}
 .manif p{margin:0;max-width:30em;font:400 clamp(24px,2.7vw,36px)/1.28 var(--serif);letter-spacing:-.012em;color:var(--ink);text-wrap:pretty}
 .manif p em{font-style:italic;color:var(--acc2)}
+/* a frase de apoio de cada crença: sans, menor, logo abaixo da crença */
+.manif .ap{display:block;margin-top:14px;max-width:46ch;font:400 clamp(16px,1.3vw,18px)/1.6 var(--sans);letter-spacing:0;color:var(--ink2)}
 .manif p:last-child{margin-top:clamp(6px,1.4vw,18px);padding-top:clamp(18px,2.4vw,30px);border-top:1px solid var(--rule)}
 .pg-sobre .cap h2{font-size:clamp(34px,4.4vw,60px);line-height:1.02}
 
@@ -29,7 +33,7 @@
 .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
 .num{border-top:1px solid var(--rule);padding-top:18px}
 .num .n{font-size:clamp(40px,5.2vw,76px);font-weight:800;letter-spacing:-.06em;line-height:1;color:var(--ink);white-space:nowrap}
-.num .l{margin-top:12px;font:500 12px/1.45 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
+.num .l{margin-top:12px;max-width:24ch;font:500 12px/1.45 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--ink3)}
 
 /* ---------- 5 · FECHO ---------- */
 .pg-sobre .fecho h2{font-size:clamp(44px,7vw,96px);line-height:.98}
