@@ -17,6 +17,14 @@ const arquivo = glyph[0].match(/url\("\/([^"]+)"\)/);
 assert.ok(arquivo, 'o logo do cabecalho precisa ser a imagem da marca');
 assert.ok(fs.existsSync(path.join(ROOT, arquivo[1])), 'arquivo do logo nao existe: ' + arquivo[1]);
 assert.ok(!/\.site-footer[^{}]*img[^{}]*\{[^}]*display:\s*none/.test(css), 'o logo do rodape esta escondido');
-assert.ok(read('js/chrome.js').includes('<img src="/Icon.png" alt="Aura"'), 'rodape sem a imagem do logo');
-assert.ok(fs.existsSync(path.join(ROOT, 'Icon.png')) || fs.existsSync(path.join(ROOT, 'assets/Icon.png')), 'Icon.png sumiu');
+const MARCA = 'assets/brand/logo-aura.svg';
+assert.equal(arquivo[1], MARCA, 'o cabecalho usa a marca dos aneis');
+assert.ok(read('js/chrome.js').includes('<img src="/' + MARCA + '" alt="Aura"'), 'rodape sem a imagem do logo');
+for (const f of fs.readdirSync(ROOT).filter((n) => n.endsWith('.html'))) {
+  const rodape = read(f).match(/<footer[^>]*class="site-footer[\s\S]*?<\/footer>/);
+  if (rodape && /<img[^>]*alt="Aura"/.test(rodape[0])) {
+    assert.ok(rodape[0].includes('src="/' + MARCA + '"'), f + ': rodape com logo antigo (rode scripts/inject-chrome.py)');
+  }
+}
+assert.equal((read(MARCA).match(/stroke-dasharray/g) || []).length, 4, 'a marca tem 4 aneis, como no topo das paginas');
 console.log('ok   - logo no cabecalho e no rodape');

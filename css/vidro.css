@@ -82,7 +82,7 @@ h2 em{font-style:normal;color:var(--acc2)}
   -webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%);transition:color .4s}
 .site-nav[data-eff="light"]{background:rgba(250,249,255,.92)}
 .site-nav .brand{display:flex;align-items:center;gap:9px;min-height:44px;font-family:var(--serif);font-size:23px;letter-spacing:-.4px;color:var(--ink)}
-.site-nav .brand .glyph{flex:none;display:block;width:28px;height:28px;border-radius:50%;background:url("/assets/brand/logo-aura-84.png") center/cover no-repeat}
+.site-nav .brand .glyph{flex:none;display:block;width:28px;height:28px;border-radius:50%;background:url("/assets/brand/logo-aura.svg") center/cover no-repeat}
 .site-nav .brand-name::after{content:".";color:var(--acc2)}
 .site-nav .nav-links{flex:1;display:flex;align-items:center;gap:2px;min-width:0;color:var(--ink2)}
 .site-nav .nav-links>a:first-child{margin-left:auto}
