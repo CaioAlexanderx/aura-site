@@ -97,12 +97,14 @@ const REDESENHADAS = [
   'segmentos.html',
   // 07/12/2026: /frente-de-caixa e /emissor-de-nfce, no molde aprovado (texto do Léo travado em texto-aprovado/)
   'frente-de-caixa.html', 'emissor-de-nfce.html',
+  // 07/12/2026: /aura-vs-nex, modelo das comparações (texto do Léo travado em texto-aprovado/)
+  'aura-vs-nex.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 20);
-  assert.equal(new Set(REDESENHADAS).size, 20);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 21);
+  assert.equal(new Set(REDESENHADAS).size, 21);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f === 'aura-vs-nex.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -295,7 +297,7 @@ teste('segmentos.html: cada cartão repete o texto do mesmo cartão na home, e t
 
 // /frente-de-caixa e /emissor-de-nfce (07/12/2026): texto do Léo. Sem apoio contábil, DAS-MEI,
 // guias fiscais nem categorização automática (a Aura não vende isso).
-for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html']) {
+for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html', 'aura-vs-nex.html']) {
   teste(`${pag}: texto, links, título, descrição e JSON-LD iguais ao texto aprovado`, () => {
     const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/' + pag.replace('.html', '.json')), 'utf8'));
     const r = P.comparar(aprovado, P.extrairArquivo(pag));
@@ -321,8 +323,8 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<div class="hud-p"/g) || []).length                     // home: tela de comando
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
-    // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro, nem o índice de ramos
-    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html' && f !== 'contato.html' && f !== 'segmentos.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
+    // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro, nem o índice de ramos; as comparações também não
+    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html' && f !== 'contato.html' && f !== 'segmentos.html' && !f.startsWith('aura-vs-')) assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });

@@ -129,6 +129,23 @@ for (const [pag, pref, nome, duvida] of FUNCAO_DOIS_PLANOS) {
   PREFIXO[pag] = pref + '-';
 }
 
+// Comparações no desenho novo (07/12/2026). Modelo: /aura-vs-nex.
+const COMPARACOES = [['aura-vs-nex.html', 'nex', 'a Aura com o Nex']];
+for (const [pag, pref, quem] of COMPARACOES) {
+  const base = 'Oi! Vim pela página que compara ' + quem + ' e queria ';
+  PAGINAS[pag] = {
+    blocos: ['1-topo', '2-tabela', '3-escolha', '4-plano', 'faq', '5-fecho'].map((b) => pref + '-' + b),
+    comecar: '/comecar?de=' + pag.replace('.html', ''),
+    whatsapp: {
+      [pref + '-1-whatsapp']: base + 'tirar uma dúvida.',
+      [pref + '-fonte-aviso-link']: 'Oi! Achei uma informação desatualizada na página que compara ' + quem + '.',
+      [pref + '-5-whatsapp']: base + 'falar com alguém antes de criar a conta.',
+      [pref + '-whatsapp']: base + 'falar com alguém da equipe.',
+    },
+  };
+  PREFIXO[pag] = pref + '-';
+}
+
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
 // o menu e o rodapé vêm do js/chrome.js (iguais em 31 páginas): ficam fora das regras de botão

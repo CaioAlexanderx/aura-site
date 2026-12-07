@@ -269,6 +269,10 @@ def build_graph(fname, src):
         "breadcrumb": {"@id": canonical + "#breadcrumb"},
         "primaryImageOfPage": {"@type": "ImageObject", "url": image},
     }
+    # comparacoes: a data da pagina e a da linha visivel "Precos conferidos em dd/mm/aaaa"
+    conf = re.search(r'data-texto="[a-z]+-1-conferido"[^>]*>[^<]*?(\d{2})/(\d{2})/(\d{4})', src)
+    if conf:
+        webpage["dateModified"] = "%s-%s-%s" % (conf.group(3), conf.group(2), conf.group(1))
     graph += [webpage, breadcrumb]
 
     faq = extract_faq(src)
