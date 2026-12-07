@@ -85,12 +85,14 @@ const REDESENHADAS = [
   'comecar.html',
   // 06/12/2026: /sobre, visual novo e texto novo do Léo (travado em scripts/tests/texto-aprovado/sobre.json, não na base do main)
   'sobre.html',
+  // 06/12/2026: /contato, só o visual (texto de hoje; o Léo reescreve depois); ganhou o nome "Aura."; o js/lead-capture.js e o bloco [data-wa-lead] são os de antes
+  'contato.html',
 ];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 13);
-  assert.equal(new Set(REDESENHADAS).size, 13);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 14);
+  assert.equal(new Set(REDESENHADAS).size, 14);
+  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -161,6 +163,22 @@ teste('sobre.html: nada da história antiga (três produtos, Studio, Dojô, vert
   }
 });
 
+// /contato (06/12/2026): só o visual, com o texto do main. O topo ganhou o nome "Aura." ao lado do
+// orbe; a página não tem bolha do WhatsApp (o botão da página já é o do WhatsApp).
+teste('contato.html: só o nome "Aura" difere da base do main', () => {
+  const r = P.comparar(P.lerBase('contato.html'), P.extrairArquivo('contato.html'));
+  assert.deepEqual(r.problemas.filter((p) => !/entrou "Aura"/.test(p)), []);
+  assert.ok(r.palavras <= 1, 'palavras diferentes: ' + r.palavras);
+});
+
+teste('contato.html: o bloco do WhatsApp mantém os ganchos do js/lead-capture.js', () => {
+  const html = fs.readFileSync(path.join(ROOT, 'contato.html'), 'utf8');
+  for (const gancho of ['data-wa-lead', 'data-turnstile-sitekey=""', 'data-wa-callback', 'type="tel"', 'type="submit"', 'data-wa-error', 'data-wa-hp', 'data-wa-success', '/js/phone-br.js', '/js/lead-capture.js']) {
+    assert.ok(html.includes(gancho), 'falta ' + gancho);
+  }
+  assert.match(html, /<form[^>]*data-wa-callback[^>]*hidden/, 'o formulário tem de nascer hidden (sem JS sobra o botão wa.me)');
+});
+
 // ───────────── a base é a do main ─────────────
 // A base das páginas não redesenhadas é o conteúdo da origin/main no commit
 // MAIN (merge de 05/12/2026: #53, campanha vencida, e #54, teste de 15 dias).
@@ -200,7 +218,7 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
     // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro
-    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
+    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html' && f !== 'contato.html') assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });

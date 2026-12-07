@@ -16,62 +16,16 @@
 
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
-<link rel="stylesheet" href="/css/tokens.css?v=2">
-<link rel="stylesheet" href="/css/site.css?v=2">
-<style>
-  /* O bloco [data-wa-lead] usa o CSS de css/site.css; aqui só o layout da página. */
-  .contato-hero { padding-top: 140px; padding-bottom: 120px; }
-  .contato-head { max-width: 720px; margin: 0 auto; text-align: center; }
-  .contato-head h1 em { font-style: italic; color: #a78bfa; }
-  .contato-head .lead { margin: 0 auto; }
-  .contato-card { max-width: 560px; margin: 36px auto 0; }
-
-  .contato-info {
-    max-width: 560px;
-    margin: 28px auto 0;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: 12px;
-  }
-  .contato-item {
-    display: block;
-    padding: 18px 20px;
-    border: 1px solid var(--section-border);
-    border-radius: 16px;
-    background: var(--section-card);
-    color: inherit;
-    text-decoration: none;
-    transition: border-color 0.2s var(--ease), transform 0.2s var(--ease);
-  }
-  a.contato-item:hover { border-color: rgba(167,139,250,0.45); transform: translateY(-2px); }
-  .contato-item .label { display: block; margin-bottom: 6px; }
-  .contato-item strong {
-    display: block;
-    font-family: var(--font-body);
-    font-size: 16px;
-    font-weight: 600;
-    color: var(--section-ink);
-  }
-  .contato-item span.sub { display: block; margin-top: 2px; font-size: 13px; color: var(--section-ink-3); }
-
-  .contato-app {
-    max-width: 560px;
-    margin: 12px auto 0;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px;
-  }
-  .contato-app .arrow { color: #a78bfa; font-size: 20px; }
-
-  @media (max-width: 600px) {
-    .contato-hero { padding-top: 104px; padding-bottom: 72px; }
-    .contato-card { margin-top: 24px; }
-    .contato-info { grid-template-columns: 1fr; }
-  }
-</style>
-<!-- Sem JS o js/site.js não revela os blocos [data-reveal]; o botão do WhatsApp precisa aparecer mesmo assim. -->
-<noscript><style>[data-reveal] { opacity: 1 !important; transform: none !important; }</style></noscript>
+<!--
+  /CONTATO na linguagem Vidro (mock de 06/12/2026). SÓ O VISUAL: texto, links, título, descrição e JSON-LD
+  são os de antes. O bloco [data-wa-lead] e o js/lead-capture.js são os de antes (não renomear): [data-wa-lead],
+  [data-turnstile-sitekey], [data-wa-callback] (hidden até o JS ligar), input[type=tel], button[type=submit],
+  [data-wa-error] (.show), [data-wa-hp], [data-wa-success] (hidden). 3 blocos:
+    contato-1-topo (título e o bloco do WhatsApp) · contato-2-dados (WhatsApp, empresa, app) · contato-3-rodape
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-contato.css">
 <!-- jsonld:start -->
 <script type="application/ld+json">
 {
@@ -120,9 +74,17 @@
 }
 </script>
 <!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
 <script src="/js/origem.js" defer></script>
 </head>
-<body data-screen-label="Contato">
+<body class="pg-seg pg-contato" data-screen-label="Contato">
 <!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <nav class="site-nav" data-cursor="hover">
   <a href="/" class="brand">
@@ -151,59 +113,88 @@
 </nav>
 <!-- chrome:nav:end -->
 
-<section class="section dark deep contato-hero" data-screen-label="Contato">
-  <div class="orbs">
-    <div class="orb violet" style="width: 600px; height: 600px; top: -120px; right: -160px;"></div>
-    <div class="orb indigo" style="width: 420px; height: 420px; bottom: -80px; left: -140px; opacity: 0.35;"></div>
-  </div>
-  <div class="grain"></div>
-  <div class="container">
-    <div class="contato-head stack-md" data-reveal>
-      <div class="eyebrow center">Fale com a gente</div>
-      <h1 class="h1">Chama a gente no <em>WhatsApp.</em></h1>
-      <p class="lead">Atendimento humano. Resposta no mesmo dia útil.</p>
-    </div>
-
-    <!-- Contato só por WhatsApp: botão wa.me (funciona sem JS) + "quero que me chamem" (js/lead-capture.js) -->
-    <div class="form-card wa-lead contato-card" data-wa-lead data-turnstile-sitekey="" data-reveal data-reveal-delay="1">
-      <a href="https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura%20e%20quero%20falar%20com%20a%20equipe" target="_blank" rel="noopener" class="btn btn-whatsapp btn-lg wa-lead-cta"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 14.2c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.1-.7-1.6-.9-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.8 2.7 4.3 3.8.6.3 1.1.4 1.4.5.6.2 1.1.2 1.6.1.5-.1 1.7-.7 1.9-1.4.2-.7.2-1.3.2-1.4-.1-.1-.3-.2-.5-.3z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2zm0 18.3c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3.2.8.8-3.1-.2-.3C3.8 15 3.3 13.5 3.3 12c0-4.8 3.9-8.7 8.7-8.7s8.7 3.9 8.7 8.7-3.9 8.3-8.7 8.3z"/></svg> Chamar no WhatsApp <span class="arrow">→</span></a>
-      <form class="wa-lead-callback" data-wa-callback hidden novalidate>
-        <div class="wa-lead-or"><span>ou</span></div>
-        <div class="field">
-          <label for="contatoWaPhone">Prefere que a gente te chame? Deixa seu WhatsApp</label>
-          <input type="tel" id="contatoWaPhone" name="whatsapp" placeholder="(11) 99999-9999" autocomplete="tel-national" inputmode="numeric" aria-describedby="contatoWaPhoneErr">
+<main>
+<!-- 1 · TOPO · escuro: o título e o bloco do WhatsApp -->
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="contato-1-topo" data-bloco="contato-1-topo"><div class="vf">
+  <div class="site" id="site" data-foco="centro">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="hero ct-hero">
+      <div class="txt">
+        <div class="marca">
+          <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+          <span class="nome" translate="no">Aura</span>
+          <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="etq" data-texto="contato-1-rotulo"><i aria-hidden="true"></i>Fale com a gente</p>
         </div>
-        <input type="text" name="hp" data-wa-hp tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
-        <button type="submit" class="btn btn-primary btn-lg wa-lead-submit">Quero que me chamem <span class="arrow">→</span></button>
-        <div class="lc-err" id="contatoWaPhoneErr" data-wa-error role="alert"></div>
-      </form>
-      <div class="lc-success" data-wa-success role="status" tabindex="-1" hidden></div>
-      <div class="lc-micro">A gente nunca compartilha seus dados.</div>
-    </div>
+        <h1 data-texto="contato-1-titulo">Chama a gente no <em>WhatsApp.</em></h1>
+        <p class="frase" data-texto="contato-1-frase">Atendimento humano. Resposta no mesmo dia útil.</p>
+      </div>
 
-    <div class="contato-info" data-reveal data-reveal-delay="2">
-      <a class="contato-item" href="https://wa.me/5511956305269" target="_blank" rel="noopener">
-        <span class="label">WhatsApp</span>
-        <strong>(11) 95630-5269</strong>
-        <span class="sub">Resposta no mesmo dia útil</span>
-      </a>
-      <div class="contato-item">
-        <span class="label">Empresa</span>
-        <strong>AURA LTDA</strong>
-        <span class="sub">CNPJ 66.088.450/0001-96</span>
+      <!-- Contato só por WhatsApp: botão wa.me (funciona sem JS) + "quero que me chamem" (js/lead-capture.js) -->
+      <div class="ct-lado">
+        <div class="ct-card wa-lead" data-wa-lead data-turnstile-sitekey="">
+          <a href="https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura%20e%20quero%20falar%20com%20a%20equipe" target="_blank" rel="noopener" class="btn1 wa-lead-cta" data-texto="contato-1-whatsapp"><svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg> Chamar no WhatsApp <span class="ic"><span class="arrow">→</span></span></a>
+          <form class="wa-lead-callback" data-wa-callback hidden novalidate>
+            <div class="wa-lead-or"><span>ou</span></div>
+            <div class="field">
+              <label for="contatoWaPhone" data-texto="contato-1-campo">Prefere que a gente te chame? Deixa seu WhatsApp</label>
+              <input type="tel" id="contatoWaPhone" name="whatsapp" placeholder="(11) 99999-9999" autocomplete="tel-national" inputmode="numeric" aria-describedby="contatoWaPhoneErr">
+            </div>
+            <input type="text" name="hp" data-wa-hp tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+            <button type="submit" class="wa-lead-submit" data-texto="contato-1-enviar">Quero que me chamem <span class="arrow">→</span></button>
+            <div class="lc-err" id="contatoWaPhoneErr" data-wa-error role="alert"></div>
+          </form>
+          <div class="lc-success" data-wa-success role="status" tabindex="-1" hidden></div>
+          <div class="lc-micro" data-texto="contato-1-micro">A gente nunca compartilha seus dados.</div>
+        </div>
       </div>
     </div>
+  </div>
+</div></section>
 
-    <a class="contato-item contato-app" href="https://app.getaura.com.br" data-reveal data-reveal-delay="3">
-      <span>
-        <strong>Já tem conta?</strong>
-        <span class="sub">Entre direto no app e gerencie seu negócio.</span>
-      </span>
-      <span class="arrow" aria-hidden="true">→</span>
-    </a>
+<!-- 2 · DADOS · claro: o número, a empresa e a entrada do app -->
+<section class="sec vis" data-tone="light" data-eff="light" id="contato-2-dados" data-bloco="contato-2-dados">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g ct-dados">
+      <a class="ci rv" href="https://wa.me/5511956305269" target="_blank" rel="noopener">
+        <span class="eb" data-texto="contato-2-1-rotulo">WhatsApp</span>
+        <strong data-texto="contato-2-1-titulo">(11) 95630-5269</strong>
+        <span class="sub" data-texto="contato-2-1-texto">Resposta no mesmo dia útil</span>
+      </a>
+      <div class="ci rv">
+        <span class="eb" data-texto="contato-2-2-rotulo">Empresa</span>
+        <strong data-texto="contato-2-2-titulo">AURA LTDA</strong>
+        <span class="sub" data-texto="contato-2-2-texto">CNPJ 66.088.450/0001-96</span>
+      </div>
+      <a class="ci ci-app rv" href="https://app.getaura.com.br">
+        <span>
+          <strong data-texto="contato-2-3-titulo">Já tem conta?</strong>
+          <span class="sub" data-texto="contato-2-3-texto">Entre direto no app e gerencie seu negócio.</span>
+        </span>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
   </div>
 </section>
 
+<!-- 3 · RODAPÉ -->
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="contato-3-rodape" data-bloco="contato-3-rodape">
+  <div class="wrap">
 <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
 <footer class="site-footer">
   <div class="container">
@@ -242,8 +233,11 @@
   </div>
 </footer>
 <!-- chrome:footer:end -->
-<script src="/js/chrome.js"></script>
-<script src="/js/site.js"></script>
+  </div>
+</section>
+</main>
+
+<script src="/js/vidro.js"></script>
 <script src="/js/phone-br.js"></script>
 <script src="/js/lead-capture.js?v=3"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
