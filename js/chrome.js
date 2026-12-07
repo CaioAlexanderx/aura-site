@@ -122,7 +122,7 @@
     'comparativo': 'página do comparativo',
     'contato': 'página de contato',
     'emissor-de-nfce': 'página do emissor de NFC-e',
-    'erp-para-pequenas-empresas': 'página de ERP para pequenas empresas',
+    'erp-para-pequenas-empresas': 'página de ERP para varejo e comércio',
     'frente-de-caixa': 'página de frente de caixa',
     'melhores-sistemas-para-loja-de-roupas': 'página dos melhores sistemas para loja de roupas',
     'negocio': 'página do Aura Negócio',
