@@ -180,6 +180,7 @@ const GUIAS = [
   ['como-emitir-nfce-mei.html', 'mei', ['1-topo', '2-regra', '3-documentos', '4-itens', '5-caixa', '6-conferir', 'faq', '7-fecho'], '7', 'Li o guia de NFC-e para MEI no site da Aura'],
   ['como-cobrar-fiado.html', 'fiado', ['1-topo', '2-combinados', '3-sequencia', '4-mensagens', '5-lei', '6-aura', 'faq', '7-fecho'], '7', 'Li o guia de como cobrar fiado no site da Aura'],
   ['erp-para-pequenas-empresas.html', 'erp', ['1-topo', '2-oque', '3-partes', '4-nuvem', '5-custo', '6-testes', 'faq', '7-fecho'], '7', 'Li o guia de ERP no site da Aura'],
+  ['aura-no-chatgpt.html', 'gpt', ['1-topo', '2-perguntas', '3-consulta', '4-dados', '5-conectar', 'faq', '7-fecho'], '7', 'Li a página do ChatGPT no site da Aura'],
 ];
 for (const [pag, pref, blocos, fim, veio] of GUIAS) {
   const base = 'Oi! ' + veio + ' e queria ';

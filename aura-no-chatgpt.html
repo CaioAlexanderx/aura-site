@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sistema para loja conectado ao ChatGPT | Aura</title>
+<meta name="description" content="A Aura conecta com o ChatGPT: pergunte quanto vendeu, o que está acabando no estoque, quem está devendo e quais notas foram rejeitadas. Nos planos Essencial e Negócio.">
+<link rel="canonical" href="https://www.getaura.com.br/aura-no-chatgpt">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Aura">
+<meta property="og:title" content="Pergunte ao ChatGPT sobre a sua loja">
+<meta property="og:description" content="A Aura conecta com o ChatGPT: pergunte quanto vendeu, o que está acabando no estoque, quem está devendo e quais notas foram rejeitadas. Nos planos Essencial e Negócio.">
+<meta property="og:url" content="https://www.getaura.com.br/aura-no-chatgpt">
+<meta property="og:image" content="https://www.getaura.com.br/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/Icon.png">
+<link rel="apple-touch-icon" href="/Icon.png">
+<!--
+  /AURA-NO-CHATGPT na linguagem Vidro (07/12/2026). Texto do Léo.
+  Blocos: 1-topo · 2-perguntas · 3-consulta · 4-dados · 5-conectar · faq · 7-fecho
+  NÃO PUBLICAR antes de a conexão estar disponível para o lojista no ChatGPT.
+  Fatos conferidos no aura-backend#1209 e no aura-app#1493. Mudou o que a conexão faz: mude aqui.
+-->
+<link rel="stylesheet" href="css/vidro.css">
+<link rel="stylesheet" href="css/vidro-segmento.css">
+<link rel="stylesheet" href="css/vidro-comparacao.css">
+<link rel="stylesheet" href="css/vidro-guia.css">
+<!-- jsonld:start -->
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebPage",
+   "@id": "https://www.getaura.com.br/aura-no-chatgpt#webpage",
+   "url": "https://www.getaura.com.br/aura-no-chatgpt",
+   "name": "Sistema para loja conectado ao ChatGPT | Aura",
+   "description": "A Aura conecta com o ChatGPT: pergunte quanto vendeu, o que está acabando no estoque, quem está devendo e quais notas foram rejeitadas. Nos planos Essencial e Negócio.",
+   "inLanguage": "pt-BR",
+   "isPartOf": {
+    "@id": "https://www.getaura.com.br/#website"
+   },
+   "about": {
+    "@id": "https://www.getaura.com.br/#software"
+   },
+   "breadcrumb": {
+    "@id": "https://www.getaura.com.br/aura-no-chatgpt#breadcrumb"
+   },
+   "primaryImageOfPage": {
+    "@type": "ImageObject",
+    "url": "https://www.getaura.com.br/og-image.png"
+   },
+   "dateModified": "2026-12-07"
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "https://www.getaura.com.br/aura-no-chatgpt#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Início",
+     "item": "https://www.getaura.com.br/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Aura no ChatGPT",
+     "item": "https://www.getaura.com.br/aura-no-chatgpt"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://www.getaura.com.br/aura-no-chatgpt#faq",
+   "url": "https://www.getaura.com.br/aura-no-chatgpt",
+   "inLanguage": "pt-BR",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "A Aura funciona com o ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim. A Aura tem uma conexão própria com o ChatGPT, no padrão MCP. Você autoriza com o seu login e pergunta sobre vendas, estoque, clientes, financeiro e notas fiscais da sua loja."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Em quais planos a conexão está?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No Essencial, de R$ 89 por mês, e no Negócio, de R$ 169. No Essencial a parte de clientes é a básica, e o crediário é do Negócio. A conexão liga quando a loja assina, então ela fica desligada durante o teste grátis de 15 dias."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "O ChatGPT pode mudar alguma coisa na minha loja?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Não. A conexão serve para consultar. Para mudar preço, estoque, venda ou nota, use a Aura."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Os dados dos meus clientes vão para o ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "A resposta é montada com os dados da loja e passa pelo ChatGPT, que é um serviço da OpenAI. O nome do cliente pode aparecer. CPF, CNPJ, telefone e e-mail vão mascarados, e o endereço fica na Aura."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quem da minha equipe pode usar?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Quem tem login na Aura, cada um com o próprio acesso. Quem não tem permissão para o financeiro na Aura continua sem ver essa parte na conversa."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Preciso de uma conta no ChatGPT?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sim, a sua conta no ChatGPT e a sua conta na Aura. A conexão não tem cobrança extra na Aura."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<!-- jsonld:end -->
+<script>
+/* modo leve decidido ANTES da primeira pintura (igual à home, mesma chave de sessionStorage) */
+(function(){var r=document.documentElement,n=navigator,s=null;try{s=sessionStorage.getItem('aura-lite')}catch(e){}
+var pedido=!!(n.connection&&n.connection.saveData)||!!(window.matchMedia&&matchMedia('(prefers-reduced-transparency: reduce)').matches);
+var fraco=(n.deviceMemory&&n.deviceMemory<=4)||(n.hardwareConcurrency&&n.hardwareConcurrency<=4);
+if(pedido||s==='1'||(s!=='0'&&fraco))r.dataset.lite='1';
+r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classList.add('js');r.dataset.motion='on';})();
+</script>
+<script src="/js/origem.js" defer></script>
+</head>
+<body class="pg-seg pg-comp pg-guia">
+<!-- chrome:nav:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<nav class="site-nav" data-cursor="hover">
+  <a href="/" class="brand">
+    <span class="glyph"></span>
+    <span class="brand-name">Aura</span>
+  </a>
+  <div class="nav-links">
+    <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
+    <a href="/planos">Planos</a>
+    <a href="/sobre">Sobre</a>
+    <span class="nav-cta-row">
+      <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-sm">Entrar</a>
+      <a href="/comecar?de=aura-no-chatgpt" class="btn btn-primary btn-sm">Criar conta grátis</a>
+    </span>
+  </div>
+  <button class="nav-mobile-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
+  <div class="nav-mobile-panel">
+    <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
+    <a href="/planos">Planos</a>
+    <a href="/sobre">Sobre</a>
+    <div class="nav-mobile-ctas">
+      <a href="https://app.getaura.com.br" target="_blank" rel="noopener" class="btn btn-ghost btn-lg">Entrar</a>
+      <a href="/comecar?de=aura-no-chatgpt" class="btn btn-primary btn-lg">Criar conta grátis</a>
+    </div>
+  </div>
+</nav>
+<!-- chrome:nav:end -->
+
+<main>
+<section class="sec lock vis" data-tone="dark" data-eff="dark" id="gpt-1-topo" data-bloco="gpt-1-topo"><div class="vf">
+  <div class="site" id="site">
+    <div class="bg" aria-hidden="true"><i class="lum l1"></i><i class="lum l2"></i><div class="vig"></div></div>
+    <div class="hero sem-amostra">
+      <div class="txt">
+        <div class="marca">
+          <svg class="orb2" viewBox="0 0 120 120" aria-hidden="true">
+            <defs>
+              <radialGradient id="as-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+              <linearGradient id="as-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+              <linearGradient id="as-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+              <radialGradient id="as-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+            </defs>
+            <circle cx="60" cy="60" r="56" fill="url(#as-sph)"/>
+            <circle cx="60" cy="60" r="56" fill="none" stroke="url(#as-rimg)" stroke-width="2"/>
+            <circle cx="60" cy="60" r="50" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-96 60 60)"/>
+            <circle cx="60" cy="60" r="41" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-84 60 60)"/>
+            <circle cx="60" cy="60" r="32" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-94 60 60)"/>
+            <circle cx="60" cy="60" r="23" fill="none" stroke="url(#as-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-86 60 60)"/>
+            <g class="ig"><g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#as-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g></g>
+          </svg>
+          <span class="nome" translate="no">Aura</span>
+          <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
+          <p class="etq" data-texto="gpt-1-rotulo"><i aria-hidden="true"></i>Aura no ChatGPT</p>
+        </div>
+        <h1 class="pf" data-texto="gpt-1-titulo">Pergunte ao ChatGPT <em>sobre a sua loja</em></h1>
+        <p class="frase" data-texto="gpt-1-promessa">A Aura tem conexão própria com o ChatGPT, feita no padrão MCP. Você autoriza com a sua conta, pergunta do seu jeito e a resposta vem dos dados da sua loja: vendas, estoque, clientes, financeiro e notas fiscais. Está nos planos Essencial e Negócio.</p>
+        <div class="stage"><div class="slab">
+          <div class="ctas">
+            <a class="btn1" id="acao" href="/comecar?de=aura-no-chatgpt" data-texto="gpt-1-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+            <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Li%20a%20p%C3%A1gina%20do%20ChatGPT%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida." data-texto="gpt-1-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+          </div>
+          <p class="conferido" data-texto="gpt-1-data">Atualizado em 07/12/2026.</p>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="gpt-2-perguntas" data-bloco="gpt-2-perguntas">
+  <i class="luzf" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="gpt-2-rotulo">Perguntas do dia a dia</p>
+      <h2 class="rv pf" data-texto="gpt-2-titulo">Pergunte como falaria <em>com alguém da equipe</em></h2>
+    </header>
+    <div class="mensagens">
+      <div class="mensagem rv"><h3 data-texto="gpt-2-1-titulo">Vendas</h3><p class="balao" data-texto="gpt-2-1-mensagem">Quanto eu vendi nos últimos 7 dias, e em quais formas de pagamento?</p></div>
+      <div class="mensagem rv"><h3 data-texto="gpt-2-2-titulo">Estoque</h3><p class="balao" data-texto="gpt-2-2-mensagem">O que está para acabar no estoque e o que já zerou?</p></div>
+      <div class="mensagem rv"><h3 data-texto="gpt-2-3-titulo">Notas fiscais</h3><p class="balao" data-texto="gpt-2-3-mensagem">Alguma nota foi rejeitada este mês? Por qual motivo?</p></div>
+      <div class="mensagem rv"><h3 data-texto="gpt-2-4-titulo">Contas a receber</h3><p class="balao" data-texto="gpt-2-4-mensagem">Quanto tenho a receber esta semana e o que já está atrasado?</p></div>
+      <div class="mensagem rv"><h3 data-texto="gpt-2-5-titulo">Relatório</h3><p class="balao" data-texto="gpt-2-5-mensagem">Monte um relatório do mês passado com faturamento, despesas e resultado.</p></div>
+    </div>
+    <p class="regras-nota" data-texto="gpt-2-nota">Os textos são exemplos. A resposta traz os números da sua loja, os mesmos das telas da Aura.</p>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="light" data-eff="light" id="gpt-3-consulta" data-bloco="gpt-3-consulta">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="gpt-3-rotulo">O que dá para consultar</p>
+      <h2 class="rv pf" data-texto="gpt-3-titulo">A loja inteira <em>numa conversa</em></h2>
+    </header>
+    <div class="lado resumo ">
+      <table role="table">
+        <thead role="rowgroup"><tr role="row">
+          <th scope="col" role="columnheader" data-texto="gpt-3-coluna-assunto">Assunto</th>
+          <th scope="col" role="columnheader" data-texto="gpt-3-coluna-resposta">O que vem na resposta</th>
+          <th scope="col" role="columnheader" data-texto="gpt-3-coluna-plano">Plano</th>
+        </tr></thead>
+        <tbody role="rowgroup">
+          <tr role="row">
+            <th scope="row" role="rowheader" data-texto="gpt-3-1-assunto">Vendas</th>
+            <td role="cell" data-r="O que vem na resposta" data-texto="gpt-3-1-resposta"><span>Faturamento, ticket médio, formas de pagamento, produtos que mais faturaram e a lista das vendas</span></td>
+            <td role="cell" data-r="Plano" data-texto="gpt-3-1-plano"><span>Essencial e Negócio</span></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader" data-texto="gpt-3-2-assunto">Produtos e estoque</th>
+            <td role="cell" data-r="O que vem na resposta" data-texto="gpt-3-2-resposta"><span>O que mais vende, o que menos vende, o que acaba nos próximos 30 dias no ritmo atual e o que já zerou</span></td>
+            <td role="cell" data-r="Plano" data-texto="gpt-3-2-plano"><span>Essencial e Negócio</span></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader" data-texto="gpt-3-3-assunto">Financeiro</th>
+            <td role="cell" data-r="O que vem na resposta" data-texto="gpt-3-3-resposta"><span>Faturamento, custo, lucro bruto, despesas, resultado e o que há a receber</span></td>
+            <td role="cell" data-r="Plano" data-texto="gpt-3-3-plano"><span>Essencial e Negócio</span></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader" data-texto="gpt-3-4-assunto">Notas fiscais</th>
+            <td role="cell" data-r="O que vem na resposta" data-texto="gpt-3-4-resposta"><span>NFC-e e NF-e rejeitadas com o motivo, pendentes, canceladas e produtos sem NCM válido</span></td>
+            <td role="cell" data-r="Plano" data-texto="gpt-3-4-plano"><span>Essencial e Negócio</span></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader" data-texto="gpt-3-5-assunto">Clientes</th>
+            <td role="cell" data-r="O que vem na resposta" data-texto="gpt-3-5-resposta"><span>Total no cadastro, clientes novos, última compra e quanto cada um já gastou. O ranking é do Negócio</span></td>
+            <td role="cell" data-r="Plano" data-texto="gpt-3-5-plano"><span>Essencial e Negócio</span></td>
+          </tr>
+          <tr role="row">
+            <th scope="row" role="rowheader" data-texto="gpt-3-6-assunto">Crediário</th>
+            <td role="cell" data-r="O que vem na resposta" data-texto="gpt-3-6-resposta"><span>Total em aberto, em atraso, o que vence nos próximos 30 dias e quem mais deve</span></td>
+            <td role="cell" data-r="Plano" data-texto="gpt-3-6-plano"><span>Negócio</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section class="sec dif vis" data-tone="dark" data-eff="dark" id="gpt-4-dados" data-bloco="gpt-4-dados">
+  <i class="luzf" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g">
+      <p class="eb" style="grid-column:1 / -1" data-texto="gpt-4-rotulo">Os seus dados</p>
+      <h2 class="rv pf" data-texto="gpt-4-titulo">A conversa respeita <em>o acesso de cada pessoa</em></h2>
+      <div class="fatos">
+        <div class="fato rv"><h3 data-texto="gpt-4-1-titulo">Só consulta</h3><p data-texto="gpt-4-1-texto">O ChatGPT lê e responde. Preço, estoque, venda e nota continuam sendo alterados só dentro da Aura.</p></div>
+        <div class="fato rv"><h3 data-texto="gpt-4-2-titulo">O acesso de cada pessoa</h3><p data-texto="gpt-4-2-texto">Cada um conecta com o próprio login. Quem não vê o financeiro ou o custo na Aura também não vê pela conversa.</p></div>
+        <div class="fato rv"><h3 data-texto="gpt-4-3-titulo">Dados dos clientes protegidos</h3><p data-texto="gpt-4-3-texto">CPF, CNPJ, telefone e e-mail chegam mascarados. O endereço não é enviado.</p></div>
+        <div class="fato rv"><h3 data-texto="gpt-4-4-titulo">Você desconecta quando quiser</h3><p data-texto="gpt-4-4-texto">Em Configurações, Plano e conta, Conexões com IA. O ChatGPT perde o acesso na hora.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="dark" data-eff="dark" id="gpt-5-conectar" data-bloco="gpt-5-conectar">
+  <i class="luzf" aria-hidden="true"></i>
+  <div class="wrap">
+    <header class="g cab">
+      <p class="eb" data-texto="gpt-5-rotulo">Como ligar</p>
+      <h2 class="rv pf" data-texto="gpt-5-titulo">Quatro passos, <em>uma vez só</em></h2>
+    </header>
+    <div class="regras">
+      <div class="regra rv"><h3 data-texto="gpt-5-1-titulo">Procure a Aura no ChatGPT</h3><p data-texto="gpt-5-1-texto">Na área de apps e conectores do ChatGPT, escolha Aura e peça para conectar.</p></div>
+      <div class="regra rv"><h3 data-texto="gpt-5-2-titulo">Entre com a sua conta</h3><p data-texto="gpt-5-2-texto">O login é feito na tela da Aura, e o ChatGPT não recebe a sua senha.</p></div>
+      <div class="regra rv"><h3 data-texto="gpt-5-3-titulo">Escolha a loja</h3><p data-texto="gpt-5-3-texto">Uma loja ou, para quem tem mais de uma, todas somadas.</p></div>
+      <div class="regra rv"><h3 data-texto="gpt-5-4-titulo">Pergunte</h3><p data-texto="gpt-5-4-texto">Escreva como falaria com alguém da equipe. Dá para pedir o período que quiser, até um ano por vez.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="sec vis" data-tone="light" data-eff="light" id="gpt-faq" data-bloco="gpt-faq">
+  <i class="luz d" aria-hidden="true"></i>
+  <div class="wrap">
+    <div class="g faq">
+      <header class="cap">
+        <p class="eb" data-texto="gpt-faq-rotulo">Dúvidas sobre a conexão</p>
+        <h2 class="rv pf" data-texto="gpt-faq-titulo">Perguntas sobre a Aura no ChatGPT</h2>
+      </header>
+      <div class="qs">
+        <details class="faq" open><summary><h3 data-texto="gpt-faq-1-pergunta">A Aura funciona com o ChatGPT?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="gpt-faq-1-resposta">Sim. A Aura tem uma conexão própria com o ChatGPT, no padrão MCP. Você autoriza com o seu login e pergunta sobre vendas, estoque, clientes, financeiro e notas fiscais da sua loja.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="gpt-faq-2-pergunta">Em quais planos a conexão está?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="gpt-faq-2-resposta">No Essencial, de R$&nbsp;89 por mês, e no Negócio, de R$&nbsp;169. No Essencial a parte de clientes é a básica, e o crediário é do Negócio. A conexão liga quando a loja assina, então ela fica desligada durante o teste grátis de 15 dias.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="gpt-faq-3-pergunta">O ChatGPT pode mudar alguma coisa na minha loja?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="gpt-faq-3-resposta">Não. A conexão serve para consultar. Para mudar preço, estoque, venda ou nota, use a Aura.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="gpt-faq-4-pergunta">Os dados dos meus clientes vão para o ChatGPT?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="gpt-faq-4-resposta">A resposta é montada com os dados da loja e passa pelo ChatGPT, que é um serviço da OpenAI. O nome do cliente pode aparecer. CPF, CNPJ, telefone e e-mail vão mascarados, e o endereço fica na Aura.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="gpt-faq-5-pergunta">Quem da minha equipe pode usar?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="gpt-faq-5-resposta">Quem tem login na Aura, cada um com o próprio acesso. Quem não tem permissão para o financeiro na Aura continua sem ver essa parte na conversa.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="gpt-faq-6-pergunta">Preciso de uma conta no ChatGPT?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="gpt-faq-6-resposta">Sim, a sua conta no ChatGPT e a sua conta na Aura. A conexão não tem cobrança extra na Aura.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="gpt-7-fecho" data-bloco="gpt-7-fecho">
+  <div class="wrap">
+    <div class="chegada">
+      <i class="fiof" aria-hidden="true"></i>
+      <div class="logo logo-fecho" aria-hidden="true">
+        <div class="rg r1" style="--d:.3s"></div><div class="rg r2" style="--d:.38s"></div><div class="rg r3" style="--d:.46s"></div>
+        <div class="orb"><span></span></div>
+        <svg class="orb2" viewBox="0 0 120 120">
+          <defs>
+            <radialGradient id="lf-sph" cx="42%" cy="36%" r="70%"><stop offset="0%" stop-color="#3b2370"/><stop offset="45%" stop-color="#241244"/><stop offset="100%" stop-color="#0d0624"/></radialGradient>
+            <linearGradient id="lf-rimg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#9f8ad6" stop-opacity=".9"/><stop offset="55%" stop-color="#6c4fb3" stop-opacity=".6"/><stop offset="100%" stop-color="#4c2d8f" stop-opacity=".9"/></linearGradient>
+            <linearGradient id="lf-arcg" gradientUnits="userSpaceOnUse" x1="60" y1="8" x2="20" y2="100"><stop offset="0%" stop-color="#f3efff"/><stop offset="45%" stop-color="#d9d0f5"/><stop offset="100%" stop-color="#9b86d9"/></linearGradient>
+            <radialGradient id="lf-coreg" cx="50%" cy="50%" r="50%"><stop offset="0%" stop-color="#ffffff"/><stop offset="30%" stop-color="#f1e6ff"/><stop offset="62%" stop-color="#c084fc" stop-opacity=".95"/><stop offset="100%" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+          </defs>
+          <circle cx="60" cy="60" r="56" fill="url(#lf-sph)"/>
+          <circle cx="60" cy="60" r="56" fill="none" stroke="url(#lf-rimg)" stroke-width="2"/>
+          <g class="as-arc as-a1"><circle cx="60" cy="60" r="50" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="235.6 78.6" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a2"><circle cx="60" cy="60" r="41" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="193.2 64.4" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a3"><circle cx="60" cy="60" r="32" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="150.8 50.3" transform="rotate(-90 60 60)"/></g>
+          <g class="as-arc as-a4"><circle cx="60" cy="60" r="23" fill="none" stroke="url(#lf-arcg)" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="108.4 36.1" transform="rotate(-90 60 60)"/></g>
+          <g class="as-core"><circle cx="60" cy="60" r="11" fill="url(#lf-coreg)"/><circle cx="60" cy="60" r="4" fill="#ffffff"/></g>
+        </svg>
+      </div>
+      <div class="fecho" id="fecho">
+        <h2 class="pf" data-texto="gpt-7-titulo">Abra a conta e veja a sua loja na Aura</h2>
+        <p class="sub" data-texto="gpt-7-texto">São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos.</p>
+        <div class="stage"><div class="ctas">
+          <a class="btn1" href="/comecar?de=aura-no-chatgpt" data-texto="gpt-7-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+          <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Li%20a%20p%C3%A1gina%20do%20ChatGPT%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta." data-texto="gpt-7-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+        </div></div>
+        <p class="fino" data-texto="gpt-7-fino">A conexão com o ChatGPT liga quando a loja assina o Essencial ou o Negócio.</p>
+      </div>
+    </div>
+    <!-- chrome:footer:start (gerado por scripts/inject-chrome.py a partir de js/chrome.js; edite lá) -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div style="display: flex; align-items: center; gap: 10px; margin-bottom: 16px;">
+          <img src="/assets/brand/logo-aura.svg" alt="Aura" width="38" height="38" loading="lazy" style="width: 38px; height: 38px; border-radius: 50%; box-shadow: 0 6px 18px rgba(124,58,237,0.5);" />
+          <span style="font-family: var(--font-heading); font-size: 26px; color: white; letter-spacing: -0.02em;">Aura<span style="color: #a78bfa;">.</span></span>
+        </div>
+        <p style="font-size: 14px; line-height: 1.6; color: rgba(196,181,253,0.7); max-width: 280px;">Tecnologia para Negócios. Feita no Brasil.</p>
+        <p style="font-family: var(--font-heading); font-style: italic; font-size: 17px; line-height: 1.4; color: #fff; max-width: 300px; margin-top: 20px; letter-spacing: -0.01em;">"Aura, a plataforma do empreendedor brasileiro."</p>
+        <div style="margin-top: 24px; display: flex; gap: 10px;">
+          <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
+          <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg></a>
+          <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20da%20Aura%20no%20ChatGPT%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+        </div>
+      </div>
+      <div class="footer-seg">
+        <h5>Segmentos</h5>
+        <div class="footer-seg-list"><a href="/sistema-para-loja-de-roupas">Loja de roupas</a><a href="/sistema-para-loja-de-material-de-construcao">Material de construção</a><a href="/sistema-para-loja-de-celular">Celular e assistência técnica</a><a href="/sistema-para-loja-de-calcados">Loja de calçados</a><a href="/sistema-para-otica">Ótica</a><a href="/sistema-para-papelaria">Papelaria</a><a href="/sistema-para-loja-de-perfumaria">Perfumaria e cosméticos</a><a href="/sistema-para-loja-de-semijoias">Semijoias e bijuteria</a></div>
+        <a href="/segmentos" class="footer-seg-all">Todos os ramos →</a>
+      </div>
+      <div>
+        <h5>Produto</h5>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/aura-no-chatgpt">Aura no ChatGPT</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para varejo e comércio</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=aura-no-chatgpt">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
+      </div>
+      <div>
+        <h5>Contato</h5>
+        <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20da%20Aura%20no%20ChatGPT%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener">(11) 95630-5269</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div>© 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96</div>
+      <div class="row" style="gap: 24px;"><a href="/privacidade" style="opacity: 0.6;">Privacidade</a><a href="/dpa" style="opacity: 0.6;">DPA</a></div>
+    </div>
+  </div>
+</footer>
+<!-- chrome:footer:end -->
+  </div>
+</section>
+</main>
+
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Li%20a%20p%C3%A1gina%20do%20ChatGPT%20no%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="gpt-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+
+<script src="js/vidro.js"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

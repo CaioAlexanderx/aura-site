@@ -68,10 +68,10 @@ const hrefs = (html) => [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
 
 const COMPARTILHADAS = PUBLICAS.filter((f) => !PROPRIOS.includes(f) && !LEGAIS.includes(f));
 
-teste('35 páginas públicas, cada uma numa categoria', () => {
-  assert.equal(PUBLICAS.length, 35, 'páginas: ' + PUBLICAS.join(', '));
+teste('36 páginas públicas, cada uma numa categoria', () => {
+  assert.equal(PUBLICAS.length, 36, 'páginas: ' + PUBLICAS.join(', '));
   for (const f of [...PROPRIOS, ...LEGAIS]) assert.ok(PUBLICAS.includes(f), 'sumiu ' + f);
-  assert.equal(COMPARTILHADAS.length, 31);
+  assert.equal(COMPARTILHADAS.length, 32);
 });
 
 teste('nenhuma página pública depende de data-mount para ter menu ou rodapé', () => {
@@ -79,7 +79,7 @@ teste('nenhuma página pública depende de data-mount para ter menu ou rodapé',
   assert.deepEqual(restos, [], 'rode python scripts/inject-chrome.py e commite: ' + restos.join(', '));
 });
 
-teste('as 31 páginas do chrome.js (com a home) têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
+teste('as 32 páginas do chrome.js (com a home) têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
   for (const f of COMPARTILHADAS) {
     const html = read(f);
     const nav = blocos(html, 'nav'), foot = blocos(html, 'footer');
