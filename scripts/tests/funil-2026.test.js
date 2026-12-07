@@ -42,7 +42,7 @@ const PAGINAS = {
     },
   },
   'sistema-para-loja-de-calcados.html': {
-    blocos: ['calcados-1-topo', 'calcados-2-tela', 'calcados-3-funcoes', 'calcados-4-ativacao', 'calcados-5-plano', 'calcados-6-diferencial', 'calcados-7-faq', 'calcados-8-fecho'],
+    blocos: ['calcados-1-topo', 'calcados-2-tela', 'calcados-3-funcoes', 'calcados-wa', 'calcados-4-ativacao', 'calcados-5-plano', 'calcados-6-diferencial', 'calcados-7-faq', 'calcados-8-fecho'],
     comecar: '/comecar?ramo=varejo&de=sistema-para-loja-de-calcados',
     whatsapp: {
       'calcados-1-whatsapp': 'Oi! Vim pela página de lojas de calçados do site da Aura e queria entender como funciona a grade por número.',
@@ -65,7 +65,7 @@ const SEGMENTOS = [
 for (const [slug, seg, ramo, nome, duvida] of SEGMENTOS) {
   const base = 'Oi! Vim pela ' + nome + ' do site da Aura e queria ';
   PAGINAS[slug + '.html'] = {
-    blocos: ['1-topo', '2-tela', '3-funcoes', '4-ativacao', '5-plano', '6-diferencial', '7-faq', '8-fecho'].map((b) => seg + '-' + b),
+    blocos: ['1-topo', '2-tela', '3-funcoes', 'wa', '4-ativacao', '5-plano', '6-diferencial', '7-faq', '8-fecho'].map((b) => seg + '-' + b),
     comecar: '/comecar?ramo=' + ramo + '&de=' + slug,
     whatsapp: {
       [seg + '-1-whatsapp']: base + 'entender ' + duvida + '.',
@@ -82,7 +82,7 @@ const DE_SEGMENTO = Object.keys(PAGINAS).filter((f) => f !== 'index.html').map((
 // Páginas só do plano Negócio (07/12/2026): um cartão de preço só.
 const SO_NEGOCIO = [['sistema-de-crediario.html', 'crediario'], ['graficas-e-personalizados.html', 'graficas']];
 PAGINAS['graficas-e-personalizados.html'] = {
-  blocos: ['1-topo', '2-tela', '3-funcoes', '4-ativacao', '5-plano', '6-diferencial', '7-faq', '8-fecho'].map((b) => 'graficas-' + b),
+  blocos: ['1-topo', '2-tela', '3-funcoes', 'wa', '4-ativacao', '5-plano', '6-diferencial', '7-faq', '8-fecho'].map((b) => 'graficas-' + b),
   comecar: '/comecar?ramo=studio&de=graficas-e-personalizados',
   whatsapp: {
     'graficas-1-whatsapp': 'Oi! Vim pela página de gráfica e personalizados do site da Aura e queria entender como funciona o orçamento com mockup.',
