@@ -56,9 +56,9 @@
 /* a placa de vidro do topo: só a ação */
 .stage{position:relative;isolation:isolate;width:fit-content;max-width:100%;margin-top:var(--gap)}
 .stage::before{content:"";position:absolute;z-index:-1;left:-12%;right:-12%;top:20%;bottom:-40%;border-radius:50%;background:radial-gradient(closest-side,rgba(139,92,246,.55),rgba(124,58,237,0))}
-.slab{position:relative;padding:14px 20px 12px 14px;border-radius:30px;border:1px solid rgba(255,255,255,.16);background:radial-gradient(120% 70% at 6% 0%,rgba(255,255,255,.14),transparent 55%),linear-gradient(155deg,rgba(255,255,255,.15) 0%,rgba(255,255,255,.055) 40%,rgba(196,181,253,.07) 100%);-webkit-backdrop-filter:blur(24px) saturate(165%);backdrop-filter:blur(24px) saturate(165%);box-shadow:0 34px 90px rgba(3,0,20,.6),inset 0 1px 0 rgba(255,255,255,.32),inset 0 0 48px rgba(167,139,250,.07)}
+.slab{position:relative;padding:14px 14px 12px;border-radius:30px;border:1px solid rgba(255,255,255,.16);background:radial-gradient(120% 70% at 6% 0%,rgba(255,255,255,.14),transparent 55%),linear-gradient(155deg,rgba(255,255,255,.15) 0%,rgba(255,255,255,.055) 40%,rgba(196,181,253,.07) 100%);-webkit-backdrop-filter:blur(24px) saturate(165%);backdrop-filter:blur(24px) saturate(165%);box-shadow:0 34px 90px rgba(3,0,20,.6),inset 0 1px 0 rgba(255,255,255,.32),inset 0 0 48px rgba(167,139,250,.07)}
 .slab::after{content:"";position:absolute;left:12%;right:12%;top:-1px;height:1px;pointer-events:none;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);opacity:.6}
-.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:6px 18px}
+.ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px 14px}
 /* o único sólido da tela; o contorno claro garante 3:1 contra a placa */
 .btn1{position:relative;display:inline-flex;align-items:center;gap:12px;min-height:50px;padding:0 8px 0 24px;border-radius:999px;color:#fff;font-size:15px;font-weight:700;white-space:nowrap;background:linear-gradient(135deg,#8b5cf6,#7c3aed 45%,#6d28d9);box-shadow:0 0 0 1.5px rgba(236,228,255,.8),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(0,0,0,.25),0 12px 28px rgba(60,20,140,.5);transition:transform .08s ease-out}
 .btn1:active{transform:scale(.98)}
@@ -67,8 +67,6 @@
 .btn1::before{content:"";position:absolute;z-index:-1;inset:-18px -30px;border-radius:999px;pointer-events:none;background:radial-gradient(closest-side,rgba(196,181,253,.5),rgba(139,92,246,0));animation:pousa .25s .35s ease-out backwards}
 .btn1 .ic{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:rgba(9,9,11,.28)}
 .btn1 .ic svg{animation:seta .25s .35s ease-in-out}
-.lnk{display:inline-flex;align-items:center;gap:10px;min-height:44px;padding:0 6px;font-size:15px;font-weight:600;color:#f3efff;white-space:nowrap}
-.lnk .ic{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;border:1px solid rgba(255,255,255,.3)}
 .fino{margin:6px 0 0;padding:8px 6px 0;border-top:1px solid rgba(255,255,255,.12);font-size:13px;line-height:1.4;color:rgba(226,219,255,.9)}
 /* amostra da tela na primeira dobra (só onde sobra espaço): a mesma captura do bloco 2, recortada na tabela */
 .amostra{position:relative;isolation:isolate;justify-self:end;width:min(100%,460px)}
@@ -245,7 +243,7 @@
 /* ---- botão fixo no celular (até 700 px): aparece quando o botão do topo sai e some quando o fecho entra ---- */
 .fixo{display:none}
 @media (max-width:700px){
-  .btn1.fixo{position:fixed;z-index:54;display:flex;justify-content:space-between;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + 58px);min-height:52px;opacity:0;transform:translateY(14px);visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility 0s .2s}
+  .btn1.fixo{position:fixed;z-index:54;display:flex;justify-content:space-between;left:max(16px,env(safe-area-inset-left,0px));right:max(16px,env(safe-area-inset-right,0px));bottom:calc(max(16px,env(safe-area-inset-bottom,0px)) + 66px);min-height:52px;opacity:0;transform:translateY(14px);visibility:hidden;pointer-events:none;transition:opacity .2s,transform .2s,visibility 0s .2s}
   .btn1.fixo::before{display:none}
   .btn1.fixo.on{opacity:1;transform:none;visibility:visible;pointer-events:auto;transition-delay:0s}
 }
@@ -266,9 +264,10 @@
   .etq{letter-spacing:.06em;padding-right:14px}
   .stage{width:100%}
   .slab{padding:10px 10px 9px;border-radius:24px;-webkit-backdrop-filter:blur(16px) saturate(150%);backdrop-filter:blur(16px) saturate(150%)}
-  .ctas{flex-direction:column;align-items:stretch;gap:2px}
+  .ctas{flex-direction:column;align-items:stretch;gap:9px}
   .btn1{justify-content:space-between}
-  .lnk{justify-content:center}
+  a.lnk{justify-content:center;min-height:46px}
+  a.lnk .ic{width:32px;height:32px}
   .fino{margin-top:2px;padding-top:7px;font-size:12px;text-align:center;text-wrap:balance}
 }
 /* o ornamento cede primeiro: sem altura, o orbe sai e fica o ponto da etiqueta */

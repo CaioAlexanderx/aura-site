@@ -37,7 +37,6 @@
 .pg-sobre .fecho .sub{max-width:34em}
 /* na tela o botão da conta vem primeiro; no HTML ele segue o WhatsApp, como na página de antes */
 .pg-sobre .ctas .btn1{order:-1}
-.pg-sobre .lnk .ic .arrow{font-size:15px;line-height:1}
 .pg-sobre .cnpj{max-width:34em;margin:clamp(28px,5vw,52px) 0 0;font-size:13px;line-height:1.6;color:var(--ink3)}
 
 /* ---------- celular ---------- */

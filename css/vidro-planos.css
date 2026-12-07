@@ -160,7 +160,6 @@ body[data-ciclo="anual"] [data-quando="mensal"]:not(.preco),body[data-ciclo="men
   .pg-planos .topo .slab{padding:10px 10px 9px;border-radius:24px}
   .pg-planos .topo .ctas{flex-direction:column;align-items:stretch;gap:2px}
   .pg-planos .btn1{justify-content:space-between}
-  .pg-planos .lnk{justify-content:center}
   .pg-planos .fino{font-size:12px;text-wrap:balance}
 }
 @media (max-width:359px){
@@ -239,8 +238,6 @@ html:not(.js) .so-muda{display:none}
 .lojas{display:flex;align-items:center;justify-content:space-between;gap:20px 40px;scroll-margin-top:96px;margin-top:clamp(32px,4vw,48px);padding:26px 30px;border-radius:24px;border:1.5px solid rgba(109,40,217,.28);background:linear-gradient(150deg,#fbfaff,#ece8fa)}
 .lojas h3{font-size:22px;letter-spacing:-.03em;line-height:1.2}
 .lojas p{max-width:62ch;margin-top:8px;font-size:16px;line-height:1.55;color:var(--ink2)}
-.lnk-claro{display:inline-flex;align-items:center;gap:10px;min-height:44px;font-size:15px;font-weight:700;color:var(--acc)}
-.lnk-claro .ic{display:grid;place-items:center;flex:none;width:32px;height:32px;border-radius:50%;border:1px solid rgba(109,40,217,.34)}
 .lojas .lnk-claro{flex:none;white-space:nowrap}
 .p-essencial,.p-negocio{scroll-margin-top:90px}
 @media (max-width:700px){
@@ -266,11 +263,9 @@ html:not(.js) .so-muda{display:none}
    ===================================================================== */
 .iguais h2{grid-column:1 / -1}
 .pg-planos .faq .resp{font-size:15px}
-.mais-duvida{border-top:1px solid var(--rule);padding-top:12px}
+.mais-duvida{border-top:1px solid var(--rule);padding:16px 0}
 
 /* ---------- quedas ---------- */
 @media (prefers-reduced-motion:reduce){.plano,.funil{animation:none!important}}
 html[data-motion="off"] .plano,html[data-motion="off"] .funil{animation:none}
 
-/* Os botões do WhatsApp da /planos ficam parados (Caio, 06/12): nem o link do topo, nem o balão do canto, nem o link claro. */
-.pg-planos .lnk,.pg-planos .lnk-claro,.pg-planos a.wa{animation:none!important;transition:none!important}
