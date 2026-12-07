@@ -77,6 +77,7 @@ Preço fixo por plano. Não há cobrança por pedido, por nota ou por volume de 
 - [Sistema para perfumaria e cosméticos](https://www.getaura.com.br/sistema-para-loja-de-perfumaria): estoque por marca e linha, loja virtual.
 - [Sistema para ótica](https://www.getaura.com.br/sistema-para-otica): ordem de serviço da lente, armações por modelo e cor.
 - [Sistema para gráfica e personalizados](https://www.getaura.com.br/graficas-e-personalizados): orçamento com mockup, aprovação da arte por link e quadro de produção, no plano Negócio.
+- [WhatsApp para lojas](https://www.getaura.com.br/whatsapp-para-lojas): mensagens prontas no caixa, no crediário, em clientes e na loja online; conversas dentro do sistema no plano Negócio.
 - [Frente de caixa (PDV)](https://www.getaura.com.br/frente-de-caixa): PDV com NFC-e, PIX e troca no caixa.
 - [Emissor de NFC-e e NF-e](https://www.getaura.com.br/emissor-de-nfce): nota fiscal em 1 clique no PDV.
 - [Sistema de crediário (fiado)](https://www.getaura.com.br/sistema-de-crediario): carnê, limite e cobrança no WhatsApp.

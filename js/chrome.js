@@ -30,6 +30,7 @@
   </a>
   <div class="nav-links">
     <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
     <span class="nav-cta-row">
@@ -40,6 +41,7 @@
   <button class="nav-mobile-toggle" aria-label="Menu"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
   <div class="nav-mobile-panel">
     <a href="/segmentos">Segmentos</a>
+    <a href="/whatsapp-para-lojas">WhatsApp</a>
     <a href="/planos">Planos</a>
     <a href="/sobre">Sobre</a>
     <div class="nav-mobile-ctas">
@@ -73,7 +75,7 @@
       </div>
       <div>
         <h5>Produto</h5>
-        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para pequenas empresas</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
       </div>
       <div>
         <h5>Contato</h5>
@@ -128,6 +130,7 @@
     'produto': 'página do produto',
     'quanto-custa-sistema-para-loja': 'página de quanto custa um sistema para loja',
     'graficas-e-personalizados': 'página de gráfica e personalizados',
+    'whatsapp-para-lojas': 'página de WhatsApp para lojas',
     'segmentos': 'página de segmentos',
     'sistema-de-crediario': 'página de crediário',
     'sistema-para-autopecas': 'página de lojas de autopeças',

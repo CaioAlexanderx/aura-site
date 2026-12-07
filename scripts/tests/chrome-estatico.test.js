@@ -68,10 +68,10 @@ const hrefs = (html) => [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
 
 const COMPARTILHADAS = PUBLICAS.filter((f) => !PROPRIOS.includes(f) && !LEGAIS.includes(f));
 
-teste('34 páginas públicas, cada uma numa categoria', () => {
-  assert.equal(PUBLICAS.length, 34, 'páginas: ' + PUBLICAS.join(', '));
+teste('35 páginas públicas, cada uma numa categoria', () => {
+  assert.equal(PUBLICAS.length, 35, 'páginas: ' + PUBLICAS.join(', '));
   for (const f of [...PROPRIOS, ...LEGAIS]) assert.ok(PUBLICAS.includes(f), 'sumiu ' + f);
-  assert.equal(COMPARTILHADAS.length, 30);
+  assert.equal(COMPARTILHADAS.length, 31);
 });
 
 teste('nenhuma página pública depende de data-mount para ter menu ou rodapé', () => {
@@ -79,7 +79,7 @@ teste('nenhuma página pública depende de data-mount para ter menu ou rodapé',
   assert.deepEqual(restos, [], 'rode python scripts/inject-chrome.py e commite: ' + restos.join(', '));
 });
 
-teste('as 30 páginas do chrome.js (com a home) têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
+teste('as 31 páginas do chrome.js (com a home) têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
   for (const f of COMPARTILHADAS) {
     const html = read(f);
     const nav = blocos(html, 'nav'), foot = blocos(html, 'footer');
@@ -108,11 +108,11 @@ const SEGMENTOS = [
 const linksComTexto = (html) => [...html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]*)<\/a>/g)].map((m) => [m[1], m[2].trim()]);
 
 teste('o HTML bruto dessas páginas traz os links do menu e do rodapé', () => {
-  const noRodape = ['/graficas-e-personalizados', '/planos', '/comparativo', '/erp-para-pequenas-empresas', '/sobre', '/contato', '/privacidade', '/dpa', ...SEGMENTOS.map((s) => s[0])];
+  const noRodape = ['/graficas-e-personalizados', '/whatsapp-para-lojas', '/planos', '/comparativo', '/erp-para-pequenas-empresas', '/sobre', '/contato', '/privacidade', '/dpa', ...SEGMENTOS.map((s) => s[0])];
   for (const f of COMPARTILHADAS) {
     const html = read(f);
     const hNav = hrefs(blocos(html, 'nav')[0] || ''), hFoot = hrefs(blocos(html, 'footer')[0] || '');
-    const noMenu = ['/segmentos', '/planos', '/sobre', 'https://app.getaura.com.br', '/comecar?de=' + nomePagina(f)];
+    const noMenu = ['/segmentos', '/whatsapp-para-lojas', '/planos', '/sobre', 'https://app.getaura.com.br', '/comecar?de=' + nomePagina(f)];
     for (const h of noMenu) assert.ok(hNav.includes(h), f + ': menu sem ' + h);
     for (const h of ['/negocio', '/studio', '/graficas-e-personalizados', '/#contato']) assert.ok(!hNav.includes(h), f + ': menu ainda leva a ' + h);
     assert.ok(!hFoot.includes('/#contato'), f + ': rodapé ainda leva a /#contato');
@@ -148,7 +148,7 @@ teste('menu e rodapé sem Dojô e sem Jacareí; Segmentos no menu e coluna Segme
   const meio = NAV.slice(NAV.indexOf('class="nav-links"'), NAV.indexOf('nav-mobile-toggle'));
   const painel = NAV.slice(NAV.indexOf('nav-mobile-panel'));
   for (const [onde, trecho] of [['menu', meio], ['painel do celular', painel]]) {
-    assert.deepEqual(linksComTexto(trecho), [['/segmentos', 'Segmentos'], ['/planos', 'Planos'], ['/sobre', 'Sobre'], ['https://app.getaura.com.br', 'Entrar'], ['/comecar?de=__PAGINA__', 'Criar conta grátis']], onde);
+    assert.deepEqual(linksComTexto(trecho), [['/segmentos', 'Segmentos'], ['/whatsapp-para-lojas', 'WhatsApp'], ['/planos', 'Planos'], ['/sobre', 'Sobre'], ['https://app.getaura.com.br', 'Entrar'], ['/comecar?de=__PAGINA__', 'Criar conta grátis']], onde);
   }
   assert.ok(!/Verticais|nav-dropdown/.test(NAV), 'o menu ainda tem Verticais');
   const seg = FOOTER.slice(FOOTER.indexOf('<div class="footer-seg">'));

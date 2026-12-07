@@ -1,0 +1,49 @@
+/* /whatsapp-para-lojas (07/12/2026). Soma ao vidro.css e ao vidro-segmento.css. */
+
+/* ── O WhatsApp no centro: três partes de cada lado, puxando a mensagem ── */
+.pg-wa .hub{position:relative;margin-top:clamp(40px,5vw,68px)}
+.pg-wa .meio{position:absolute;top:0;bottom:0;left:50%;width:2px;margin-left:-1px;background:linear-gradient(180deg,transparent,rgba(37,211,102,.5) 12%,rgba(167,139,250,.55) 50%,rgba(37,211,102,.5) 88%,transparent)}
+.pg-wa .zap{position:absolute;top:50%;left:50%;width:112px;height:112px;margin:-56px 0 0 -56px;display:grid;place-items:center;border-radius:50%;color:#06210f;background:radial-gradient(circle at 34% 28%,#a8f5c5,#25d366 52%,#129c4a);box-shadow:0 0 0 12px rgba(37,211,102,.12),0 0 0 28px rgba(37,211,102,.06),0 24px 60px rgba(18,156,74,.45)}
+.pg-wa .zap svg{width:52px;height:52px}
+.pg-wa .partes{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(3,auto);grid-auto-flow:column;column-gap:clamp(170px,16vw,220px);row-gap:22px}
+.pg-wa .parte{position:relative;display:flex;flex-direction:column;gap:12px;padding:22px 22px 20px;border-radius:22px;background:linear-gradient(160deg,var(--g1),var(--g2));border:1px solid var(--gb);box-shadow:var(--sh),inset 0 1px 0 var(--hi)}
+/* o fio de cada parte até o centro */
+.pg-wa .parte::after{content:"";position:absolute;top:calc(50% - 1px);width:calc(clamp(170px,16vw,220px) / 2);height:2px;background:linear-gradient(90deg,rgba(167,139,250,.65),rgba(37,211,102,.65))}
+.pg-wa .parte::before{content:"";position:absolute;top:calc(50% - 5px);width:10px;height:10px;border-radius:50%;background:#25d366;box-shadow:0 0 0 4px rgba(37,211,102,.18)}
+.pg-wa .p1::after,.pg-wa .p2::after,.pg-wa .p3::after{left:100%}
+.pg-wa .p1::before,.pg-wa .p2::before,.pg-wa .p3::before{left:calc(100% - 5px)}
+.pg-wa .p4::after,.pg-wa .p5::after,.pg-wa .p6::after{right:100%;transform:scaleX(-1)}
+.pg-wa .p4::before,.pg-wa .p5::before,.pg-wa .p6::before{right:calc(100% - 5px)}
+.pg-wa .topo-parte{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.pg-wa .parte h3{font-size:22px;line-height:1.2;letter-spacing:-.01em}
+.pg-wa .tag{font:500 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:var(--ink2);border:1px solid var(--rule);border-radius:99px;padding:7px 11px;white-space:nowrap}
+.pg-wa .frase-parte{color:var(--ink2);font-size:15.5px;line-height:1.5}
+.pg-wa .balao{margin-top:auto;align-self:stretch;border-radius:6px 18px 18px 18px;padding:12px 16px 14px;background:linear-gradient(160deg,#dcfbe6,#cdf3da);color:#10261a;box-shadow:0 10px 26px rgba(0,0,0,.28)}
+.pg-wa .balao .ex{font:500 12px/1.4 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:#2f6b47;margin-bottom:6px}
+.pg-wa .balao .msg{font-size:14.5px;line-height:1.5}
+.pg-wa .centro .nota{margin-top:28px;color:var(--ink3);font-size:14px;line-height:1.55;text-align:center}
+
+/* ── fatos em duas colunas e o parágrafo "também" ── */
+.pg-wa .fatos{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(24px,4vw,56px);row-gap:clamp(28px,3.4vw,44px)}
+.pg-wa .tambem{margin-top:clamp(32px,4vw,52px);max-width:78ch;border-top:1px solid var(--rule);padding-top:20px;color:var(--ink2);font-size:15.5px;line-height:1.65}
+.pg-wa .figs{margin-top:clamp(32px,4vw,52px);display:flex;justify-content:flex-start}
+.pg-wa .figs .recorte{margin:0;max-width:100%}
+.pg-wa .numero .lead{max-width:60ch}
+.pg-wa .planos li::first-letter{text-transform:uppercase}
+.pg-wa .planos .obs-plano{margin-top:18px;color:var(--ink2);font-size:14.5px;line-height:1.55}
+
+@media (max-width:980px){
+  .pg-wa .partes{grid-template-columns:1fr;grid-template-rows:none;grid-auto-flow:row;padding-left:40px;row-gap:18px}
+  .pg-wa .meio{left:15px;top:0;bottom:30px}
+  .pg-wa .zap{top:-18px;left:50%;width:48px;height:48px;margin:-24px 0 0 -24px;box-shadow:0 0 0 6px rgba(37,211,102,.14),0 12px 28px rgba(18,156,74,.45)}
+  .pg-wa .zap svg{width:24px;height:24px}
+  .pg-wa .hub{margin-top:64px}
+  .pg-wa .parte{padding:18px}
+  .pg-wa .parte::after{top:40px}
+  .pg-wa .parte::before{top:36px}
+  .pg-wa .parte::after,.pg-wa .p4::after,.pg-wa .p5::after,.pg-wa .p6::after{left:-25px;right:auto;width:25px;transform:none}
+  .pg-wa .parte::before,.pg-wa .p4::before,.pg-wa .p5::before,.pg-wa .p6::before{left:-30px;right:auto}
+}
+@media (max-width:700px){
+  .pg-wa .fatos{grid-template-columns:1fr;row-gap:22px}
+}

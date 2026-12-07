@@ -102,6 +102,17 @@ PAGINAS['sistema-de-crediario.html'] = {
 };
 PREFIXO['sistema-de-crediario.html'] = 'crediario-';
 
+PAGINAS['whatsapp-para-lojas.html'] = {
+  blocos: ['1-topo', '2-centro', '3-sem-conectar', '4-conversas', '5-numero', '6-planos', '7-faq', '8-fecho'].map((b) => 'wa-' + b),
+  comecar: '/comecar?de=whatsapp-para-lojas',
+  whatsapp: {
+    'wa-1-whatsapp': 'Oi! Vim pela página de WhatsApp para lojas do site da Aura e queria entender como funciona.',
+    'wa-8-whatsapp': 'Oi! Vim pela página de WhatsApp para lojas do site da Aura e queria tirar uma dúvida antes de criar a conta.',
+    'wa-whatsapp': 'Oi! Vim pela página de WhatsApp para lojas do site da Aura e queria falar com alguém da equipe.',
+  },
+};
+PREFIXO['whatsapp-para-lojas.html'] = 'wa-';
+
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));
 // o menu e o rodapé vêm do js/chrome.js (iguais em 31 páginas): ficam fora das regras de botão
@@ -216,6 +227,26 @@ for (const [pag, pref] of SO_NEGOCIO) teste(`${pref}: "Quanto custa" só com o N
   assert.equal(preco, br(Math.round(p.price * (5 / 6) * 100) / 100) + '/mês no plano anual, ou ' + br(p.price) + ' no mensal');
   assert.match(semTags(bloco), /O anual é cobrado mês a mês, sem fidelidade\./);
   assert.ok(bloco.includes('<a class="comp" href="/planos" data-texto="' + pref + '-5-link">Comparar os planos →</a>'), 'link de comparar os planos');
+});
+
+teste('whatsapp: Essencial e Negócio com o preço do js/plans-data.js', () => {
+  const ctx = { window: {} };
+  vm.runInNewContext(read('js/plans-data.js'), ctx);
+  const br = (n) => 'R$ ' + (Number.isInteger(n) ? String(n) : n.toFixed(2).replace('.', ','));
+  const html = read('whatsapp-para-lojas.html');
+  for (const k of ['essencial', 'negocio']) {
+    const p = ctx.window.AURA_PLANS[k];
+    const preco = semTags(html.match(new RegExp('data-texto="wa-6-' + k + '-preco">([^]*?)</p>'))[1]);
+    assert.equal(preco, br(Math.round(p.price * (5 / 6) * 100) / 100) + '/mês no plano anual, ou ' + br(p.price) + ' no mensal');
+  }
+});
+
+teste('whatsapp: cada exemplo de mensagem vem marcado como exemplo, e a nota diz quem envia', () => {
+  const html = read('whatsapp-para-lojas.html');
+  const baloes = [...html.matchAll(/<div class="balao">([^]*?)<\/div>/g)];
+  assert.equal(baloes.length, 6);
+  for (const b of baloes) assert.match(semTags(b[1]), /^Exemplo de mensagem/);
+  assert.match(semTags(html.match(/data-texto="wa-2-nota">([^]*?)<\/p>/)[1]), /quem envia é você/);
 });
 
 teste('home: os dois preços do topo da seção de preço batem com o js/plans-data.js', () => {

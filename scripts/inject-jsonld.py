@@ -204,7 +204,7 @@ def extract_faq(src):
     return items
 
 
-FUNCAO = ("sistema-de-crediario.html",)
+FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html")
 
 
 def build_graph(fname, src):
