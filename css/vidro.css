@@ -127,7 +127,7 @@ h2 em{font-style:normal;color:var(--acc2)}
    Os estilos em linha do rodapé de hoje perdem para as regras com !important.
    ===================================================================== */
 .site-footer{--font-heading:var(--serif);position:relative;z-index:1;border-top:1px solid var(--rule);padding:40px 0 calc(96px + env(safe-area-inset-bottom,0px));color:var(--ink2);font-size:15px}
-.site-footer .footer-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) minmax(0,1.8fr) minmax(0,1.1fr) minmax(0,1.1fr);gap:32px 40px}
+.site-footer .footer-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1.8fr) minmax(0,1.3fr) minmax(0,1.1fr);gap:32px 40px}
 .site-footer .footer-grid h5{margin:0 0 6px;font:500 12px/1.4 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
 .site-footer .footer-grid a{display:flex;align-items:center;min-height:44px;color:var(--ink2)}
 .site-footer .footer-grid>div:first-child>div:first-child{margin-bottom:6px!important}
