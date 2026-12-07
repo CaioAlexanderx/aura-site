@@ -99,12 +99,17 @@ const REDESENHADAS = [
   'frente-de-caixa.html', 'emissor-de-nfce.html',
   // 07/12/2026: /aura-vs-nex, modelo das comparações (texto do Léo travado em texto-aprovado/)
   'aura-vs-nex.html',
+  // 07/12/2026: as outras comparações, o índice e o guia, no modelo aprovado
+  'aura-vs-bling.html', 'aura-vs-kyte.html', 'aura-ou-gestaoclick.html', 'comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html',
 ];
 
+// A família comparação: texto travado, sem tela do produto, e a Aura sem ponto fraco em destaque.
+const COMPARACAO = ['aura-vs-nex.html', 'aura-vs-bling.html', 'aura-vs-kyte.html', 'aura-ou-gestaoclick.html', 'comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html'];
+
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 21);
-  assert.equal(new Set(REDESENHADAS).size, 21);
-  for (const f of REDESENHADAS) assert.ok(f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f === 'aura-vs-nex.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 26);
+  assert.equal(new Set(REDESENHADAS).size, 26);
+  for (const f of REDESENHADAS) assert.ok(COMPARACAO.includes(f) || f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f === 'aura-vs-nex.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
@@ -211,13 +216,8 @@ const MAIN = '6953f3d';
 const git = (...args) => spawnSync('git', args, { cwd: ROOT, encoding: 'utf8', maxBuffer: 64 * 1024 * 1024 });
 
 // Trechos que o Léo trocou nesta branch em página ainda no desenho antigo: [do main, novo].
-const TEXTO_DO_LEO = {
-  // 07/12/2026: a lista de "30, 60 ou 90 dias" não é o que a tela mostra
-  'aura-ou-gestaoclick.html': [[
-    'A Aura lista quem não compra há 30, 60 ou 90 dias, dos que mais gastaram para os que menos, e chama cada um pelo WhatsApp da loja, com um clique.',
-    'A Aura mostra quem faz tempo que não compra, começando por quem comprava mais, com a mensagem pronta para você enviar pelo WhatsApp da loja.',
-  ]],
-};
+// (A única exceção, da /aura-ou-gestaoclick, saiu quando a página foi redesenhada em 07/12.)
+const TEXTO_DO_LEO = {};
 
 teste(`a base das páginas não redesenhadas = conteúdo do main ${MAIN}, fora os trechos do Léo`, () => {
   const tem = git('cat-file', '-e', MAIN + '^{commit}');
@@ -297,7 +297,7 @@ teste('segmentos.html: cada cartão repete o texto do mesmo cartão na home, e t
 
 // /frente-de-caixa e /emissor-de-nfce (07/12/2026): texto do Léo. Sem apoio contábil, DAS-MEI,
 // guias fiscais nem categorização automática (a Aura não vende isso).
-for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html', 'aura-vs-nex.html']) {
+for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html', ...COMPARACAO]) {
   teste(`${pag}: texto, links, título, descrição e JSON-LD iguais ao texto aprovado`, () => {
     const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/' + pag.replace('.html', '.json')), 'utf8'));
     const r = P.comparar(aprovado, P.extrairArquivo(pag));
@@ -308,6 +308,29 @@ for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html', 'aura-vs-nex.
     const html = fs.readFileSync(path.join(ROOT, pag), 'utf8');
     const miolo = html.slice(html.indexOf('<main>'), html.indexOf('<!-- chrome:footer:start'));
     assert.doesNotMatch(miolo, /apoio cont[áa]bil|DAS[- ]?MEI|guias? fisca|categoriza[çc][ãa]o autom/i);
+  });
+}
+
+// Comparações (07/12/2026, decisão do Caio): limitação nossa nunca no topo, na tabela ou em destaque;
+// só nas perguntas, quando perguntada.
+for (const pag of COMPARACAO) {
+  teste(`${pag}: fora das perguntas, não anuncia o que a Aura não faz`, () => {
+    const html = fs.readFileSync(path.join(ROOT, pag), 'utf8');
+    const miolo = html.slice(html.indexOf('<main>'), html.indexOf('<!-- chrome:footer:start'))
+      .replace(new RegExp('<details class="faq"[^]*?</details>', 'g'), '');
+    assert.doesNotMatch(miolo, /A Aura n[ãa]o (tem|integra|emite|faz)|precisa de internet/i);
+  });
+}
+
+// Nas tabelas de resumo, o rótulo do celular (data-r) repete o nome da coluna.
+for (const pag of ['comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html']) {
+  teste(`${pag}: no celular cada célula leva o nome da coluna certa`, () => {
+    const html = fs.readFileSync(path.join(ROOT, pag), 'utf8');
+    const nomes = {};
+    for (const m of html.matchAll(/role="columnheader" data-texto="[a-z]+-[0-9]-coluna-([a-z]+)">([^]*?)<[/]th>/g)) nomes[m[1]] = m[2].replace(/<[^>]+>/g, '');
+    const celulas = [...html.matchAll(/data-r="([^"]*)" data-texto="[a-z]+-[0-9]-[a-z]+-([a-z]+)"/g)];
+    assert.ok(celulas.length >= 20, 'poucas células: ' + celulas.length);
+    for (const [, rotulo, coluna] of celulas) assert.equal(rotulo, nomes[coluna], coluna);
   });
 }
 
@@ -324,7 +347,7 @@ teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () =
       + (html.match(/<figure class="recorte/g) || []).length;                // recortes focados (01/12)
     const reservas = (html.match(/data-tela-em-captura="/g) || []).length;
     // o /planos não tem tela do produto (o plano do Léo proíbe), nem o cadastro, nem o índice de ramos; as comparações também não
-    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html' && f !== 'contato.html' && f !== 'segmentos.html' && !f.startsWith('aura-vs-')) assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
+    if (f !== 'planos.html' && f !== 'comecar.html' && f !== 'sobre.html' && f !== 'contato.html' && f !== 'segmentos.html' && !COMPARACAO.includes(f)) assert.ok(molduras + reservas >= 1, f + ' sem tela real nem espaço reservado');
     assert.equal(selos, molduras, f + ': ' + molduras + ' tela(s) e ' + selos + ' selo(s)');
   }
 });

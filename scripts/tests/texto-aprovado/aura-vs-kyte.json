@@ -1,0 +1,121 @@
+{
+ "pagina": "aura-vs-kyte.html",
+ "meta": {
+  "title": "Aura vs Kyte: nota fiscal, cor e tamanho, fiado e preço | Aura",
+  "description": "A Aura emite NFC-e nos dois planos, a partir de R$ 89 por mês, e tem crediário com carnê no Negócio. Compare com o Kyte, com preços conferidos em 07/12/2026.",
+  "canonical": "https://www.getaura.com.br/aura-vs-kyte",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Aura vs Kyte: nota fiscal, cor e tamanho, fiado e preço",
+  "og:description": "A Aura emite NFC-e nos dois planos, a partir de R$ 89 por mês, e tem crediário com carnê no Negócio. Compare com o Kyte, com preços conferidos em 07/12/2026.",
+  "og:url": "https://www.getaura.com.br/aura-vs-kyte",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/aura-vs-kyte#webpage",
+     "url": "https://www.getaura.com.br/aura-vs-kyte",
+     "name": "Aura vs Kyte: nota fiscal, cor e tamanho, fiado e preço | Aura",
+     "description": "A Aura emite NFC-e nos dois planos, a partir de R$ 89 por mês, e tem crediário com carnê no Negócio. Compare com o Kyte, com preços conferidos em 07/12/2026.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/aura-vs-kyte#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     },
+     "dateModified": "2026-12-07"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/aura-vs-kyte#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Comparativo",
+       "item": "https://www.getaura.com.br/comparativo"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Aura vs Kyte",
+       "item": "https://www.getaura.com.br/aura-vs-kyte"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/aura-vs-kyte#faq",
+     "url": "https://www.getaura.com.br/aura-vs-kyte",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "O Kyte emite nota fiscal?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A página de planos e a página inicial do Kyte, lidas em 07/12/2026, não mencionam emissão de nota fiscal. Vale confirmar com o Kyte antes de decidir. Na Aura, a NFC-e sai direto do Caixa nos dois planos, com até 50 notas por mês no Essencial e sem limite no Negócio."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custam a Aura e o Kyte?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura custa R$ 89 por mês no Essencial e R$ 169 no Negócio, ou R$ 74,17 e R$ 140,83 no plano anual, que é cobrado mês a mês e não tem fidelidade. A NFC-e está nos dois. O Kyte tem um plano gratuito e planos pagos de R$ 49,90, R$ 69,90 e R$ 99,90 por mês."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O Kyte tem fiado? E a Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Os dois têm. No Kyte, o controle de fiado mostra o saldo em aberto, registra pagamento parcial e permite enviar um lembrete pelo WhatsApp. Na Aura, o crediário faz parte do plano Negócio e tem carnê semanal, quinzenal ou mensal, limite e score por cliente e a mensagem de cobrança pronta com Pix, que você envia pelo WhatsApp da loja."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá para cadastrar cor e tamanho nos dois?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No Kyte, o plano PRO aceita 1 variação por produto e os planos GROW e PRIME aceitam até 2, como cor e tamanho. Na Aura, cor e tamanho estão nos dois planos e cada combinação tem o seu estoque. A Aura trabalha só com esses dois tipos de variação."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Aura e Kyte, lado a lado Aura ou Kyte: qual serve para a sua loja A Aura emite NFC-e direto do Caixa já no plano de R$ 89 por mês, com cor, tamanho e troca. No Negócio, de R$ 169, entram o crediário com carnê, a loja online e as conversas do WhatsApp. O Kyte tem plano gratuito e planos pagos de R$ 49,90 a R$ 99,90, e as páginas dele que consultamos não falam de nota fiscal. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Preços conferidos em 07/12/2026, nas páginas oficiais do Kyte. Lado a lado O que cada um oferece, segundo as páginas oficiais O que comparar Kyte Aura Preço por mês FREE gratuito. PRO R$ 49,90, GROW R$ 69,90 e PRIME R$ 99,90. Essencial R$ 89 por mês, ou R$ 74,17 no plano anual. Negócio R$ 169 por mês, ou R$ 140,83 no plano anual. Teste grátis 7 dias do plano GROW, sem dados de pagamento. Depois, quem não assina passa para o plano gratuito. 15 dias do plano Negócio, sem cartão. Nota fiscal A página de planos e a página inicial não mencionam emissão de nota fiscal. NFC-e direto do Caixa nos dois planos. O Essencial emite até 50 notas por mês e o Negócio não tem limite. Cor e tamanho 1 variação por produto no PRO, como cor. Até 2 no GROW e no PRIME, como cor e tamanho. Cor e tamanho nos dois planos, cada combinação com o seu estoque. Fiado Controle de fiado com saldo em aberto, pagamento parcial e lembrete pelo WhatsApp com recibo. A página não diz em qual plano. Crediário no plano Negócio, com carnê semanal, quinzenal ou mensal, limite e score por cliente e a cobrança pronta com Pix para você enviar pelo WhatsApp. Troca no caixa As páginas consultadas não mencionam troca nem devolução de produto. Troca no Caixa nos dois planos. Loja online Catálogo online com link próprio. A gestão de pedidos online começa no PRO. Loja online no plano Negócio, com os produtos e o estoque da loja. Usuários 1 no FREE, 3 no PRO, 10 no GROW e sem limite no PRIME. 1 no Essencial e até 3 no Negócio. Onde usa Celular e tablet no FREE e no PRO. Computador a partir do GROW. No navegador, pelo computador ou pelo celular. Quando escrevemos que as páginas não mencionam, o recurso pode existir e não estar descrito lá. Vale confirmar com o Kyte antes de decidir. Os dados do Kyte vieram das páginas públicas kyteapp.com/pt/planos, kyteapp.com/pt e kyteapp.com/pt/controle-de-fiado, lidas em 07/12/2026. Ver a página de planos do Kyte As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo desatualizado nesta página? Avisa a gente Para escolher Para qual loja a Aura faz sentido A loja emite NFC-e no balcão, trabalha com cor e tamanho, faz troca e vende no carnê. Caixa, estoque, financeiro e nota já estão no Essencial. Crediário e loja online estão no Negócio. Quanto custa a Aura Dois planos, com mensalidade fixa O Essencial custa R$ 89 por mês e o Negócio custa R$ 169. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. O plano anual da Aura é cobrado mês a mês e não tem fidelidade. Crediário, loja online e as conversas do WhatsApp dentro da Aura fazem parte do Negócio. Ver os planos da Aura → Dúvidas de quem está comparando Perguntas sobre Aura e Kyte Ver as outras comparações → O Kyte emite nota fiscal? A página de planos e a página inicial do Kyte, lidas em 07/12/2026, não mencionam emissão de nota fiscal. Vale confirmar com o Kyte antes de decidir. Na Aura, a NFC-e sai direto do Caixa nos dois planos, com até 50 notas por mês no Essencial e sem limite no Negócio. Quanto custam a Aura e o Kyte? A Aura custa R$ 89 por mês no Essencial e R$ 169 no Negócio, ou R$ 74,17 e R$ 140,83 no plano anual, que é cobrado mês a mês e não tem fidelidade. A NFC-e está nos dois. O Kyte tem um plano gratuito e planos pagos de R$ 49,90, R$ 69,90 e R$ 99,90 por mês. O Kyte tem fiado? E a Aura? Os dois têm. No Kyte, o controle de fiado mostra o saldo em aberto, registra pagamento parcial e permite enviar um lembrete pelo WhatsApp. Na Aura, o crediário faz parte do plano Negócio e tem carnê semanal, quinzenal ou mensal, limite e score por cliente e a mensagem de cobrança pronta com Pix, que você envia pelo WhatsApp da loja. Dá para cadastrar cor e tamanho nos dois? No Kyte, o plano PRO aceita 1 variação por produto e os planos GROW e PRIME aceitam até 2, como cor e tamanho. Na Aura, cor e tamanho estão nos dois planos e cada combinação tem o seu estoque. A Aura trabalha só com esses dois tipos de variação. Teste a Aura com os produtos da sua loja São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=aura-vs-kyte",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Kyte%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
+  "https://www.kyteapp.com/pt/planos",
+  "https://wa.me/5511956305269?text=Oi!%20Achei%20uma%20informa%C3%A7%C3%A3o%20desatualizada%20na%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Kyte.",
+  "/planos",
+  "/comparativo",
+  "/comecar?de=aura-vs-kyte",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Kyte%20e%20queria%20falar%20com%20algu%C3%A9m%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Kyte%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}

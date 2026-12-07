@@ -220,7 +220,7 @@ def build_graph(fname, src):
     is_home = fname == "index.html"
     name = "Início" if is_home else page_name(title)
     # Comparacoes (27/10): titulo "Aura vs Nex: o que cada plano inclui..." -> migalha "Aura vs Nex"
-    if fname.startswith("aura-vs-"):
+    if fname.startswith(("aura-vs-", "aura-ou-")):
         name = name.split(":")[0].strip()
 
     graph = []
@@ -238,12 +238,17 @@ def build_graph(fname, src):
     if fname == "graficas-e-personalizados.html":
         name = "Gráfica e personalizados"
 
+    # O indice e o guia da familia comparacao (07/12/2026)
+    guia = fname == "melhores-sistemas-para-loja-de-roupas.html"
+    if fname == "comparativo.html" or guia:
+        name = name.split(":")[0].strip()
+
     crumbs = [("Início", SITE + "/")]
     if fname == "graficas-e-personalizados.html":
         crumbs.append(("Segmentos", SITE + "/segmentos"))
     elif not funcao and (fname.startswith("sistema-") or fname in ("frente-de-caixa.html", "emissor-de-nfce.html")):
         crumbs.append(("Segmentos", SITE + "/segmentos"))
-    elif fname.startswith("aura-vs-"):
+    elif fname.startswith(("aura-vs-", "aura-ou-")) or guia:
         crumbs.append(("Comparativo", SITE + "/comparativo"))
     if not is_home:
         crumbs.append((name, canonical))

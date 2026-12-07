@@ -1,0 +1,129 @@
+{
+ "pagina": "aura-ou-gestaoclick.html",
+ "meta": {
+  "title": "Aura ou GestãoClick: preço, nota fiscal, crediário e loja online | Aura",
+  "description": "A Aura custa R$ 89 ou R$ 169 por mês, com o anual cobrado mês a mês. Compare preço, nota fiscal, crediário e loja online com o GestãoClick, conferidos em 07/12/2026.",
+  "canonical": "https://www.getaura.com.br/aura-ou-gestaoclick",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Aura ou GestãoClick: preço, nota fiscal, crediário e loja online",
+  "og:description": "A Aura custa R$ 89 ou R$ 169 por mês, com o anual cobrado mês a mês. Compare preço, nota fiscal, crediário e loja online com o GestãoClick, conferidos em 07/12/2026.",
+  "og:url": "https://www.getaura.com.br/aura-ou-gestaoclick",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/aura-ou-gestaoclick#webpage",
+     "url": "https://www.getaura.com.br/aura-ou-gestaoclick",
+     "name": "Aura ou GestãoClick: preço, nota fiscal, crediário e loja online | Aura",
+     "description": "A Aura custa R$ 89 ou R$ 169 por mês, com o anual cobrado mês a mês. Compare preço, nota fiscal, crediário e loja online com o GestãoClick, conferidos em 07/12/2026.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/aura-ou-gestaoclick#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     },
+     "dateModified": "2026-12-07"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/aura-ou-gestaoclick#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Comparativo",
+       "item": "https://www.getaura.com.br/comparativo"
+      },
+      {
+       "@type": "ListItem",
+       "position": 3,
+       "name": "Aura ou GestãoClick",
+       "item": "https://www.getaura.com.br/aura-ou-gestaoclick"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/aura-ou-gestaoclick#faq",
+     "url": "https://www.getaura.com.br/aura-ou-gestaoclick",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Qual é mais barato, Aura ou GestãoClick?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Pelos preços lidos em 07/12/2026, a Aura. O Essencial custa R$ 89 por mês e o Negócio custa R$ 169, ou R$ 74,17 e R$ 140,83 no plano anual. No GestãoClick, o Bronze custa R$ 183,08 por mês e o Prata custa R$ 306,15, ou R$ 119 e R$ 199 no anual. Cada plano inclui recursos diferentes, então vale conferir os dois."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O plano anual é cobrado de uma vez?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Aura, o plano anual é cobrado mês a mês e não tem fidelidade. No GestãoClick, segundo a página de planos, o total do período é cobrado na contratação."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O plano de entrada emite nota fiscal?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na Aura, o Essencial emite até 50 notas fiscais por mês, somando NFC-e, NF-e e NFS-e. No GestãoClick, a página de planos informa que no Bronze as notas fiscais e os boletos podem ser contratados como adicional. A emissão está incluída a partir do Prata."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A Aura tem crediário com carnê? E o GestãoClick?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura tem, no plano Negócio: carnê semanal, quinzenal ou mensal, limite e score por cliente e a mensagem de cobrança pronta com Pix, que você envia pelo WhatsApp da loja. O site do GestãoClick cita venda parcelada com carnê e lembretes de cobrança enviados pelo sistema por WhatsApp, Pix e boleto."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Uso o GestãoClick hoje. Como levo meus produtos para a Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você manda a planilha de produtos ou o XML da nota do fornecedor e a gente cadastra para você. Isso vale já no teste grátis de 15 dias."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Aura e GestãoClick, lado a lado Aura ou GestãoClick: preço e o que cada um traz para a loja A Aura custa R$ 89 por mês no Essencial, que já emite nota, e R$ 169 no Negócio, com crediário e loja online. O plano anual é cobrado mês a mês. No GestãoClick, os planos vão de R$ 183,08 a R$ 583,08 por mês, e o anual é cobrado de uma vez na contratação. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Preços conferidos em 07/12/2026, nas páginas oficiais do GestãoClick. Lado a lado O que cada um oferece, segundo as páginas oficiais O que comparar GestãoClick Aura Plano de entrada, por mês Bronze R$ 183,08, ou R$ 119 no anual. Tem 1 usuário. Nota fiscal e boleto são adicionais. Essencial R$ 89, ou R$ 74,17 no plano anual. Tem 1 usuário e até 50 notas fiscais por mês. Plano seguinte, por mês Prata R$ 306,15, ou R$ 199 no anual. Tem 3 usuários, NF-e, NFC-e, NFS-e e boletos. Negócio R$ 169, ou R$ 140,83 no plano anual. Tem até 3 usuários, notas sem limite, crediário e loja online. Como o anual é cobrado O total do período é cobrado na contratação. Mês a mês, sem fidelidade. Teste grátis 10 dias, sem cartão de crédito. 15 dias do plano Negócio, sem cartão. Venda parcelada e cobrança Venda parcelada com carnê e lembretes de cobrança enviados pelo sistema por WhatsApp, Pix e boleto. Crediário no plano Negócio, com carnê, limite e score por cliente. A Aura prepara a mensagem de cobrança com Pix e você envia pelo WhatsApp da loja. Loja online Integração com plataformas de loja online, como Nuvemshop e Loja Integrada. Loja online no plano Negócio, com os produtos e o estoque da loja. Ordem de serviço Ordem de serviço do orçamento à entrega. Ordem de serviço nos dois planos. O GestãoClick tem ainda os planos Ouro, de R$ 444,62 por mês, e Platina, de R$ 583,08, com mais usuários. Os dados do GestãoClick vieram das páginas públicas gestaoclick.com.br/planos, gestaoclick.com.br e gestaoclick.com.br/funcionalidades, lidas em 07/12/2026. Ver a página de planos do GestãoClick As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo desatualizado nesta página? Avisa a gente Para escolher Para qual loja a Aura faz sentido É uma loja de balcão que quer pagar menos por mês e sem desembolsar o ano de uma vez. O Essencial já emite nota por R$ 89 por mês. O Negócio, de R$ 169, traz crediário com carnê e loja online com o estoque da loja. Quanto custa a Aura Dois planos, com mensalidade fixa O Essencial custa R$ 89 por mês e o Negócio custa R$ 169. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. O plano anual da Aura é cobrado mês a mês e não tem fidelidade. Crediário, loja online e as conversas do WhatsApp dentro da Aura fazem parte do Negócio. Ver os planos da Aura → Dúvidas de quem está comparando Perguntas sobre Aura e GestãoClick Ver as outras comparações → Qual é mais barato, Aura ou GestãoClick? Pelos preços lidos em 07/12/2026, a Aura. O Essencial custa R$ 89 por mês e o Negócio custa R$ 169, ou R$ 74,17 e R$ 140,83 no plano anual. No GestãoClick, o Bronze custa R$ 183,08 por mês e o Prata custa R$ 306,15, ou R$ 119 e R$ 199 no anual. Cada plano inclui recursos diferentes, então vale conferir os dois. O plano anual é cobrado de uma vez? Na Aura, o plano anual é cobrado mês a mês e não tem fidelidade. No GestãoClick, segundo a página de planos, o total do período é cobrado na contratação. O plano de entrada emite nota fiscal? Na Aura, o Essencial emite até 50 notas fiscais por mês, somando NFC-e, NF-e e NFS-e. No GestãoClick, a página de planos informa que no Bronze as notas fiscais e os boletos podem ser contratados como adicional. A emissão está incluída a partir do Prata. A Aura tem crediário com carnê? E o GestãoClick? A Aura tem, no plano Negócio: carnê semanal, quinzenal ou mensal, limite e score por cliente e a mensagem de cobrança pronta com Pix, que você envia pelo WhatsApp da loja. O site do GestãoClick cita venda parcelada com carnê e lembretes de cobrança enviados pelo sistema por WhatsApp, Pix e boleto. Uso o GestãoClick hoje. Como levo meus produtos para a Aura? Você manda a planilha de produtos ou o XML da nota do fornecedor e a gente cadastra para você. Isso vale já no teste grátis de 15 dias. Teste a Aura com os produtos da sua loja São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=aura-ou-gestaoclick",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Gest%C3%A3oClick%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
+  "https://gestaoclick.com.br/planos",
+  "https://wa.me/5511956305269?text=Oi!%20Achei%20uma%20informa%C3%A7%C3%A3o%20desatualizada%20na%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Gest%C3%A3oClick.",
+  "/planos",
+  "/comparativo",
+  "/comecar?de=aura-ou-gestaoclick",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Gest%C3%A3oClick%20e%20queria%20falar%20com%20algu%C3%A9m%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Gest%C3%A3oClick%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}

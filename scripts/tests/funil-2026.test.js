@@ -130,7 +130,12 @@ for (const [pag, pref, nome, duvida] of FUNCAO_DOIS_PLANOS) {
 }
 
 // Comparações no desenho novo (07/12/2026). Modelo: /aura-vs-nex.
-const COMPARACOES = [['aura-vs-nex.html', 'nex', 'a Aura com o Nex']];
+const COMPARACOES = [
+  ['aura-vs-nex.html', 'nex', 'a Aura com o Nex'],
+  ['aura-vs-bling.html', 'bling', 'a Aura com o Bling'],
+  ['aura-vs-kyte.html', 'kyte', 'a Aura com o Kyte'],
+  ['aura-ou-gestaoclick.html', 'gestaoclick', 'a Aura com o GestãoClick'],
+];
 for (const [pag, pref, quem] of COMPARACOES) {
   const base = 'Oi! Vim pela página que compara ' + quem + ' e queria ';
   PAGINAS[pag] = {
@@ -140,6 +145,29 @@ for (const [pag, pref, quem] of COMPARACOES) {
       [pref + '-1-whatsapp']: base + 'tirar uma dúvida.',
       [pref + '-fonte-aviso-link']: 'Oi! Achei uma informação desatualizada na página que compara ' + quem + '.',
       [pref + '-5-whatsapp']: base + 'falar com alguém antes de criar a conta.',
+      [pref + '-whatsapp']: base + 'falar com alguém da equipe.',
+    },
+  };
+  PREFIXO[pag] = pref + '-';
+}
+
+// O índice e o guia da mesma família (07/12/2026).
+const DA_FAMILIA = [
+  ['comparativo.html', 'comparativo', ['1-topo', '2-tabela', '3-paginas', '4-plano', 'faq', '5-fecho'], '5',
+    'pelo comparativo do site da Aura', 'no comparativo do site da Aura'],
+  ['melhores-sistemas-para-loja-de-roupas.html', 'melhores', ['1-topo', '2-criterios', '3-opcoes', '4-tabela', 'faq', '6-fecho'], '6',
+    'pelo guia de sistemas para loja de roupas do site da Aura', 'no guia de sistemas para loja de roupas'],
+];
+for (const [pag, pref, blocos, fim, veio, onde] of DA_FAMILIA) {
+  const base = 'Oi! Vim ' + veio + ' e queria ';
+  PAGINAS[pag] = {
+    blocos: blocos.map((b) => pref + '-' + b),
+    faqMinimo: pref === 'comparativo' ? 2 : 4, // o índice é curto
+    comecar: '/comecar?de=' + pag.replace('.html', ''),
+    whatsapp: {
+      [pref + '-1-whatsapp']: base + 'tirar uma dúvida.',
+      [pref + '-fonte-aviso-link']: 'Oi! Achei uma informação desatualizada ' + onde + '.',
+      [pref + '-' + fim + '-whatsapp']: base + 'falar com alguém antes de criar a conta.',
       [pref + '-whatsapp']: base + 'falar com alguém da equipe.',
     },
   };
@@ -203,7 +231,7 @@ for (const [f, cfg] of Object.entries(PAGINAS)) {
     const page = ld['@graph'].find((g) => g['@type'] === 'FAQPage');
     assert.ok(page, 'sem FAQPage');
     assert.deepEqual(page.mainEntity.map((q) => [q.name, q.acceptedAnswer.text]), faq);
-    assert.ok(faq.length >= 4);
+    assert.ok(faq.length >= (cfg.faqMinimo || 4));
   });
 
   teste(`${f}: arquivos relativos existem; sem Google Fonts; faixas provisórias só pelo css/previa.css`, () => {

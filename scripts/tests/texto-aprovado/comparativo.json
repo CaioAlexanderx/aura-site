@@ -1,0 +1,102 @@
+{
+ "pagina": "comparativo.html",
+ "meta": {
+  "title": "Comparativo: Aura e Bling, Kyte, Nex e GestãoClick | Aura",
+  "description": "Compare a Aura com Bling, Kyte, Nex e GestãoClick: preço por mês, nota fiscal, fiado e teste grátis, com dados das páginas oficiais conferidos em 07/12/2026.",
+  "canonical": "https://www.getaura.com.br/comparativo",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Comparativo: Aura e Bling, Kyte, Nex e GestãoClick",
+  "og:description": "Compare a Aura com Bling, Kyte, Nex e GestãoClick: preço por mês, nota fiscal, fiado e teste grátis, com dados das páginas oficiais conferidos em 07/12/2026.",
+  "og:url": "https://www.getaura.com.br/comparativo",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/comparativo#webpage",
+     "url": "https://www.getaura.com.br/comparativo",
+     "name": "Comparativo: Aura e Bling, Kyte, Nex e GestãoClick | Aura",
+     "description": "Compare a Aura com Bling, Kyte, Nex e GestãoClick: preço por mês, nota fiscal, fiado e teste grátis, com dados das páginas oficiais conferidos em 07/12/2026.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/comparativo#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     },
+     "dateModified": "2026-12-07"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/comparativo#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Comparativo",
+       "item": "https://www.getaura.com.br/comparativo"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/comparativo#faq",
+     "url": "https://www.getaura.com.br/comparativo",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Com quais sistemas a Aura é comparada aqui?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Com Bling, Kyte, Nex e GestãoClick. Cada um tem uma página própria, com os preços conferidos em 07/12/2026 nos sites oficiais. Há também um guia com cinco sistemas para loja de roupas."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa a Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O plano Essencial custa R$ 89 por mês e o Negócio custa R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês, cobrados mês a mês e sem fidelidade. O teste grátis dura 15 dias, no plano Negócio, sem cartão de crédito."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Comparativo A Aura ao lado de Bling, Kyte, Nex e GestãoClick A Aura é um sistema de gestão para lojas pequenas, com Caixa, estoque, financeiro e NFC-e a partir de R$ 89 por mês, e crediário com carnê e loja online no plano de R$ 169. Aqui está o resumo de como ela fica ao lado de quatro sistemas conhecidos. Cada um tem uma página com os detalhes. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Preços conferidos em 07/12/2026, nas páginas oficiais de cada sistema. Resumo Preço, nota fiscal, fiado e teste, em uma tabela Sistema Preço por mês Nota fiscal Fiado Teste grátis Aura R$ 89 no Essencial e R$ 169 no Negócio NFC-e nos dois planos Crediário com carnê no Negócio 15 dias, sem cartão Bling De R$ 60 a R$ 650. Elite a partir de R$ 1.250 NF-e, NFC-e e NFS-e As páginas não mencionam 30 dias, sem cartão Kyte Plano gratuito. Pagos de R$ 49,90 a R$ 99,90 As páginas não mencionam Controle de fiado com lembrete 7 dias do plano GROW Nex De R$ 39 a R$ 199 NF-e e NFC-e só no plano Fiscal, de R$ 199 Controle de fiado a partir do Pro 14 dias, sem cartão GestãoClick De R$ 183,08 a R$ 583,08. No anual, de R$ 119 a R$ 379, pago de uma vez Adicional no Bronze. Incluída a partir do Prata Venda parcelada com carnê 10 dias, sem cartão Quando escrevemos que as páginas não mencionam, o recurso pode existir e não estar descrito lá. Vale confirmar com cada empresa. Os dados vieram das páginas públicas de bling.com.br, kyteapp.com, nextar.com.br e gestaoclick.com.br, lidas em 07/12/2026. As fontes de cada número estão na página de cada comparação. As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo desatualizado nesta página? Avisa a gente Uma página para cada comparação Escolha com quem você quer comparar Aura e Bling A Aura é feita para a loja de balcão, com troca no Caixa, NFC-e e crediário com carnê no plano Negócio. O Bling é voltado para quem vende em marketplaces. Ver Aura e Bling → Aura e Kyte A Aura emite NFC-e nos dois planos e trabalha com cor e tamanho desde o Essencial. As páginas do Kyte que consultamos não falam de nota fiscal. Ver Aura e Kyte → Aura e Nex Na Aura a NFC-e começa no plano de R$ 89 por mês. No Nex, ela está no plano Fiscal, de R$ 199. Ver Aura e Nex → Aura e GestãoClick A Aura custa menos por mês, cobra o anual mês a mês e tem loja online própria no plano Negócio. Ver Aura e GestãoClick → Guia para loja de roupas Cinco sistemas comparados por grade de cor e tamanho, troca, NFC-e, crediário e preço. Ler o guia → Quanto custa a Aura Dois planos, com mensalidade fixa O Essencial custa R$ 89 por mês e o Negócio custa R$ 169. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. O plano anual da Aura é cobrado mês a mês e não tem fidelidade. Ver os planos da Aura → Dúvidas de quem está comparando Perguntas sobre o comparativo Com quais sistemas a Aura é comparada aqui? Com Bling, Kyte, Nex e GestãoClick. Cada um tem uma página própria, com os preços conferidos em 07/12/2026 nos sites oficiais. Há também um guia com cinco sistemas para loja de roupas. Quanto custa a Aura? O plano Essencial custa R$ 89 por mês e o Negócio custa R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês, cobrados mês a mês e sem fidelidade. O teste grátis dura 15 dias, no plano Negócio, sem cartão de crédito. Teste a Aura com os produtos da sua loja São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=comparativo",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pelo%20comparativo%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
+  "https://wa.me/5511956305269?text=Oi!%20Achei%20uma%20informa%C3%A7%C3%A3o%20desatualizada%20no%20comparativo%20do%20site%20da%20Aura.",
+  "/aura-vs-bling",
+  "/aura-vs-kyte",
+  "/aura-vs-nex",
+  "/aura-ou-gestaoclick",
+  "/melhores-sistemas-para-loja-de-roupas",
+  "/planos",
+  "/comecar?de=comparativo",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pelo%20comparativo%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pelo%20comparativo%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}
