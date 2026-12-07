@@ -126,7 +126,7 @@ body[data-ciclo="anual"] [data-quando="mensal"]:not(.preco),body[data-ciclo="men
   .pv .int{font-size:50px}
   .plano ul{margin-top:8px;grid-template-columns:repeat(2,minmax(0,1fr))}
   .plano li{font-size:14px}
-  .p-essencial li:nth-child(n+5),.p-negocio li:nth-child(n+6){display:none}
+  .p-essencial li:nth-child(3),.p-essencial li:nth-child(5),.p-negocio li:nth-child(n+6){display:none}
 }
 
 /* ---------- celular ---------- */
