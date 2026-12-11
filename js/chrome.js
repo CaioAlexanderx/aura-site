@@ -125,7 +125,7 @@
     'erp-para-pequenas-empresas': 'página de ERP para varejo e comércio',
     'frente-de-caixa': 'página de frente de caixa',
     'melhores-sistemas-para-loja-de-roupas': 'página dos melhores sistemas para loja de roupas',
-    'negocio': 'página do Aura Negócio',
+    'negocio': 'página da Aura Negócio',
     'planos': 'página de planos',
     'produto': 'página do produto',
     'quanto-custa-sistema-para-loja': 'página de quanto custa um sistema para loja',
