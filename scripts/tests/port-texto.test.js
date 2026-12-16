@@ -116,8 +116,8 @@ teste('lista de páginas redesenhadas é curta, explícita e só tem páginas qu
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
-teste('35 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
-  assert.equal(PAGINAS.length, 35, PAGINAS.join(', '));
+teste('36 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
+  assert.equal(PAGINAS.length, 36, PAGINAS.join(', '));
   for (const f of PAGINAS) assert.ok(fs.existsSync(P.caminhoBase(f)), 'sem base: ' + f);
   const bases = fs.readdirSync(P.BASE_DIR).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '.html')).sort();
   assert.deepEqual(bases, PAGINAS);

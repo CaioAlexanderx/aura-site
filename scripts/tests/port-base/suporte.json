@@ -1,0 +1,70 @@
+{
+ "pagina": "suporte.html",
+ "meta": {
+  "title": "Suporte · Aura. Ajuda com o sistema.",
+  "description": "Suporte da Aura: fale com a equipe pelo WhatsApp ou pelo e-mail suporte@getaura.com.br. Atendimento humano, em português, no mesmo dia útil.",
+  "canonical": "https://www.getaura.com.br/suporte",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Suporte · Aura. Ajuda com o sistema.",
+  "og:description": "Suporte da Aura: fale com a equipe pelo WhatsApp ou pelo e-mail suporte@getaura.com.br. Atendimento humano, em português, no mesmo dia útil.",
+  "og:url": "https://www.getaura.com.br/suporte",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/suporte#webpage",
+     "url": "https://www.getaura.com.br/suporte",
+     "name": "Suporte · Aura. Ajuda com o sistema.",
+     "description": "Suporte da Aura: fale com a equipe pelo WhatsApp ou pelo e-mail suporte@getaura.com.br. Atendimento humano, em português, no mesmo dia útil.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/suporte#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/suporte#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Suporte",
+       "item": "https://www.getaura.com.br/suporte"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Suporte Precisa de ajuda com a Aura? Fale com a equipe pelo WhatsApp ou por e-mail. Atendimento humano, resposta no mesmo dia útil. Chamar no WhatsApp → ou Mandar e-mail → suporte@getaura.com.br Conte o nome da loja e o que aconteceu. Se puder, mande um print. WhatsApp (11) 95630-5269 Resposta no mesmo dia útil E-mail suporte@getaura.com.br Para dúvidas, problemas e pedidos Empresa AURA LTDA CNPJ 66.088.450/0001-96 Aura no ChatGPT A conexão só lê os dados da sua loja. O ChatGPT consulta vendas, estoque, clientes e financeiro, mas não altera nada. Para desconectar, abra a Aura em Configurações › Plano e conta › Conexões com IA. Se algo não funcionar, fale com o suporte pelos canais acima. Veja também a política de privacidade.",
+ "hrefs": [
+  "https://wa.me/5511956305269?text=Oi!%20J%C3%A1%20uso%20a%20Aura%20e%20preciso%20de%20ajuda%20do%20suporte",
+  "mailto:suporte@getaura.com.br?subject=Suporte%20Aura",
+  "https://wa.me/5511956305269",
+  "mailto:suporte@getaura.com.br",
+  "/privacidade#priv-ia"
+ ],
+ "alts": []
+}
