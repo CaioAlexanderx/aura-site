@@ -121,6 +121,7 @@
     'como-emitir-nfce-mei': 'página de como emitir NFC-e no MEI',
     'comparativo': 'página do comparativo',
     'contato': 'página de contato',
+    'suporte': 'página de suporte',
     'emissor-de-nfce': 'página do emissor de NFC-e',
     'erp-para-pequenas-empresas': 'página de ERP para varejo e comércio',
     'frente-de-caixa': 'página de frente de caixa',

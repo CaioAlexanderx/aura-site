@@ -68,10 +68,10 @@ const hrefs = (html) => [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
 
 const COMPARTILHADAS = PUBLICAS.filter((f) => !PROPRIOS.includes(f) && !LEGAIS.includes(f));
 
-teste('35 páginas públicas, cada uma numa categoria', () => {
-  assert.equal(PUBLICAS.length, 35, 'páginas: ' + PUBLICAS.join(', '));
+teste('36 páginas públicas, cada uma numa categoria', () => {
+  assert.equal(PUBLICAS.length, 36, 'páginas: ' + PUBLICAS.join(', '));
   for (const f of [...PROPRIOS, ...LEGAIS]) assert.ok(PUBLICAS.includes(f), 'sumiu ' + f);
-  assert.equal(COMPARTILHADAS.length, 31);
+  assert.equal(COMPARTILHADAS.length, 32);
 });
 
 teste('nenhuma página pública depende de data-mount para ter menu ou rodapé', () => {
