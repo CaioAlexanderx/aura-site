@@ -75,7 +75,7 @@
       </div>
       <div>
         <h5>Produto</h5>
-        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para varejo e comércio</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
+        <a href="/graficas-e-personalizados">Gráfica e personalizados</a><a href="/whatsapp-para-lojas">WhatsApp</a><a href="/aura-no-chatgpt">Aura no ChatGPT</a><a href="/planos">Planos</a><a href="/comparativo">Comparativo</a><a href="/erp-para-pequenas-empresas">ERP para varejo e comércio</a><a href="https://app.getaura.com.br" target="_blank" rel="noopener">Entrar</a><a href="/comecar?de=__PAGINA__">Criar conta grátis</a><a href="/sobre">Sobre a Aura</a><a href="/contato">Fale com a gente</a>
       </div>
       <div>
         <h5>Contato</h5>
@@ -111,6 +111,7 @@
   // Nome de cada página na mensagem do WhatsApp do rodapé (padrão do Léo). Uma linha por página.
   const NOMES_DAS_PAGINAS = {
     'home': 'página inicial',
+    'aura-no-chatgpt': 'página da Aura no ChatGPT',
     'aura-ou-gestaoclick': 'página de comparação Aura ou GestãoClick',
     'aura-vs-bling': 'página de comparação Aura vs Bling',
     'aura-vs-kyte': 'página de comparação Aura vs Kyte',

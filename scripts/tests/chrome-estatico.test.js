@@ -79,7 +79,7 @@ teste('nenhuma página pública depende de data-mount para ter menu ou rodapé',
   assert.deepEqual(restos, [], 'rode python scripts/inject-chrome.py e commite: ' + restos.join(', '));
 });
 
-teste('as 31 páginas do chrome.js (com a home) têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
+teste('as 32 páginas do chrome.js (com a home) têm o menu e o rodapé gravados, iguais ao js/chrome.js', () => {
   for (const f of COMPARTILHADAS) {
     const html = read(f);
     const nav = blocos(html, 'nav'), foot = blocos(html, 'footer');
