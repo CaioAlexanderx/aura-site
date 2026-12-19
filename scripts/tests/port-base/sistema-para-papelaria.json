@@ -1,13 +1,13 @@
 {
  "pagina": "sistema-para-papelaria.html",
  "meta": {
-  "title": "Sistema para papelaria — orçamento de lista escolar, estoque e fiado | Aura",
-  "description": "Sistema para papelaria: orçamento de lista escolar e de empresa que vira venda, controle de estoque com milhares de itens, fiado de cliente com cobrança no WhatsApp e NFC-e em 1 clique. Teste 15 dias grátis.",
+  "title": "Sistema para papelaria: estoque com código de barras, entrada por XML e caixa com leitor | Aura",
+  "description": "Sistema para papelaria: estoque com código de barras e saldo por item, entrada da mercadoria pelo XML do fornecedor, etiquetas em massa, caixa com leitor e NFC-e. Teste 15 dias grátis, sem cartão.",
   "canonical": "https://www.getaura.com.br/sistema-para-papelaria",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Sistema para papelaria — orçamento de lista escolar, estoque e fiado",
-  "og:description": "Orçamento de lista escolar que vira venda, estoque com milhares de itens, fiado com cobrança no WhatsApp e NFC-e em 1 clique. Teste 15 dias grátis.",
+  "og:title": "Sistema para papelaria: estoque com código de barras, entrada por XML e caixa com leitor",
+  "og:description": "Sistema para papelaria: estoque com código de barras e saldo por item, entrada da mercadoria pelo XML do fornecedor, etiquetas em massa, caixa com leitor e NFC-e. Teste 15 dias grátis, sem cartão.",
   "og:url": "https://www.getaura.com.br/sistema-para-papelaria",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/sistema-para-papelaria#webpage",
      "url": "https://www.getaura.com.br/sistema-para-papelaria",
-     "name": "Sistema para papelaria — orçamento de lista escolar, estoque e fiado | Aura",
-     "description": "Sistema para papelaria: orçamento de lista escolar e de empresa que vira venda, controle de estoque com milhares de itens, fiado de cliente com cobrança no WhatsApp e NFC-e em 1 clique. Teste 15 dias grátis.",
+     "name": "Sistema para papelaria: estoque com código de barras, entrada por XML e caixa com leitor | Aura",
+     "description": "Sistema para papelaria: estoque com código de barras e saldo por item, entrada da mercadoria pelo XML do fornecedor, etiquetas em massa, caixa com leitor e NFC-e. Teste 15 dias grátis, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -56,7 +56,7 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "name": "Sistema para papelaria",
+       "name": "Sistema para papelaria: estoque com código de barras, entrada por XML e caixa com leitor",
        "item": "https://www.getaura.com.br/sistema-para-papelaria"
       }
      ]
@@ -69,34 +69,34 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "Dá pra montar o orçamento da lista escolar e converter em venda?",
+       "name": "Consigo dar entrada na mercadoria da papelaria pelo XML do fornecedor?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Você monta o orçamento da lista, envia pro responsável e, quando ele aprova, converte em venda com um clique — já dando baixa no estoque e gerando a nota."
+        "text": "Sim. Na Aura, você envia o XML da nota do fornecedor e os produtos entram no estoque ligados ao fornecedor e ao custo. Também dá para dar entrada por planilha ou digitando."
        }
       },
       {
        "@type": "Question",
-       "name": "Consigo dar entrada na mercadoria pelo XML do fornecedor?",
+       "name": "A Aura faz orçamento de lista de material escolar?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim — importa a NF-e de compra por XML e o estoque entra certinho, item a item, sem digitar nota a nota."
+        "text": "Você monta a lista no caixa da Aura e gera o orçamento impresso ou em PDF para entregar ao cliente. O orçamento não fica guardado no sistema: quando o cliente volta para comprar, os itens são passados no caixa de novo."
        }
       },
       {
        "@type": "Question",
-       "name": "Tenho convênio com empresas pra material de escritório. Dá pra controlar o fiado?",
+       "name": "Dá para vender a prazo para empresas que compram material de escritório?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dá: crediário por cliente (pessoa ou empresa), com limite, histórico e cobrança pronta no WhatsApp com PIX."
+        "text": "Dá, no plano Negócio. O crediário da Aura é por cliente, que pode ser uma pessoa ou uma empresa com CNPJ, com limite, histórico e cobrança pronta para você enviar pelo WhatsApp com Pix."
        }
       },
       {
        "@type": "Question",
-       "name": "Quanto custa?",
+       "name": "Quanto custa a Aura para papelaria?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: orçamento, estoque, fiado, financeiro e loja online. 15 dias grátis pra provar."
+        "text": "O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem estoque com código de barras, entrada por XML, etiquetas e NFC-e com 150 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
        }
       }
      ]
@@ -104,15 +104,19 @@
    ]
   }
  ],
- "texto": "Sistema para papelaria De uma caneta ao pedido da escola inteira — sua papelaria no controle. Orçamento de lista escolar e de empresa que vira venda, estoque com milhares de itens pequenos, o fiado do cliente fiel e NFC-e em 1 clique. A volta às aulas sem o caos do caderninho. Criar conta grátis → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um sistema para papelaria com orçamento de lista escolar e de empresa que vira venda, estoque para milhares de itens pequenos com código de barras, fiado com cobrança pelo WhatsApp e NFC-e em 1 clique. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Por que papelaria precisa de sistema próprio Muito item pequeno, lista de escola e o orçamento que fecha venda. 1 Orçamento de lista escolar e de empresa Monta o orçamento da lista de material no balcão ou pelo WhatsApp, manda pro cliente e, quando ele fecha, vira venda com baixa de estoque automática. Volta às aulas sem refazer conta no papel. 2 Estoque que aguenta milhares de itens pequenos Da caneta avulsa à resma de papel: cada item com código de barras e saldo próprio. Entrada de mercadoria pelo XML do fornecedor e variações (cor, modelo) organizadas. Você sabe o que tem antes de prometer pro cliente. 3 O fiado do cliente fiel, organizado Cliente de bairro e convênio com empresa compram a prazo. Crediário por cliente, com limite, histórico e a cobrança pronta no WhatsApp com PIX. Veja como funciona o crediário da Aura. 4 Caixa rápido e nota em 1 clique Frente de caixa ágil com leitor de código de barras e NFC-e direto do PDV, com QR Code da SEFAZ, desde o plano de R$ 74,17/mês no anual. No pico da volta às aulas, a fila anda. Veja por dentro Caixa e estoque, como estão no sistema. Papelaria tem item pequeno de monte, e o que some sem aviso é o que mais vende. No estoque, cada produto mostra quantidade, preço e margem, e a reposição aparece antes de faltar. No caixa, a venda anda por busca ou leitor de código. app.getaura.com.br · Caixa Venda em poucos toques, com foto do produto app.getaura.com.br · Estoque Estoque que avisa quando está acabando Dúvidas de quem tem papelaria Perguntas que ouvimos no balcão Dá pra montar o orçamento da lista escolar e converter em venda? Sim. Você monta o orçamento da lista, envia pro responsável e, quando ele aprova, converte em venda com um clique — já dando baixa no estoque e gerando a nota. Consigo dar entrada na mercadoria pelo XML do fornecedor? Sim — importa a NF-e de compra por XML e o estoque entra certinho, item a item, sem digitar nota a nota. Tenho convênio com empresas pra material de escritório. Dá pra controlar o fiado? Dá: crediário por cliente (pessoa ou empresa), com limite, histórico e cobrança pronta no WhatsApp com PIX. Quanto custa? A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: orçamento, estoque, fiado, financeiro e loja online. 15 dias grátis pra provar. Começar grátis →",
+ "texto": "Aura Sistema para papelaria A mãe chega com a lista da escola e o caixa passa item por item no leitor Na Aura, cada caneta, cada caderno e cada resma tem o seu código de barras e o seu saldo. Você vê o que está acabando antes de faltar na prateleira e emite a NFC-e direto do caixa. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro O estoque, como está no sistema Antes de confiar o caixa da loja a um sistema, vale ver a tela. No estoque, cada item aparece com a quantidade e o preço, e os que estão acabando vêm marcados. Saldo de cada item e o aviso do que precisa repor Conta de demonstração O dia a dia da papelaria Item pequeno, mercadoria chegando e o fiado de quem compra sempre 1 Cada item com o seu código e o seu saldo A caneta azul, a preta e a vermelha têm cada uma a sua quantidade. O caixa vende pelo leitor ou pela busca, e o estoque baixa na hora. Quando o caderno de dez matérias chega perto do fim, a Aura avisa para você repor antes da volta às aulas. 2 Chegou mercadoria, entra pelo XML da nota A caixa do fornecedor chegou com duzentos itens. Você envia o XML da nota e os produtos entram no estoque já ligados ao fornecedor e ao custo. Depois é só imprimir as etiquetas com código de barras em massa, até em folha A4. 3 O fiado do cliente do bairro e da empresa, com limite O crediário é por cliente, que pode ser uma pessoa ou uma empresa, com limite e histórico. Na hora de cobrar, a Aura prepara a mensagem com valor, data e Pix, e você envia em um toque pelo WhatsApp. O crediário faz parte do plano Negócio. Veja como funciona o crediário da Aura. WhatsApp na papelaria A nota, o recado e o produto pelo mesmo WhatsApp O link da nota vai para o cliente pelo WhatsApp da loja. A Aura também mostra quem faz tempo que não compra e prepara a mensagem para você enviar. No plano Negócio, com o número conectado, o produto segue na conversa com foto e preço. Ver como o WhatsApp funciona na Aura → Sua loja Olá! Sua nota fiscal #87 (R$ 38,50) está disponível: link da nota 13:02 Valeu! Vocês têm caderno de 200 folhas? 13:05 Caderno universitário 200 folhas · R$ 24,90 13:06 Exemplo de mensagem A gente cadastra seus produtos Manda sua planilha ou nota, a gente cadastra seus produtos Você manda a planilha do sistema antigo ou o XML da nota do fornecedor. A gente cadastra os produtos na sua conta. Você confere os códigos de barras e os saldos e começa a vender. Quanto custa Escolha o plano depois de testar Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Estoque com código de barras Entrada pelo XML do fornecedor Etiquetas em massa Orçamento impresso ou em PDF NFC-e direto do caixa (150 notas por mês) 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → O que não muda O preço fica o mesmo no mês em que a loja mais vende Mensalidade fixa Em janeiro a volta às aulas enche a loja e a mensalidade continua a mesma. A Aura não cobra por venda, por nota nem por pedido. Nota fiscal desde o Essencial A NFC-e sai do caixa já no Essencial, com 150 notas fiscais por mês. Se a volta às aulas passa disso na sua loja, o Negócio tem notas ilimitadas. Gente no atendimento Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema. Dúvidas de quem tem papelaria Perguntas que ouvimos no balcão A Aura é um sistema de gestão para papelaria. Cada item tem o seu código de barras e o seu saldo, com variações de cor e de tamanho, e o sistema avisa o que está acabando. A mercadoria entra pelo XML da nota do fornecedor, as etiquetas são impressas em massa e o caixa vende por leitor ou por busca, com NFC-e direto da venda. O crediário (fiado), para pessoa ou empresa, com limite e cobrança pronta para enviar pelo WhatsApp, entra no plano Negócio. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Consigo dar entrada na mercadoria da papelaria pelo XML do fornecedor? Sim. Na Aura, você envia o XML da nota do fornecedor e os produtos entram no estoque ligados ao fornecedor e ao custo. Também dá para dar entrada por planilha ou digitando. A Aura faz orçamento de lista de material escolar? Você monta a lista no caixa da Aura e gera o orçamento impresso ou em PDF para entregar ao cliente. O orçamento não fica guardado no sistema: quando o cliente volta para comprar, os itens são passados no caixa de novo. Dá para vender a prazo para empresas que compram material de escritório? Dá, no plano Negócio. O crediário da Aura é por cliente, que pode ser uma pessoa ou uma empresa com CNPJ, com limite, histórico e cobrança pronta para você enviar pelo WhatsApp com Pix. Quanto custa a Aura para papelaria? O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem estoque com código de barras, entrada por XML, etiquetas e NFC-e com 150 notas por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e veja o seu estoque na tela São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Criar conta grátis Chamar no WhatsApp Criar conta grátis",
  "hrefs": [
-  "/comecar?ramo=varejo",
-  "https://wa.me/5511956305269?text=Tenho%20papelaria%20e%20quero%20conhecer%20a%20Aura",
+  "/comecar?ramo=varejo&de=sistema-para-papelaria",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20papelarias%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona%20o%20estoque%20com%20c%C3%B3digo%20de%20barras.",
   "/sistema-de-crediario",
-  "/comecar?ramo=varejo"
+  "/whatsapp-para-lojas",
+  "/planos",
+  "/comecar?ramo=varejo&de=sistema-para-papelaria",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20papelarias%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "/comecar?ramo=varejo&de=sistema-para-papelaria",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20papelarias%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": [
-  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário",
-  "Tela do Estoque da Aura: valor em estoque, 23 alertas de estoque baixo e a lista de produtos com código, variante, quantidade, preço e margem"
+  "Estoque na Aura com caderno, caneta, lápis e papel sulfite, cada item com o saldo e o preço; o que precisa repor leva o aviso Baixo"
  ]
 }

@@ -1,13 +1,13 @@
 {
  "pagina": "aura-vs-nex.html",
  "meta": {
-  "title": "Aura vs Nex: o que cada plano inclui, lado a lado",
-  "description": "Aura vs Nex pelos preços que cada página mostra (27/10/2026): o Nex Fiscal aparece a R$ 199, com NF-e e NFC-e; a Aura Negócio custa R$ 169/mês com notas ilimitadas (NF-e, NFC-e e NFS-e), fiado com cobrança, DRE, folha de pagamento e loja online. O Fiscal é o plano de maior preço do Nex; o Negócio, o intermediário da Aura.",
+  "title": "Aura vs Nex: nota fiscal, fiado e preço | Aura",
+  "description": "Na Aura, a NFC-e começa no plano de R$ 89 por mês, e o de R$ 169 traz crediário, loja online e notas sem limite. Compare com o Nex, com preços conferidos em 07/12/2026.",
   "canonical": "https://www.getaura.com.br/aura-vs-nex",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Aura vs Nex: o que cada plano inclui, lado a lado",
-  "og:description": "Aura vs Nex pelos preços que cada página mostra (27/10/2026): o Nex Fiscal aparece a R$ 199, com NF-e e NFC-e; a Aura Negócio custa R$ 169/mês com notas ilimitadas (NF-e, NFC-e e NFS-e), fiado com cobrança, DRE, folha de pagamento e loja online. O Fiscal é o plano de maior preço do Nex; o Negócio, o intermediário da Aura.",
+  "og:title": "Aura vs Nex: nota fiscal, fiado e preço",
+  "og:description": "Na Aura, a NFC-e começa no plano de R$ 89 por mês, e o de R$ 169 traz crediário, loja online e notas sem limite. Compare com o Nex, com preços conferidos em 07/12/2026.",
   "og:url": "https://www.getaura.com.br/aura-vs-nex",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/aura-vs-nex#webpage",
      "url": "https://www.getaura.com.br/aura-vs-nex",
-     "name": "Aura vs Nex: o que cada plano inclui, lado a lado",
-     "description": "Aura vs Nex pelos preços que cada página mostra (27/10/2026): o Nex Fiscal aparece a R$ 199, com NF-e e NFC-e; a Aura Negócio custa R$ 169/mês com notas ilimitadas (NF-e, NFC-e e NFS-e), fiado com cobrança, DRE, folha de pagamento e loja online. O Fiscal é o plano de maior preço do Nex; o Negócio, o intermediário da Aura.",
+     "name": "Aura vs Nex: nota fiscal, fiado e preço | Aura",
+     "description": "Na Aura, a NFC-e começa no plano de R$ 89 por mês, e o de R$ 169 traz crediário, loja online e notas sem limite. Compare com o Nex, com preços conferidos em 07/12/2026.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -35,7 +35,8 @@
      "primaryImageOfPage": {
       "@type": "ImageObject",
       "url": "https://www.getaura.com.br/og-image.png"
-     }
+     },
+     "dateModified": "2026-12-07"
     },
     {
      "@type": "BreadcrumbList",
@@ -69,34 +70,42 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "Nex Fiscal e Aura Negócio custam o mesmo?",
+       "name": "Quanto custa o Nex com nota fiscal?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. Pelos preços que cada página mostra, o plano Fiscal do Nex aparece a R$ 199 (a página não diz se o valor é mensal ou anual) e o plano Negócio da Aura custa R$ 169 por mês, ou R$ 140,83/mês no anual (2 meses grátis). São níveis diferentes: o Fiscal é o plano de maior preço na página do Nex; o Negócio é o intermediário da Aura."
+        "text": "Pelas páginas do Nex, lidas em 07/12/2026, a emissão de NF-e e NFC-e está no plano Fiscal, de R$ 199 por mês, sem limite de emissão. Na Aura, o Essencial custa R$ 89 por mês e inclui 150 notas. O Negócio custa R$ 169 por mês e não tem limite de notas."
        }
       },
       {
        "@type": "Question",
-       "name": "O Nex tem crediário com cobrança?",
+       "name": "A Aura funciona no computador e no celular?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Fiado ou crediário não consta na página de preços do Nex. A Aura tem carnê por cliente, limite de crédito e a cobrança pronta no WhatsApp com PIX, que você envia."
+        "text": "Funciona, direto no navegador. Os dados ficam na nuvem, então para vender é preciso estar conectado à internet."
        }
       },
       {
        "@type": "Question",
-       "name": "A Aura tem loja online inclusa?",
+       "name": "O Nex tem fiado? E a Aura?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. O plano Negócio inclui o Canal Digital (loja online) e WhatsApp Business com templates, sem custo à parte."
+        "text": "Os dois têm. O Nex lista controle de débitos (fiado) a partir do plano Pro, de R$ 99 por mês. Na Aura, o crediário faz parte do plano Negócio e tem carnê semanal, quinzenal ou mensal, limite e score por cliente e a mensagem de cobrança pronta com Pix, que você envia pelo WhatsApp da loja."
        }
       },
       {
        "@type": "Question",
-       "name": "Dá pra ter várias lojas na Aura?",
+       "name": "Estou saindo do Nex. Como levo meus produtos para a Aura?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. O plano Expansão (R$ 269/mês, ou R$ 224,17 no anual) tem multi-CNPJ consolidado: matriz e filiais num painel só, com DRE por CNPJ."
+        "text": "Você manda a planilha com a lista de produtos e a equipe da Aura cadastra. Também dá para mandar o XML da nota do fornecedor. Isso vale já no teste grátis de 15 dias."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A Aura emite nota de serviço?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Emite. A NFS-e está nos dois planos da Aura. No Essencial ela entra na conta das 150 notas por mês. As páginas do Nex que consultamos citam NF-e e NFC-e e não citam NFS-e."
        }
       }
      ]
@@ -104,13 +113,17 @@
    ]
   }
  ],
- "texto": "Aura × Nex · comparativo sem enrolação Aura vs Nex: o que cada plano inclui, lado a lado. Comparação com os dados públicos da página de preços do Nex (Nextar), conferidos em 27/10/2026. Os preços são revisados todo mês, no dia 1. Mudou antes disso? Avisa que a gente corrige no mesmo dia. Em uma frase: Pelos preços que cada página mostra, o plano Fiscal do Nex aparece a R$ 199 e o Negócio da Aura custa R$ 169 por mês (ou R$ 140,83/mês no anual). São planos de níveis diferentes: o Fiscal é o de maior preço na página do Nex; o Negócio é o intermediário da Aura. Pela página de preços do Nex, o Fiscal inclui notas fiscais (NF-e e NFC-e); a NFS-e não é citada. Na Aura, o Negócio inclui notas ilimitadas (NF-e, NFC-e e NFS-e), PDV com grade inteira, crediário com carnê, limite e cobrança por PIX, DRE e conciliação bancária, folha de pagamento com holerite, alerta de cliente sumido, loja online inclusa e a vertical Studio ou Dojô sem custo extra. 01 · Aura × Nex — o que cada plano inclui Nex · plano Fiscal · R$ 199 (preço que a página mostra) ✓ Notas fiscais (NF-e e NFC-e) ✓ Teste grátis de 14 dias NFS-e: a página não cita Fiado ou crediário: não consta na página de preços Folha de pagamento: não consta na página de preços Várias lojas num painel só: não consta na página de preços Loja online: não consta na página de preços Troca ou devolução: não consta na página de preços Aura Negócio · R$ 169/mês ✓ Notas fiscais sem limite (NF-e, NFC-e e NFS-e) ✓ PDV, estoque e grade inteira ✓ Fiado com carnê, limite e cobrança PIX ✓ Relatório pro contador e banco conferido sozinho ✓ Folha de pagamento com holerite ✓ Cliente sumiu? A Aura te conta — e ajuda a trazer de volta ✓ Loja online inclusa ✓ Studio ou Dojô de brinde, sem pagar a mais São planos de níveis diferentes: o Fiscal é o de maior preço na página do Nex; o Negócio é o intermediário da Aura. No Nex Fiscal, a página de preços lista a nota fiscal (NF-e e NFC-e). Na Aura Negócio, R$ 169 por mês incluem a nota e o resto da loja: fiado, financeiro, folha e loja online. 02 · Pra ser justo Quando o Nex faz sentido: você já usa e só precisa de nota fiscal (NF-e e NFC-e), sem crediário nem financeiro completo; dá pra testar por 14 dias. Quando a Aura faz mais sentido: você quer fiado com cobrança, DRE pro contador, folha de pagamento e loja online no mesmo plano, de R$ 169 por mês, e pensa em abrir a segunda loja. Dúvidas de quem está comparando Perguntas frequentes Nex Fiscal e Aura Negócio custam o mesmo? Não. Pelos preços que cada página mostra, o plano Fiscal do Nex aparece a R$ 199 (a página não diz se o valor é mensal ou anual) e o plano Negócio da Aura custa R$ 169 por mês, ou R$ 140,83/mês no anual (2 meses grátis). São níveis diferentes: o Fiscal é o plano de maior preço na página do Nex; o Negócio é o intermediário da Aura. O Nex tem crediário com cobrança? Fiado ou crediário não consta na página de preços do Nex. A Aura tem carnê por cliente, limite de crédito e a cobrança pronta no WhatsApp com PIX, que você envia. A Aura tem loja online inclusa? Sim. O plano Negócio inclui o Canal Digital (loja online) e WhatsApp Business com templates, sem custo à parte. Dá pra ter várias lojas na Aura? Sim. O plano Expansão (R$ 269/mês, ou R$ 224,17 no anual) tem multi-CNPJ consolidado: matriz e filiais num painel só, com DRE por CNPJ. Não acredita em tabela? A gente também não. Teste o plano Negócio completo por 15 dias, grátis e sem cartão — e compare na prática. Começar grátis → Chamar no WhatsApp Tudo daqui saiu da página pública de planos de Nex, em 27/10/2026. Veja também o comparativo completo com Bling, Kyte e Nex. As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo velho aqui? Avisa a gente que corrigimos.",
+ "texto": "Aura Aura e Nex, lado a lado Aura ou Nex: o que cada plano inclui Na Aura, a NFC-e já vem no plano de R$ 89 por mês, com 150 notas. No Negócio, de R$ 169, as notas não têm limite e entram o crediário com carnê, a loja online e as conversas do WhatsApp. No Nex, a emissão de nota está no plano Fiscal, de R$ 199. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Preços conferidos em 07/12/2026, nas páginas oficiais do Nex. Lado a lado O que cada um oferece, segundo as páginas oficiais O que comparar Nex Aura Preço por mês Pocket R$ 39, só no celular. Pro R$ 99. Premium R$ 149. Fiscal R$ 199. Essencial R$ 89 por mês, ou R$ 74,17 no plano anual. Negócio R$ 169 por mês, ou R$ 140,83 no plano anual. Teste grátis 14 dias, sem cadastrar cartão. 15 dias do plano Negócio, sem cartão. Nota fiscal NF-e e NFC-e só no plano Fiscal, sem limite de emissão. As páginas não citam NFS-e. NFC-e direto do Caixa nos dois planos. O Essencial inclui 150 notas por mês e o Negócio não tem limite. A nota de serviço (NFS-e) também está nos dois. Fiado Controle de débitos (fiado) a partir do plano Pro. Crediário no plano Negócio, com carnê semanal, quinzenal ou mensal, limite e score por cliente e a cobrança pronta com Pix para você enviar pelo WhatsApp. Cor e tamanho As páginas consultadas não citam grade nem variações de produto. Cor e tamanho nos dois planos, cada combinação com o seu estoque. Troca no caixa As páginas consultadas não confirmam troca nem devolução de produto no caixa. Troca no Caixa nos dois planos. Loja online Pedidos pelo catálogo online a partir do plano Pro. Loja online no plano Negócio, com os produtos e o estoque da loja. O plano Premium do Nex também lista kit e combo, sistema de fidelidade, vendedores e comissão e entrada de estoque por XML. Quando escrevemos que as páginas não mencionam, o recurso pode existir e não estar descrito lá. Vale confirmar com o Nex antes de decidir. Os dados do Nex vieram das páginas públicas nextar.com.br/precos, nextar.com.br e nextar.com.br/recurso/pdv, lidas em 07/12/2026. Ver a página de planos do Nex As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo desatualizado nesta página? Avisa a gente Para escolher Para qual loja a Aura faz sentido A loja emite NFC-e e quer a nota num plano de entrada. Na Aura ela começa no Essencial, de R$ 89 por mês. No Negócio, de R$ 169, entram o crediário com carnê, as notas sem limite e a loja online. Quanto custa a Aura Dois planos, com mensalidade fixa O Essencial custa R$ 89 por mês e o Negócio custa R$ 169. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. O plano anual da Aura é cobrado mês a mês e não tem fidelidade. Crediário, loja online e as conversas do WhatsApp dentro da Aura fazem parte do Negócio. Ver os planos da Aura → Dúvidas de quem está comparando Perguntas sobre Aura e Nex Ver as outras comparações → Quanto custa o Nex com nota fiscal? Pelas páginas do Nex, lidas em 07/12/2026, a emissão de NF-e e NFC-e está no plano Fiscal, de R$ 199 por mês, sem limite de emissão. Na Aura, o Essencial custa R$ 89 por mês e inclui 150 notas. O Negócio custa R$ 169 por mês e não tem limite de notas. A Aura funciona no computador e no celular? Funciona, direto no navegador. Os dados ficam na nuvem, então para vender é preciso estar conectado à internet. O Nex tem fiado? E a Aura? Os dois têm. O Nex lista controle de débitos (fiado) a partir do plano Pro, de R$ 99 por mês. Na Aura, o crediário faz parte do plano Negócio e tem carnê semanal, quinzenal ou mensal, limite e score por cliente e a mensagem de cobrança pronta com Pix, que você envia pelo WhatsApp da loja. Estou saindo do Nex. Como levo meus produtos para a Aura? Você manda a planilha com a lista de produtos e a equipe da Aura cadastra. Também dá para mandar o XML da nota do fornecedor. Isso vale já no teste grátis de 15 dias. A Aura emite nota de serviço? Emite. A NFS-e está nos dois planos da Aura. No Essencial ela entra na conta das 150 notas por mês. As páginas do Nex que consultamos citam NF-e e NFC-e e não citam NFS-e. Teste a Aura com os produtos da sua loja São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
  "hrefs": [
-  "/comecar",
-  "https://wa.me/5511956305269?text=Vim%20pela%20p%C3%A1gina%20Aura%20vs%20Nex",
+  "/comecar?de=aura-vs-nex",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Nex%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
   "https://www.nextar.com.br/precos",
+  "https://wa.me/5511956305269?text=Oi!%20Achei%20uma%20informa%C3%A7%C3%A3o%20desatualizada%20na%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Nex.",
+  "/planos",
   "/comparativo",
-  "https://wa.me/5511956305269?text=Achei%20algo%20desatualizado%20no%20comparativo"
+  "/comecar?de=aura-vs-nex",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Nex%20e%20queria%20falar%20com%20algu%C3%A9m%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Nex%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": []
 }

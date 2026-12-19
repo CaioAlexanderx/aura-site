@@ -1,13 +1,13 @@
 {
  "pagina": "sistema-para-loja-de-perfumaria.html",
  "meta": {
-  "title": "Sistema para loja de perfumaria e cosméticos — estoque, fiado e loja virtual | Aura",
-  "description": "Sistema para perfumaria e cosméticos: estoque por marca e linha, parcelado e fiado da cliente com cobrança no WhatsApp, catálogo na loja virtual e NFC-e em 1 clique. Teste 15 dias grátis.",
+  "title": "Sistema para perfumaria e cosméticos: estoque por tom, lucro por produto e fiado | Aura",
+  "description": "Sistema para perfumaria e cosméticos: estoque por cor e tom com código de barras, relatório do que vende e do que dá lucro, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
   "canonical": "https://www.getaura.com.br/sistema-para-loja-de-perfumaria",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Sistema para loja de perfumaria e cosméticos — estoque, fiado e loja virtual",
-  "og:description": "Estoque por marca e linha, parcelado e fiado no WhatsApp, catálogo na loja virtual e NFC-e. Teste 15 dias grátis.",
+  "og:title": "Sistema para perfumaria e cosméticos: estoque por tom, lucro por produto e fiado",
+  "og:description": "Sistema para perfumaria e cosméticos: estoque por cor e tom com código de barras, relatório do que vende e do que dá lucro, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
   "og:url": "https://www.getaura.com.br/sistema-para-loja-de-perfumaria",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/sistema-para-loja-de-perfumaria#webpage",
      "url": "https://www.getaura.com.br/sistema-para-loja-de-perfumaria",
-     "name": "Sistema para loja de perfumaria e cosméticos — estoque, fiado e loja virtual | Aura",
-     "description": "Sistema para perfumaria e cosméticos: estoque por marca e linha, parcelado e fiado da cliente com cobrança no WhatsApp, catálogo na loja virtual e NFC-e em 1 clique. Teste 15 dias grátis.",
+     "name": "Sistema para perfumaria e cosméticos: estoque por tom, lucro por produto e fiado | Aura",
+     "description": "Sistema para perfumaria e cosméticos: estoque por cor e tom com código de barras, relatório do que vende e do que dá lucro, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -56,7 +56,7 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "name": "Sistema para loja de perfumaria e cosméticos",
+       "name": "Sistema para perfumaria e cosméticos: estoque por tom, lucro por produto e fiado",
        "item": "https://www.getaura.com.br/sistema-para-loja-de-perfumaria"
       }
      ]
@@ -69,34 +69,34 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "Organizo o estoque por marca e linha?",
+       "name": "A Aura controla base e batom por cor e tom?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim — do seu jeito: por marca, linha, categoria e variação (tamanho), cada item com saldo e foto próprios."
+        "text": "Sim. Na Aura, cada cor ou tom de um produto tem a sua quantidade em estoque e o seu código de barras. No caixa, o leitor baixa o tom que a cliente levou, e o relatório de estoque acabando mostra qual deles vai faltar primeiro."
        }
       },
       {
        "@type": "Question",
-       "name": "Dá pra vender parcelado e no fiado?",
+       "name": "Dá para ver quais produtos da perfumaria dão mais lucro?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dá: crediário próprio por cliente, com limite, parcelas e cobrança pronta no WhatsApp com PIX."
+        "text": "Dá. Os relatórios da Aura mostram os produtos mais lucrativos, os que estão com margem baixa, os mais vendidos e os que estão parados há 30 dias. Eles fazem parte do plano Essencial."
        }
       },
       {
        "@type": "Question",
-       "name": "Consigo montar um catálogo online?",
+       "name": "A Aura tem catálogo online para mostrar os produtos da perfumaria?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim — sua loja virtual vira o catálogo com foto e preço, pronto pra compartilhar no WhatsApp e nos stories."
+        "text": "Tem, no plano Negócio. A loja online da Aura mostra os produtos com foto e preço, e você compartilha o link com as clientes. A Aura não cobra comissão sobre as vendas."
        }
       },
       {
        "@type": "Question",
-       "name": "Quanto custa?",
+       "name": "Quanto custa a Aura para perfumaria?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: estoque, fiado, loja virtual, financeiro e PDV. 15 dias grátis pra provar."
+        "text": "O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem estoque por cor e tom, relatórios de produtos e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
        }
       }
      ]
@@ -104,15 +104,19 @@
    ]
   }
  ],
- "texto": "Sistema para perfumaria e cosméticos Do batom ao perfume importado — sua perfumaria organizada. Estoque por marca e linha, o parcelado e o fiado da cliente fiel, catálogo na loja virtual e NFC-e em 1 clique. A venda no balcão e no WhatsApp, no mesmo lugar. Criar conta grátis → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um sistema para perfumaria e loja de cosméticos com estoque por marca e linha, venda parcelada e fiado com cobrança pelo WhatsApp, catálogo na loja virtual inclusa e NFC-e em 1 clique. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Por que perfumaria precisa de sistema próprio Muita marca, muita linha e a cliente fiel que volta sempre. 1 Estoque por marca, linha e variação Organize por marca, linha e tamanho (30ml, 100ml), cada item com saldo e foto. Você enxerga o que gira, o que está encalhado e a hora de repor o que vende. 2 Parcelado e fiado da cliente fiel Perfume importado vende parcelado, e a cliente de sempre leva no fiado. Crediário por cliente, com limite e cobrança pronta no WhatsApp com PIX. Veja o crediário da Aura. 3 Catálogo na loja virtual Seus produtos viram um catálogo online com foto e preço — pra mandar no WhatsApp e nos stories. A vitrine aberta 24h, com o seu link, sem comissão de marketplace. 4 Nota em 1 clique e caixa rápido NFC-e direto do balcão, com QR Code da SEFAZ, desde o plano de R$ 74,17/mês no anual. PDV ágil pra atender no movimento de fim de tarde e nas datas. Veja por dentro Caixa e estoque, como estão no sistema. Com muita marca e muita linha, é fácil perder de vista o que está acabando. O estoque mostra cada variação com a sua quantidade e avisa quando é hora de repor. No caixa, a cliente paga em PIX, cartão, dinheiro ou no crediário da loja. app.getaura.com.br · Caixa Venda em poucos toques, com foto do produto app.getaura.com.br · Estoque Estoque que avisa quando está acabando Dúvidas de quem tem perfumaria Perguntas que ouvimos no balcão Organizo o estoque por marca e linha? Sim — do seu jeito: por marca, linha, categoria e variação (tamanho), cada item com saldo e foto próprios. Dá pra vender parcelado e no fiado? Dá: crediário próprio por cliente, com limite, parcelas e cobrança pronta no WhatsApp com PIX. Consigo montar um catálogo online? Sim — sua loja virtual vira o catálogo com foto e preço, pronto pra compartilhar no WhatsApp e nos stories. Quanto custa? A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: estoque, fiado, loja virtual, financeiro e PDV. 15 dias grátis pra provar. Começar grátis →",
+ "texto": "Aura Sistema para perfumaria e cosméticos A cliente pede a base no tom dela e você confere no caixa se ainda tem Na Aura, cada cor e cada tom tem o seu estoque e o seu código de barras. Você vê na hora o que tem na prateleira, sabe o que está acabando e emite a NFC-e direto do caixa. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro O estoque, como está no sistema Antes de confiar o caixa da loja a um sistema, vale ver a tela. No estoque, cada produto aparece com a sua quantidade e o seu preço, e os que estão acabando vêm marcados. Cada tom com a sua quantidade, e o aviso do que está acabando Conta de demonstração O dia a dia da perfumaria Estoque por tom, o que dá lucro e o fiado da cliente de sempre 1 Cada cor e cada tom com o seu estoque Batom em doze cores, base em oito tons. Cada um tem a sua quantidade e o seu código de barras, então o leitor do caixa baixa o tom certo. No relatório de estoque acabando, você vê qual deles vai faltar primeiro, pelo ritmo das vendas, e repõe antes. 2 O que vende, o que está parado e o que dá lucro Os relatórios mostram os produtos mais vendidos, os mais lucrativos, os que estão com margem baixa e os que estão parados há 30 dias. Na hora de fazer o pedido ao fornecedor, você compra olhando o que saiu de verdade. 3 O fiado da cliente de sempre, com limite e carnê Cada cliente tem o seu limite e as suas parcelas. Na hora de cobrar, a Aura prepara a mensagem com valor, data e Pix, e você envia em um toque pelo WhatsApp. O crediário faz parte do plano Negócio. Veja como funciona o crediário da Aura. WhatsApp na perfumaria O aniversário do cliente vira mensagem com cupom No plano Negócio, a Aura cria o cupom de aniversário e abre a mensagem para você enviar. Com o número conectado, o perfume vai na conversa com foto e preço. Em todos os planos, a Aura mostra quem faz tempo que não compra, com o recado pronto. Ver como o WhatsApp funciona na Aura → Sua loja Oi! 🎉 A nossa loja preparou um presente pelo seu aniversário: 10% de desconto usando o cupom ANIV-CLIENTE-26, válido até 14/12. Conta com a gente pra comemorar! 09:00 Que carinho! Vou passar aí. 09:20 Exemplo de mensagem A gente cadastra seus produtos Manda sua planilha ou nota, a gente cadastra seus produtos Você manda a planilha do sistema antigo ou o XML da nota do fornecedor. A gente cadastra os produtos na sua conta. Você confere as cores e os tons de cada produto e começa a vender. Quanto custa Escolha o plano depois de testar Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Estoque por cor e tom Código de barras e etiqueta Relatório de mais vendidos e de lucro por produto Vale-troca no cupom NFC-e direto do caixa (150 notas por mês) 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → O que não muda O preço fica o mesmo no mês em que a loja mais vende Mensalidade fixa Em dezembro o movimento aumenta e a mensalidade continua a mesma. A Aura não cobra por venda, por nota nem por pedido. Nota fiscal desde o Essencial A NFC-e sai do caixa já no Essencial, com 150 notas fiscais por mês. No Negócio, as notas são ilimitadas. Gente no atendimento Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema. Dúvidas de quem tem perfumaria Perguntas que ouvimos no balcão A Aura é um sistema de gestão para perfumaria e loja de cosméticos. Cada cor e cada tom de um produto tem o seu estoque e o seu código de barras, e os relatórios mostram o que está acabando, os mais vendidos, os mais lucrativos e os parados há 30 dias. O caixa recebe em Pix, cartão ou dinheiro e a NFC-e sai direto da venda. O crediário (fiado), com limite por cliente e cobrança pronta para enviar pelo WhatsApp, entra no plano Negócio. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. A Aura controla base e batom por cor e tom? Sim. Na Aura, cada cor ou tom de um produto tem a sua quantidade em estoque e o seu código de barras. No caixa, o leitor baixa o tom que a cliente levou, e o relatório de estoque acabando mostra qual deles vai faltar primeiro. Dá para ver quais produtos da perfumaria dão mais lucro? Dá. Os relatórios da Aura mostram os produtos mais lucrativos, os que estão com margem baixa, os mais vendidos e os que estão parados há 30 dias. Eles fazem parte do plano Essencial. A Aura tem catálogo online para mostrar os produtos da perfumaria? Tem, no plano Negócio. A loja online da Aura mostra os produtos com foto e preço, e você compartilha o link com as clientes. A Aura não cobra comissão sobre as vendas. Quanto custa a Aura para perfumaria? O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem estoque por cor e tom, relatórios de produtos e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e veja o seu estoque na tela São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Criar conta grátis Chamar no WhatsApp Criar conta grátis",
  "hrefs": [
-  "/comecar?ramo=varejo",
-  "https://wa.me/5511956305269?text=Tenho%20perfumaria%2Fcosm%C3%A9ticos%20e%20quero%20conhecer%20a%20Aura",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-perfumaria",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20perfumaria%20e%20cosm%C3%A9ticos%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona%20o%20estoque%20por%20cor%20e%20tom.",
   "/sistema-de-crediario",
-  "/comecar?ramo=varejo"
+  "/whatsapp-para-lojas",
+  "/planos",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-perfumaria",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20perfumaria%20e%20cosm%C3%A9ticos%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-perfumaria",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20perfumaria%20e%20cosm%C3%A9ticos%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": [
-  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário",
-  "Tela do Estoque da Aura: valor em estoque, 23 alertas de estoque baixo e a lista de produtos com código, variante, quantidade, preço e margem"
+  "Estoque na Aura com base líquida nos tons areia, bege e canela e perfume floral, cada item com a sua quantidade e o preço; o que está acabando leva o aviso Baixo"
  ]
 }

@@ -41,7 +41,7 @@ Preço fixo por plano, sem cobrança por venda, por pedido ou por faturamento. N
 
 | Plano | Mensal | Anual (por mês) | O que traz |
 |---|---|---|---|
-| Essencial | R$ 89 | R$ 74,17 | Caixa com troca, estoque com cor e tamanho, financeiro, até 50 notas fiscais por mês, 1 usuário. |
+| Essencial | R$ 89 | R$ 74,17 | Caixa com troca, estoque com cor e tamanho, financeiro, 150 notas fiscais por mês, 1 usuário. |
 | Negócio | R$ 169 | R$ 140,83 | Tudo do Essencial, notas sem limite, crediário, loja online, conversas do WhatsApp no sistema, folha de pagamento, Gráfica e personalizados, até 3 usuários. |
 
 - O plano Expansão é para quem tem mais de uma loja ou precisa de mais acessos, e é combinado pelo WhatsApp.

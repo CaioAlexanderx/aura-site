@@ -1,13 +1,13 @@
 {
  "pagina": "planos.html",
  "meta": {
-  "title": "Planos · Aura — Escolha pelo seu tamanho.",
-  "description": "Três planos da Aura com preço fixo: seu preço não sobe porque você vendeu mais. Studio e Dojô já vêm incluídos nos planos Negócio e Expansão, sem custo à parte.",
+  "title": "Planos e preços da Aura: Essencial R$ 89 e Negócio R$ 169 por mês",
+  "description": "A Aura tem dois planos com mensalidade fixa. Essencial por R$ 89 por mês e Negócio por R$ 169, ou R$ 74,17 e R$ 140,83 no plano anual. Teste o Negócio por 15 dias, sem cartão.",
   "canonical": "https://www.getaura.com.br/planos",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Planos · Aura — Escolha pelo seu tamanho.",
-  "og:description": "Três planos da Aura com preço fixo: seu preço não sobe porque você vendeu mais. Studio e Dojô já vêm incluídos nos planos Negócio e Expansão, sem custo à parte.",
+  "og:title": "Planos e preços da Aura: Essencial R$ 89 e Negócio R$ 169 por mês",
+  "og:description": "A Aura tem dois planos com mensalidade fixa. Essencial por R$ 89 por mês e Negócio por R$ 169, ou R$ 74,17 e R$ 140,83 no plano anual. Teste o Negócio por 15 dias, sem cartão.",
   "og:url": "https://www.getaura.com.br/planos",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -21,8 +21,7 @@
      "@id": "https://www.getaura.com.br/#software",
      "name": "Aura",
      "alternateName": [
-      "Aura Negócio",
-      "Aura Studio"
+      "Aura Negócio"
      ],
      "url": "https://www.getaura.com.br/",
      "applicationCategory": "BusinessApplication",
@@ -32,16 +31,16 @@
      "description": "ERP em nuvem para comércio e varejo: PDV com NFC-e, estoque com grade, troca no caixa, financeiro com DRE e crediário (fiado) com cobrança pronta para enviar pelo WhatsApp. Preço fixo por plano, teste grátis de 15 dias sem cartão.",
      "keywords": "ERP, ERP para pequenas empresas, ERP para loja, ERP em nuvem, sistema de gestão, PDV, frente de caixa, NFC-e, controle de estoque, crediário, fiado",
      "featureList": [
-      "PDV (frente de caixa) com NFC-e em 1 clique",
-      "NF-e, NFC-e e NFS-e sem modulo fiscal a parte",
-      "Estoque com grade de tamanho, cor e modelo",
-      "Troca e devolucao no caixa com saldo automatico",
-      "Crediario (fiado) com cobranca pronta para enviar pelo WhatsApp e PIX",
-      "Financeiro: contas a pagar/receber, conciliacao OFX, DRE, fluxo de caixa",
-      "CRM com ranking por LTV e retencao de clientes",
-      "Folha de pagamento e comissoes automaticas",
-      "Loja online inclusa e WhatsApp Business",
-      "Multi-CNPJ consolidado e API (plano Expansao)"
+      "Caixa no celular, no tablet ou no computador, com NFC-e",
+      "NFC-e e NFS-e nos planos Essencial e Negócio",
+      "Estoque com cor e tamanho",
+      "Troca no caixa e vale-troca no cupom",
+      "Entrada de mercadoria pelo XML da nota do fornecedor",
+      "Crediário (fiado) com limite por cliente e carnê",
+      "Mensagem de cobrança pronta para enviar pelo WhatsApp",
+      "Contas a pagar e a receber, conferência com o extrato e DRE para exportar",
+      "Folha de pagamento, holerite e comissão",
+      "Loja online com link para compartilhar"
      ],
      "offers": [
       {
@@ -51,7 +50,7 @@
        "priceCurrency": "BRL",
        "url": "https://www.getaura.com.br/planos#essencial",
        "availability": "https://schema.org/InStock",
-       "description": "PDV com NFC-e, até 50 notas fiscais por mês (NF-e e NFC-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio. Preço: R$ 89 por mês no plano mensal; R$ 74,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "description": "PDV com NFC-e, 150 notas fiscais por mês (NF-e, NFC-e e NFS-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio. Preço: R$ 89 por mês no plano mensal; R$ 74,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
        "priceSpecification": [
         {
          "@type": "UnitPriceSpecification",
@@ -78,7 +77,7 @@
        "priceCurrency": "BRL",
        "url": "https://www.getaura.com.br/planos#negocio",
        "availability": "https://schema.org/InStock",
-       "description": "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. Studio incluído. Preço: R$ 169 por mês no plano mensal; R$ 140,83 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "description": "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. A parte de gráfica e personalizados vem incluída. Preço: R$ 169 por mês no plano mensal; R$ 140,83 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
        "priceSpecification": [
         {
          "@type": "UnitPriceSpecification",
@@ -105,7 +104,7 @@
        "priceCurrency": "BRL",
        "url": "https://www.getaura.com.br/planos#expansao",
        "availability": "https://schema.org/InStock",
-       "description": "Tudo do Negócio (notas ilimitadas e crediário), mais usuários ilimitados, multi-CNPJ, BI, API e Customer Success dedicado. Studio incluído. Preço: R$ 269 por mês no plano mensal; R$ 224,17 por mês no plano anual, cobrado mês a mês, sem fidelidade.",
+       "description": "Para quem tem mais de uma loja ou precisa de mais acessos. R$ 269 por mês, ou R$ 224,17 no plano anual.",
        "priceSpecification": [
         {
          "@type": "UnitPriceSpecification",
@@ -141,8 +140,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/planos#webpage",
      "url": "https://www.getaura.com.br/planos",
-     "name": "Planos · Aura — Escolha pelo seu tamanho.",
-     "description": "Três planos da Aura com preço fixo: seu preço não sobe porque você vendeu mais. Studio e Dojô já vêm incluídos nos planos Negócio e Expansão, sem custo à parte.",
+     "name": "Planos e preços da Aura: Essencial R$ 89 e Negócio R$ 169 por mês",
+     "description": "A Aura tem dois planos com mensalidade fixa. Essencial por R$ 89 por mês e Negócio por R$ 169, ou R$ 74,17 e R$ 140,83 no plano anual. Teste o Negócio por 15 dias, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -171,7 +170,7 @@
       {
        "@type": "ListItem",
        "position": 2,
-       "name": "Planos",
+       "name": "Planos e preços da Aura: Essencial R$ 89 e Negócio R$ 169 por mês",
        "item": "https://www.getaura.com.br/planos"
       }
      ]
@@ -184,58 +183,106 @@
      "mainEntity": [
       {
        "@type": "Question",
+       "name": "Quanto custa a Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O plano Essencial custa R$ 89 por mês e o Negócio custa R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. A mensalidade é fixa: a Aura não cobra por venda nem por pedido."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Como funciona o teste grátis?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você cria a conta sem cartão de crédito e usa o plano Negócio completo por 15 dias, contados a partir do cadastro. No fim, escolhe o Essencial ou o Negócio e assina pelo próprio sistema."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Preciso escolher o plano agora?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Todo teste é no Negócio, que tem tudo. Você escolhe no fim dos 15 dias, já sabendo o que usou."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Como funciona o plano anual?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No plano anual a mensalidade fica menor: R$ 74,17 no Essencial e R$ 140,83 no Negócio. O pagamento é mensal e não tem fidelidade."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Tem fidelidade?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não tem fidelidade. O pagamento é mensal."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O que acontece quando os 15 dias acabam?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você escolhe o plano e paga a primeira mensalidade no Pix ou no cartão. Se não assinar, nada é cobrado, porque a gente não pede cartão no cadastro."
+       }
+      },
+      {
+       "@type": "Question",
        "name": "Posso trocar de plano depois?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Você sobe ou desce de plano a qualquer momento, sem multa. Pagamentos são feitos por mês corrente — proporcional ao tempo usado."
+        "text": "Sim. Você troca pela tela de planos do sistema, e a mudança passa a valer quando o pagamento do novo plano é confirmado."
        }
       },
       {
        "@type": "Question",
-       "name": "Tem fidelidade ou multa de cancelamento?",
+       "name": "O Essencial emite nota fiscal?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. A Aura é mensal, sem fidelidade. Cancela quando quiser, levando seus dados em export padrão."
+        "text": "Sim. O Essencial inclui 150 notas fiscais por mês, somando NFC-e, NF-e e NFS-e. A NFC-e sai direto do caixa. No Negócio, as notas são ilimitadas."
        }
       },
       {
        "@type": "Question",
-       "name": "A especialização do meu setor (Studio ou Dojô) custa a mais?",
+       "name": "Em qual plano está o crediário (fiado)?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não — já vem incluída. Studio e Dojô fazem parte dos planos Negócio e Expansão, sem custo à parte. A ativação é feita dentro do app, depois que sua conta está criada, com a nossa equipe junto."
+        "text": "No Negócio. Cada cliente tem o seu limite e o seu carnê, e a Aura prepara a mensagem de cobrança com valor, data e Pix para você enviar pelo WhatsApp."
        }
       },
       {
        "@type": "Question",
-       "name": "A Aura atende federações e academias de Karatê?",
+       "name": "Quantas pessoas podem usar?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim — é a vertical Aura Dojô, com o sub-segmento Aura Karate, parceira oficial da FPKT (Federação Paulista de Karatê Tradicional) e com a JKA em formalização. Cobre praticantes, graduações (kyu/dan), eventos e exames, certificados e anuidades com PIX."
+        "text": "O Essencial tem 1 usuário e o Negócio tem até 3. Cada acesso a mais custa R$ 19 por mês, nos dois planos."
        }
       },
       {
        "@type": "Question",
-       "name": "Como funciona o onboarding?",
+       "name": "Vocês ajudam a trazer meus produtos de outro sistema?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Você cria a conta e já entra: são 15 dias grátis do plano Negócio, sem cartão de crédito. A equipe da Aura te chama no WhatsApp pra ajudar a configurar o sistema do jeito certo desde o primeiro dia. Se não te servir, é só não assinar."
+        "text": "Sim. Você manda a planilha do sistema antigo ou o XML da nota do fornecedor e a gente cadastra os produtos na sua conta. Depois é conferir e começar a vender."
        }
       },
       {
        "@type": "Question",
-       "name": "Atendem em todo o Brasil?",
+       "name": "Como é o suporte?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. A Aura é 100% em nuvem. Funciona em qualquer lugar com internet — celular, tablet, computador."
+        "text": "Quem responde é uma pessoa, pelo WhatsApp, no mesmo dia útil. Vale para os dois planos."
        }
       },
       {
        "@type": "Question",
-       "name": "Quero algo personalizado pro meu setor. Como funciona?",
+       "name": "Precisa instalar alguma coisa?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Temos o pacote de Consultoria sob medida (R$ 149/hora, mínimo 2h) e o plano Personalizado (sob consulta). A equipe da Aura analisa o que você precisa e desenha o setup junto com você."
+        "text": "Não. A Aura funciona no navegador do celular, do tablet ou do computador. Impressora térmica e leitor de código de barras são opcionais."
        }
       }
      ]
@@ -243,10 +290,18 @@
    ]
   }
  ],
- "texto": "Planos · transparente Seu preço não sobe porque você vendeu mais. Escolha o plano pelo tamanho da operação — e acabou. Sem cobrança por pedido, sem surpresa no fim do mês. Studio e Dojô já vêm incluídos nos planos Negócio e Expansão, sem custo à parte. Preços dos planos Plano No plano anual No plano mensal Essencial R$ 74,17 por mês R$ 89 por mês Negócio R$ 140,83 por mês R$ 169 por mês Expansão R$ 224,17 por mês R$ 269 por mês O anual é cobrado mês a mês, sem fidelidade. Todos os planos: onboarding humano · cancele quando quiser · no plano anual você ganha 2 meses grátis (preço acima já é o anual). Mensal cheio disponível também. Adicionais opcionais Plugue só o que faz sentido. Vertical do seu setor Incluída Studio ou Dojô já vêm nos planos Negócio e Expansão — sem custo à parte. Usuário adicional R$ 19/mês Para cada pessoa a mais com login no app, por mês. Consultoria sob medida Sob consulta Configuração, treinamento, automações e integrações personalizadas pro seu negócio. Comparativo Lado a lado, sem ginástica. Recurso Essencial Negócio Expansão PDV & vendas Frente de caixa (PDV) NF-e · NFC-e até 50/mês Ilimitado Ilimitado NFS-e (serviços) Recebimento por Pix QR Estoque Estoque + leitor de código Variantes (cor, tamanho, voltagem) Importação via CSV até 1.000 Ilimitado Ilimitado Clientes & CRM Cadastro de clientes até 1.000 até 5.000 Ilimitado CRM com ranking LTV Retenção (clientes em risco) Crediário (fiado) Equipe & folha Cadastro de equipe até 3 até 50 Ilimitado Folha de pagamento Comissão automática Ranking de vendedores Financeiro Contas a pagar/receber Conciliação bancária (OFX) DRE básica Fluxo de caixa projetado Projeção com cenários Canais digitais Canal Digital (loja online) WhatsApp Business HUB Social (Instagram + WA) Escala Categorização automática de despesas Multi-CNPJ consolidado Usuários com login 1 até 3 Ilimitado API completa Customer Success Chat Prioritário Dedicado Camada vertical Vertical do seu setor (Studio/Dojô) Incluída Incluída Módulos opcionais Usuário adicional +R$ 19/mês +R$ 19/mês Fale com a Aura Conta pra gente o que você precisa. Respondemos pelo WhatsApp no mesmo dia útil. Sem robô e sem formulário enorme. Fale com a gente pelo WhatsApp Atendimento humano, sem chatbot. Resposta no mesmo dia útil. Chamar no WhatsApp → ou Prefere que a gente te chame? Deixa seu WhatsApp Quero que me chamem → A gente nunca compartilha seus dados. Perguntas frequentes Sem letras miúdas. Posso trocar de plano depois?+ Sim. Você sobe ou desce de plano a qualquer momento, sem multa. Pagamentos são feitos por mês corrente — proporcional ao tempo usado. Tem fidelidade ou multa de cancelamento?+ Não. A Aura é mensal, sem fidelidade. Cancela quando quiser, levando seus dados em export padrão. A especialização do meu setor (Studio ou Dojô) custa a mais?+ Não — já vem incluída. Studio e Dojô fazem parte dos planos Negócio e Expansão, sem custo à parte. A ativação é feita dentro do app, depois que sua conta está criada, com a nossa equipe junto. A Aura atende federações e academias de Karatê?+ Sim — é a vertical Aura Dojô, com o sub-segmento Aura Karate, parceira oficial da FPKT (Federação Paulista de Karatê Tradicional) e com a JKA em formalização. Cobre praticantes, graduações (kyu/dan), eventos e exames, certificados e anuidades com PIX. Como funciona o onboarding?+ Você cria a conta e já entra: são 15 dias grátis do plano Negócio, sem cartão de crédito. A equipe da Aura te chama no WhatsApp pra ajudar a configurar o sistema do jeito certo desde o primeiro dia. Se não te servir, é só não assinar. Atendem em todo o Brasil?+ Sim. A Aura é 100% em nuvem. Funciona em qualquer lugar com internet — celular, tablet, computador. Quero algo personalizado pro meu setor. Como funciona?+ Temos o pacote de Consultoria sob medida (R$ 149/hora, mínimo 2h) e o plano Personalizado (sob consulta). A equipe da Aura analisa o que você precisa e desenha o setup junto com você. Ainda tem dúvida? Manda um zap. (11) 95630-5269 →",
+ "texto": "Aura Planos e preços Escolha o plano depois de testar Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Anual Mensal EssencialR$ 74,17R$ 89 NegócioR$ 140,83R$ 169 Essencial Para vender, controlar o estoque e emitir nota. R$ 74,17 /mês no plano anual, ou R$ 89 no mensal R$ 89 /mês no plano mensal, ou R$ 74,17 no anual Caixa no celular, no tablet ou no computador Estoque com cor e tamanho Troca no caixa NFC-e direto do caixa (150 notas por mês) Etiqueta com código de barras 1 usuário Negócio Plano que você testa Para quem vende fiado, vende pela internet ou tem equipe. R$ 140,83 /mês no plano anual, ou R$ 169 no mensal R$ 169 /mês no plano mensal, ou R$ 140,83 no anual Tudo do Essencial, e mais: Crediário (fiado) com carnê Notas fiscais ilimitadas Loja online Até 3 usuários Mensagens de cobrança e de aniversário prontas para você enviar pelo WhatsApp O anual é cobrado mês a mês, sem fidelidade. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Essencial ou Negócio Quatro coisas separam os dois planos O Essencial já faz a loja vender, controlar o estoque e emitir nota. O Negócio acrescenta o que está abaixo. Fiado Essencial Não Negócio Sim No Negócio, cada cliente tem o seu limite e o seu carnê. Na hora de cobrar, a Aura prepara a mensagem com valor, data e Pix, e você envia pelo WhatsApp. Notas fiscais Essencial Até 50 Negócio Ilimitadas O Essencial inclui 150 notas fiscais por mês, somando todas. No Negócio, as notas são ilimitadas. Loja online Essencial Não Negócio Sim No Negócio, seus produtos ganham uma página com foto e preço e um link para você compartilhar. Pessoas Essencial 1 Negócio Até 3 O Essencial tem 1 usuário. O Negócio tem até 3. Cada acesso a mais custa R$ 19 por mês, nos dois planos. Ver a tabela completa → O teste Como são os 15 dias Você cria a conta, sem cartão de crédito, e já entra no plano Negócio completo. Você manda a planilha do sistema antigo ou o XML da nota do fornecedor. A gente cadastra os produtos na sua conta. No fim dos 15 dias, você escolhe o Essencial ou o Negócio e assina pelo próprio sistema, no Pix ou no cartão. Os 15 dias contam a partir do cadastro. Criar conta grátis Lado a lado O que cada plano tem Mostrar só o que muda EssencialR$ 74,17R$ 89 NegócioR$ 140,83R$ 169 Caixa e vendas Caixa e vendas Recurso Essencial Negócio Caixa no celular, no tablet ou no computador Sim Sim Troca no caixa e vale-troca no cupom Sim Sim Venda condicional: a cliente leva, decide depois Sim Sim Cupons de desconto Sim Sim Etiqueta com código de barras Sim Sim Ordem de serviço para conserto Sim Sim Nota fiscal Nota fiscal Recurso Essencial Negócio Notas fiscais por mês, somando todas Até 50 Ilimitadas NFC-e direto do caixa Sim Sim NFS-e, a nota de serviço Sim Sim Estoque Estoque Recurso Essencial Negócio Estoque com cor e tamanho Sim Sim Produtos cadastrados Até 2.000 Até 7.000 Entrada de mercadoria pelo XML da nota do fornecedor Sim Sim Fornecedores com o custo de cada produto Sim Sim Relatórios: mais vendidos, parados há 30 dias e margem Sim Sim A gente cadastra seus produtos por planilha ou XML Sim Sim Clientes Clientes Recurso Essencial Negócio Cadastro de clientes Até 1.000 Até 5.000 Chamar no WhatsApp quem parou de comprar, com a mensagem pronta Sim Sim Crediário (fiado) com limite por cliente e carnê Não Sim Mensagem de cobrança pronta, com valor, data e Pix Não Sim Lista do dia: parcelas, aniversários e quem faz tempo não compra Não Sim Ranking de clientes e aviso de quem está sumindo Não Sim Vender pela internet Vender pela internet Recurso Essencial Negócio Loja online com foto, preço e link para compartilhar Não Sim Endereço próprio para a loja online Não R$ 80 por ano Financeiro Financeiro Recurso Essencial Negócio Contas a pagar e a receber Sim Sim Conferência com o extrato do banco Sim Sim Resultado do mês (DRE) para exportar Sim Sim Equipe Equipe Recurso Essencial Negócio Usuários com acesso 1 Até 3 Acesso a mais R$ 19 por mês R$ 19 por mês Vendedores cadastrados Até 3 Até 50 Folha de pagamento, holerite e comissão Não Sim Agenda de serviços Não Sim Para o seu tipo de loja Para o seu tipo de loja Recurso Essencial Negócio Gráfica e personalizados: orçamento com prévia da arte e fila de produção Não Sim Ótica: receituário e esteira do laboratório Sim Sim Material de construção: orçamento, venda por metro e quilo, entregas Sim Sim Atendimento Atendimento Recurso Essencial Negócio Resposta humana no mesmo dia útil Sim Sim A NFS-e depende da prefeitura da sua cidade. A mensagem com Pix usa a chave Pix cadastrada pela loja. A venda condicional, a ordem de serviço, a ótica e o material de construção são ligados em Configurações. Tem mais de uma loja Para quem tem mais de uma loja ou precisa de mais acessos, existe o plano Expansão, por R$ 269 por mês, ou R$ 224,17 no anual. Chama a gente no WhatsApp e a gente monta junto. Chamar no WhatsApp Nos dois planos O que vale para os dois Mensalidade fixa Se você vender o dobro neste mês, a mensalidade continua a mesma. A Aura não cobra por venda nem por pedido. Gente no atendimento Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema. Sem fidelidade O pagamento é mensal, tanto no plano mensal quanto no anual. Perguntas frequentes Antes de criar a conta A Aura tem dois planos para lojas pequenas, com mensalidade fixa. O Essencial custa R$ 89 por mês, ou R$ 74,17 por mês no plano anual, e tem caixa, estoque com cor e tamanho, troca no caixa e 150 notas fiscais por mês, com 1 usuário. O Negócio custa R$ 169 por mês, ou R$ 140,83 no anual, e acrescenta crediário (fiado) com carnê, notas fiscais ilimitadas, loja online e até 3 usuários. O plano anual é cobrado mês a mês e não tem fidelidade. Quem cria a conta testa o plano Negócio por 15 dias, sem cartão de crédito, e escolhe o plano no fim do teste. Para quem tem mais de uma loja existe também o plano Expansão, por R$ 269 por mês, ou R$ 224,17 no anual. Quanto custa a Aura? O plano Essencial custa R$ 89 por mês e o Negócio custa R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. A mensalidade é fixa: a Aura não cobra por venda nem por pedido. Como funciona o teste grátis? Você cria a conta sem cartão de crédito e usa o plano Negócio completo por 15 dias, contados a partir do cadastro. No fim, escolhe o Essencial ou o Negócio e assina pelo próprio sistema. Preciso escolher o plano agora? Não. Todo teste é no Negócio, que tem tudo. Você escolhe no fim dos 15 dias, já sabendo o que usou. Como funciona o plano anual? No plano anual a mensalidade fica menor: R$ 74,17 no Essencial e R$ 140,83 no Negócio. O pagamento é mensal e não tem fidelidade. Tem fidelidade? Não tem fidelidade. O pagamento é mensal. O que acontece quando os 15 dias acabam? Você escolhe o plano e paga a primeira mensalidade no Pix ou no cartão. Se não assinar, nada é cobrado, porque a gente não pede cartão no cadastro. Posso trocar de plano depois? Sim. Você troca pela tela de planos do sistema, e a mudança passa a valer quando o pagamento do novo plano é confirmado. O Essencial emite nota fiscal? Sim. O Essencial inclui 150 notas fiscais por mês, somando NFC-e, NF-e e NFS-e. A NFC-e sai direto do caixa. No Negócio, as notas são ilimitadas. Em qual plano está o crediário (fiado)? No Negócio. Cada cliente tem o seu limite e o seu carnê, e a Aura prepara a mensagem de cobrança com valor, data e Pix para você enviar pelo WhatsApp. Quantas pessoas podem usar? O Essencial tem 1 usuário e o Negócio tem até 3. Cada acesso a mais custa R$ 19 por mês, nos dois planos. Vocês ajudam a trazer meus produtos de outro sistema? Sim. Você manda a planilha do sistema antigo ou o XML da nota do fornecedor e a gente cadastra os produtos na sua conta. Depois é conferir e começar a vender. Como é o suporte? Quem responde é uma pessoa, pelo WhatsApp, no mesmo dia útil. Vale para os dois planos. Precisa instalar alguma coisa? Não. A Aura funciona no navegador do celular, do tablet ou do computador. Impressora térmica e leitor de código de barras são opcionais. Ficou alguma dúvida? Chama a gente no WhatsApp Experimente a Aura na sua loja São 15 dias grátis do plano Negócio, sem cartão de crédito. Se travar em alguma coisa, chama a gente no WhatsApp. Criar conta grátis Chamar no WhatsApp Criar conta grátis",
  "hrefs": [
-  "https://wa.me/5511956305269?text=Vim%20pelo%20site%20da%20Aura%20e%20quero%20saber%20qual%20plano%20serve%20pra%20minha%20loja",
-  "https://wa.me/5511956305269?text=Tenho%20uma%20duvida%20sobre%20os%20planos"
+  "/comecar?de=planos-topo",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20planos%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "#tabela",
+  "/comecar?de=planos-teste",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20planos%20do%20site%20da%20Aura.%20Tenho%20mais%20de%20uma%20loja%20e%20queria%20entender%20como%20fica.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20planos%20do%20site%20da%20Aura%20e%20tenho%20uma%20d%C3%BAvida.",
+  "/comecar?de=planos-fim",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20planos%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "/comecar?de=planos-fixo",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20planos%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": []
 }

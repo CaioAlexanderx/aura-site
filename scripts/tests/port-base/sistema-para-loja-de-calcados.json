@@ -1,13 +1,13 @@
 {
  "pagina": "sistema-para-loja-de-calcados.html",
  "meta": {
-  "title": "Sistema para loja de calçados — grade por número e troca no caixa | Aura",
-  "description": "Sistema para loja de calçados: grade por numeração, modelo e cor com estoque por par, troca no caixa com saldo automático, crediário (fiado) com cobrança no WhatsApp e NFC-e em 1 clique. Teste 7 dias grátis.",
+  "title": "Sistema para loja de calçados: grade por número e cor, troca no caixa e fiado | Aura",
+  "description": "Sistema para loja de calçados: grade por número e cor com estoque por par, troca no caixa com saldo, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
   "canonical": "https://www.getaura.com.br/sistema-para-loja-de-calcados",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Sistema para loja de calçados — grade por número e troca no caixa",
-  "og:description": "Grade por numeração e modelo com estoque por par, troca no caixa sem drama, fiado com cobrança no WhatsApp e NFC-e em 1 clique. Teste 7 dias grátis.",
+  "og:title": "Sistema para loja de calçados: grade por número e cor, troca no caixa e fiado",
+  "og:description": "Sistema para loja de calçados: grade por número e cor com estoque por par, troca no caixa com saldo, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
   "og:url": "https://www.getaura.com.br/sistema-para-loja-de-calcados",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/sistema-para-loja-de-calcados#webpage",
      "url": "https://www.getaura.com.br/sistema-para-loja-de-calcados",
-     "name": "Sistema para loja de calçados — grade por número e troca no caixa | Aura",
-     "description": "Sistema para loja de calçados: grade por numeração, modelo e cor com estoque por par, troca no caixa com saldo automático, crediário (fiado) com cobrança no WhatsApp e NFC-e em 1 clique. Teste 7 dias grátis.",
+     "name": "Sistema para loja de calçados: grade por número e cor, troca no caixa e fiado | Aura",
+     "description": "Sistema para loja de calçados: grade por número e cor com estoque por par, troca no caixa com saldo, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -56,7 +56,7 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "name": "Sistema para loja de calçados",
+       "name": "Sistema para loja de calçados: grade por número e cor, troca no caixa e fiado",
        "item": "https://www.getaura.com.br/sistema-para-loja-de-calcados"
       }
      ]
@@ -69,10 +69,10 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "Cadastrar a grade de numeração dá trabalho?",
+       "name": "Como funciona a troca de número?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Você cria o modelo uma vez e gera a grade de números (34 ao 44) por cor em lote. Pra quem vem de outro sistema, dá pra importar tudo por planilha ou pelo XML do fornecedor."
+        "text": "Na Aura, a troca de número é feita no caixa: o par devolvido volta para o estoque e o saldo dele entra na compra nova. Se o par novo for mais caro, a cliente paga só a diferença. Se for mais barato, o saldo fica guardado para a próxima compra."
        }
       },
       {
@@ -80,23 +80,23 @@
        "name": "Consigo imprimir etiquetas com código de barras por par?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim — etiquetas customizadas com código de barras por número e cor. Bipou, vendeu, o par certo baixa do estoque."
+        "text": "Sim. A Aura imprime etiquetas com código de barras para cada número e cada cor, na medida da etiqueta que a sua loja usa. No caixa, é só bipar a etiqueta com o leitor e o par certo sai do estoque."
        }
       },
       {
        "@type": "Question",
-       "name": "Como funciona a troca de número?",
+       "name": "Cadastrar a grade de numeração dá trabalho?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O par devolvido volta pro estoque e o novo número sai na mesma venda. Diferença de preço? O cliente paga só a diferença ou fica com saldo pra próxima. Tudo no caixa, tudo no histórico."
+        "text": "Você cria o modelo uma vez e a Aura gera a grade de números por cor em lote. Se você vem de outro sistema, manda a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra os produtos. Você confere número e cor e começa a vender."
        }
       },
       {
        "@type": "Question",
-       "name": "Quanto custa?",
+       "name": "Quanto custa a Aura para loja de calçados?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: grade, troca, crediário, financeiro e loja online. 7 dias grátis pra provar."
+        "text": "O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem grade por número e cor, troca no caixa e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
        }
       }
      ]
@@ -104,16 +104,19 @@
    ]
   }
  ],
- "texto": "Sistema para loja de calçados Feito pra loja que vende do 34 ao 44 — sem perder venda por falta de número. Grade por numeração, modelo e cor com estoque por par. Troca no caixa com saldo automático. Cupom fiscal em 1 clique. Calçado é grade — e sistema genérico não sabe disso. Testar grátis por 7 dias → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um sistema para loja de calçados com grade por numeração, modelo e cor (estoque por par), troca de número no caixa com saldo automático, NFC-e em 1 clique e crediário (fiado) com cobrança pelo WhatsApp. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 7 dias grátis, sem cartão. Por que loja de calçado precisa de sistema próprio Vender calçado é vender grade. Seu sistema tem que saber. 1 Grade por número, modelo e cor Cada par com seu próprio estoque — do 34 ao 44, por cor e modelo. \"Tem esse tênis no 40 preto?\" deixa de ser palpite e vira consulta de 2 segundos no caixa. Quando o número que mais sai está acabando, você fica sabendo antes de perder a venda. 2 Troca de número no caixa, sem gambiarra Cliente levou o 39 e precisa do 40? O PDV recebe o par de volta, gera o saldo e aplica na troca — na mesma venda, com estoque atualizado por par. Sem estorno manual, sem vale de papel, sem caderninho de trocas. 3 Cupom fiscal em 1 clique NFC-e direto do caixa, com QR Code da SEFAZ, desde o plano de R$ 74,17/mês no anual. Tem PDV famoso por aí que não emite nota nenhuma — a gente fez a tabela comparativa pra você conferir. 4 E o crediário da sua freguesia, organizado Loja de calçado de bairro vive de fiado e parcelado na casa. Carnê por cliente, limite, e a cobrança pronta no WhatsApp com PIX. Veja como funciona o crediário da Aura. Veja por dentro A grade e o fiado, como estão no sistema. Cada combinação de cor e tamanho tem o seu estoque; na loja de calçados, o tamanho é a numeração, e o par 37 não se mistura com o 38. E o crediário mostra quem está em dia, quem atrasou e deixa a cobrança pronta para mandar. app.getaura.com.br · Grade Numeração por cor, com o estoque de cada par app.getaura.com.br · Crediário Cobrança pronta no WhatsApp, em um toque Dúvidas de quem tem loja Perguntas que ouvimos no balcão Cadastrar a grade de numeração dá trabalho? Você cria o modelo uma vez e gera a grade de números (34 ao 44) por cor em lote. Pra quem vem de outro sistema, dá pra importar tudo por planilha ou pelo XML do fornecedor. Consigo imprimir etiquetas com código de barras por par? Sim — etiquetas customizadas com código de barras por número e cor. Bipou, vendeu, o par certo baixa do estoque. Como funciona a troca de número? O par devolvido volta pro estoque e o novo número sai na mesma venda. Diferença de preço? O cliente paga só a diferença ou fica com saldo pra próxima. Tudo no caixa, tudo no histórico. Quanto custa? A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: grade, troca, crediário, financeiro e loja online. 7 dias grátis pra provar. Começar grátis →",
+ "texto": "Aura Sistema para loja de calçados A cliente levou o 37, precisa do 38 e você resolve no caixa Na Aura, cada número e cada cor tem o seu estoque. Você vê na hora se ainda tem o tênis preto no 40, faz a troca na mesma venda e emite a NFC-e direto do caixa. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro A grade, como está no sistema Antes de confiar o caixa da loja a um sistema, vale ver a tela. Na grade, um modelo em mais de uma cor, com a quantidade de cada número: o 37 tem a sua, o 38 tem a dele. Grade por número e cor Conta de demonstração O dia a dia da loja de calçados Grade, troca e fiado do jeito que a sua loja trabalha 1 Cada número e cada cor com o seu estoque \"Tem esse tênis preto no 40?\" Você olha no caixa e responde na hora. Cada combinação de número e cor tem a sua quantidade, então dá para ver que o 40 está acabando e repor antes de faltar. E você sabe que aquela sandália só sobrou no 35. 2 Troca de número no caixa, na mesma venda A cliente levou o 37 e voltou para pegar o 38. O par devolvido volta para o estoque e o saldo entra na compra nova. Se o par novo é mais caro, ela paga a diferença. Se é mais barato, o saldo fica guardado para a próxima compra. 3 O fiado da cliente de sempre, com limite e carnê Cada cliente tem o seu limite e o seu carnê. Na hora de cobrar, a Aura prepara a mensagem com valor, data e Pix, e você envia em um toque pelo WhatsApp. O crediário faz parte do plano Negócio. Veja como funciona o crediário da Aura. WhatsApp na loja de calçados O par vai na conversa com os números que têm estoque No plano Negócio, com o número conectado, você envia o par com foto, preço e a numeração disponível, direto da Aura. Para quem faz tempo que não compra, a mensagem fica pronta em todos os planos e você envia pelo WhatsApp da loja. Ver como o WhatsApp funciona na Aura → Sua loja Oi! Ainda tem a sandália de tiras? 10:12 Sandália de tiras · Preto · R$ 99,90 · Tem 35, 36, 37 e 38 (último) 10:13 Qual tamanho? 10:13 Escolher o tamanho 37 10:15 Exemplo de mensagem A gente cadastra seus produtos Manda sua planilha ou nota, a gente cadastra seus produtos Você manda a planilha do sistema antigo ou o XML da nota do fornecedor. A gente cadastra os produtos na sua conta. Você confere o número e a cor de cada par e começa a vender. Quanto custa Escolha o plano depois de testar Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Grade por número e cor Troca no caixa NFC-e direto do caixa (150 notas por mês) Etiqueta com código de barras 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → O que não muda O preço fica o mesmo no mês em que a loja mais vende Mensalidade fixa Em dezembro o movimento aumenta e a mensalidade continua a mesma. A Aura não cobra por venda, por nota nem por pedido. Nota fiscal desde o Essencial A NFC-e sai do caixa já no Essencial, com 150 notas fiscais por mês. No Negócio, as notas são ilimitadas. Gente no atendimento Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema. Dúvidas de quem tem loja Perguntas que ouvimos no balcão A Aura é um sistema de gestão para loja de calçados. Você cadastra o modelo uma vez, gera a grade de números por cor e cada par fica com o seu estoque. A troca de número é feita no caixa, com o saldo do par devolvido entrando na compra nova, e a NFC-e sai direto da venda. O crediário (fiado), com limite por cliente e cobrança pronta para enviar pelo WhatsApp, entra no plano Negócio. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Como funciona a troca de número? Na Aura, a troca de número é feita no caixa: o par devolvido volta para o estoque e o saldo dele entra na compra nova. Se o par novo for mais caro, a cliente paga só a diferença. Se for mais barato, o saldo fica guardado para a próxima compra. Consigo imprimir etiquetas com código de barras por par? Sim. A Aura imprime etiquetas com código de barras para cada número e cada cor, na medida da etiqueta que a sua loja usa. No caixa, é só bipar a etiqueta com o leitor e o par certo sai do estoque. Cadastrar a grade de numeração dá trabalho? Você cria o modelo uma vez e a Aura gera a grade de números por cor em lote. Se você vem de outro sistema, manda a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra os produtos. Você confere número e cor e começa a vender. Quanto custa a Aura para loja de calçados? O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem grade por número e cor, troca no caixa e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e veja a sua grade na tela São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Criar conta grátis Chamar no WhatsApp Criar conta grátis",
  "hrefs": [
-  "/comecar?ramo=varejo",
-  "https://wa.me/5511956305269?text=Tenho%20loja%20de%20cal%C3%A7ados%20e%20quero%20conhecer%20a%20Aura",
-  "/comparativo",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-calcados",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20cal%C3%A7ados%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona%20a%20grade%20por%20n%C3%BAmero.",
   "/sistema-de-crediario",
-  "/comecar?ramo=varejo"
+  "/whatsapp-para-lojas",
+  "/planos",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-calcados",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20cal%C3%A7ados%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-calcados",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20cal%C3%A7ados%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": [
-  "Cadastro de produto na Aura com estoque por cor e tamanho: grade com rosa, preto e marrom nos tamanhos M, P e G, cada combinação com a sua quantidade",
-  "Tela do Crediário da Aura: R$ 2.289,50 em aberto, parcelas vencidas, carteira por faixa de atraso e a lista de clientes com o botão de cobrar no WhatsApp"
+  "Cadastro de uma sandália na Aura com estoque por número e cor: preto e creme do 34 ao 44, cada combinação com a sua quantidade"
  ]
 }

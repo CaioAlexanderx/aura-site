@@ -1,13 +1,13 @@
 {
  "pagina": "sistema-para-otica.html",
  "meta": {
-  "title": "Sistema para ótica — receituário, laboratório na OS e sinal na abertura | Aura",
-  "description": "Sistema para ótica: receituário OD/OE do cliente, ordem de serviço com etapa de laboratório, sinal na abertura com saldo na entrega, aviso de óculos prontos no WhatsApp, crediário e NFC-e. Teste 15 dias grátis.",
+  "title": "Sistema para ótica: receita, OS de óculos com laboratório e sinal na abertura | Aura",
+  "description": "Sistema para ótica: receita OD/OE do cliente, OS de óculos com laboratório e data prometida, sinal na abertura com saldo na entrega, OS impressa e NFC-e direto do caixa. Já no plano Essencial. Teste 15 dias grátis, sem cartão.",
   "canonical": "https://www.getaura.com.br/sistema-para-otica",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Sistema para ótica — receituário, laboratório na OS e sinal na abertura",
-  "og:description": "Receita do cliente, esteira do laboratório, sinal na abertura e aviso de óculos prontos pelo WhatsApp. Crediário e NFC-e no mesmo sistema. Teste 15 dias grátis.",
+  "og:title": "Sistema para ótica: receita, OS de óculos com laboratório e sinal na abertura",
+  "og:description": "Sistema para ótica: receita OD/OE do cliente, OS de óculos com laboratório e data prometida, sinal na abertura com saldo na entrega, OS impressa e NFC-e direto do caixa. Já no plano Essencial. Teste 15 dias grátis, sem cartão.",
   "og:url": "https://www.getaura.com.br/sistema-para-otica",
   "og:image": "https://www.getaura.com.br/assets/otica/laboratorio.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/sistema-para-otica#webpage",
      "url": "https://www.getaura.com.br/sistema-para-otica",
-     "name": "Sistema para ótica — receituário, laboratório na OS e sinal na abertura | Aura",
-     "description": "Sistema para ótica: receituário OD/OE do cliente, ordem de serviço com etapa de laboratório, sinal na abertura com saldo na entrega, aviso de óculos prontos no WhatsApp, crediário e NFC-e. Teste 15 dias grátis.",
+     "name": "Sistema para ótica: receita, OS de óculos com laboratório e sinal na abertura | Aura",
+     "description": "Sistema para ótica: receita OD/OE do cliente, OS de óculos com laboratório e data prometida, sinal na abertura com saldo na entrega, OS impressa e NFC-e direto do caixa. Já no plano Essencial. Teste 15 dias grátis, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -56,7 +56,7 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "name": "Sistema para ótica",
+       "name": "Sistema para ótica: receita, OS de óculos com laboratório e sinal na abertura",
        "item": "https://www.getaura.com.br/sistema-para-otica"
       }
      ]
@@ -69,42 +69,34 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "Acompanha o pedido da lente até a entrega?",
+       "name": "Quais dados da receita de óculos a Aura guarda?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. A OS de óculos tem a etapa do laboratório: enviada, no laboratório, lentes recebidas, montagem e pronta, com refação quando precisar. Atraso em relação à data prometida aparece em vermelho."
+        "text": "A Aura guarda a grade OD/OE com esférico, cilíndrico, eixo de 0 a 180, adição, DNP e altura, em passos de 0,25. Guarda também o prescritor, médico ou optometrista, com o registro, a data de emissão e a validade. A receita fica no cadastro do cliente e pode ser usada de novo no próximo par."
        }
       },
       {
        "@type": "Question",
-       "name": "Dá pra avisar o cliente quando o óculos fica pronto?",
+       "name": "A Aura se integra com o laboratório de lentes?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dá, pelo WhatsApp oficial, com um link em que ele vê as etapas e paga o saldo por Pix. Pode ser automático ao marcar a OS como pronta, ou pelo wa.me com o texto pronto."
+        "text": "A Aura não se conecta ao sistema do laboratório. Ela guarda na OS o laboratório, o prazo dele e o número do pedido, calcula a data prometida ao cliente e mostra em que etapa cada par está. A OS sai impressa em A4, em duas vias iguais."
        }
       },
       {
        "@type": "Question",
-       "name": "E o sinal? Meu cliente sempre deixa uma entrada.",
+       "name": "Como aviso o cliente de que os óculos ficaram prontos?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O sinal é registrado na abertura da OS e entra no caixa; o saldo vira parcela no crediário com vencimento na data prometida. Na entrega, recebe o resto e fecha."
+        "text": "Quando a OS fica pronta, a Aura monta a mensagem de óculos prontos com um link para o cliente acompanhar as etapas do pedido, e você envia pelo WhatsApp da loja. A página que o cliente abre não mostra os dados da receita."
        }
       },
       {
        "@type": "Question",
-       "name": "Integra com o laboratório?",
+       "name": "Quanto custa a Aura para ótica?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Hoje a OS guarda o laboratório, o prazo e o nº do pedido, e imprime em A4 para enviar. Integração direta com portais como Zeiss e Hoya está no radar; nenhum deles tem API pública ainda."
-       }
-      },
-      {
-       "@type": "Question",
-       "name": "Quanto custa?",
-       "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A ótica faz parte do plano Negócio: R$ 140,83/mês no anual ou R$ 169 no mensal, com OS de óculos, receituário, crediário, estoque de armações, financeiro, PDV e NFC-e. 15 dias grátis para provar, sem cartão."
+        "text": "O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem receita, OS de óculos com laboratório, sinal e saldo no caixa e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
        }
       }
      ]
@@ -112,18 +104,19 @@
    ]
   }
  ],
- "texto": "Sistema para ótica Da receita à lente pronta — sua ótica no controle. Receituário do cliente, ordem de serviço com a etapa do laboratório, sinal na abertura com saldo na entrega e o aviso de \"óculos prontos\" no WhatsApp. Crediário, estoque de armações e NFC-e no mesmo sistema. Criar conta grátis → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. app.getaura.com.br/otica O Laboratório: quantos pares estão em cada estação, quais passaram do prazo e quais já podem ser retirados. Numa olhada. Em uma frase: A Aura é um sistema para ótica com receituário do cliente (grade OD/OE), ordem de serviço com a etapa do laboratório, sinal na abertura com saldo na entrega, aviso de \"óculos prontos\" pelo WhatsApp com link de acompanhamento e Pix, crediário e NFC-e. Funciona no celular, tablet ou computador, faz parte do plano Negócio (R$ 140,83/mês no anual, R$ 169 no mensal) e tem 15 dias grátis, sem cartão. Feito para o balcão da ótica A venda é só o começo — tem a receita, o laboratório e a entrega. Receituário A receita do cliente, como no papel do médico. Grade OD/OE com esférico, cilíndrico, eixo, adição, DNP e altura. Graus em passos de 0,25 e eixo de 0 a 180 — o sistema não deixa passar grau que não existe. Prescritor com CRM ou optometrista, emissão e validade. A receita fica com o cliente e é reaproveitada no próximo par. Livro de receitas exportável, do jeito que a vigilância pede. app.getaura.com.br/otica/receitas OS de óculos Receita, armação, lentes e sinal numa tela só. Escolhe a receita válida ou digita a nova, puxa a armação do estoque, marca as lentes e os tratamentos, escolhe o laboratório — e a data prometida sai sozinha do prazo dele. Sinal em Pix, dinheiro ou cartão entra no caixa na hora. Saldo vira parcela do crediário, com vencimento na entrega. Impressão em A4 com a marca da loja para o cliente levar. app.getaura.com.br/otica/nova Esteira do laboratório Enviou, chegou, montou, pronta. Com refação sem drama. Cada OS anda pela esteira com um botão por vez: enviar ao laboratório, lentes chegaram, iniciar montagem, marcar como pronta. Passou do prazo prometido? Fica em vermelho antes de o cliente ligar. Refação volta ao laboratório com motivo e contador, sem perder a OS. Garantia de adaptação e garantia do laboratório, cada uma com seu prazo. Nº do pedido no laboratório fica na OS, para cobrar sem procurar papel. app.getaura.com.br/otica/… Aviso no WhatsApp \"Seus óculos estão prontos\" — com link para acompanhar e pagar. Quando a OS fica pronta, o cliente recebe pelo WhatsApp oficial um link com as etapas do pedido e o Pix do saldo. Nada de receita na mensagem: só o que ele precisa para buscar. Pós-venda de adaptação três dias depois da entrega. Lembrete quando a receita está para vencer, para ele voltar ao oftalmologista — e à sua loja. Sem WhatsApp oficial? O texto sai pronto para o wa.me. Do jeito que a lei da ótica pede Feito lendo o Decreto 24.492, não só o concorrente. Livro de receitas digitalCada receita aviada fica registrada com paciente, prescritor e as OS em que foi usada. Exporta em um clique quando a vigilância sanitária pedir. Prescritor certoMédico com CRM ou optometrista de nível superior, como o STJ decidiu em 2026. E nenhuma comissão para quem prescreve — isso é vedado pelo Código de Ética Médica. Receita é dado de saúdeEla nunca sai numa mensagem de WhatsApp nem no link de acompanhamento. O cliente recebe só o que precisa para buscar os óculos. O resto da loja já vem junto Ótica é varejo. A Aura já era varejo. 1 Crediário e carnê com cobrança no WhatsApp Óculos quase sempre é parcelado. O saldo da OS vira parcela, o carnê imprime na hora e a régua de cobrança lembra o cliente pelo WhatsApp oficial, com Pix. Veja o crediário. 2 Armações em estoque, com cor e tamanho Armações por marca, modelo, cor e aro-ponte-haste, com código de barras e saldo próprio. A armação sai do estoque na venda do sinal, como qualquer produto. 3 Nota em 1 clique e financeiro junto NFC-e direto do balcão, com QR Code da SEFAZ. Venda, sinal, saldo e parcelas somando no mesmo financeiro, sem planilha à parte. 4 Liga em um toque, sem trocar de sistema A ótica é um módulo do plano Negócio: ligou em Configurações, apareceu no menu. A loja que também vende relógio ou joia continua no mesmo caixa. Dúvidas de quem tem ótica Perguntas que ouvimos no balcão Acompanha o pedido da lente até a entrega? Sim. A OS de óculos tem a etapa do laboratório: enviada, no laboratório, lentes recebidas, montagem e pronta, com refação quando precisar. Atraso em relação à data prometida aparece em vermelho. Dá pra avisar o cliente quando o óculos fica pronto? Dá, pelo WhatsApp oficial, com um link em que ele vê as etapas e paga o saldo por Pix. Pode ser automático ao marcar a OS como pronta, ou pelo wa.me com o texto pronto. E o sinal? Meu cliente sempre deixa uma entrada. O sinal é registrado na abertura da OS e entra no caixa; o saldo vira parcela no crediário com vencimento na data prometida. Na entrega, recebe o resto e fecha. Integra com o laboratório? Hoje a OS guarda o laboratório, o prazo e o nº do pedido, e imprime em A4 para enviar. Integração direta com portais como Zeiss e Hoya está no radar; nenhum deles tem API pública ainda. Quanto custa? A ótica faz parte do plano Negócio: R$ 140,83/mês no anual ou R$ 169 no mensal, com OS de óculos, receituário, crediário, estoque de armações, financeiro, PDV e NFC-e. 15 dias grátis para provar, sem cartão. Começar grátis →",
+ "texto": "Aura Sistema para ótica O cliente liga perguntando dos óculos e você sabe em que etapa eles estão Na Aura, a receita fica guardada no cadastro do cliente e cada par tem a sua ordem de serviço, com o laboratório e a data prometida. O sinal entra no caixa na abertura e o saldo você recebe na entrega. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro O laboratório, como está no sistema Antes de confiar o balcão da ótica a um sistema, vale ver a tela. Na esteira, cinco estações mostram quantos pares estão aguardando envio, no laboratório, recebidos, em montagem e prontos. Os que passaram do prazo vêm destacados. Cada par na sua estação, com o atraso em destaque Conta de demonstração O dia a dia da ótica Receita, laboratório e entrega do jeito que a sua ótica trabalha 1 A receita do cliente, guardada para o próximo par A grade OD/OE tem esférico, cilíndrico, eixo, adição, DNP e altura, com graus em passos de 0,25. Você registra quem prescreveu, médico ou optometrista, com o registro, a emissão e a validade. Quando o cliente volta, a receita está lá, e a lista mostra as que vencem nos próximos 30 dias. 2 OS de óculos com laboratório, prazo e impressão Na mesma tela você escolhe a receita, a armação do estoque, as lentes, os tratamentos e o laboratório. A data prometida sai do prazo do laboratório, e o número do pedido fica guardado na OS. A impressão é em A4, em duas vias iguais. Se a lente voltar com defeito, a refação fica registrada com o motivo. 3 Sinal na abertura, saldo na entrega O sinal entra no caixa em Pix, dinheiro ou cartão quando você abre a OS. Na entrega, o caixa acha os óculos do cliente e recebe o saldo sem abrir uma venda nova. Para parcelar o saldo com carnê, você usa o crediário, que faz parte do plano Negócio. Veja como funciona o crediário da Aura. WhatsApp na ótica Os óculos ficaram prontos e o aviso também Quando os óculos ficam prontos, a Aura abre o WhatsApp com o aviso escrito e você envia. Isso já vem no Essencial. No plano Negócio, a cobrança da parcela do crediário sai com o Pix copia e cola. Ver como o WhatsApp funciona na Aura → Sua loja Olá! Seus óculos ficaram prontos e já podem ser retirados na nossa loja. Acompanhe: link do pedido 11:05 Oba! Passo aí hoje. 11:09 Exemplo de mensagem A gente cadastra seus produtos Manda sua planilha ou nota, a gente cadastra seus produtos Você manda a planilha do sistema antigo ou o XML da nota do fornecedor. A gente cadastra os produtos na sua conta. Você confere as armações e as lentes e começa a vender. Quanto custa Escolha o plano depois de testar Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Receita OD/OE OS de óculos com laboratório e data prometida Sinal e saldo no caixa OS impressa em A4 NFC-e direto do caixa (150 notas por mês) 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → O que não muda O preço fica o mesmo no mês em que a loja mais vende Mensalidade fixa No mês em que a loja vende mais, a mensalidade continua a mesma. A Aura não cobra por venda, por nota nem por pedido. Nota fiscal desde o Essencial A NFC-e sai do caixa já no Essencial, com 150 notas fiscais por mês. No Negócio, as notas são ilimitadas. Gente no atendimento Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema. Dúvidas de quem tem ótica Perguntas que ouvimos no balcão A Aura é um sistema de gestão para ótica. A receita do cliente fica guardada com a grade OD/OE, o prescritor e a validade. Cada par de óculos tem uma ordem de serviço com armação, lentes, laboratório e data prometida, que anda por cinco etapas até a entrega e sai impressa em A4. O sinal entra no caixa na abertura, o saldo é recebido na entrega e a NFC-e sai direto da venda. Tudo isso está no plano Essencial. O crediário, para parcelar o saldo com carnê, entra no plano Negócio. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Quais dados da receita de óculos a Aura guarda? A Aura guarda a grade OD/OE com esférico, cilíndrico, eixo de 0 a 180, adição, DNP e altura, em passos de 0,25. Guarda também o prescritor, médico ou optometrista, com o registro, a data de emissão e a validade. A receita fica no cadastro do cliente e pode ser usada de novo no próximo par. A Aura se integra com o laboratório de lentes? A Aura não se conecta ao sistema do laboratório. Ela guarda na OS o laboratório, o prazo dele e o número do pedido, calcula a data prometida ao cliente e mostra em que etapa cada par está. A OS sai impressa em A4, em duas vias iguais. Como aviso o cliente de que os óculos ficaram prontos? Quando a OS fica pronta, a Aura monta a mensagem de óculos prontos com um link para o cliente acompanhar as etapas do pedido, e você envia pelo WhatsApp da loja. A página que o cliente abre não mostra os dados da receita. Quanto custa a Aura para ótica? O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem receita, OS de óculos com laboratório, sinal e saldo no caixa e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e veja a sua primeira OS de óculos na tela São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Criar conta grátis Chamar no WhatsApp Criar conta grátis",
  "hrefs": [
-  "/comecar?ramo=otica",
-  "https://wa.me/5511956305269?text=Tenho%20%C3%B3tica%20e%20quero%20conhecer%20a%20Aura",
+  "/comecar?ramo=otica&de=sistema-para-otica",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20%C3%B3ticas%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona%20a%20OS%20de%20%C3%B3culos%20com%20o%20laborat%C3%B3rio.",
   "/sistema-de-crediario",
-  "/comecar?ramo=otica"
+  "/whatsapp-para-lojas",
+  "/planos",
+  "/comecar?ramo=otica&de=sistema-para-otica",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20%C3%B3ticas%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "/comecar?ramo=otica&de=sistema-para-otica",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20%C3%B3ticas%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": [
-  "Tela Laboratório da Aura: esteira com cinco estações — aguardando envio, no laboratório, recebidas, montagem e prontas — e a lista de óculos em andamento",
-  "Receituário da Aura: lista de receitas por cliente com prescritor, graus OD/OE e validade, com as que vencem em 30 dias no topo",
-  "Formulário de nova OS de óculos da Aura: cliente, grade da receita OD/OE, armação do estoque, lentes com tratamentos, laboratório e sinal",
-  "Detalhe de uma OS de óculos na Aura: linha do tempo da esteira com o botão da próxima etapa, receita congelada, armação e lentes, financeiro com sinal e saldo",
-  "Página pública de acompanhamento no celular: etapas do pedido dos óculos e o saldo com Pix"
+  "Esteira da ótica na Aura com as estações aguardando envio, no laboratório, recebidas, montagem e prontas, a quantidade em cada uma e o aviso de que dois passaram do prazo"
  ]
 }
