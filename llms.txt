@@ -87,7 +87,8 @@ Dados dos outros sistemas lidos nas páginas oficiais de cada um em 07/12/2026.
 
 ## Guias
 
-- [Como emitir NFC-e sendo MEI](https://www.getaura.com.br/como-emitir-nfce-mei): o que vale até 31/12/2026, o que muda em 2027 e o que a Secretaria da Fazenda pede.
+- [Como emitir NFC-e sendo MEI](https://www.getaura.com.br/como-emitir-nfce-mei): a nota em toda venda a partir de 1º/01/2027, o que muda e o que a Secretaria da Fazenda pede.
+- [Reforma tributária em 2027: o que muda para MEI e Simples](https://www.getaura.com.br/reforma-tributaria-para-lojas): nota em toda venda do MEI, limite de R$ 110 mil, imposto do Simples e datas, com fonte.
 - [Como cobrar fiado sem perder o cliente](https://www.getaura.com.br/como-cobrar-fiado): regras antes de vender, o que a lei pede e mensagens prontas.
 - [ERP e sistema de gestão para varejo e comércio](https://www.getaura.com.br/erp-para-pequenas-empresas): o que é um ERP, o que precisa ter e quanto custa.
 - [Quanto custa um sistema para loja](https://www.getaura.com.br/quanto-custa-sistema-para-loja): preços publicados e o que faz a mensalidade mudar.
