@@ -23,7 +23,7 @@ window.AURA_PLANS = {
       'Estoque com código de barras e leitor',
       'Variantes de produto (cor, tamanho, sabor, voltagem)',
       'Importação em massa via planilha CSV (até 1.000)',
-      'NF-e e NFC-e (150 emissões/mês)',
+      'Nota fiscal (150 por mês)',
       'Cadastro de clientes (até 1.000)',
       'Cadastro de equipe (até 3 vendedores)',
       'Contas a pagar e a receber',
