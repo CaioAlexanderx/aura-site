@@ -96,7 +96,7 @@ teste('numeros: o mapa acende exatamente as UFs de "estados", e o numero dos est
   const numero = dados.faixa.itens[0];
   assert.equal(numero.id, 'estados');
   assert.equal(String(acesas.length), numero.numero, 'a faixa diz ' + numero.numero + ' estados, mas "estados" tem ' + acesas.length + ' UFs');
-  for (const nome of ['home', 'sobre']) {
+  for (const nome of ['sobre']) { // na home o resumo da reforma ocupa o lugar do mapa (21/12/2026)
     const html = bloco(nome);
     const on = [...html.match(/<g class="on">([\s\S]*?)<\/g>/)[1].matchAll(/href="#uf-([a-z]{2})"/g)].map((m) => m[1].toUpperCase()).sort();
     const off = [...html.match(/<g class="off">([\s\S]*?)<\/g>/)[1].matchAll(/href="#uf-([a-z]{2})"/g)].map((m) => m[1].toUpperCase()).sort();
@@ -111,6 +111,15 @@ teste('numeros: o mapa acende exatamente as UFs de "estados", e o numero dos est
     assert.ok(!/<(title|text)|\d+\s*(lojas|clientes)/i.test(svg), nome + ': sem número nem rótulo por estado no mapa');
     assert.ok(!/hover|onmouse|tabindex/i.test(svg), nome + ': sem hover com número');
   }
+});
+
+teste('numeros: na home, o resumo da reforma no lugar do mapa, com o link da pagina completa', () => {
+  const html = bloco('home');
+  assert.ok(!/class="mapa"/.test(html), 'a home nao tem mais o mapa');
+  assert.match(html, /<aside class="ref-home rv"/);
+  assert.match(html, /href="\/reforma-tributaria-para-lojas"/);
+  assert.ok(!/<svg/.test(html), 'sem imagem no resumo');
+  assert.ok(/class="mapa"/.test(bloco('sobre')), 'a /sobre continua com o mapa');
 });
 
 teste('numeros: a nota abaixo da faixa traz a data e o "Atualizado todo mes"', () => {

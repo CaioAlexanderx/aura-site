@@ -1,13 +1,13 @@
 {
  "pagina": "sistema-para-loja-de-roupas.html",
  "meta": {
-  "title": "Sistema para loja de roupas — grade de tamanhos, troca no caixa e fiado no WhatsApp | Aura",
-  "description": "Sistema completo para loja de roupas: grade de tamanho, cor e modelo com estoque por peça, troca no caixa com saldo, crediário (fiado) com cobrança no WhatsApp e NFC-e em 1 clique. Teste 7 dias grátis.",
+  "title": "Sistema para loja de roupas: grade de tamanho e cor, troca no caixa e fiado | Aura",
+  "description": "Sistema para loja de roupas: grade de tamanho e cor com estoque por peça, troca no caixa com saldo, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
   "canonical": "https://www.getaura.com.br/sistema-para-loja-de-roupas",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Sistema para loja de roupas — grade, troca no caixa e fiado no WhatsApp",
-  "og:description": "Grade completa com estoque por peça, troca no caixa sem drama, fiado com cobrança no WhatsApp e NFC-e em 1 clique. Teste 7 dias grátis.",
+  "og:title": "Sistema para loja de roupas: grade de tamanho e cor, troca no caixa e fiado",
+  "og:description": "Sistema para loja de roupas: grade de tamanho e cor com estoque por peça, troca no caixa com saldo, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
   "og:url": "https://www.getaura.com.br/sistema-para-loja-de-roupas",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/sistema-para-loja-de-roupas#webpage",
      "url": "https://www.getaura.com.br/sistema-para-loja-de-roupas",
-     "name": "Sistema para loja de roupas — grade de tamanhos, troca no caixa e fiado no WhatsApp | Aura",
-     "description": "Sistema completo para loja de roupas: grade de tamanho, cor e modelo com estoque por peça, troca no caixa com saldo, crediário (fiado) com cobrança no WhatsApp e NFC-e em 1 clique. Teste 7 dias grátis.",
+     "name": "Sistema para loja de roupas: grade de tamanho e cor, troca no caixa e fiado | Aura",
+     "description": "Sistema para loja de roupas: grade de tamanho e cor com estoque por peça, troca no caixa com saldo, NFC-e direto do caixa e fiado com cobrança pronta para enviar pelo WhatsApp. Teste 15 dias grátis, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -56,7 +56,7 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "name": "Sistema para loja de roupas",
+       "name": "Sistema para loja de roupas: grade de tamanho e cor, troca no caixa e fiado",
        "item": "https://www.getaura.com.br/sistema-para-loja-de-roupas"
       }
      ]
@@ -72,7 +72,7 @@
        "name": "Como funciona a troca quando o cliente quer uma peça mais cara?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "O saldo da peça devolvida entra na venda nova e o cliente paga só a diferença. Mais barata? O saldo fica registrado pra próxima compra. Tudo no caixa, tudo no histórico."
+        "text": "Na Aura, o saldo da peça devolvida entra na compra nova e o cliente paga só a diferença. Se a peça nova for mais barata, o saldo fica guardado para a próxima compra. A troca é feita no caixa e a peça devolvida volta para o estoque."
        }
       },
       {
@@ -80,7 +80,7 @@
        "name": "Consigo imprimir etiquetas com código de barras?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim — etiquetas customizadas (33×21mm) com código de barras por variação. Bipou, vendeu, estoque baixou."
+        "text": "Sim. A Aura imprime etiquetas com código de barras para cada variação de tamanho e cor, na medida da etiqueta que a sua loja usa: você informa a medida em milímetros. No caixa, é só bipar a peça com o leitor."
        }
       },
       {
@@ -88,15 +88,15 @@
        "name": "Cadastrar a grade dá trabalho?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Você cria o produto uma vez e gera as variações de tamanho e cor em lote. Pra quem vem de outro sistema, dá pra importar tudo por planilha ou pelo XML do fornecedor."
+        "text": "Você cria o produto uma vez e a Aura gera as variações de tamanho e cor em lote. Se você vem de outro sistema, manda a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra os produtos. Você confere cor e tamanho e começa a vender."
        }
       },
       {
        "@type": "Question",
-       "name": "Quanto custa?",
+       "name": "Quanto custa a Aura para loja de roupas?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: grade, troca, crediário, financeiro e loja online. 7 dias grátis pra provar."
+        "text": "O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem grade, troca no caixa e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
        }
       }
      ]
@@ -104,63 +104,20 @@
    ]
   }
  ],
- "texto": "Aura Início Verticais ▾ Aura Negócio Carro-chefe · varejo geral Aura Studio Customização, impressão, ateliês Segmentos Planos Sobre Contato Entrar Começar grátis Início Verticais Aura Negócio Aura Studio Segmentos Planos Sobre Contato Entrar Começar grátis Sistema para loja de roupas Feito pra loja que vende P, M e G — e aceita troca sem drama. Grade completa de tamanho, cor e modelo com estoque por peça. Troca no caixa com saldo automático. Cupom fiscal em 1 clique. O resto da concorrência ainda anota troca no papel. Testar grátis por 7 dias → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um sistema para loja de roupas com grade completa de tamanho, cor e modelo (estoque por peça), troca e devolução direto no caixa com saldo automático, NFC-e em 1 clique e crediário (fiado) com cobrança pelo WhatsApp. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 7 dias grátis, sem cartão. Veja também a comparação dos melhores sistemas para loja de roupas. Por que loja de roupa precisa de PDV próprio Sistema genérico não sabe o que é uma grade. 1 Grade de verdade: tamanho, cor e modelo Cada variação com seu próprio estoque. \"Tem essa calça na 42?\" deixa de ser resposta no chute e vira consulta de 2 segundos no caixa. Quando a peça que vende acaba, você fica sabendo antes do cliente. 2 Troca no caixa, sem gambiarra Cliente trouxe a blusa pra trocar? O PDV recebe a peça de volta, gera o saldo e aplica na compra nova — na mesma venda, com estoque atualizado. Sem estorno manual, sem vale de papel, sem caderninho de trocas. 3 Cupom fiscal em 1 clique NFC-e direto do caixa, com QR Code da SEFAZ, desde o plano de R$ 74,17/mês no anual. Tem PDV famoso por aí que não emite nota nenhuma — a gente fez a tabela comparativa pra você conferir. 4 E o fiado da sua freguesia, organizado Loja de roupa de bairro vive de crediário. Carnê por cliente, limite, e a cobrança pronta no WhatsApp com PIX. Veja como funciona o crediário da Aura. Veja por dentro A grade e o caixa, como estão no sistema. Antes de confiar o caixa da loja a um sistema, vale ver a tela. Na grade, uma blusa em três cores e três tamanhos, cada combinação com a sua quantidade. No caixa, a foto de cada peça e o pagamento em PIX, cartão, dinheiro ou crediário. app.getaura.com.br · Grade Cor e tamanho, cada peça com o seu estoque app.getaura.com.br · Caixa Venda com foto do produto, PIX e crediário Dúvidas de quem tem loja Perguntas que ouvimos no balcão Como funciona a troca quando o cliente quer uma peça mais cara? O saldo da peça devolvida entra na venda nova e o cliente paga só a diferença. Mais barata? O saldo fica registrado pra próxima compra. Tudo no caixa, tudo no histórico. Consigo imprimir etiquetas com código de barras? Sim — etiquetas customizadas (33×21mm) com código de barras por variação. Bipou, vendeu, estoque baixou. Cadastrar a grade dá trabalho? Você cria o produto uma vez e gera as variações de tamanho e cor em lote. Pra quem vem de outro sistema, dá pra importar tudo por planilha ou pelo XML do fornecedor. Quanto custa? A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: grade, troca, crediário, financeiro e loja online. 7 dias grátis pra provar. Começar grátis → Aura. Tecnologia para Negócios. Três produtos especialistas, uma plataforma única, feita no Brasil. \"Aura, a plataforma do empreendedor brasileiro.\" Verticais Aura NegócioAura Studio Segmentos Loja de roupasMaterial de construçãoCelular e assistência técnicaLoja de calçadosÓticaPapelariaPerfumaria e cosméticosSemijoias e bijuteria Todos os ramos → Produto PlanosComparativoERP para pequenas empresasEntrarCriar conta grátisSobre a Aura Contato (11) 95630-5269Quero que me chamem@aura_tecnologia © 2026 Aura. Tecnologia para Negócios · AURA LTDA, CNPJ 66.088.450/0001-96 PrivacidadeDPA",
+ "texto": "Aura Sistema para loja de roupas A cliente quer trocar o M pelo G e você resolve no caixa Na Aura, cada cor e cada tamanho tem o seu estoque. Você vê na hora se ainda tem a calça no 42, faz a troca na mesma venda e emite a NFC-e direto do caixa. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro A grade, como está no sistema Antes de confiar o caixa da loja a um sistema, vale ver a tela. Na grade, uma blusa em três cores e três tamanhos, cada combinação com a sua quantidade. Grade por tamanho e cor Conta de demonstração O dia a dia da loja de roupas Grade, troca e fiado do jeito que a sua loja trabalha 1 Cada tamanho e cada cor com o seu estoque \"Tem essa calça no 42?\" Você olha no caixa e responde na hora. Cada combinação de cor e tamanho tem a sua quantidade, então dá para ver que o 42 está acabando e repor antes de faltar. 2 Troca no caixa, na mesma venda A cliente trouxe a blusa M para levar a G. A peça volta para o estoque e o saldo entra na compra nova. Se a peça nova é mais cara, ela paga a diferença. Se é mais barata, o saldo fica guardado para a próxima compra. 3 O fiado da cliente de sempre, com limite e carnê Cada cliente tem o seu limite e o seu carnê. Na hora de cobrar, a Aura prepara a mensagem com valor, data e Pix, e você envia em um toque pelo WhatsApp. O crediário faz parte do plano Negócio. Veja como funciona o crediário da Aura. WhatsApp na loja de roupas Do provador à conversa, a mensagem já vem pronta A Aura mostra quem faz tempo que não compra e deixa o recado escrito para você enviar. Quando alguém leva peças para provar em casa, a venda condicional vai pelo WhatsApp, com o lembrete depois. No plano Negócio, com o número conectado, a peça segue na conversa com foto, preço e os tamanhos que têm estoque. Ver como o WhatsApp funciona na Aura → Sua loja Oi! Ainda tem a camisa de linho? 14:02 Camisa de linho · Areia · R$ 129,90 · Tem P, M e G (último) Qual tamanho? 14:03 P M G M 14:05 Exemplo de mensagem A gente cadastra seus produtos Manda sua planilha ou nota, a gente cadastra seus produtos Você manda a planilha do sistema antigo ou o XML da nota do fornecedor. A gente cadastra os produtos na sua conta. Você confere a cor e o tamanho de cada peça e começa a vender. Quanto custa Escolha o plano depois de testar Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Grade de tamanho e cor Troca no caixa NFC-e direto do caixa (150 notas fiscais por mês) Etiqueta com código de barras 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → O que não muda O preço fica o mesmo no mês da coleção nova Mensalidade fixa Em dezembro a loja vende o dobro e a mensalidade continua a mesma. A Aura não cobra por venda, por nota nem por pedido. Nota fiscal desde o Essencial A NFC-e sai do caixa já no Essencial, com 150 notas fiscais por mês. No Negócio, as notas são ilimitadas. Gente no atendimento Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema. Mais de R$ 1 milhão em vendas de lojas de roupas registradas na Aura. Posição de 06/12/2026. Dúvidas de quem tem loja Perguntas que ouvimos no balcão A Aura é um sistema de gestão para loja de roupas. Você cadastra a peça uma vez, gera a grade de tamanho e cor e cada combinação fica com o seu estoque. A troca é feita no caixa, com o saldo da peça devolvida entrando na compra nova, e a NFC-e sai direto da venda. O crediário (fiado), com limite por cliente e cobrança pronta para enviar pelo WhatsApp, entra no plano Negócio. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Veja também a comparação dos melhores sistemas para loja de roupas. Como funciona a troca quando o cliente quer uma peça mais cara? Na Aura, o saldo da peça devolvida entra na compra nova e o cliente paga só a diferença. Se a peça nova for mais barata, o saldo fica guardado para a próxima compra. A troca é feita no caixa e a peça devolvida volta para o estoque. Consigo imprimir etiquetas com código de barras? Sim. A Aura imprime etiquetas com código de barras para cada variação de tamanho e cor, na medida da etiqueta que a sua loja usa: você informa a medida em milímetros. No caixa, é só bipar a peça com o leitor. Cadastrar a grade dá trabalho? Você cria o produto uma vez e a Aura gera as variações de tamanho e cor em lote. Se você vem de outro sistema, manda a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra os produtos. Você confere cor e tamanho e começa a vender. Quanto custa a Aura para loja de roupas? O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem grade, troca no caixa e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e veja a sua grade na tela São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Criar conta grátis Chamar no WhatsApp Criar conta grátis",
  "hrefs": [
-  "/",
-  "/",
-  "/negocio",
-  "/studio",
-  "/segmentos",
-  "/planos",
-  "/sobre",
-  "/#contato",
-  "https://app.getaura.com.br",
-  "/comecar",
-  "/",
-  "/negocio",
-  "/studio",
-  "/segmentos",
-  "/planos",
-  "/sobre",
-  "/#contato",
-  "https://app.getaura.com.br",
-  "/comecar",
-  "/comecar?ramo=varejo",
-  "https://wa.me/5511956305269?text=Tenho%20loja%20de%20roupas%20e%20quero%20conhecer%20a%20Aura",
-  "/melhores-sistemas-para-loja-de-roupas",
-  "/comparativo",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-roupas",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20roupas%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona%20a%20grade.",
   "/sistema-de-crediario",
-  "/comecar?ramo=varejo",
-  "https://instagram.com/aura_tecnologia",
-  "https://tiktok.com/@aura_tecnologia",
-  "https://wa.me/5511956305269",
-  "/negocio",
-  "/studio",
-  "/sistema-para-loja-de-roupas",
-  "/sistema-para-loja-de-material-de-construcao",
-  "/sistema-para-loja-de-celular",
-  "/sistema-para-loja-de-calcados",
-  "/sistema-para-otica",
-  "/sistema-para-papelaria",
-  "/sistema-para-loja-de-perfumaria",
-  "/sistema-para-loja-de-semijoias",
-  "/segmentos",
+  "/whatsapp-para-lojas",
   "/planos",
-  "/comparativo",
-  "/erp-para-pequenas-empresas",
-  "https://app.getaura.com.br",
-  "/comecar",
-  "/sobre",
-  "https://wa.me/5511956305269",
-  "/#contato",
-  "https://instagram.com/aura_tecnologia",
-  "/privacidade",
-  "/dpa"
+  "/melhores-sistemas-para-loja-de-roupas",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-roupas",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20roupas%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "/comecar?ramo=varejo&de=sistema-para-loja-de-roupas",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20roupas%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": [
-  "",
-  "Cadastro de produto na Aura com estoque por cor e tamanho: grade com rosa, preto e marrom nos tamanhos M, P e G, cada combinação com a sua quantidade",
-  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário",
-  "Aura"
+  "Cadastro de uma blusa na Aura com estoque por cor e tamanho: rosa, preto e marrom nos tamanhos P, M e G, cada combinação com a sua quantidade"
  ]
 }

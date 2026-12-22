@@ -41,7 +41,7 @@ Preço fixo por plano, sem cobrança por venda, por pedido ou por faturamento. N
 
 | Plano | Mensal | Anual (por mês) | O que traz |
 |---|---|---|---|
-| Essencial | R$ 89 | R$ 74,17 | Caixa com troca, estoque com cor e tamanho, financeiro, até 50 notas fiscais por mês, 1 usuário. |
+| Essencial | R$ 89 | R$ 74,17 | Caixa com troca, estoque com cor e tamanho, financeiro, 150 notas fiscais por mês, 1 usuário. |
 | Negócio | R$ 169 | R$ 140,83 | Tudo do Essencial, notas sem limite, crediário, loja online, conversas do WhatsApp no sistema, folha de pagamento, Gráfica e personalizados, até 3 usuários. |
 
 - O plano Expansão é para quem tem mais de uma loja ou precisa de mais acessos, e é combinado pelo WhatsApp.
@@ -88,6 +88,7 @@ Dados dos outros sistemas lidos nas páginas oficiais de cada um em 07/12/2026.
 ## Guias
 
 - [Como emitir NFC-e sendo MEI](https://www.getaura.com.br/como-emitir-nfce-mei): o que vale até 31/12/2026, o que muda em 2027 e o que a Secretaria da Fazenda pede.
+- [Reforma tributária em 2027: o básico para a sua loja](https://www.getaura.com.br/reforma-tributaria-para-lojas): o que o MEI e a loja do Simples Nacional precisam saber em 2027, em poucas linhas e com fonte.
 - [Como cobrar fiado sem perder o cliente](https://www.getaura.com.br/como-cobrar-fiado): regras antes de vender, o que a lei pede e mensagens prontas.
 - [ERP e sistema de gestão para varejo e comércio](https://www.getaura.com.br/erp-para-pequenas-empresas): o que é um ERP, o que precisa ter e quanto custa.
 - [Quanto custa um sistema para loja](https://www.getaura.com.br/quanto-custa-sistema-para-loja): preços publicados e o que faz a mensalidade mudar.

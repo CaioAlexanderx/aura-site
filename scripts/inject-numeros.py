@@ -101,15 +101,49 @@ def mapa_html(p, d):
     ]
     return "\n".join(linhas)
 
+def reforma_home_html(p):
+    """Na home, no lugar do mapa: o resumo da reforma tributária (texto aprovado pelo Caio em 21/12/2026).
+    O mapa continua na /sobre. A pagina completa e /reforma-tributaria-para-lojas."""
+    def li(i, forte, resto):
+        return ('      <li' + attr_texto(p, "ref-" + i) + "><b>" + forte + "</b> " + resto + "</li>")
+    linhas = [
+        '<aside class="ref-home rv" aria-labelledby="ref-home-titulo">',
+        '  <p class="rh-eb"' + attr_texto(p, "ref-rotulo") + ">Reforma tributária em 2027</p>",
+        '  <h3 id="ref-home-titulo"' + attr_texto(p, "ref-titulo") + ">Saiba o básico. Do resto, a gente cuida pra você.</h3>",
+        '  <div class="rh-g">',
+        "    <div>",
+        '      <p class="rh-t"' + attr_texto(p, "ref-mei") + ">Se você é MEI</p>",
+        "      <ul>",
+        li("mei-1", "O MEI precisa de nota fiscal das vendas.", "A partir de 1º de janeiro de 2027, também para pessoa física. Serviço também."),
+        li("mei-2", "O limite subiu.", "Em 2027 você pode faturar até R$ 110 mil no ano."),
+        li("mei-3", "O boleto do mês fica R$ 1,00 mais caro", "por causa da reforma, fora o reajuste do salário mínimo."),
+        "      </ul>",
+        "    </div>",
+        "    <div>",
+        '      <p class="rh-t"' + attr_texto(p, "ref-simples") + ">Se a sua loja está no Simples Nacional</p>",
+        "      <ul>",
+        li("simples-1", "A alíquota não muda em 2027", "para quem faturou até R$ 3,6 milhões nos últimos 12 meses."),
+        li("simples-2", "A nota fiscal passa a mostrar o imposto da reforma.", "É só informação, você não paga a mais por isso. Na nota de venda, começa em 1º de março. Na de serviço, em 1º de janeiro."),
+        li("simples-3", "O imposto do mês passa a seguir as notas fiscais emitidas.", "Acaba a opção de declarar pelo que entrou no caixa."),
+        "      </ul>",
+        "    </div>",
+        "  </div>",
+        '  <p class="rh-mais"' + attr_texto(p, "ref-link") + '><a href="/reforma-tributaria-para-lojas">Ler a página completa →</a></p>',
+        "</aside>",
+    ]
+    return "\n".join(linhas)
 
-def bloco_lista(p, d, chave):
+
+def bloco_lista(p, d, chave, reforma=False):
     """Titulo, os numeros (na faixa, o primeiro em destaque) e a nota com a data."""
     f = d[chave]
     itens = f["itens"]
     partes = [item_html(p, i + 1, it, chave == "faixa" and i == 0) for i, it in enumerate(itens)]
     if chave == "faixa":
         # o mapa fica ao lado do primeiro numero (os estados)
-        partes.insert(1, "\n".join("      " + x for x in mapa_html(p, d).split("\n")))
+        # (na home o resumo da reforma ocupa o lugar do mapa; o mapa fica na /sobre)
+        lado = reforma_home_html(p) if reforma else mapa_html(p, d)
+        partes.insert(1, "\n".join("      " + x for x in lado.split("\n")))
     corpo = "\n".join(partes)
     return (
         '<div class="numeros">\n'
@@ -129,7 +163,7 @@ def bloco_llms(p, d):
 
 
 DESTINOS = {
-    "home": ("index.html", "home-numeros", lambda p, d: bloco_lista(p, d, "faixa")),
+    "home": ("index.html", "home-numeros", lambda p, d: bloco_lista(p, d, "faixa", reforma=True)),
     "sobre": ("sobre.html", "sobre-4", lambda p, d: bloco_lista(p, d, "faixa")),
     "crediario": ("sistema-de-crediario.html", "crediario-n", lambda p, d: bloco_lista(p, d, "crediario")),
     "roupas": ("sistema-para-loja-de-roupas.html", "roupas-6", bloco_roupas),

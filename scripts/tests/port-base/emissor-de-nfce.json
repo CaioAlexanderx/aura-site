@@ -1,13 +1,13 @@
 {
  "pagina": "emissor-de-nfce.html",
  "meta": {
-  "title": "Emissor de NFC-e e NF-e — nota fiscal em 1 clique no PDV | Aura",
-  "description": "Emissor de NFC-e, NF-e e NFS-e integrado ao PDV: cupom fiscal com QR Code da SEFAZ direto do caixa, em 1 clique, desde R$ 74,17/mês no plano anual — sem módulo fiscal cobrado à parte. Teste 15 dias grátis.",
+  "title": "Emissor de NFC-e para loja: a nota sai junto com a venda no caixa | Aura",
+  "description": "Emissor de NFC-e dentro do caixa: a nota sai junto com a venda, com sugestão de NCM no cadastro do produto e envio pelo WhatsApp do cliente. São 150 notas fiscais por mês no Essencial, ilimitadas no Negócio. Teste 15 dias grátis, sem cartão.",
   "canonical": "https://www.getaura.com.br/emissor-de-nfce",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Emissor de NFC-e e NF-e — nota fiscal em 1 clique no PDV",
-  "og:description": "NFC-e, NF-e e NFS-e direto do caixa, com QR Code da SEFAZ, desde R$ 74,17/mês no plano anual. Sem módulo fiscal à parte. Teste 15 dias grátis.",
+  "og:title": "Emissor de NFC-e para loja: a nota sai junto com a venda no caixa",
+  "og:description": "Emissor de NFC-e dentro do caixa: a nota sai junto com a venda, com sugestão de NCM no cadastro do produto e envio pelo WhatsApp do cliente. São 150 notas fiscais por mês no Essencial, ilimitadas no Negócio. Teste 15 dias grátis, sem cartão.",
   "og:url": "https://www.getaura.com.br/emissor-de-nfce",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/emissor-de-nfce#webpage",
      "url": "https://www.getaura.com.br/emissor-de-nfce",
-     "name": "Emissor de NFC-e e NF-e — nota fiscal em 1 clique no PDV | Aura",
-     "description": "Emissor de NFC-e, NF-e e NFS-e integrado ao PDV: cupom fiscal com QR Code da SEFAZ direto do caixa, em 1 clique, desde R$ 74,17/mês no plano anual — sem módulo fiscal cobrado à parte. Teste 15 dias grátis.",
+     "name": "Emissor de NFC-e para loja: a nota sai junto com a venda no caixa | Aura",
+     "description": "Emissor de NFC-e dentro do caixa: a nota sai junto com a venda, com sugestão de NCM no cadastro do produto e envio pelo WhatsApp do cliente. São 150 notas fiscais por mês no Essencial, ilimitadas no Negócio. Teste 15 dias grátis, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -50,13 +50,7 @@
       {
        "@type": "ListItem",
        "position": 2,
-       "name": "Segmentos",
-       "item": "https://www.getaura.com.br/segmentos"
-      },
-      {
-       "@type": "ListItem",
-       "position": 3,
-       "name": "Emissor de NFC-e e NF-e",
+       "name": "Emissor de NFC-e",
        "item": "https://www.getaura.com.br/emissor-de-nfce"
       }
      ]
@@ -69,34 +63,50 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "Preciso de certificado digital?",
+       "name": "Preciso de certificado digital para emitir NFC-e?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pra NFC-e e NF-e, sim — você configura uma vez com o seu certificado digital A1 e pronto, emite à vontade. A gente te guia no passo a passo."
+        "text": "Precisa. A NFC-e é assinada com o certificado digital A1 da sua empresa. Você cadastra o certificado na Aura uma vez e passa a emitir do Caixa."
        }
       },
       {
        "@type": "Question",
-       "name": "Quantas notas posso emitir?",
+       "name": "Quantas notas posso emitir por mês?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No plano de R$ 74,17/mês (anual) são até 50 emissões/mês de NFC-e e NF-e. No plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) é ilimitado, com NFS-e (serviços) incluída."
+        "text": "São 150 notas fiscais por mês no Essencial, ilimitadas no Negócio. No Essencial, a conta soma NFC-e, NF-e e NFS-e."
        }
       },
       {
        "@type": "Question",
-       "name": "Emite NFC-e e NF-e de verdade, homologada?",
+       "name": "A Aura emite NFS-e para quem presta serviço?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim — NFC-e (cupom) e NF-e direto do caixa, com QR Code da SEFAZ. Os XMLs ficam guardados e o DANFE sai pronto pra imprimir ou enviar."
+        "text": "Emite, nos dois planos. No Essencial, a NFS-e entra nas 150 notas fiscais do mês. A emissão depende da prefeitura da sua cidade, então vale confirmar com a gente antes."
        }
       },
       {
        "@type": "Question",
-       "name": "Quanto custa?",
+       "name": "Consigo emitir NF-e quando vendo para uma empresa?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com a emissão já incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva notas ilimitadas, NFS-e e a loja inteira: PDV, estoque, financeiro e crediário. 15 dias grátis pra provar."
+        "text": "A Aura emite NF-e de venda para empresa. Antes de contar com ela na sua loja, chame a gente no WhatsApp para conferir o seu caso."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá para mandar a nota para o cliente pelo WhatsApp?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá. Depois de emitir a NFC-e no Caixa, você envia a nota pelo WhatsApp do cliente."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa o emissor de NFC-e da Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A emissão já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com 150 notas fiscais por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e tem notas ilimitadas, crediário e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
        }
       }
      ]
@@ -104,16 +114,19 @@
    ]
   }
  ],
- "texto": "Emissor de NFC-e, NF-e e NFS-e A nota fiscal que sai junto com a venda — em 1 clique. NFC-e direto do caixa, com QR Code da SEFAZ e impressão na hora. NF-e e NFS-e no mesmo sistema, sem módulo fiscal cobrado à parte. Desde o plano de R$ 74,17/mês no anual (R$ 89/mês no mensal). Criar conta grátis → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um emissor de NFC-e e NF-e integrado ao PDV: a nota sai junto com a venda, em 1 clique, com QR Code da SEFAZ e impressão na hora. NF-e, NFC-e e NFS-e no mesmo sistema, sem módulo fiscal cobrado à parte, com apoio contábil guiado para MEI e Simples Nacional. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Leia o guia como emitir NFC-e sendo MEI. Nota fiscal sem dor de cabeça Emitir nota tinha que ser parte da venda — não um bicho de sete cabeças. 1 NFC-e em 1 clique, direto do caixa Fez a venda na frente de caixa, emitiu o cupom fiscal — com QR Code da SEFAZ e impressão em térmica comum. O cliente sai com a nota e o estoque já baixou. 2 NF-e e NFS-e no mesmo lugar Vendeu pra empresa? Emite NF-e. Prestou serviço? Emite NFS-e. Tudo no mesmo sistema, com os XMLs guardados e o DANFE pronto pra enviar por e-mail ou WhatsApp. 3 Sem módulo fiscal cobrado à parte A emissão de notas já vem incluída desde o plano de R$ 74,17/mês no anual. Tem sistema por aí que cobra um módulo fiscal separado, ou por nota emitida — a gente não. Veja na tabela comparativa. 4 Apoio contábil guiado, pra MEI e Simples Cálculo de DAS-MEI, guias e categorização — sem precisar ser contador pra entender. A nota certa, no regime certo, sem susto no fim do mês. Veja por dentro A nota sai de onde a venda acontece. Não tem programa separado para emitir NFC-e: a nota é parte da venda, no mesmo caixa onde você escolhe os produtos e recebe. O CPF do cliente entra ali mesmo, só se ele pedir. app.getaura.com.br · Caixa Nota fiscal sai do próprio caixa Dúvidas sobre nota fiscal Perguntas que todo lojista faz Preciso de certificado digital? Pra NFC-e e NF-e, sim — você configura uma vez com o seu certificado digital A1 e pronto, emite à vontade. A gente te guia no passo a passo. Quantas notas posso emitir? No plano de R$ 74,17/mês (anual) são até 50 emissões/mês de NFC-e e NF-e. No plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) é ilimitado, com NFS-e (serviços) incluída. Emite NFC-e e NF-e de verdade, homologada? Sim — NFC-e (cupom) e NF-e direto do caixa, com QR Code da SEFAZ. Os XMLs ficam guardados e o DANFE sai pronto pra imprimir ou enviar. Quanto custa? A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com a emissão já incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva notas ilimitadas, NFS-e e a loja inteira: PDV, estoque, financeiro e crediário. 15 dias grátis pra provar. Começar grátis →",
+ "texto": "Aura Emissor de NFC-e Você fecha a venda no caixa e a NFC-e sai junto Na Aura, a nota sai do mesmo Caixa onde você escolhe os produtos e recebe o pagamento. São 150 notas fiscais por mês no Essencial, ilimitadas no Negócio. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro A nota sai de onde a venda acontece A NFC-e é emitida no Caixa, na mesma tela em que você escolhe os produtos e recebe o pagamento. A emissão pode ser automática: finalizou a venda, a nota sai. A NFC-e sai do próprio Caixa Conta de demonstração O dia a dia da nota fiscal A nota na venda, no WhatsApp do cliente e no cadastro do produto 1 Fechou a venda, a nota saiu Você finaliza a venda no Caixa e a NFC-e pode sair automaticamente, na mesma tela. O cliente recebe a nota sem esperar você abrir outro programa. Ver a frente de caixa da Aura → 2 A nota vai pelo WhatsApp do cliente O cliente prefere receber a nota no celular. Do próprio Caixa, você envia a NFC-e pelo WhatsApp dele. 3 O NCM vem sugerido no cadastro Todo produto leva um NCM na nota. No cadastro do produto, a Aura sugere o código e você confirma. Na dúvida sobre um item, vale conferir com o seu contador. 4 Venda para empresa e serviço prestado Além da NFC-e, a Aura emite NF-e de venda para empresa e NFS-e de serviço. A NFS-e está nos dois planos e depende da prefeitura da sua cidade. O que vale saber antes Quatro fatos sobre a nota fiscal na Aura Limite de notas por plano São 150 notas fiscais por mês no Essencial, ilimitadas no Negócio. A conta do Essencial soma NFC-e, NF-e e NFS-e. NFS-e nos dois planos Quem presta serviço emite NFS-e no Essencial e no Negócio. A emissão depende da prefeitura da sua cidade, então confirme com a gente antes de contar com ela. Emissão dentro do Caixa A NFC-e sai da tela da venda. Você emite sem abrir outro programa e sem digitar os produtos de novo. Para MEI e Simples Nacional A Aura atende lojas MEI e do Simples Nacional. Se você é MEI e vai emitir NFC-e pela primeira vez, o guia mostra o caminho. Ler o guia de NFC-e para MEI → Quanto custa A nota fiscal já vem no plano Essencial Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo quantas notas a loja emite. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal NFC-e direto do caixa NFS-e de serviço 150 notas fiscais por mês sugestão de NCM no cadastro envio da nota pelo WhatsApp do cliente 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → Dúvidas sobre nota fiscal Perguntas que ouvimos no balcão A Aura é um emissor de NFC-e que funciona dentro da frente de caixa: a nota sai junto com a venda, sem outro programa. O cadastro do produto sugere o NCM e a nota pode ser enviada pelo WhatsApp do cliente. São 150 notas fiscais por mês no plano Essencial, ilimitadas no Negócio, com NFS-e de serviço nos dois planos. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Ler o guia de NFC-e para MEI → Preciso de certificado digital para emitir NFC-e? Precisa. A NFC-e é assinada com o certificado digital A1 da sua empresa. Você cadastra o certificado na Aura uma vez e passa a emitir do Caixa. Quantas notas posso emitir por mês? São 150 notas fiscais por mês no Essencial, ilimitadas no Negócio. No Essencial, a conta soma NFC-e, NF-e e NFS-e. A Aura emite NFS-e para quem presta serviço? Emite, nos dois planos. No Essencial, a NFS-e entra nas 150 notas fiscais do mês. A emissão depende da prefeitura da sua cidade, então vale confirmar com a gente antes. Consigo emitir NF-e quando vendo para uma empresa? A Aura emite NF-e de venda para empresa. Antes de contar com ela na sua loja, chame a gente no WhatsApp para conferir o seu caso. Dá para mandar a nota para o cliente pelo WhatsApp? Dá. Depois de emitir a NFC-e no Caixa, você envia a nota pelo WhatsApp do cliente. Quanto custa o emissor de NFC-e da Aura? A emissão já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual, com 150 notas fiscais por mês. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e tem notas ilimitadas, crediário e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e veja a nota sair do caixa São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
  "hrefs": [
-  "/comecar",
-  "https://wa.me/5511956305269?text=Quero%20emitir%20NFC-e%20com%20a%20Aura",
-  "/como-emitir-nfce-mei",
+  "/comecar?de=emissor-de-nfce",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20do%20emissor%20de%20NFC-e%20do%20site%20da%20Aura%20e%20queria%20entender%20o%20que%20preciso%20para%20emitir%20nota.",
   "/frente-de-caixa",
-  "/comparativo",
-  "/comecar"
+  "/como-emitir-nfce-mei",
+  "/planos",
+  "/como-emitir-nfce-mei",
+  "/comecar?de=emissor-de-nfce",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20do%20emissor%20de%20NFC-e%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20do%20emissor%20de%20NFC-e%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": [
-  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário"
+  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento Pix, dinheiro, débito, crédito e crediário"
  ]
 }

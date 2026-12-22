@@ -51,7 +51,7 @@ SKIP_PREFIX = ("Casamento", "_")
 # lista) e uma IA lendo a lista corrida podia colar o R$ 89 no pacote de R$ 169.
 PLANS = [
     ("Essencial", "essencial", 89.00, 74.17,
-     "PDV com NFC-e, até 50 notas fiscais por mês (NF-e, NFC-e e NFS-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio."),
+     "PDV com NFC-e, 150 notas fiscais por mês (NF-e, NFC-e e NFS-e), estoque com variantes, financeiro básico, 1 usuário com login. Crediário (fiado) a partir do plano Negócio."),
     ("Negócio", "negocio", 169.00, 140.83,
      "Operação completa: notas fiscais ilimitadas (NF-e, NFC-e e NFS-e), crediário (fiado) com cobrança no WhatsApp, CRM, folha de pagamento, loja online, até 3 usuários com login. A parte de gráfica e personalizados vem incluída."),
     ("Expansão", "expansao", 269.00, 224.17,
@@ -213,7 +213,8 @@ MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.htm
 GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja",
          "como-cobrar-fiado.html": "Como cobrar fiado",
          "como-emitir-nfce-mei.html": "Como emitir NFC-e sendo MEI",
-         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio"}
+         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio",
+         "reforma-tributaria-para-lojas.html": "Reforma tributária em 2027"}
 
 
 def build_graph(fname, src):

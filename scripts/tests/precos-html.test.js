@@ -82,7 +82,7 @@ for (const file of ['planos.html', 'index.html']) {
   teste(`${file}: Offers dizem o que cada plano inclui (notas, usuários, crediário)`, () => {
     const app = jsonLd(file)['@graph'].find((g) => g['@type'] === 'SoftwareApplication');
     const [ess, neg, exp] = app.offers.map((o) => o.description);
-    assert.match(ess, /até 50 notas/);
+    assert.match(ess, /150 notas/);
     assert.match(ess, /1 usuário/);
     assert.match(ess, /Crediário \(fiado\) a partir do plano Negócio/);
     assert.match(neg, /notas fiscais ilimitadas/);

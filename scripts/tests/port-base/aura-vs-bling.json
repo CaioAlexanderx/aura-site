@@ -1,13 +1,13 @@
 {
  "pagina": "aura-vs-bling.html",
  "meta": {
-  "title": "Aura vs Bling: preço fixo ou plano por pedidos de marketplace?",
-  "description": "Aura vs Bling pelas páginas oficiais (27/10/2026): o plano do Bling é definido pelos pedidos importados por mês de marketplaces e API, de R$ 60 a R$ 650 por mês (o Elite parte de R$ 1.250). A Aura Negócio custa R$ 169 fixos (R$ 140,83 no anual), com nota fiscal, fiado e loja online inclusos.",
+  "title": "Aura vs Bling: loja de balcão ou venda em marketplace | Aura",
+  "description": "A Aura é feita para a loja de balcão: Caixa, troca, NFC-e e, no Negócio, crediário com carnê. Compare com o Bling, com preços conferidos em 07/12/2026.",
   "canonical": "https://www.getaura.com.br/aura-vs-bling",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Aura vs Bling: preço fixo ou plano por pedidos de marketplace?",
-  "og:description": "Aura vs Bling pelas páginas oficiais (27/10/2026): o plano do Bling é definido pelos pedidos importados por mês de marketplaces e API, de R$ 60 a R$ 650 por mês (o Elite parte de R$ 1.250). A Aura Negócio custa R$ 169 fixos (R$ 140,83 no anual), com nota fiscal, fiado e loja online inclusos.",
+  "og:title": "Aura vs Bling: loja de balcão ou venda em marketplace",
+  "og:description": "A Aura é feita para a loja de balcão: Caixa, troca, NFC-e e, no Negócio, crediário com carnê. Compare com o Bling, com preços conferidos em 07/12/2026.",
   "og:url": "https://www.getaura.com.br/aura-vs-bling",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/aura-vs-bling#webpage",
      "url": "https://www.getaura.com.br/aura-vs-bling",
-     "name": "Aura vs Bling: preço fixo ou plano por pedidos de marketplace?",
-     "description": "Aura vs Bling pelas páginas oficiais (27/10/2026): o plano do Bling é definido pelos pedidos importados por mês de marketplaces e API, de R$ 60 a R$ 650 por mês (o Elite parte de R$ 1.250). A Aura Negócio custa R$ 169 fixos (R$ 140,83 no anual), com nota fiscal, fiado e loja online inclusos.",
+     "name": "Aura vs Bling: loja de balcão ou venda em marketplace | Aura",
+     "description": "A Aura é feita para a loja de balcão: Caixa, troca, NFC-e e, no Negócio, crediário com carnê. Compare com o Bling, com preços conferidos em 07/12/2026.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -35,7 +35,8 @@
      "primaryImageOfPage": {
       "@type": "ImageObject",
       "url": "https://www.getaura.com.br/og-image.png"
-     }
+     },
+     "dateModified": "2026-12-07"
     },
     {
      "@type": "BreadcrumbList",
@@ -69,34 +70,42 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "O Bling cobra por volume de pedidos?",
+       "name": "A Aura serve para quem também vende online?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Pelos pedidos de marketplace e API, sim. Pela página pública de planos, o plano do Bling é definido pela quantidade de pedidos que a empresa importa por mês de marketplaces e API, de R$ 60 a R$ 650 por mês (o Elite parte de R$ 1.250). Pedidos manuais, do PDV e da loja virtual não contam para o limite, e a troca de plano é feita pela própria empresa."
+        "text": "Serve. No plano Negócio a Aura tem loja online própria, com os produtos e o estoque da loja. Pedidos de marketplace ela não importa."
        }
       },
       {
        "@type": "Question",
-       "name": "A Aura sobe o preço se eu vender mais?",
+       "name": "Quanto custam a Aura e o Bling?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Não. O preço é fixo por plano: Essencial R$ 89, Negócio R$ 169 e Expansão R$ 269 por mês (ou R$ 74,17, R$ 140,83 e R$ 224,17 no anual). Não existe cobrança por pedido, por nota ou por faturamento."
+        "text": "O Essencial da Aura custa R$ 89 por mês, ou R$ 74,17 no plano anual, com 150 notas fiscais por mês. O Negócio custa R$ 169, ou R$ 140,83 no anual, com notas sem limite, crediário e loja online. No Bling, o plano Cobalto custa R$ 60 por mês, com notas ilimitadas, para até 200 pedidos importados de marketplaces."
        }
       },
       {
        "@type": "Question",
-       "name": "Dá pra migrar do Bling pra Aura?",
+       "name": "O preço do Bling sobe quando a loja vende mais?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Produtos e clientes entram por planilha CSV ou pelo XML do fornecedor, e a equipe da Aura acompanha o onboarding pelo WhatsApp."
+        "text": "O plano do Bling muda com a quantidade de pedidos importados de marketplaces e via API. Segundo a página do Bling, pedidos manuais, do PDV e da loja virtual não entram nessa conta. Na Aura, a mensalidade é a mesma com poucas ou muitas vendas."
        }
       },
       {
        "@type": "Question",
-       "name": "A Aura tem nota fiscal como o Bling?",
+       "name": "O Bling tem crediário?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. NFC-e direto do caixa desde o plano Essencial (até 50 emissões/mês) e NF-e, NFC-e e NFS-e ilimitadas no plano Negócio, sem módulo fiscal cobrado à parte."
+        "text": "As páginas do Bling que lemos em 07/12/2026 não mencionam crediário, fiado nem carnê. Vale perguntar ao Bling. Na Aura, o crediário faz parte do plano Negócio, com carnê semanal, quinzenal ou mensal, limite por cliente e a cobrança pronta com Pix para você enviar pelo WhatsApp."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Como levo meus produtos para a Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Você manda a planilha ou o XML da nota do fornecedor e a gente cadastra seus produtos. Isso vale já no teste grátis de 15 dias."
        }
       }
      ]
@@ -104,13 +113,17 @@
    ]
   }
  ],
- "texto": "Aura × Bling · comparativo sem enrolação Aura vs Bling: preço fixo ou plano por pedidos de marketplace? Comparação com os dados públicos da página de planos do Bling, conferidos em 27/10/2026. Os preços são revisados todo mês, no dia 1. Mudou antes disso? Avisa que a gente corrige no mesmo dia. Em uma frase: A diferença central entre Aura e Bling é o modelo de preço. O plano do Bling é definido pela quantidade de pedidos que a empresa importa por mês de marketplaces e API, de R$ 60 a R$ 650 por mês (o Elite parte de R$ 1.250). Pedidos manuais, do PDV e da loja virtual não contam para o limite. A Aura Negócio custa R$ 169 por mês fixos (ou R$ 140,83/mês no plano anual) e inclui PDV com NFC-e, estoque com grade, crediário com cobrança no WhatsApp, financeiro com DRE e loja online. Vendeu o dobro? A mensalidade não muda. 01 · Aura × Bling — quanto custa crescer? Bling R$ 60 → R$ 650/mês O plano é definido pela quantidade de pedidos importados por mês de marketplaces e API: o Cobalto, de R$ 60, vai até 200 pedidos; o Diamante, de R$ 650, até 10.000; o Elite parte de R$ 1.250. Pedidos manuais, do PDV e da loja virtual não contam para o limite. A troca de plano é feita pela própria empresa. Aura Negócio R$ 169 fixo, e ponto ou R$ 140,83/mês no plano anual · 2 meses grátis Escolha o plano pelo tamanho da sua loja — e pronto. Vendeu muito esse mês? Parabéns. O preço nem ficou sabendo. No Bling, o que muda o plano são os pedidos importados de marketplaces e API; vendas manuais, do PDV e da loja virtual não contam. Na Aura, o plano não depende de pedidos nem de faturamento. 02 · Pra ser justo Quando o Bling faz sentido: operação focada em marketplace, que importa muitos pedidos de marketplaces ou via API, e quer notas fiscais ilimitadas desde o Cobalto, de R$ 60 por mês. Quando a Aura faz mais sentido: loja física (com ou sem loja online) que vende fiado, troca no caixa, trabalha com grade de tamanhos e quer mensalidade fixa, que não depende de pedidos. Os planos de entrada são de níveis diferentes: o Cobalto é medido por pedidos de marketplace (até 200 por mês) e tem notas fiscais ilimitadas; o Essencial da Aura, de R$ 89 por mês (R$ 74,17 no anual), tem preço fixo e até 50 notas fiscais por mês. Dúvidas de quem está comparando Perguntas frequentes O Bling cobra por volume de pedidos? Pelos pedidos de marketplace e API, sim. Pela página pública de planos, o plano do Bling é definido pela quantidade de pedidos que a empresa importa por mês de marketplaces e API, de R$ 60 a R$ 650 por mês (o Elite parte de R$ 1.250). Pedidos manuais, do PDV e da loja virtual não contam para o limite, e a troca de plano é feita pela própria empresa. A Aura sobe o preço se eu vender mais? Não. O preço é fixo por plano: Essencial R$ 89, Negócio R$ 169 e Expansão R$ 269 por mês (ou R$ 74,17, R$ 140,83 e R$ 224,17 no anual). Não existe cobrança por pedido, por nota ou por faturamento. Dá pra migrar do Bling pra Aura? Sim. Produtos e clientes entram por planilha CSV ou pelo XML do fornecedor, e a equipe da Aura acompanha o onboarding pelo WhatsApp. A Aura tem nota fiscal como o Bling? Sim. NFC-e direto do caixa desde o plano Essencial (até 50 emissões/mês) e NF-e, NFC-e e NFS-e ilimitadas no plano Negócio, sem módulo fiscal cobrado à parte. Não acredita em tabela? A gente também não. Teste o plano Negócio completo por 15 dias, grátis e sem cartão — e compare na prática. Começar grátis → Chamar no WhatsApp Tudo daqui saiu da página pública de planos de Bling, em 27/10/2026. Veja também o comparativo completo com Bling, Kyte e Nex. As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo velho aqui? Avisa a gente que corrigimos.",
+ "texto": "Aura Aura e Bling, lado a lado Aura ou Bling: o que pesa na loja de balcão A Aura é feita para a loja de balcão: Caixa com troca, estoque com cor e tamanho e NFC-e por R$ 89 por mês. No Negócio, de R$ 169, entram o crediário com carnê, a loja online e as conversas do WhatsApp. O Bling é um ERP voltado para quem vende em marketplaces, com planos definidos pelos pedidos importados deles. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Preços conferidos em 07/12/2026, nas páginas oficiais do Bling. Lado a lado O que cada um oferece, segundo as páginas oficiais O que comparar Bling Aura Preço por mês Cobalto R$ 60. Titânio a partir de R$ 120. Diamante R$ 650. Elite a partir de R$ 1.250. Essencial R$ 89 por mês, ou R$ 74,17 no plano anual. Negócio R$ 169 por mês, ou R$ 140,83 no plano anual. O que define o plano Os pedidos importados de marketplaces e via API por mês: até 200 no Cobalto e até 10.000 no Diamante. Pedidos manuais, do PDV e da loja virtual não contam. As funções de cada plano. A Aura não cobra por venda nem por pedido. Teste grátis 30 dias em qualquer plano, sem cartão de crédito. 15 dias do plano Negócio, sem cartão. Nota fiscal NF-e, NFC-e e NFS-e. O plano Cobalto lista notas fiscais ilimitadas. NFC-e direto do Caixa nos dois planos. O Essencial inclui 150 notas fiscais por mês e o Negócio não tem limite. Crediário As páginas de planos, a inicial e a de frente de caixa não mencionam crediário, fiado nem carnê. Crediário no plano Negócio, com carnê semanal, quinzenal ou mensal, limite e score por cliente e a cobrança pronta com Pix para você enviar pelo WhatsApp. Caixa e troca Frente de caixa online, com Pix e devolução de vendas e trocas. Caixa com troca nos dois planos. Cor e tamanho Cadastro de produtos com variações. Cor e tamanho nos dois planos, cada combinação com o seu estoque. Loja online Loja virtual própria, com plano de entrada gratuito para até 50 pedidos por mês. Loja online no plano Negócio, com os produtos e o estoque da loja. Usuários 5 no Cobalto, 50 no Titânio e 100 no Diamante. 1 no Essencial e até 3 no Negócio. Quando escrevemos que as páginas não mencionam, o recurso pode existir e não estar descrito lá. Vale confirmar com o Bling antes de decidir. Os dados do Bling vieram das páginas públicas bling.com.br/planos-e-precos, bling.com.br e bling.com.br/funcionalidades/frente-de-caixa, lidas em 07/12/2026. Ver a página de planos do Bling As marcas citadas são dos seus donos e não têm relação com a Aura. Achou algo desatualizado nesta página? Avisa a gente Para escolher Para qual loja a Aura faz sentido A venda acontece no balcão e parte dos clientes compra no carnê. O Essencial tem Caixa, estoque com cor e tamanho, troca, financeiro e NFC-e. O Negócio acrescenta o crediário e a loja online. Quanto custa a Aura Dois planos, com mensalidade fixa O Essencial custa R$ 89 por mês e o Negócio custa R$ 169. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês. O plano anual da Aura é cobrado mês a mês e não tem fidelidade. Crediário, loja online e as conversas do WhatsApp dentro da Aura fazem parte do Negócio. Ver os planos da Aura → Dúvidas de quem está comparando Perguntas sobre Aura e Bling Ver as outras comparações → A Aura serve para quem também vende online? Serve. No plano Negócio a Aura tem loja online própria, com os produtos e o estoque da loja. Pedidos de marketplace ela não importa. Quanto custam a Aura e o Bling? O Essencial da Aura custa R$ 89 por mês, ou R$ 74,17 no plano anual, com 150 notas fiscais por mês. O Negócio custa R$ 169, ou R$ 140,83 no anual, com notas sem limite, crediário e loja online. No Bling, o plano Cobalto custa R$ 60 por mês, com notas ilimitadas, para até 200 pedidos importados de marketplaces. O preço do Bling sobe quando a loja vende mais? O plano do Bling muda com a quantidade de pedidos importados de marketplaces e via API. Segundo a página do Bling, pedidos manuais, do PDV e da loja virtual não entram nessa conta. Na Aura, a mensalidade é a mesma com poucas ou muitas vendas. O Bling tem crediário? As páginas do Bling que lemos em 07/12/2026 não mencionam crediário, fiado nem carnê. Vale perguntar ao Bling. Na Aura, o crediário faz parte do plano Negócio, com carnê semanal, quinzenal ou mensal, limite por cliente e a cobrança pronta com Pix para você enviar pelo WhatsApp. Como levo meus produtos para a Aura? Você manda a planilha ou o XML da nota do fornecedor e a gente cadastra seus produtos. Isso vale já no teste grátis de 15 dias. Teste a Aura com os produtos da sua loja São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
  "hrefs": [
-  "/comecar",
-  "https://wa.me/5511956305269?text=Vim%20pela%20p%C3%A1gina%20Aura%20vs%20Bling",
+  "/comecar?de=aura-vs-bling",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Bling%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
   "https://www.bling.com.br/planos-e-precos",
+  "https://wa.me/5511956305269?text=Oi!%20Achei%20uma%20informa%C3%A7%C3%A3o%20desatualizada%20na%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Bling.",
+  "/planos",
   "/comparativo",
-  "https://wa.me/5511956305269?text=Achei%20algo%20desatualizado%20no%20comparativo"
+  "/comecar?de=aura-vs-bling",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Bling%20e%20queria%20falar%20com%20algu%C3%A9m%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20que%20compara%20a%20Aura%20com%20o%20Bling%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": []
 }

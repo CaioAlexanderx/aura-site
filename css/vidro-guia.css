@@ -26,6 +26,7 @@
 .pg-guia .regra{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:12px 48px;padding:28px 0;border-top:1px solid var(--rule)}
 .pg-guia .regra h3{font-size:clamp(20px,2vw,25px);letter-spacing:-.03em;line-height:1.2}
 .pg-guia .regra p{max-width:70ch;font-size:17px;line-height:1.65;color:var(--ink2)}
+.pg-guia .regra>div p+p{margin-top:10px}
 .pg-guia .regras-nota{padding-top:24px;border-top:1px solid var(--rule);font-size:17px;line-height:1.6;color:var(--ink);text-wrap:pretty}
 @media (max-width:760px){.pg-guia .regra{grid-template-columns:1fr;padding:22px 0}.pg-guia .regra p{font-size:16px}.pg-guia .regras-nota{font-size:16px}}
 

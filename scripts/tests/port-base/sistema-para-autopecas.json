@@ -1,13 +1,13 @@
 {
  "pagina": "sistema-para-autopecas.html",
  "meta": {
-  "title": "Sistema para loja de autopeças — estoque, catálogo online e conta de oficina | Aura",
-  "description": "Sistema para loja de autopeças: estoque por código de peça que vira catálogo na sua loja virtual, conta de oficina (fiado) com cobrança no WhatsApp, NFC-e em 1 clique e PDV rápido. Teste 15 dias grátis.",
+  "title": "Sistema para loja de autopeças: busca por código, peça parada e fiado da oficina | Aura",
+  "description": "Sistema para loja de autopeças: busca da peça por nome, código, SKU ou código de barras, saldo e margem por item, entrada pelo XML do fornecedor, relatório de peça parada e NFC-e direto do caixa. Teste 15 dias grátis, sem cartão.",
   "canonical": "https://www.getaura.com.br/sistema-para-autopecas",
   "og:type": "website",
   "og:site_name": "Aura",
-  "og:title": "Sistema para loja de autopeças — estoque, catálogo online e conta de oficina",
-  "og:description": "Estoque por código que vira catálogo na loja virtual, conta de oficina (fiado) com cobrança no WhatsApp, NFC-e e PDV. Teste 15 dias grátis.",
+  "og:title": "Sistema para loja de autopeças: busca por código, peça parada e fiado da oficina",
+  "og:description": "Sistema para loja de autopeças: busca da peça por nome, código, SKU ou código de barras, saldo e margem por item, entrada pelo XML do fornecedor, relatório de peça parada e NFC-e direto do caixa. Teste 15 dias grátis, sem cartão.",
   "og:url": "https://www.getaura.com.br/sistema-para-autopecas",
   "og:image": "https://www.getaura.com.br/og-image.png",
   "twitter:card": "summary_large_image"
@@ -20,8 +20,8 @@
      "@type": "WebPage",
      "@id": "https://www.getaura.com.br/sistema-para-autopecas#webpage",
      "url": "https://www.getaura.com.br/sistema-para-autopecas",
-     "name": "Sistema para loja de autopeças — estoque, catálogo online e conta de oficina | Aura",
-     "description": "Sistema para loja de autopeças: estoque por código de peça que vira catálogo na sua loja virtual, conta de oficina (fiado) com cobrança no WhatsApp, NFC-e em 1 clique e PDV rápido. Teste 15 dias grátis.",
+     "name": "Sistema para loja de autopeças: busca por código, peça parada e fiado da oficina | Aura",
+     "description": "Sistema para loja de autopeças: busca da peça por nome, código, SKU ou código de barras, saldo e margem por item, entrada pelo XML do fornecedor, relatório de peça parada e NFC-e direto do caixa. Teste 15 dias grátis, sem cartão.",
      "inLanguage": "pt-BR",
      "isPartOf": {
       "@id": "https://www.getaura.com.br/#website"
@@ -56,7 +56,7 @@
       {
        "@type": "ListItem",
        "position": 3,
-       "name": "Sistema para loja de autopeças",
+       "name": "Sistema para loja de autopeças: busca por código, peça parada e fiado da oficina",
        "item": "https://www.getaura.com.br/sistema-para-autopecas"
       }
      ]
@@ -69,34 +69,34 @@
      "mainEntity": [
       {
        "@type": "Question",
-       "name": "Dá pra publicar meu catálogo de peças online?",
+       "name": "Como encontro uma peça no estoque da Aura?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dá: o que está no seu estoque vira catálogo na loja virtual, com código, descrição e preço, pro cliente e a oficina consultarem a qualquer hora."
+        "text": "Na Aura, a busca do estoque e do caixa aceita nome, código, SKU, código de barras e categoria, com as palavras em qualquer ordem. A Aura não tem um campo de aplicação por veículo: para achar pela aplicação, escreva o carro no nome da peça, como \"Pastilha de freio Gol G5 1.0\"."
        }
       },
       {
        "@type": "Question",
-       "name": "Como o cliente encontra a peça certa?",
+       "name": "Dá para dar entrada nas peças pelo XML da nota do fornecedor?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Você organiza o estoque do seu jeito — por marca, categoria, código ou aplicação — e isso vira o catálogo da sua loja virtual, com busca e filtros. Total liberdade pra montar a loja do jeito que a sua autopeças trabalha."
+        "text": "Sim. Na Aura, você envia o XML da nota do fornecedor e as peças entram no estoque ligadas ao fornecedor e ao custo. Também dá para dar entrada por planilha ou digitando."
        }
       },
       {
        "@type": "Question",
-       "name": "Controla o fiado das oficinas?",
+       "name": "A Aura controla o fiado das oficinas?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim: crediário por cliente (mecânico ou oficina), com limite, histórico e cobrança pronta no WhatsApp com PIX."
+        "text": "Controla, no plano Negócio. O crediário da Aura é por cliente, que pode ser a oficina ou o mecânico, com limite, histórico e cobrança pronta para você enviar pelo WhatsApp com Pix."
        }
       },
       {
        "@type": "Question",
-       "name": "Quanto custa?",
+       "name": "Quanto custa a Aura para loja de autopeças?",
        "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: estoque, loja virtual, fiado, financeiro e PDV. 15 dias grátis pra provar."
+        "text": "O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem busca por código, estoque com margem por peça, entrada por XML e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
        }
       }
      ]
@@ -104,15 +104,19 @@
    ]
   }
  ],
- "texto": "Sistema para loja de autopeças Do estoque ao catálogo na loja virtual — sua autopeças no controle. Cada peça com código e saldo, publicada na sua loja online pro cliente e a oficina consultarem. Conta de oficina organizada, NFC-e em 1 clique e o caixa rápido. Sem peça parada que você nem lembra que tem. Criar conta grátis → Chamar no WhatsApp Sem cartão de crédito. Sem fidelidade. Sem pegadinha. Em uma frase: A Aura é um sistema para loja de autopeças com estoque por código e saldo, catálogo publicado na loja virtual inclusa, conta de oficina organizada, PDV rápido e NFC-e em 1 clique. Funciona no celular, tablet ou computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Por que autopeças precisa de sistema próprio Muita peça, muito código e a conta da oficina pra fechar. 1 Estoque que vira catálogo online Organize as peças do seu jeito — por marca, categoria, código ou aplicação — com saldo por item. Isso vira o catálogo da sua loja virtual, pro cliente e a oficina consultarem o que você tem. Entrada de mercadoria pelo XML do fornecedor. 2 A conta da oficina e do mecânico, organizada Oficina compra a semana toda e acerta depois. Crediário por cliente, com limite, histórico e a cobrança pronta no WhatsApp com PIX. Veja o crediário da Aura. 3 Nota em 1 clique e caixa rápido NFC-e e NF-e direto do balcão, com QR Code da SEFAZ, desde o plano de R$ 74,17/mês no anual. PDV com leitor de código de barras pra vender rápido no movimento. 4 Financeiro e a loja inteira juntos Contas a pagar e a receber, fluxo de caixa e o que cada oficina te deve, num sistema só. Sem planilha paralela pra controlar o fiado. Veja por dentro Caixa e estoque, como estão no sistema. Peça se acha pelo código: a busca do estoque aceita nome, código, SKU ou código de barras, e cada item mostra quantidade, preço e margem. No balcão, o caixa vende por busca ou leitor e recebe do jeito que o cliente pagar. app.getaura.com.br · Caixa Venda em poucos toques, com foto do produto app.getaura.com.br · Estoque Estoque que avisa quando está acabando Dúvidas de quem tem autopeças Perguntas que ouvimos no balcão Dá pra publicar meu catálogo de peças online? Dá: o que está no seu estoque vira catálogo na loja virtual, com código, descrição e preço, pro cliente e a oficina consultarem a qualquer hora. Como o cliente encontra a peça certa? Você organiza o estoque do seu jeito — por marca, categoria, código ou aplicação — e isso vira o catálogo da sua loja virtual, com busca e filtros. Total liberdade pra montar a loja do jeito que a sua autopeças trabalha. Controla o fiado das oficinas? Sim: crediário por cliente (mecânico ou oficina), com limite, histórico e cobrança pronta no WhatsApp com PIX. Quanto custa? A partir de R$ 74,17/mês no plano anual (ou R$ 89/mês no mensal), com NFC-e incluída. O plano Negócio (R$ 140,83/mês no anual, ou R$ 169 no mensal) leva a loja inteira: estoque, loja virtual, fiado, financeiro e PDV. 15 dias grátis pra provar. Começar grátis →",
+ "texto": "Aura Sistema para loja de autopeças O mecânico pede a pastilha e você acha pelo nome ou pelo código Na Aura, a busca do caixa e do estoque aceita nome, código, SKU ou código de barras. Cada peça mostra o saldo, o preço e a margem, e a NFC-e sai direto do caixa. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro O estoque, como está no sistema Antes de confiar o balcão da loja a um sistema, vale ver a tela. No estoque, cada peça aparece com o código, a quantidade, o preço e a margem, e as que estão acabando vêm marcadas. Código, saldo, preço e margem de cada peça Conta de demonstração O dia a dia da loja de autopeças Achar a peça, saber o que está parado e fechar a conta da oficina 1 A peça aparece pelo nome, pelo código ou pelo leitor Você digita as palavras em qualquer ordem e a busca encontra. Se o nome do cadastro traz a aplicação, como \"Pastilha de freio Gol G5 1.0\", digitar \"gol pastilha\" já acha. Também vale o código, o SKU, o código de barras e a categoria. 2 Peça parada e margem baixa aparecem no relatório Os relatórios mostram as peças paradas há 30 dias e as que estão com margem baixa. A mercadoria entra pelo XML da nota, ligada ao fornecedor e ao custo, então você sabe quanto pagou em cada peça antes de dar desconto no balcão. 3 O fiado da oficina e do mecânico, com limite A oficina compra a semana toda e acerta depois. Cada cliente tem o seu limite e o seu histórico, a Aura prepara a mensagem de cobrança com valor, data e Pix, e você envia em um toque pelo WhatsApp. O crediário faz parte do plano Negócio. Veja como funciona o crediário da Aura. WhatsApp na loja de autopeças A peça vai com foto e preço para o cliente No plano Negócio, com o número conectado, você responde pela Aura e envia a peça com foto e preço. Em todos os planos, o link da nota segue pelo WhatsApp, e a Aura mostra quem faz tempo que não compra, com a mensagem pronta. Ver como o WhatsApp funciona na Aura → Sua loja Oi! Tem pastilha de freio dianteira? 09:47 Pastilha de freio dianteira · R$ 119,90 09:50 É essa. Pode separar! 09:51 Exemplo de mensagem A gente cadastra seus produtos Manda sua planilha ou nota, a gente cadastra seus produtos Você manda a planilha do sistema antigo ou o XML da nota do fornecedor. A gente cadastra os produtos na sua conta. Você confere os códigos e os saldos das peças e começa a vender. Quanto custa Escolha o plano depois de testar Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Busca por nome, código, SKU e código de barras Saldo, preço e margem por peça Entrada pelo XML do fornecedor Relatório de peça parada NFC-e direto do caixa (150 notas fiscais por mês) 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas ilimitadas até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → O que não muda O preço fica o mesmo no mês em que a loja mais vende Mensalidade fixa No mês em que a loja vende mais, a mensalidade continua a mesma. A Aura não cobra por venda, por nota nem por pedido. Nota fiscal desde o Essencial A NFC-e sai do caixa já no Essencial, com 150 notas fiscais por mês. No Negócio, as notas são ilimitadas. Gente no atendimento Resposta humana no mesmo dia útil. Você chama no WhatsApp e fala com uma pessoa que conhece o sistema. Dúvidas de quem tem autopeças Perguntas que ouvimos no balcão A Aura é um sistema de gestão para loja de autopeças. A busca do caixa e do estoque encontra a peça por nome, código, SKU, código de barras ou categoria, e cada item mostra saldo, preço e margem. A mercadoria entra pelo XML da nota do fornecedor, os relatórios apontam as peças paradas há 30 dias e a NFC-e sai direto da venda. O crediário (fiado) por oficina ou mecânico, com limite e cobrança pronta para enviar pelo WhatsApp, entra no plano Negócio. Funciona no navegador do celular, do tablet ou do computador, custa a partir de R$ 74,17/mês no plano anual (R$ 89/mês no mensal) e tem 15 dias grátis, sem cartão. Como encontro uma peça no estoque da Aura? Na Aura, a busca do estoque e do caixa aceita nome, código, SKU, código de barras e categoria, com as palavras em qualquer ordem. A Aura não tem um campo de aplicação por veículo: para achar pela aplicação, escreva o carro no nome da peça, como \"Pastilha de freio Gol G5 1.0\". Dá para dar entrada nas peças pelo XML da nota do fornecedor? Sim. Na Aura, você envia o XML da nota do fornecedor e as peças entram no estoque ligadas ao fornecedor e ao custo. Também dá para dar entrada por planilha ou digitando. A Aura controla o fiado das oficinas? Controla, no plano Negócio. O crediário da Aura é por cliente, que pode ser a oficina ou o mecânico, com limite, histórico e cobrança pronta para você enviar pelo WhatsApp com Pix. Quanto custa a Aura para loja de autopeças? O plano Essencial custa R$ 89/mês, ou R$ 74,17/mês no plano anual, e já tem busca por código, estoque com margem por peça, entrada por XML e NFC-e. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas ilimitadas e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e procure a sua primeira peça São 15 dias grátis do plano Negócio. Sem cartão de crédito e sem fidelidade. Criar conta grátis Chamar no WhatsApp Criar conta grátis",
  "hrefs": [
-  "/comecar?ramo=varejo",
-  "https://wa.me/5511956305269?text=Tenho%20loja%20de%20autope%C3%A7as%20e%20quero%20conhecer%20a%20Aura",
+  "/comecar?ramo=varejo&de=sistema-para-autopecas",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20autope%C3%A7as%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona%20a%20busca%20de%20pe%C3%A7as%20no%20estoque.",
   "/sistema-de-crediario",
-  "/comecar?ramo=varejo"
+  "/whatsapp-para-lojas",
+  "/planos",
+  "/comecar?ramo=varejo&de=sistema-para-autopecas",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20autope%C3%A7as%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "/comecar?ramo=varejo&de=sistema-para-autopecas",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20lojas%20de%20autope%C3%A7as%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
  ],
  "alts": [
-  "Tela do Caixa da Aura: produtos com foto e estoque, venda de R$ 329,70 com três itens e as formas de pagamento PIX, dinheiro, débito, crédito e crediário",
-  "Tela do Estoque da Aura: valor em estoque, 23 alertas de estoque baixo e a lista de produtos com código, variante, quantidade, preço e margem"
+  "Estoque na Aura com correia dentada, filtro de óleo, lâmpada de farol e pastilha de freio, cada peça com código, saldo, preço e margem"
  ]
 }
