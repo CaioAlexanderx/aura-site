@@ -178,7 +178,7 @@ for (const [pag, pref, blocos, fim, veio, onde] of DA_FAMILIA) {
 const GUIAS = [
   ['quanto-custa-sistema-para-loja.html', 'custa', ['1-topo', '2-tabela', '3-muda', '4-perguntas', '5-plano', 'faq', '6-fecho'], '6', 'Li o guia de preços no site da Aura'],
   ['como-emitir-nfce-mei.html', 'mei', ['1-topo', '2-regra', '3-documentos', '4-itens', '5-caixa', '6-conferir', 'faq', '7-fecho'], '7', 'Li o guia de NFC-e para MEI no site da Aura'],
-  ['reforma-tributaria-para-lojas.html', 'ref', ['1-topo', '2-regra', '3-datas', '4-fazer', '5-volta', '6-aura', '7-conferir', 'faq', '8-fecho'], '8', 'Li o guia da reforma tributária no site da Aura'],
+  ['reforma-tributaria-para-lojas.html', 'ref', ['1-topo', '2-mei', '3-simples', '4-aura', 'faq', '5-fecho'], '5', 'Li o guia da reforma tributária no site da Aura'],
   ['como-cobrar-fiado.html', 'fiado', ['1-topo', '2-combinados', '3-sequencia', '4-mensagens', '5-lei', '6-aura', 'faq', '7-fecho'], '7', 'Li o guia de como cobrar fiado no site da Aura'],
   ['erp-para-pequenas-empresas.html', 'erp', ['1-topo', '2-oque', '3-partes', '4-nuvem', '5-custo', '6-testes', 'faq', '7-fecho'], '7', 'Li o guia de ERP no site da Aura'],
 ];
@@ -195,6 +195,8 @@ for (const [pag, pref, blocos, fim, veio] of GUIAS) {
   };
   PREFIXO[pag] = pref + '-';
 }
+// a página da reforma é curta de propósito (só o básico): duas perguntas bastam
+PAGINAS['reforma-tributaria-para-lojas.html'].faqMinimo = 2;
 
 const semTags = (s) => s.replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
 const corpo = (html) => html.slice(html.indexOf('<body'));

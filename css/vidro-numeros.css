@@ -10,7 +10,7 @@
 
 .num-lista{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(20px,2.4vw,32px);row-gap:clamp(28px,4vw,56px);align-items:start}
 .num-lista .num-dest{grid-column:1 / span 5;align-self:center}
-.num-lista .mapa{grid-column:6 / -1}
+.num-lista .mapa,.num-lista .ref-home{grid-column:6 / -1}
 .num-lista .num:not(.num-dest){grid-column:span 4}
 
 .num{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:1.5em auto auto;align-content:start;border-top:1px solid var(--rule);padding:14px 0 clamp(8px,1vw,14px)}
@@ -39,6 +39,19 @@ html[data-lite] .mapa .on{filter:none}
 @media (prefers-reduced-motion:reduce){.js .mapa .on use,.js .mapa .pt use{opacity:1!important}}
 html[data-motion="off"] .js .mapa .on use,html[data-motion="off"].js .mapa .on use,html[data-motion="off"] .js .mapa .pt use,html[data-motion="off"].js .mapa .pt use{opacity:1}
 
+/* na home, no lugar do mapa: o resumo da reforma tributária (a página inteira é /reforma-tributaria-para-lojas) */
+.ref-home{align-self:center;padding:clamp(22px,2.6vw,36px);border:1px solid var(--rule);border-radius:24px;background:rgba(124,58,237,.06)}
+.ref-home .rh-eb{margin:0;font:500 12px/1.5 var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--ink3)}
+.ref-home h3{margin:10px 0 0;max-width:20ch;font-size:clamp(26px,2.8vw,40px);font-weight:800;letter-spacing:-.04em;line-height:1.05;color:var(--ink)}
+.ref-home .rh-g{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,2.6vw,36px);margin-top:clamp(18px,2vw,26px)}
+.ref-home .rh-t{margin:0 0 10px;padding-top:12px;border-top:1px solid var(--rule);font-size:clamp(16px,1.3vw,18px);font-weight:700;color:var(--ink)}
+.ref-home ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.ref-home li{font-size:clamp(14px,1.1vw,15.5px);line-height:1.45;color:var(--ink2);text-wrap:pretty}
+.ref-home li b{color:var(--ink);font-weight:700}
+.ref-home .rh-mais{margin:clamp(16px,1.8vw,24px) 0 0}
+.ref-home .rh-mais a{font-weight:700;color:var(--ink);text-decoration:underline;text-decoration-color:rgba(124,58,237,.5);text-underline-offset:4px}
+.ref-home .rh-mais a:hover{text-decoration-color:currentColor}
+
 /* o texto da lista de estados é para leitor de tela e buscador */
 .so-leitor{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);clip-path:inset(50%);white-space:nowrap;border:0}
 
@@ -53,8 +66,10 @@ html[data-motion="off"] .js .mapa .on use,html[data-motion="off"].js .mapa .on u
 @media (max-width:700px){
   .num-lista .num-dest{grid-column:1 / -1}
   .num-lista .mapa{grid-column:1 / -1;width:min(100%,420px)}
+  .num-lista .ref-home{grid-column:1 / -1}
 }
 @media (max-width:640px){
+  .ref-home .rh-g{grid-template-columns:minmax(0,1fr)}
   .num-lista .num:not(.num-dest){grid-column:1 / -1}
   .num-dest .n{font-size:clamp(120px,40vw,200px)}
 }
