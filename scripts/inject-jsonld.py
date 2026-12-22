@@ -213,7 +213,8 @@ MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.htm
 GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja",
          "como-cobrar-fiado.html": "Como cobrar fiado",
          "como-emitir-nfce-mei.html": "Como emitir NFC-e sendo MEI",
-         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio"}
+         "erp-para-pequenas-empresas.html": "ERP para varejo e comércio",
+         "reforma-tributaria-para-lojas.html": "Reforma tributária em 2027"}
 
 
 def build_graph(fname, src):

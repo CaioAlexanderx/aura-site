@@ -1,0 +1,154 @@
+{
+ "pagina": "reforma-tributaria-para-lojas.html",
+ "meta": {
+  "title": "Reforma tributária em 2027: o que muda para MEI e Simples | Aura",
+  "description": "O que muda em 2027 para a loja do MEI e do Simples Nacional: nota em toda venda, limite do MEI, imposto do Simples e datas, com fonte. Posição em 19/12/2026.",
+  "canonical": "https://www.getaura.com.br/reforma-tributaria-para-lojas",
+  "og:type": "article",
+  "og:site_name": "Aura",
+  "og:title": "Reforma tributária em 2027: o que muda para a loja pequena",
+  "og:description": "O que muda em 2027 para a loja do MEI e do Simples Nacional: nota em toda venda, limite do MEI, imposto do Simples e datas, com fonte. Posição em 19/12/2026.",
+  "og:url": "https://www.getaura.com.br/reforma-tributaria-para-lojas",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/reforma-tributaria-para-lojas#webpage",
+     "url": "https://www.getaura.com.br/reforma-tributaria-para-lojas",
+     "name": "Reforma tributária em 2027: o que muda para MEI e Simples | Aura",
+     "description": "O que muda em 2027 para a loja do MEI e do Simples Nacional: nota em toda venda, limite do MEI, imposto do Simples e datas, com fonte. Posição em 19/12/2026.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/reforma-tributaria-para-lojas#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     },
+     "dateModified": "2026-12-19"
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/reforma-tributaria-para-lojas#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Reforma tributária em 2027",
+       "item": "https://www.getaura.com.br/reforma-tributaria-para-lojas"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/reforma-tributaria-para-lojas#faq",
+     "url": "https://www.getaura.com.br/reforma-tributaria-para-lojas",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "MEI vai pagar 26,5%?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O MEI segue com valor fixo por mês. A reforma soma R$ 1,00 ao boleto mensal."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O Simples vai acabar?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. O Simples continua, com CBS e IBS dentro do boleto único."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Vou ter imposto sobre o Pix?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não. Não existe imposto sobre o Pix."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Preciso aumentar o meu preço?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A reforma não obriga a mudar o preço. O boleto do MEI sobe R$ 1,00 por mês por causa da reforma, fora o reajuste do salário mínimo. No Simples, a alíquota não muda para quem faturou até R$ 3,6 milhões nos últimos 12 meses. O preço de venda é decisão da loja."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "O MEI precisa dar nota para pessoa física?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A partir de 1º de janeiro de 2027, toda venda do MEI precisa de documento fiscal, também para pessoa física. A dispensa dessa venda vale até 31 de dezembro de 2026. A norma permite que a declaração anual do MEI sirva de documento das vendas para pessoa física, mas ainda não explicou como isso funciona. Enquanto não explicar, emitir a nota em cada venda é o caminho seguro. Confirme com o seu contador."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quando a nota do Simples passa a mostrar IBS e CBS?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A nota de serviço, em 1º de janeiro de 2027 para a maior parte dos serviços; alguns, como software, começam em 1º de março. A NFC-e e a NF-e das lojas, em 1º de março de 2027. Fonte: Ato Conjunto RFB/CGIBS 4/2026, alterado pelo 7/2026, posição em 19/12/2026."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto o MEI pode faturar em 2027?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Até R$ 110 mil no ano. Para quem abre o MEI em 2027, R$ 9.166,67 por mês de atividade. Em 2028, o limite sobe para R$ 140 mil. Fonte: Lei Complementar 238/2026."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "E se eu passar do limite do MEI?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Se o faturamento do ano passar do limite em até 20% (até R$ 132 mil em 2027), o MEI paga a diferença de imposto em janeiro do ano seguinte, sem multa nem juros, e sai do MEI a partir de 1º de janeiro do ano seguinte. Se passar de 20%, sai do MEI desde 1º de janeiro do ano em que passou, e o imposto do ano é recalculado com acréscimos. Nos dois casos, a saída é comunicada no Portal do Simples até o último dia útil do mês seguinte. Fonte: Resolução CGSN 140/2018, art. 115, com a redação de 2026."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Preciso de contador?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A classificação dos produtos e o enquadramento da loja são de quem a assessora. Esta página informa as regras gerais e não substitui essa conversa."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Guia da Aura Reforma tributária em 2027: o que muda para a loja pequena Se a sua loja está no Simples Nacional, a alíquota do imposto não muda em 2027 para quem faturou até R$ 3,6 milhões nos últimos 12 meses. Se você é MEI, a mudança está na nota: a partir de 1º de janeiro, toda venda precisa de documento fiscal, e o limite de faturamento sobe para R$ 110 mil por ano. Posição em 19/12/2026. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Atualizado em 19/12/2026. Quando uma regra ou uma data mudar, a gente atualiza esta página. O que muda e o que fica igual Duas situações, duas respostas MEI: o que muda Toda venda com documento fiscal. A dispensa de nota para pessoa física vale até 31 de dezembro de 2026. O limite de faturamento sobe de R$ 81 mil para R$ 110 mil em 2027, e para R$ 140 mil em 2028. O boleto mensal do MEI fica R$ 1,00 mais caro por causa da reforma, fora o reajuste do salário mínimo. MEI: o que fica igual O MEI não destaca IBS e CBS na nota. A reforma não obriga a mudar o preço de venda. Simples Nacional: o que muda A nota da loja ganha um bloco que mostra quanto do imposto é IBS e CBS. O bloco só informa e não aumenta o imposto. Começa em 1º de março de 2027 para a NFC-e e a NF-e, e em 1º de janeiro de 2027 para a nota da maior parte dos serviços. A receita do mês passa a ser a das notas emitidas. Acaba a opção de declarar pelo que entrou no caixa. Simples Nacional: o que fica igual A alíquota do boleto único, para quem faturou até R$ 3,6 milhões nos últimos 12 meses. A CBS e o IBS entram no lugar de PIS e Cofins, com a mesma alíquota total. A reforma não obriga a mudar o preço de venda. A reforma troca PIS e Cofins pela CBS e, aos poucos, o ICMS e o ISS pelo IBS, até 2033. Em 2027 a CBS e o IBS começam a aparecer nas notas. Para a loja pequena, o que muda de verdade é pouco, e depende do regime. Fontes, lidas em 19/12/2026: Resoluções CGSN 190/2026, 195/2026 e 196/2026, Lei Complementar 214/2025 e 238/2026 e Atos Conjuntos RFB/CGIBS 4/2026 e 7/2026. Calendário O que começa e quando Data Quem O que começa Fonte 01/01/2027 MEI Documento fiscal em toda venda Resolução CGSN 190/2026, art. 106 01/01/2027 MEI Limite de R$ 110 mil no ano Lei Complementar 238/2026 01/01/2027 MEI Boleto mensal com R$ 1,00 de CBS e IBS Lei Complementar 214/2025 01/01/2027 Simples CBS e IBS no boleto único, no lugar de PIS e Cofins, com a mesma alíquota total Lei Complementar 214/2025 01/01/2027 Simples, serviço Nota de serviço com os campos novos, na maior parte dos serviços Ato Conjunto RFB/CGIBS 4/2026, alterado pelo 7/2026 01/03/2027 Simples, loja NFC-e e NF-e com o bloco informativo de IBS e CBS Ato Conjunto RFB/CGIBS 7/2026 2028 MEI Limite de R$ 140 mil Lei Complementar 238/2026 As datas da nota já mudaram uma vez em 2026 e podem mudar de novo. Quando mudar, a gente atualiza esta página. Lista prática para o MEI Sete passos antes de janeiro 1 Registre toda venda Dinheiro, Pix, cartão e fiado entram na conta. 2 Ative a nota Para emitir NFC-e, a loja precisa de inscrição estadual, certificado digital e o código de segurança da Sefaz (CSC). Sem inscrição estadual, não há NFC-e em nenhum estado. Se a loja só presta serviço, a nota é a NFS-e. 3 Confira o cadastro Veja se a sua loja está como MEI no cadastro. Desde novembro de 2026, a Sefaz rejeita a nota quando o regime informado não bate com o cadastro da Receita. 4 CPF na nota Ponha o CPF quando o cliente pedir. 5 Acompanhe o faturamento Compare o total vendido no ano com o limite de R$ 110 mil. 6 Deixe o produto com o código NCM O NCM é o código do produto na nota. Na Aura, o cadastro sugere o código e você confere. 7 Feche o mês O total vendido no mês serve de base para a declaração anual. Nota Fiscal Fácil. A norma dá preferência ao Nota Fiscal Fácil, o aplicativo gratuito do governo, para o MEI que vende mercadoria (Resolução CGSN 190/2026, art. 106-B). Vale conhecer. A vantagem de emitir pelo Caixa da Aura é a nota, o estoque e o caixa no mesmo lugar. Fonte das regras sobre inscrição estadual e regime: Nota Técnica 2026.007 da NF-e, lida em 19/12/2026. Ver a página de nota fiscal do MEI no gov.br Quem saiu do MEI em 2026 Saiu do MEI por faturar acima do limite? Dá para voltar em janeiro Quem comunicou a saída do MEI em 2026 por ter faturado acima de R$ 81 mil pode voltar em 2027. Faturou até R$ 97.200 A volta acontece em 1º de janeiro de 2027, sem precisar pedir. Faturou de R$ 97.200,01 a R$ 110 mil O pedido é feito de 4 a 29 de janeiro de 2027, no Portal do Simples Nacional. Saiu por outro motivo Quem saiu do MEI por outro motivo não entra nessa regra. Confira a sua situação na Consulta Optantes do Portal. Fonte: Portal do Simples Nacional, notícia de 18/12/2026, e Lei Complementar 238/2026. Na Aura O que a Aura já faz hoje O Caixa registra cada venda Em dinheiro, Pix, cartão ou fiado. O fiado (crediário) é do plano Negócio. CPF na nota O carrinho tem o campo de CPF do cliente. A NFC-e sai do Caixa Nos dois planos, quando a nota da loja está ativada. A equipe da Aura ajuda na configuração, com o certificado, o CSC e a inscrição estadual. NFS-e para quem presta serviço Nos dois planos. A NFC-e está nos dois planos da Aura, a partir de R$ 89 por mês (R$ 74,17 no plano anual, cobrado mês a mês e sem fidelidade). A Aura atualiza esta página quando uma etapa nova da reforma entrar no ar. Ver o emissor de NFC-e da Aura → Para não travar Três conferências com quem cuida da sua contabilidade Este guia é informativo e resume regras gerais lidas em fontes oficiais em 19/12/2026. A classificação dos produtos e o enquadramento da loja são do lojista e de quem a assessora. Inscrição estadual, credenciamento e prazos mudam de estado para estado. Confirme com o seu contador ou na Secretaria da Fazenda do seu estado. Confirme se a sua loja está como MEI ou como Simples no cadastro. Veja a data de validade do certificado digital e anote para renovar antes. Confira o NCM dos produtos que você mais vende. Dúvidas de quem tem loja pequena Perguntas sobre a reforma tributária Ler como emitir NFC-e sendo MEI → MEI vai pagar 26,5%? Não. O MEI segue com valor fixo por mês. A reforma soma R$ 1,00 ao boleto mensal. O Simples vai acabar? Não. O Simples continua, com CBS e IBS dentro do boleto único. Vou ter imposto sobre o Pix? Não. Não existe imposto sobre o Pix. Preciso aumentar o meu preço? A reforma não obriga a mudar o preço. O boleto do MEI sobe R$ 1,00 por mês por causa da reforma, fora o reajuste do salário mínimo. No Simples, a alíquota não muda para quem faturou até R$ 3,6 milhões nos últimos 12 meses. O preço de venda é decisão da loja. O MEI precisa dar nota para pessoa física? A partir de 1º de janeiro de 2027, toda venda do MEI precisa de documento fiscal, também para pessoa física. A dispensa dessa venda vale até 31 de dezembro de 2026. A norma permite que a declaração anual do MEI sirva de documento das vendas para pessoa física, mas ainda não explicou como isso funciona. Enquanto não explicar, emitir a nota em cada venda é o caminho seguro. Confirme com o seu contador. Quando a nota do Simples passa a mostrar IBS e CBS? A nota de serviço, em 1º de janeiro de 2027 para a maior parte dos serviços; alguns, como software, começam em 1º de março. A NFC-e e a NF-e das lojas, em 1º de março de 2027. Fonte: Ato Conjunto RFB/CGIBS 4/2026, alterado pelo 7/2026, posição em 19/12/2026. Quanto o MEI pode faturar em 2027? Até R$ 110 mil no ano. Para quem abre o MEI em 2027, R$ 9.166,67 por mês de atividade. Em 2028, o limite sobe para R$ 140 mil. Fonte: Lei Complementar 238/2026. E se eu passar do limite do MEI? Se o faturamento do ano passar do limite em até 20% (até R$ 132 mil em 2027), o MEI paga a diferença de imposto em janeiro do ano seguinte, sem multa nem juros, e sai do MEI a partir de 1º de janeiro do ano seguinte. Se passar de 20%, sai do MEI desde 1º de janeiro do ano em que passou, e o imposto do ano é recalculado com acréscimos. Nos dois casos, a saída é comunicada no Portal do Simples até o último dia útil do mês seguinte. Fonte: Resolução CGSN 140/2018, art. 115, com a redação de 2026. Preciso de contador? A classificação dos produtos e o enquadramento da loja são de quem a assessora. Esta página informa as regras gerais e não substitui essa conversa. Comece 2027 com a nota saindo do Caixa São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=reforma-tributaria-para-lojas",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20da%20reforma%20tribut%C3%A1ria%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida.",
+  "https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal",
+  "/emissor-de-nfce",
+  "/como-emitir-nfce-mei",
+  "/comecar?de=reforma-tributaria-para-lojas",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20da%20reforma%20tribut%C3%A1ria%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20da%20reforma%20tribut%C3%A1ria%20no%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": []
+}
