@@ -114,7 +114,7 @@ def reforma_home_html(p):
         "    <div>",
         '      <p class="rh-t"' + attr_texto(p, "ref-mei") + ">Se você é MEI</p>",
         "      <ul>",
-        li("mei-1", "O MEI precisa de nota fiscal das vendas.", "A partir de 1º de janeiro de 2027, também para pessoa física. Serviço também. Para pessoa física, a regra aceita uma nota só no fim do mês, com o total. Para empresa, é uma nota por venda."),
+        li("mei-1", "O MEI precisa de nota fiscal das vendas.", "A partir de 1º de janeiro de 2027, também para pessoa física. Serviço também."),
         li("mei-2", "O limite subiu.", "Em 2027 você pode faturar até R$ 110 mil no ano."),
         li("mei-3", "O boleto do mês fica R$ 1,00 mais caro", "por causa da reforma, fora o reajuste do salário mínimo."),
         "      </ul>",
