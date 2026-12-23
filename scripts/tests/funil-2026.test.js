@@ -114,7 +114,7 @@ PAGINAS['whatsapp-para-lojas.html'] = {
 PREFIXO['whatsapp-para-lojas.html'] = 'wa-';
 
 // Páginas de função com os dois planos (07/12/2026).
-const FUNCAO_DOIS_PLANOS = [['frente-de-caixa.html', 'caixa', 'página de frente de caixa', 'entender como funcionam a venda e a troca no caixa'], ['emissor-de-nfce.html', 'nfce', 'página do emissor de NFC-e', 'entender o que preciso para emitir nota']];
+const FUNCAO_DOIS_PLANOS = [['frente-de-caixa.html', 'caixa', 'página de frente de caixa', 'entender como funcionam a venda e a troca no caixa'], ['emissor-de-nfce.html', 'nfce', 'página do emissor de NFC-e', 'entender o que preciso para emitir nota'], ['etiqueta-de-preco-com-codigo-de-barras.html', 'etiqueta', 'página de etiqueta de preço', 'entender como imprimir as etiquetas da minha loja'], ['controle-de-estoque-para-loja-pequena.html', 'estoque', 'página de controle de estoque', 'entender como funciona o controle de estoque']];
 for (const [pag, pref, nome, duvida] of FUNCAO_DOIS_PLANOS) {
   const base = 'Oi! Vim pela ' + nome + ' do site da Aura e queria ';
   PAGINAS[pag] = {

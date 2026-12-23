@@ -126,6 +126,8 @@
     'emissor-de-nfce': 'página do emissor de NFC-e',
     'erp-para-pequenas-empresas': 'página de ERP para varejo e comércio',
     'frente-de-caixa': 'página de frente de caixa',
+    'etiqueta-de-preco-com-codigo-de-barras': 'página de etiqueta de preço',
+    'controle-de-estoque-para-loja-pequena': 'página de controle de estoque',
     'melhores-sistemas-para-loja-de-roupas': 'página dos melhores sistemas para loja de roupas',
     'negocio': 'página do Aura Negócio',
     'planos': 'página de planos',
