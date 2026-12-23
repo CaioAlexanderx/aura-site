@@ -118,7 +118,7 @@
     'black-friday': 'página da Black Friday',
     'comecar': 'página de criar conta',
     'como-cobrar-fiado': 'página de como cobrar fiado',
-    'como-emitir-nfce-mei': 'página de como emitir NFC-e no MEI',
+    'como-emitir-nfce-mei': 'página de nota fiscal para MEI',
     'reforma-tributaria-para-lojas': 'página da reforma tributária para lojas',
     'comparativo': 'página do comparativo',
     'contato': 'página de contato',

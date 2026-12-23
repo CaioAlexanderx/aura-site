@@ -331,7 +331,7 @@ for (const pag of [...COMPARACAO, ...GUIAS]) {
 }
 
 // Nas tabelas de resumo, o rótulo do celular (data-r) repete o nome da coluna.
-for (const pag of ['comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html', ...GUIAS.filter((g) => g !== 'reforma-tributaria-para-lojas.html')]) { // a da reforma é curta e não tem tabela
+for (const pag of ['comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html', ...GUIAS.filter((g) => g !== 'reforma-tributaria-para-lojas.html' && g !== 'como-emitir-nfce-mei.html')]) { // a da reforma e a do MEI são curtas e não têm tabela
   teste(`${pag}: no celular cada célula leva o nome da coluna certa`, () => {
     const html = fs.readFileSync(path.join(ROOT, pag), 'utf8');
     const nomes = {};

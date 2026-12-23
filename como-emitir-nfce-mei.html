@@ -3,23 +3,24 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Como emitir NFC-e sendo MEI: o que precisa e o que muda em 2027 | Aura</title>
-<meta name="description" content="MEI pode emitir NFC-e. Veja quando a nota é exigida, o que a Secretaria da Fazenda pede (inscrição estadual, credenciamento, CSC e certificado digital) e como a nota sai direto do Caixa na Aura.">
+<title>Como emitir nota fiscal sendo MEI em 2027: o básico | Aura</title>
+<meta name="description" content="Em 2027 o MEI precisa de nota fiscal das vendas, também para pessoa física. O básico em poucas linhas, o que você precisa e como a Aura cuida do resto. Informação de 22/12/2026.">
 <link rel="canonical" href="https://www.getaura.com.br/como-emitir-nfce-mei">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Aura">
-<meta property="og:title" content="Como emitir NFC-e sendo MEI: o que muda em 2027">
-<meta property="og:description" content="MEI pode emitir NFC-e. Veja quando a nota é exigida, o que a Secretaria da Fazenda pede (inscrição estadual, credenciamento, CSC e certificado digital) e como a nota sai direto do Caixa na Aura.">
+<meta property="og:title" content="Como emitir nota fiscal sendo MEI em 2027: o básico. Do resto, a gente cuida pra você.">
+<meta property="og:description" content="Em 2027 o MEI precisa de nota fiscal das vendas, também para pessoa física. O básico em poucas linhas, o que você precisa e como a Aura cuida do resto. Informação de 22/12/2026.">
 <meta property="og:url" content="https://www.getaura.com.br/como-emitir-nfce-mei">
 <meta property="og:image" content="https://www.getaura.com.br/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="/Icon.png">
 <link rel="apple-touch-icon" href="/Icon.png">
 <!--
-  /COMO-EMITIR-NFCE-MEI na linguagem Vidro (07/12/2026). Texto do Léo.
-  Blocos: 1-topo · 2-regra · 3-documentos · 4-itens · 5-caixa · 6-conferir · faq · 7-fecho
-  Mudou o texto ou a data: atualize o data-texto "mei-1-data" e rode python scripts/inject-jsonld.py.
-  Nas tabelas, data-r repete o nome da coluna (é o rótulo no celular).
+  /COMO-EMITIR-NFCE-MEI na linguagem Vidro (07/12/2026), reescrita curta em 22/12/2026. Texto do Léo.
+  Blocos: 1-topo · 2-regra · 3-aura · faq · 4-fecho
+  Texto curto de propósito (decisão do Caio, 20/12/2026): o lojista sabe o básico, o resto a Aura cuida. Um nome só: "nota fiscal".
+  ATENÇÃO: este texto vale a partir de 01/01/2027. Não mergear antes. No dia: "A partir de" vira "Desde" em mei-2-1-texto e mei-faq-1-resposta; só mergear se a Célia confirmar a nota de serviço de MEI em produção (senão sai a linha "Presta serviço?" do bloco 3 e a FAQ de serviço). Ao mergear, atualize o data-texto "mei-1-data" e rode python scripts/inject-jsonld.py.
+  O bloco 3 só lista o que está em produção.
   O texto aprovado está travado em scripts/tests/texto-aprovado/como-emitir-nfce-mei.json.
 -->
 <link rel="stylesheet" href="css/vidro.css">
@@ -35,8 +36,8 @@
    "@type": "WebPage",
    "@id": "https://www.getaura.com.br/como-emitir-nfce-mei#webpage",
    "url": "https://www.getaura.com.br/como-emitir-nfce-mei",
-   "name": "Como emitir NFC-e sendo MEI: o que precisa e o que muda em 2027 | Aura",
-   "description": "MEI pode emitir NFC-e. Veja quando a nota é exigida, o que a Secretaria da Fazenda pede (inscrição estadual, credenciamento, CSC e certificado digital) e como a nota sai direto do Caixa na Aura.",
+   "name": "Como emitir nota fiscal sendo MEI em 2027: o básico | Aura",
+   "description": "Em 2027 o MEI precisa de nota fiscal das vendas, também para pessoa física. O básico em poucas linhas, o que você precisa e como a Aura cuida do resto. Informação de 22/12/2026.",
    "inLanguage": "pt-BR",
    "isPartOf": {
     "@id": "https://www.getaura.com.br/#website"
@@ -51,7 +52,7 @@
     "@type": "ImageObject",
     "url": "https://www.getaura.com.br/og-image.png"
    },
-   "dateModified": "2026-12-07"
+   "dateModified": "2026-12-22"
   },
   {
    "@type": "BreadcrumbList",
@@ -66,7 +67,7 @@
     {
      "@type": "ListItem",
      "position": 2,
-     "name": "Como emitir NFC-e sendo MEI",
+     "name": "Como emitir nota fiscal sendo MEI",
      "item": "https://www.getaura.com.br/como-emitir-nfce-mei"
     }
    ]
@@ -79,50 +80,34 @@
    "mainEntity": [
     {
      "@type": "Question",
-     "name": "MEI é obrigado a emitir NFC-e em toda venda?",
+     "name": "O MEI é obrigado a emitir nota fiscal?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Até 31 de dezembro de 2026, a regra geral do MEI dispensa a nota na venda para consumidor pessoa física e exige nota quando o comprador é uma empresa. A partir de 2027, o MEI passa a documentar todas as vendas, e a declaração anual (DASN-Simei) pode valer como documento fiscal das vendas para pessoa física. Como a NFC-e é um documento estadual, confirme também na Secretaria da Fazenda do seu estado."
+      "text": "A partir de 1º de janeiro de 2027, o MEI precisa de nota fiscal das vendas, também para pessoa física. Serviço também."
      }
     },
     {
      "@type": "Question",
-     "name": "O que o MEI precisa para emitir NFC-e?",
+     "name": "O que o MEI precisa para emitir nota fiscal pela Aura?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Inscrição estadual, credenciamento como emissor na Secretaria da Fazenda do estado, o código de segurança (CSC) gerado no portal da Sefaz, um certificado digital e um sistema emissor. As regras de cadastro mudam de estado para estado."
+      "text": "Certificado digital. Quem vende produto precisa também de inscrição estadual. Você liga a nota fiscal na própria Aura, em quatro passos, e a nossa equipe ajuda se travar em algum."
      }
     },
     {
      "@type": "Question",
-     "name": "Quanto custa emitir NFC-e sendo MEI?",
+     "name": "Quanto custa emitir nota fiscal sendo MEI?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "Você paga o certificado digital, que é comprado de uma certificadora, e o sistema emissor. Na Aura, a emissão faz parte do plano: 150 notas fiscais por mês no Essencial, de R$ 89 por mês, e sem limite no Negócio, de R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês."
+      "text": "Você paga o certificado digital, que é comprado de uma certificadora. Na Aura, a nota fiscal faz parte do plano: 150 por mês no Essencial, de R$ 89 por mês, e sem limite no Negócio, de R$ 169 por mês. No plano anual, saem por R$ 74,17 e R$ 140,83 por mês."
      }
     },
     {
      "@type": "Question",
-     "name": "MEI que presta serviço emite qual nota?",
+     "name": "Dá para mandar a nota fiscal para o cliente pelo WhatsApp?",
      "acceptedAnswer": {
       "@type": "Answer",
-      "text": "A NFS-e. Desde 1º de setembro de 2023, o MEI prestador de serviço emite a NFS-e no padrão nacional. A Aura também emite NFS-e, nos dois planos."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "A Aura configura a nota para mim?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Você envia o certificado A1 pela própria Aura, em poucos passos. A equipe termina a configuração fiscal com você, com o CSC e a inscrição estadual, e avisa quando a loja está pronta para emitir."
-     }
-    },
-    {
-     "@type": "Question",
-     "name": "Dá para mandar a nota para o cliente pelo WhatsApp?",
-     "acceptedAnswer": {
-      "@type": "Answer",
-      "text": "Dá. Depois de emitir a NFC-e no Caixa, você envia o link da nota pelo WhatsApp do cliente. Isso vale nos dois planos."
+      "text": "Dá. Depois de emitir no Caixa, você envia o link da nota fiscal pelo WhatsApp do cliente. Isso vale nos dois planos."
      }
     }
    ]
@@ -198,15 +183,15 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
           <svg class="cordao" viewBox="0 0 30 22" fill="none" aria-hidden="true"><path d="M1 7 C 9 1, 15 20, 28 11" stroke="rgba(233,226,255,.78)" stroke-width="1.3" stroke-linecap="round"/></svg>
           <p class="etq" data-texto="mei-1-rotulo"><i aria-hidden="true"></i>Guia da Aura</p>
         </div>
-        <h1 class="pf" data-texto="mei-1-titulo">Como emitir <span class="nb">NFC-e</span> <em>sendo MEI</em></h1>
-        <p class="frase" data-texto="mei-1-promessa">O MEI pode emitir <span class="nb">NFC-e</span>. Até o fim de 2026, pela regra geral, a nota é exigida na venda para empresa e dispensada na venda para consumidor pessoa física. Em 2027 essa regra muda. Para emitir, a loja precisa de inscrição estadual, credenciamento na Secretaria da Fazenda do estado, o código de segurança (CSC), um certificado digital e um sistema emissor. Na Aura, a <span class="nb">NFC-e</span> sai direto do Caixa nos dois planos, a partir de R$&nbsp;89 por mês.</p>
+        <h1 class="pf" data-texto="mei-1-titulo">Nota fiscal para MEI em 2027: saiba o básico. <em>Do resto, a gente cuida pra você</em></h1>
+        <p class="frase" data-texto="mei-1-promessa">Em 2027 o MEI passa a emitir nota fiscal das vendas. Veja o que você precisa saber.</p>
         <div class="stage"><div class="slab">
           <div class="ctas">
             <a class="btn1" id="acao" href="/comecar?de=como-emitir-nfce-mei" data-texto="mei-1-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
-            <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20NFC-e%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida." data-texto="mei-1-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+            <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20nota%20fiscal%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida." data-texto="mei-1-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
           </div>
-          <p class="fino" data-texto="mei-1-fino">15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade.</p>
-          <p class="conferido" data-texto="mei-1-data">Atualizado em 07/12/2026. As regras de cadastro mudam de estado para estado.</p>
+          <p class="fino" data-texto="mei-1-fino">15 dias do plano Negócio, sem cartão de crédito.</p>
+          <p class="conferido" data-texto="mei-1-data">Informação de 22/12/2026.</p>
         </div></div>
       </div>
     </div>
@@ -217,167 +202,64 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
   <i class="luzf" aria-hidden="true"></i>
   <div class="wrap">
     <header class="g cab">
-      <p class="eb" data-texto="mei-2-rotulo">A regra</p>
-      <h2 class="rv pf" data-texto="mei-2-titulo">Quando o MEI <em>precisa emitir nota</em></h2>
+      <p class="eb" data-texto="mei-2-rotulo">Para saber</p>
+      <h2 class="rv pf" data-texto="mei-2-titulo">Se você é <em>MEI</em></h2>
     </header>
     <div class="regras">
-      <div class="regra rv"><h3 data-texto="mei-2-1-titulo">Venda para consumidor pessoa física</h3><p data-texto="mei-2-1-texto">Até 31 de dezembro de 2026, o MEI é dispensado de emitir nota nessa venda e pode emitir se o cliente pedir. A partir de 1º de janeiro de 2027, o MEI passa a documentar todas as vendas, e a declaração anual (DASN-Simei) pode valer como documento fiscal das vendas para pessoa física. A norma não detalha como isso funciona na declaração, então confirme com o seu contador.</p></div>
-      <div class="regra rv"><h3 data-texto="mei-2-2-titulo">Venda de mercadoria para empresa</h3><p data-texto="mei-2-2-texto">Até 31 de dezembro de 2026, a nota é obrigatória, a não ser que a empresa compradora emita nota fiscal de entrada. A partir de 2027, o MEI emite o documento fiscal em todas as vendas para empresa.</p></div>
-      <div class="regra rv"><h3 data-texto="mei-2-3-titulo">Serviço prestado para empresa</h3><p data-texto="mei-2-3-texto">A nota é obrigatória. Desde 1º de setembro de 2023, o MEI prestador de serviço emite a <span class="nb">NFS-e</span> no padrão nacional.</p></div>
+      <div class="regra rv"><h3 data-texto="mei-2-1-titulo">O MEI precisa de nota fiscal das vendas.</h3><p data-texto="mei-2-1-texto">A partir de 1º de janeiro de 2027, também para pessoa física. Serviço também.</p></div>
+      <div class="regra rv"><h3 data-texto="mei-2-2-titulo">Quem presta serviço emite a nota fiscal de serviço.</h3><p data-texto="mei-2-2-texto">Desde 1º de setembro de 2023, no padrão nacional.</p></div>
+      <div class="regra rv"><h3 data-texto="mei-2-3-titulo">O limite subiu.</h3><p data-texto="mei-2-3-texto">Em 2027 você pode faturar até R$&nbsp;110 mil no ano.</p></div>
     </div>
-    <p class="regras-nota" data-texto="mei-2-nota">Emitir em toda venda já resolve as duas fases: o cliente recebe o comprovante e o caixa fecha com tudo registrado.</p>
     <div class="fontes">
-      <p data-texto="mei-fonte-texto">Fontes, lidas em 07/12/2026: Resoluções CGSN 140/2018, 190/2026 e 195/2026 no portal de normas da Receita Federal, portal da <span class="nb">NFS-e</span> do governo federal, Ministério do Desenvolvimento, Indústria, Comércio e Serviços, portal Empresas e Negócios do governo federal, Receita Estadual do Rio Grande do Sul e Secretaria da Fazenda de São Paulo.</p>
+      <p data-texto="mei-fonte-texto">Informação de 22/12/2026. Fontes: Resolução CGSN 190/2026, Lei Complementar 238/2026 e portal da nota fiscal de serviço do governo federal.</p>
       <div><a href="https://www.gov.br/empresas-e-negocios/pt-br/empreendedor/servicos-para-mei/nota-fiscal" target="_blank" rel="noopener" data-texto="mei-fonte-link">Ver a página de nota fiscal do MEI no gov.br</a></div>
     </div>
   </div>
 </section>
 
-<section class="sec vis" data-tone="light" data-eff="light" id="mei-3-documentos" data-bloco="mei-3-documentos">
-  <i class="luz d" aria-hidden="true"></i>
-  <div class="wrap">
-    <header class="g cab">
-      <p class="eb" data-texto="mei-3-rotulo">Os três documentos</p>
-      <h2 class="rv pf" data-texto="mei-3-titulo"><span class="nb">NFC-e</span>, <span class="nb">NF-e</span> e <span class="nb">NFS-e</span>: <em>qual é qual</em></h2>
-    </header>
-    <div class="lado resumo ">
-      <table role="table">
-        <thead role="rowgroup"><tr role="row">
-          <th scope="col" role="columnheader" data-texto="mei-3-coluna-documento">Documento</th>
-          <th scope="col" role="columnheader" data-texto="mei-3-coluna-uso">Para que serve</th>
-          <th scope="col" role="columnheader" data-texto="mei-3-coluna-onde">Quem autoriza</th>
-        </tr></thead>
-        <tbody role="rowgroup">
-          <tr role="row">
-            <th scope="row" role="rowheader" data-texto="mei-3-1-documento"><span class="nb">NFC-e</span></th>
-            <td role="cell" data-r="Para que serve" data-texto="mei-3-1-uso"><span>Venda no balcão para o consumidor.</span></td>
-            <td role="cell" data-r="Quem autoriza" data-texto="mei-3-1-onde"><span>Secretaria da Fazenda do estado</span></td>
-          </tr>
-          <tr role="row">
-            <th scope="row" role="rowheader" data-texto="mei-3-2-documento"><span class="nb">NF-e</span></th>
-            <td role="cell" data-r="Para que serve" data-texto="mei-3-2-uso"><span>Venda de mercadoria para outra empresa.</span></td>
-            <td role="cell" data-r="Quem autoriza" data-texto="mei-3-2-onde"><span>Secretaria da Fazenda do estado</span></td>
-          </tr>
-          <tr role="row">
-            <th scope="row" role="rowheader" data-texto="mei-3-3-documento"><span class="nb">NFS-e</span></th>
-            <td role="cell" data-r="Para que serve" data-texto="mei-3-3-uso"><span>Prestação de serviço.</span></td>
-            <td role="cell" data-r="Quem autoriza" data-texto="mei-3-3-onde"><span>Sistema nacional da <span class="nb">NFS-e</span>, no caso do MEI</span></td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<section class="sec vis" data-tone="dark" data-eff="dark" id="mei-4-itens" data-bloco="mei-4-itens">
-  <i class="luzf" aria-hidden="true"></i>
-  <div class="wrap">
-    <div class="g como">
-      <header class="cap">
-        <p class="eb" data-texto="mei-4-rotulo">O que você precisa</p>
-        <h2 class="rv pf" data-texto="mei-4-titulo">Cinco itens para emitir a <em>primeira <span class="nb">NFC-e</span></em></h2>
-      </header>
-      <ol class="fio">
-        <li>
-          <span class="conta" data-n="1">1</span><i class="seg" aria-hidden="true"></i>
-          <div class="rv">
-            <h3 data-texto="mei-4-1-titulo">Inscrição estadual</h3>
-            <p data-texto="mei-4-1-texto">A <span class="nb">NFC-e</span> é um documento estadual. Veja na Secretaria da Fazenda do seu estado se a inscrição estadual da loja está ativa.</p>
-          </div>
-        </li>
-        <li>
-          <span class="conta" data-n="2">2</span><i class="seg" aria-hidden="true"></i>
-          <div class="rv">
-            <h3 data-texto="mei-4-2-titulo">Credenciamento como emissor</h3>
-            <p data-texto="mei-4-2-texto">É feito no portal da Secretaria da Fazenda do estado, por você ou pelo seu contador.</p>
-          </div>
-        </li>
-        <li>
-          <span class="conta" data-n="3">3</span><i class="seg" aria-hidden="true"></i>
-          <div class="rv">
-            <h3 data-texto="mei-4-3-titulo">Código de segurança (CSC)</h3>
-            <p data-texto="mei-4-3-texto">Depois do credenciamento, você obtém o código de segurança (CSC) com a Sefaz do seu estado e informa no sistema emissor.</p>
-          </div>
-        </li>
-        <li>
-          <span class="conta" data-n="4">4</span><i class="seg" aria-hidden="true"></i>
-          <div class="rv">
-            <h3 data-texto="mei-4-4-titulo">Certificado digital</h3>
-            <p data-texto="mei-4-4-texto">A nota é assinada com um certificado digital emitido por uma certificadora credenciada à ICP-Brasil. A Aura trabalha com o certificado do tipo A1, que é um arquivo.</p>
-          </div>
-        </li>
-        <li>
-          <span class="conta" data-n="5">5</span><i class="seg" aria-hidden="true"></i>
-          <div class="rv">
-            <h3 data-texto="mei-4-5-titulo">Um sistema emissor</h3>
-            <p data-texto="mei-4-5-texto">É o programa que monta a nota, assina, envia para a Sefaz e entrega o comprovante ao cliente. Quando o emissor é o próprio caixa, a nota sai junto com a venda.</p>
-          </div>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section class="sec dif vis" data-tone="light" data-eff="light" id="mei-5-caixa" data-bloco="mei-5-caixa">
+<section class="sec dif vis" data-tone="light" data-eff="light" id="mei-3-aura" data-bloco="mei-3-aura">
   <i class="luz e" aria-hidden="true"></i>
   <div class="wrap">
     <div class="g">
-      <p class="eb" style="grid-column:1 / -1" data-texto="mei-5-rotulo">Na Aura</p>
-      <h2 class="rv pf" data-texto="mei-5-titulo">Como a nota <em>sai do Caixa</em></h2>
+      <p class="eb" style="grid-column:1 / -1" data-texto="mei-3-rotulo">Na Aura</p>
+      <h2 class="rv pf" data-texto="mei-3-titulo">O que a gente faz <em>por você</em></h2>
       <div class="fatos">
-        <div class="fato rv"><h3 data-texto="mei-5-1-titulo">Você envia o certificado</h3><p data-texto="mei-5-1-texto">Na tela de Nota Fiscal, você envia o arquivo do certificado A1 e a senha. A equipe da Aura termina a configuração fiscal com você, com o CSC e a inscrição estadual.</p></div>
-        <div class="fato rv"><h3 data-texto="mei-5-2-titulo">A Aura sugere o NCM</h3><p data-texto="mei-5-2-texto">No cadastro do produto, a Aura sugere o NCM a partir do nome e da categoria. Você confere e salva.</p></div>
-        <div class="fato rv"><h3 data-texto="mei-5-3-titulo">A nota sai na venda</h3><p data-texto="mei-5-3-texto">Você vende no Caixa e emite a <span class="nb">NFC-e</span> ali mesmo, sem digitar a venda de novo em outro lugar.</p></div>
-        <div class="fato rv"><h3 data-texto="mei-5-4-titulo">O cliente recebe pelo WhatsApp</h3><p data-texto="mei-5-4-texto">Depois de emitir, você envia o link da nota pelo WhatsApp do cliente, ou imprime.</p></div>
+        <div class="fato rv"><h3 data-texto="mei-3-1-titulo">Você vende no Caixa e a nota fiscal sai dali mesmo.</h3></div>
+        <div class="fato rv"><h3 data-texto="mei-3-2-titulo">O cliente quer CPF na nota fiscal?</h3><p data-texto="mei-3-2-texto">É só digitar na hora.</p></div>
+        <div class="fato rv"><h3 data-texto="mei-3-3-titulo">O cliente recebe pelo WhatsApp.</h3><p data-texto="mei-3-3-texto">Depois de emitir, você envia o link da nota fiscal pelo WhatsApp do cliente, ou imprime.</p></div>
+        <div class="fato rv"><h3 data-texto="mei-3-4-titulo">Presta serviço?</h3><p data-texto="mei-3-4-texto">A nota fiscal de serviço também sai pela Aura.</p></div>
+        <div class="fato rv"><h3 data-texto="mei-3-5-titulo">O Painel mostra quanto você já faturou no ano e o limite novo.</h3></div>
+        <div class="fato rv"><h3 data-texto="mei-3-6-titulo">Você liga a nota fiscal na própria Aura, em quatro passos.</h3><p data-texto="mei-3-6-texto">Se travar em algum, peça a ativação na mesma tela e a nossa equipe liga. Para emitir pela Aura você precisa de certificado digital. Quem vende produto precisa também de inscrição estadual.</p></div>
       </div>
     </div>
     <div class="rodape-bloco rv">
-      <p data-texto="mei-5-plano">A <span class="nb">NFC-e</span> está nos dois planos da Aura. O Essencial, de R$&nbsp;89 por mês, inclui 150 notas fiscais por mês. O Negócio, de R$&nbsp;169 por mês, não tem limite. No plano anual, saem por R$&nbsp;74,17 e R$&nbsp;140,83 por mês, cobrados mês a mês e sem fidelidade.</p>
-      <p class="comp-l"><a class="comp" href="/emissor-de-nfce" data-texto="mei-5-link">Ver o emissor de NFC-e da Aura →</a></p>
+      <p data-texto="mei-3-plano">150 notas fiscais por mês no Essencial, de R$&nbsp;89 por mês. Sem limite no Negócio, de R$&nbsp;169 por mês.</p>
+      <p class="comp-l"><a class="comp" href="/emissor-de-nfce" data-texto="mei-3-link">Ver como a nota fiscal funciona na Aura →</a></p>
     </div>
   </div>
 </section>
 
-<section class="sec vis" data-tone="dark" data-eff="dark" id="mei-6-conferir" data-bloco="mei-6-conferir">
+<section class="sec vis" data-tone="dark" data-eff="dark" id="mei-faq" data-bloco="mei-faq">
   <i class="luzf" aria-hidden="true"></i>
-  <div class="wrap">
-    <div class="g como">
-      <header class="cap">
-        <p class="eb" data-texto="mei-6-rotulo">Para não travar</p>
-        <h2 class="rv pf" data-texto="mei-6-titulo">Três conferências <em>antes da primeira nota</em></h2>
-        <p class="resp" data-texto="mei-6-nota">Este guia é informativo e resume regras gerais lidas em fontes oficiais em 07/12/2026. Inscrição estadual, credenciamento e obrigatoriedade mudam de estado para estado. Confirme com o seu contador ou na Secretaria da Fazenda do seu estado.</p>
-      </header>
-      <ol class="perguntas">
-        <li class="rv" data-texto="mei-6-1-texto"><span>Veja a data de validade do certificado digital e anote para renovar antes.</span></li>
-        <li class="rv" data-texto="mei-6-2-texto"><span>Confirme com a Sefaz ou com o contador se o credenciamento para <span class="nb">NFC-e</span> foi concluído.</span></li>
-        <li class="rv" data-texto="mei-6-3-texto"><span>Confira o NCM dos produtos que você mais vende.</span></li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section class="sec vis" data-tone="light" data-eff="light" id="mei-faq" data-bloco="mei-faq">
-  <i class="luz d" aria-hidden="true"></i>
   <div class="wrap">
     <div class="g faq">
       <header class="cap">
-        <p class="eb" data-texto="mei-faq-rotulo">Dúvidas de quem vai emitir a primeira nota</p>
-        <h2 class="rv pf" data-texto="mei-faq-titulo">Perguntas sobre NFC-e para MEI</h2>
-        <p class="comp-l"><a class="comp" href="/quanto-custa-sistema-para-loja" data-texto="mei-volta-link">Ler quanto custa um sistema para loja →</a></p>
+        <p class="eb" data-texto="mei-faq-rotulo">Dúvidas</p>
+        <h2 class="rv pf" data-texto="mei-faq-titulo">Perguntas sobre nota fiscal para MEI</h2>
+        <p class="comp-l"><a class="comp" href="/reforma-tributaria-para-lojas" data-texto="mei-volta-link">Ler o básico da reforma tributária →</a></p>
       </header>
       <div class="qs">
-        <details class="faq" open><summary><h3 data-texto="mei-faq-1-pergunta">MEI é obrigado a emitir NFC-e em toda venda?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-1-resposta">Até 31 de dezembro de 2026, a regra geral do MEI dispensa a nota na venda para consumidor pessoa física e exige nota quando o comprador é uma empresa. A partir de 2027, o MEI passa a documentar todas as vendas, e a declaração anual (DASN-Simei) pode valer como documento fiscal das vendas para pessoa física. Como a NFC-e é um documento estadual, confirme também na Secretaria da Fazenda do seu estado.</p></div></details>
-        <details class="faq"><summary><h3 data-texto="mei-faq-2-pergunta">O que o MEI precisa para emitir NFC-e?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-2-resposta">Inscrição estadual, credenciamento como emissor na Secretaria da Fazenda do estado, o código de segurança (CSC) gerado no portal da Sefaz, um certificado digital e um sistema emissor. As regras de cadastro mudam de estado para estado.</p></div></details>
-        <details class="faq"><summary><h3 data-texto="mei-faq-3-pergunta">Quanto custa emitir NFC-e sendo MEI?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-3-resposta">Você paga o certificado digital, que é comprado de uma certificadora, e o sistema emissor. Na Aura, a emissão faz parte do plano: 150 notas fiscais por mês no Essencial, de R$&nbsp;89 por mês, e sem limite no Negócio, de R$&nbsp;169 por mês. No plano anual, saem por R$&nbsp;74,17 e R$&nbsp;140,83 por mês.</p></div></details>
-        <details class="faq"><summary><h3 data-texto="mei-faq-4-pergunta">MEI que presta serviço emite qual nota?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-4-resposta">A NFS-e. Desde 1º de setembro de 2023, o MEI prestador de serviço emite a NFS-e no padrão nacional. A Aura também emite NFS-e, nos dois planos.</p></div></details>
-        <details class="faq"><summary><h3 data-texto="mei-faq-5-pergunta">A Aura configura a nota para mim?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-5-resposta">Você envia o certificado A1 pela própria Aura, em poucos passos. A equipe termina a configuração fiscal com você, com o CSC e a inscrição estadual, e avisa quando a loja está pronta para emitir.</p></div></details>
-        <details class="faq"><summary><h3 data-texto="mei-faq-6-pergunta">Dá para mandar a nota para o cliente pelo WhatsApp?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-6-resposta">Dá. Depois de emitir a NFC-e no Caixa, você envia o link da nota pelo WhatsApp do cliente. Isso vale nos dois planos.</p></div></details>
+        <details class="faq" open><summary><h3 data-texto="mei-faq-1-pergunta">O MEI é obrigado a emitir nota fiscal?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-1-resposta">A partir de 1º de janeiro de 2027, o MEI precisa de nota fiscal das vendas, também para pessoa física. Serviço também.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="mei-faq-2-pergunta">O que o MEI precisa para emitir nota fiscal pela Aura?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-2-resposta">Certificado digital. Quem vende produto precisa também de inscrição estadual. Você liga a nota fiscal na própria Aura, em quatro passos, e a nossa equipe ajuda se travar em algum.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="mei-faq-3-pergunta">Quanto custa emitir nota fiscal sendo MEI?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-3-resposta">Você paga o certificado digital, que é comprado de uma certificadora. Na Aura, a nota fiscal faz parte do plano: 150 por mês no Essencial, de R$&nbsp;89 por mês, e sem limite no Negócio, de R$&nbsp;169 por mês. No plano anual, saem por R$&nbsp;74,17 e R$&nbsp;140,83 por mês.</p></div></details>
+        <details class="faq"><summary><h3 data-texto="mei-faq-4-pergunta">Dá para mandar a nota fiscal para o cliente pelo WhatsApp?</h3><span class="mais" aria-hidden="true"></span></summary><div class="faq-r"><p data-texto="mei-faq-4-resposta">Dá. Depois de emitir no Caixa, você envia o link da nota fiscal pelo WhatsApp do cliente. Isso vale nos dois planos.</p></div></details>
       </div>
     </div>
+    <p class="regras-nota" data-texto="mei-faq-duvida">Ficou com dúvida sobre o seu caso? Chame a gente no WhatsApp ou fale com o seu contador.</p>
   </div>
 </section>
 
-<section class="sec fim vis" data-tone="dark" data-eff="dark" id="mei-7-fecho" data-bloco="mei-7-fecho">
+<section class="sec fim vis" data-tone="dark" data-eff="dark" id="mei-4-fecho" data-bloco="mei-4-fecho">
   <div class="wrap">
     <div class="chegada">
       <i class="fiof" aria-hidden="true"></i>
@@ -401,11 +283,11 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
         </svg>
       </div>
       <div class="fecho" id="fecho">
-        <h2 class="pf" data-texto="mei-7-titulo">Emita a primeira NFC-e pelo Caixa da Aura</h2>
-        <p class="sub" data-texto="mei-7-texto">São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, manda a planilha ou o XML da nota e a gente cadastra seus produtos.</p>
+        <h2 class="pf" data-texto="mei-4-titulo">Do resto, a gente cuida pra você</h2>
+        <p class="sub" data-texto="mei-4-texto">15 dias do plano Negócio, sem cartão de crédito.</p>
         <div class="stage"><div class="ctas">
-          <a class="btn1" href="/comecar?de=como-emitir-nfce-mei" data-texto="mei-7-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
-          <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20NFC-e%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta." data-texto="mei-7-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
+          <a class="btn1" href="/comecar?de=como-emitir-nfce-mei" data-texto="mei-4-botao">Criar conta grátis<span class="ic"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="M13 6l6 6-6 6"/></svg></span></a>
+          <a class="lnk" href="https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20nota%20fiscal%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta." data-texto="mei-4-whatsapp">Chamar no WhatsApp<span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></span></a>
         </div></div>
       </div>
     </div>
@@ -423,7 +305,7 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
         <div style="margin-top: 24px; display: flex; gap: 10px;">
           <a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener" aria-label="Instagram" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor"/></svg></a>
           <a href="https://tiktok.com/@aura_tecnologia" target="_blank" rel="noopener" aria-label="TikTok" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(124,58,237,0.18); display: grid; place-items: center; color: #c4b5fd;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19.6 6.7c-1.7-.4-3-1.6-3.6-3.2-.1-.4-.2-.7-.2-1H12v13.4c0 1.6-1.3 2.9-2.9 2.9s-2.9-1.3-2.9-2.9 1.3-2.9 2.9-2.9c.3 0 .6 0 .9.1V8.5c-.3 0-.6-.1-.9-.1-3.7 0-6.7 3-6.7 6.7s3 6.7 6.7 6.7 6.7-3 6.7-6.7V9.5c1.4 1 3 1.6 4.7 1.6V7.3c-.3 0-.6-.2-.9-.6z"/></svg></a>
-          <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20como%20emitir%20NFC-e%20no%20MEI%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
+          <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20nota%20fiscal%20para%20MEI%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 36px; height: 36px; padding: 0; border-radius: 10px; background: rgba(37,211,102,0.18); display: grid; place-items: center; color: #6ee7a8;"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.5 1.3 5L2 22l5.1-1.3c1.4.8 3.1 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2z"/></svg></a>
         </div>
       </div>
       <div class="footer-seg">
@@ -437,7 +319,7 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
       </div>
       <div>
         <h5>Contato</h5>
-        <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20como%20emitir%20NFC-e%20no%20MEI%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener">(11) 95630-5269</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
+        <a href="https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20nota%20fiscal%20para%20MEI%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." target="_blank" rel="noopener">(11) 95630-5269</a><a href="https://instagram.com/aura_tecnologia" target="_blank" rel="noopener">@aura_tecnologia</a>
       </div>
     </div>
     <div class="footer-bottom">
@@ -451,7 +333,7 @@ r.dataset.liteWhy=pedido?'pedido':(s?'guardado':(fraco?'aparelho':''));r.classLi
 </section>
 </main>
 
-<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20NFC-e%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="mei-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
+<a class="wa" href="https://wa.me/5511956305269?text=Oi!%20Li%20o%20guia%20de%20nota%20fiscal%20para%20MEI%20no%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe." data-texto="mei-whatsapp" aria-label="Chamar no WhatsApp" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.560 6.560 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"/></svg></a>
 
 <script src="js/vidro.js"></script>
 <!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "25ce08563247490b918793727e3c1eb1"}'></script><!-- End Cloudflare Web Analytics -->
