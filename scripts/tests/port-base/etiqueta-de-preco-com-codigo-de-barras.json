@@ -1,0 +1,140 @@
+{
+ "pagina": "etiqueta-de-preco-com-codigo-de-barras.html",
+ "meta": {
+  "title": "Etiqueta de preço com código de barras: sistema que imprime para a loja | Aura",
+  "description": "A Aura imprime etiqueta de preço com código de barras para os produtos da loja: nome, tamanho, cor, preço e código, em rolo, bobina ou folha A4. Já vem no plano Essencial, de R$ 89/mês. Teste 15 dias grátis, sem cartão.",
+  "canonical": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Etiqueta de preço com código de barras: sistema que imprime para a loja",
+  "og:description": "A Aura imprime etiqueta de preço com código de barras para os produtos da loja: nome, tamanho, cor, preço e código, em rolo, bobina ou folha A4. Já vem no plano Essencial, de R$ 89/mês. Teste 15 dias grátis, sem cartão.",
+  "og:url": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras#webpage",
+     "url": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras",
+     "name": "Etiqueta de preço com código de barras: sistema que imprime para a loja | Aura",
+     "description": "A Aura imprime etiqueta de preço com código de barras para os produtos da loja: nome, tamanho, cor, preço e código, em rolo, bobina ou folha A4. Já vem no plano Essencial, de R$ 89/mês. Teste 15 dias grátis, sem cartão.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Etiqueta de preço com código de barras",
+       "item": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras#faq",
+     "url": "https://www.getaura.com.br/etiqueta-de-preco-com-codigo-de-barras",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Qual sistema imprime etiqueta de preço com código de barras para os produtos da loja?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura imprime etiqueta de preço com código de barras. No Estoque, na aba Etiquetas, você marca os produtos, escolhe o modelo e manda imprimir. O Caixa lê o código da etiqueta na hora da venda. A função está nos dois planos, a partir de R$ 89/mês."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Meu produto não tem código de barras. O que eu faço?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Na tela de etiquetas, peça para gerar o código de barras. A Aura cria um para o produto e guarda no cadastro. Esse código sai na etiqueta e passa a valer no Caixa. É um código interno, para uso dentro da sua loja. Produto que já tem código de fábrica continua com o dele."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "A etiqueta mostra o tamanho e a cor da peça?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Mostra. Em produto com cor e tamanho, cada combinação tem a sua etiqueta, com o tamanho e a cor escritos. No Caixa, o leitor lança a combinação certa e o estoque baixa dela."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá para imprimir em folha A4 de etiquetas?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá. Em “Minha medida” você marca que usa folha A4 e informa o tamanho da etiqueta e quantas cabem na folha. Para aproveitar uma folha já usada, você diz em qual posição começar e as anteriores ficam em branco."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Preciso comprar uma impressora de etiquetas?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não é obrigatório. Com uma impressora comum, você imprime em folha A4 de etiquetas. Quem etiqueta muita mercadoria costuma usar impressora térmica de etiquetas em rolo. Antes de comprar etiqueta em quantidade, imprima uma de teste e passe no leitor."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Mudei o preço de vários produtos. Preciso marcar um por um para reimprimir?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não precisa. Depois de ajustar o preço de vários produtos de uma vez no Estoque, toque em Reimprimir etiquetas: a aba Etiquetas abre com esses produtos já marcados."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa imprimir etiquetas pela Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A etiqueta já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas fiscais sem limite e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Etiqueta de preço · Código de barras Etiqueta de preço com código de barras para os produtos da loja A Aura é um sistema para loja que imprime etiqueta de preço com código de barras a partir do cadastro de produtos. Cada etiqueta leva nome, tamanho, cor, preço e o código que o leitor do caixa lê na venda. Já vem no plano Essencial, de R$ 89 por mês. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Como ela sai A etiqueta, como a Aura imprime Cada etiqueta sai assim na impressão, com os dados do cadastro. O nome da loja no topo é opcional. Etiquetas de 33 x 21 mm, em três colunas Produtos de demonstração Como se faz Como imprimir as etiquetas na Aura 1 Cadastre os produtos Cada produto entra com nome e preço. Em roupa e calçado, cada cor e tamanho pode ter o seu código de barras. Para o produto que veio sem código, a tela de etiquetas tem o botão de gerar código de barras. 2 Abra o Estoque e entre em Etiquetas Marque os produtos que vão ganhar etiqueta. A busca acha por nome ou código, e os filtros separam por categoria ou mostram só o que tem estoque. 3 Escolha o modelo e a quantidade Escolha o modelo com a medida da sua etiqueta. A quantidade já vem igual ao estoque de cada produto, e você muda o número se quiser. 4 Confira e imprima O botão “Ver no tamanho real” mostra as etiquetas na tela antes de gastar papel. Depois você manda imprimir, na impressora do computador. 5 Venda passando a etiqueta no leitor No Caixa, o leitor lê o código, o produto entra na venda com o preço do cadastro e o estoque baixa. O que é preciso ter O que sai na etiqueta e o que você precisa para imprimir O que sai na etiqueta Nome do produto, tamanho, cor, preço e código de barras no padrão EAN-13. Você decide se o nome da loja aparece no topo e pode trocar o código de barras por QR Code. Se a loja cobra outro preço no cartão, a etiqueta mostra os dois. Impressora A Aura não exige marca de impressora. A etiqueta sai pela impressão do navegador, na impressora instalada no computador. Pode ser impressora térmica de etiquetas em rolo, impressora de cupom de 58 ou 80 mm ou impressora comum, com folha A4 de etiquetas. Etiquetas Há modelos prontos para etiqueta de 33 x 21 mm e de 30 x 25 mm em três colunas, de 40 x 25 mm em duas colunas e para bobina de 58 mm. Para outra medida, você informa a largura e a altura, de 15 x 10 mm até 110 x 80 mm. Teste de posição Na medida que você informa, a Aura imprime uma etiqueta de teste com uma moldura. Se a moldura sair fora do lugar, você corrige na tela, e o ajuste fica guardado para as próximas impressões. Leitor de código de barras Com um leitor ligado ao computador, o Caixa lê a etiqueta e lança o produto. Sem leitor, você busca o produto pelo nome. Ver a frente de caixa → Navegador e internet A Aura funciona no navegador e precisa de internet. A tela de etiquetas traz as instruções de impressão para o Chrome: margens em “Nenhuma” e escala em 100%. Quanto custa A etiqueta já vem no plano Essencial Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Etiqueta de preço com código de barras Estoque com cor e tamanho Caixa com leitor de código de barras 150 notas fiscais por mês, emitidas no caixa 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas fiscais sem limite até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → Dúvidas sobre etiquetas Perguntas de quem vai etiquetar a loja Qual sistema imprime etiqueta de preço com código de barras para os produtos da loja? A Aura imprime etiqueta de preço com código de barras. No Estoque, na aba Etiquetas, você marca os produtos, escolhe o modelo e manda imprimir. O Caixa lê o código da etiqueta na hora da venda. A função está nos dois planos, a partir de R$ 89/mês. Meu produto não tem código de barras. O que eu faço? Na tela de etiquetas, peça para gerar o código de barras. A Aura cria um para o produto e guarda no cadastro. Esse código sai na etiqueta e passa a valer no Caixa. É um código interno, para uso dentro da sua loja. Produto que já tem código de fábrica continua com o dele. A etiqueta mostra o tamanho e a cor da peça? Mostra. Em produto com cor e tamanho, cada combinação tem a sua etiqueta, com o tamanho e a cor escritos. No Caixa, o leitor lança a combinação certa e o estoque baixa dela. Ver a Aura para loja de roupas → Dá para imprimir em folha A4 de etiquetas? Dá. Em “Minha medida” você marca que usa folha A4 e informa o tamanho da etiqueta e quantas cabem na folha. Para aproveitar uma folha já usada, você diz em qual posição começar e as anteriores ficam em branco. Preciso comprar uma impressora de etiquetas? Não é obrigatório. Com uma impressora comum, você imprime em folha A4 de etiquetas. Quem etiqueta muita mercadoria costuma usar impressora térmica de etiquetas em rolo. Antes de comprar etiqueta em quantidade, imprima uma de teste e passe no leitor. Mudei o preço de vários produtos. Preciso marcar um por um para reimprimir? Não precisa. Depois de ajustar o preço de vários produtos de uma vez no Estoque, toque em Reimprimir etiquetas: a aba Etiquetas abre com esses produtos já marcados. Ver o controle de estoque → Quanto custa imprimir etiquetas pela Aura? A etiqueta já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas fiscais sem limite e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e imprima a primeira etiqueta São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, mande a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=etiqueta-de-preco-com-codigo-de-barras",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20etiqueta%20de%20pre%C3%A7o%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20imprimir%20as%20etiquetas%20da%20minha%20loja.",
+  "/frente-de-caixa",
+  "/planos",
+  "/sistema-para-loja-de-roupas",
+  "/controle-de-estoque-para-loja-pequena",
+  "/comecar?de=etiqueta-de-preco-com-codigo-de-barras",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20etiqueta%20de%20pre%C3%A7o%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20etiqueta%20de%20pre%C3%A7o%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": [
+  "Seis etiquetas de preço impressas pela Aura, cada uma com o nome da loja, o produto, o tamanho, a cor, o preço e o código de barras"
+ ]
+}

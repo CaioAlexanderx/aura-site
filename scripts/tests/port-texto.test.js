@@ -105,21 +105,24 @@ const REDESENHADAS = [
   'quanto-custa-sistema-para-loja.html', 'como-emitir-nfce-mei.html', 'como-cobrar-fiado.html', 'erp-para-pequenas-empresas.html',
   // 19/12/2026: guia da reforma tributária (texto do Léo, parte fiscal revisada pela Célia, travado em texto-aprovado/)
   'reforma-tributaria-para-lojas.html',
+  // 22/12/2026: páginas novas de função (texto travado em texto-aprovado/)
+  'etiqueta-de-preco-com-codigo-de-barras.html', 'controle-de-estoque-para-loja-pequena.html',
 ];
+const FUNCOES_NOVAS = ['etiqueta-de-preco-com-codigo-de-barras.html', 'controle-de-estoque-para-loja-pequena.html'];
 const GUIAS = ['quanto-custa-sistema-para-loja.html', 'como-emitir-nfce-mei.html', 'como-cobrar-fiado.html', 'erp-para-pequenas-empresas.html', 'reforma-tributaria-para-lojas.html'];
 
 // A família comparação: texto travado, sem tela do produto, e a Aura sem ponto fraco em destaque.
 const COMPARACAO = ['aura-vs-nex.html', 'aura-vs-bling.html', 'aura-vs-kyte.html', 'aura-ou-gestaoclick.html', 'comparativo.html', 'melhores-sistemas-para-loja-de-roupas.html'];
 
 teste('lista de páginas redesenhadas é curta, explícita e só tem páginas que existem', () => {
-  assert.equal(REDESENHADAS.length, 31);
-  assert.equal(new Set(REDESENHADAS).size, 31);
-  for (const f of REDESENHADAS) assert.ok(COMPARACAO.includes(f) || GUIAS.includes(f) || f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f === 'aura-vs-nex.html' || f.startsWith('sistema-para-'), f);
+  assert.equal(REDESENHADAS.length, 33);
+  assert.equal(new Set(REDESENHADAS).size, 33);
+  for (const f of REDESENHADAS) assert.ok(FUNCOES_NOVAS.includes(f) || COMPARACAO.includes(f) || GUIAS.includes(f) || f === 'index.html' || f === 'planos.html' || f === 'comecar.html' || f === 'sobre.html' || f === 'contato.html' || f === 'sistema-de-crediario.html' || f === 'graficas-e-personalizados.html' || f === 'whatsapp-para-lojas.html' || f === 'segmentos.html' || f === 'frente-de-caixa.html' || f === 'emissor-de-nfce.html' || f === 'aura-vs-nex.html' || f.startsWith('sistema-para-'), f);
   for (const f of REDESENHADAS) assert.ok(PAGINAS.includes(f), f);
 });
 
-teste('37 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
-  assert.equal(PAGINAS.length, 37, PAGINAS.join(', '));
+teste('39 páginas públicas, todas com base gravada (e nenhuma base sobrando)', () => {
+  assert.equal(PAGINAS.length, 39, PAGINAS.join(', '));
   for (const f of PAGINAS) assert.ok(fs.existsSync(P.caminhoBase(f)), 'sem base: ' + f);
   const bases = fs.readdirSync(P.BASE_DIR).filter((f) => f.endsWith('.json')).map((f) => f.replace(/\.json$/, '.html')).sort();
   assert.deepEqual(bases, PAGINAS);
@@ -302,7 +305,7 @@ teste('segmentos.html: cada cartão repete o texto do mesmo cartão na home, e t
 
 // /frente-de-caixa e /emissor-de-nfce (07/12/2026): texto do Léo. Sem apoio contábil, DAS-MEI,
 // guias fiscais nem categorização automática (a Aura não vende isso).
-for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html', ...COMPARACAO, ...GUIAS]) {
+for (const pag of ['frente-de-caixa.html', 'emissor-de-nfce.html', ...FUNCOES_NOVAS, ...COMPARACAO, ...GUIAS]) {
   teste(`${pag}: texto, links, título, descrição e JSON-LD iguais ao texto aprovado`, () => {
     const aprovado = JSON.parse(fs.readFileSync(path.join(ROOT, 'scripts/tests/texto-aprovado/' + pag.replace('.html', '.json')), 'utf8'));
     const r = P.comparar(aprovado, P.extrairArquivo(pag));
@@ -345,7 +348,7 @@ for (const pag of ['comparativo.html', 'melhores-sistemas-para-loja-de-roupas.ht
 teste('redesenhadas: toda tela real leva o selo "Conta de demonstração"', () => {
   for (const f of REDESENHADAS) {
     const html = fs.readFileSync(path.join(ROOT, f), 'utf8');
-    const selos = (html.match(/>Conta de demonstração</g) || []).length;
+    const selos = (html.match(/>(?:Conta|Produtos) de demonstração</g) || []).length; // "Produtos": etiquetas geradas pelo app, não é tela da conta
     const molduras = (html.match(/<div class="fig f-[a-z]+"/g) || []).length // home: capítulos
       + (html.match(/<div class="tela t-[a-z]+/g) || []).length              // segmento: telas
       + (html.match(/<div class="hud-p"/g) || []).length                     // home: tela de comando

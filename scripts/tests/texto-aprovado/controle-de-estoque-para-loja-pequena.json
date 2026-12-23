@@ -1,0 +1,126 @@
+{
+ "pagina": "controle-de-estoque-para-loja-pequena.html",
+ "meta": {
+  "title": "Controle de estoque para loja pequena: sistema simples para usar sozinho | Aura",
+  "description": "Controle de estoque para loja pequena: cada venda no caixa baixa o estoque, a nota do fornecedor dá entrada na mercadoria e a Aura avisa o que está acabando. Funciona no celular. R$ 89/mês no plano Essencial, com 15 dias grátis, sem cartão.",
+  "canonical": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena",
+  "og:type": "website",
+  "og:site_name": "Aura",
+  "og:title": "Controle de estoque para loja pequena: sistema simples para usar sozinho",
+  "og:description": "Controle de estoque para loja pequena: cada venda no caixa baixa o estoque, a nota do fornecedor dá entrada na mercadoria e a Aura avisa o que está acabando. Funciona no celular. R$ 89/mês no plano Essencial, com 15 dias grátis, sem cartão.",
+  "og:url": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena",
+  "og:image": "https://www.getaura.com.br/og-image.png",
+  "twitter:card": "summary_large_image"
+ },
+ "jsonld": [
+  {
+   "@context": "https://schema.org",
+   "@graph": [
+    {
+     "@type": "WebPage",
+     "@id": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena#webpage",
+     "url": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena",
+     "name": "Controle de estoque para loja pequena: sistema simples para usar sozinho | Aura",
+     "description": "Controle de estoque para loja pequena: cada venda no caixa baixa o estoque, a nota do fornecedor dá entrada na mercadoria e a Aura avisa o que está acabando. Funciona no celular. R$ 89/mês no plano Essencial, com 15 dias grátis, sem cartão.",
+     "inLanguage": "pt-BR",
+     "isPartOf": {
+      "@id": "https://www.getaura.com.br/#website"
+     },
+     "about": {
+      "@id": "https://www.getaura.com.br/#software"
+     },
+     "breadcrumb": {
+      "@id": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena#breadcrumb"
+     },
+     "primaryImageOfPage": {
+      "@type": "ImageObject",
+      "url": "https://www.getaura.com.br/og-image.png"
+     }
+    },
+    {
+     "@type": "BreadcrumbList",
+     "@id": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena#breadcrumb",
+     "itemListElement": [
+      {
+       "@type": "ListItem",
+       "position": 1,
+       "name": "Início",
+       "item": "https://www.getaura.com.br/"
+      },
+      {
+       "@type": "ListItem",
+       "position": 2,
+       "name": "Controle de estoque para loja pequena",
+       "item": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena"
+      }
+     ]
+    },
+    {
+     "@type": "FAQPage",
+     "@id": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena#faq",
+     "url": "https://www.getaura.com.br/controle-de-estoque-para-loja-pequena",
+     "inLanguage": "pt-BR",
+     "mainEntity": [
+      {
+       "@type": "Question",
+       "name": "Qual é um sistema simples de controle de estoque para loja pequena, fácil de usar sozinho?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Aura é um sistema de controle de estoque para loja pequena. Você cadastra o produto com nome e preço e vende pelo Caixa, que baixa o estoque a cada venda. Quando chega mercadoria, a nota do fornecedor dá entrada. O plano Essencial custa R$ 89/mês, vem com 1 usuário e funciona no navegador do celular ou do computador."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Já tenho os produtos numa planilha. Preciso digitar tudo de novo?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Não precisa. A Aura importa planilha em Excel ou CSV e tem um modelo para baixar. Antes de gravar, você confere o que vai entrar. Se preferir, mande o arquivo pelo WhatsApp e a equipe da Aura faz o cadastro para você."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Dá para controlar o estoque só pelo celular?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Dá. A Aura abre no navegador do celular, sem instalar programa, e precisa de internet. O cadastro, a entrada de mercadoria e a venda no Caixa funcionam na tela do celular."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Funciona para roupa e calçado, com cor e tamanho?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Funciona. Você marca as cores e os tamanhos do produto e informa a quantidade de cada combinação. Na venda, o estoque baixa da cor e do tamanho vendidos."
+       }
+      },
+      {
+       "@type": "Question",
+       "name": "Quanto custa o controle de estoque da Aura?",
+       "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "O estoque já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas fiscais sem limite e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão."
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "texto": "Aura Controle de estoque · Loja pequena Controle de estoque para loja pequena, simples de usar sozinho A Aura é um sistema de controle de estoque para loja pequena, no navegador do celular ou do computador. Cada venda no Caixa baixa o estoque, a nota do fornecedor dá entrada na mercadoria e a Aura avisa o que está acabando. O plano Essencial custa R$ 89 por mês, com 1 usuário. Criar conta grátis Chamar no WhatsApp 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Veja por dentro O estoque, como está no sistema A tela do Estoque mostra quanto vale o estoque a preço de custo, quantos produtos e quantas unidades a loja tem e quantos produtos estão com estoque baixo. Em roupa e calçado, cada cor e tamanho tem a sua quantidade. Os números do estoque e os alertas de estoque baixo Conta de demonstração A quantidade de cada cor e tamanho Conta de demonstração Como funciona no dia a dia O que você faz e o que a Aura faz 1 Você cadastra o produto com nome e preço Nome e preço bastam para o produto entrar. Código de barras, custo, cor e tamanho você completa quando precisar. 2 A mercadoria chega e entra pela nota Em “Chegou mercadoria”, você escolhe o arquivo XML que o fornecedor manda junto com a nota. A Aura lê os itens e você confere. A entrada soma a quantidade, guarda o custo e cadastra o que for produto novo. Sem o arquivo, você digita os itens. 3 Cada venda baixa o estoque Vendeu no Caixa, a quantidade sai do estoque na mesma hora. Em produto com cor e tamanho, a baixa é na combinação vendida. 4 A Aura avisa o que está acabando No cadastro, você diz com quantas unidades quer ser avisado. A aba Alertas lista os produtos que chegaram nesse número e mostra quanto custa repor. O que vale saber antes Quatro fatos sobre o estoque da Aura Etiqueta com código de barras Do mesmo cadastro saem as etiquetas de preço com código de barras, e o Caixa lê a etiqueta na venda. Ver como imprimir etiquetas → Custo de cada fornecedor Cada entrada de mercadoria guarda quem vendeu e por quanto. Assim você compara o custo do mesmo produto entre os fornecedores. Loja que ainda não contou o estoque Dá para vender antes de contar tudo. Ligue “Vender sem estoque” em Configurações e o Caixa vende enquanto você lança as quantidades. Nota fiscal na mesma venda O Caixa emite a nota fiscal da venda. São 150 notas fiscais por mês no Essencial e sem limite no Negócio. Ver o emissor de nota fiscal → Quanto custa O estoque já vem no plano Essencial Você testa o Negócio completo por 15 dias e escolhe o plano depois, já sabendo o que usou. Essencial R$ 74,17/mês no plano anual, ou R$ 89 no mensal Estoque com cor e tamanho Entrada pela nota do fornecedor Aviso de estoque baixo Etiqueta com código de barras Caixa que baixa o estoque a cada venda 150 notas fiscais por mês 1 usuário Negócio R$ 140,83/mês no plano anual, ou R$ 169 no mensal Tudo do Essencial, e mais: crediário (fiado) com carnê notas fiscais sem limite até 3 usuários loja online O anual é cobrado mês a mês, sem fidelidade. Comparar os planos → Dúvidas sobre o estoque Perguntas de quem cuida da loja sozinho Qual é um sistema simples de controle de estoque para loja pequena, fácil de usar sozinho? A Aura é um sistema de controle de estoque para loja pequena. Você cadastra o produto com nome e preço e vende pelo Caixa, que baixa o estoque a cada venda. Quando chega mercadoria, a nota do fornecedor dá entrada. O plano Essencial custa R$ 89/mês, vem com 1 usuário e funciona no navegador do celular ou do computador. Já tenho os produtos numa planilha. Preciso digitar tudo de novo? Não precisa. A Aura importa planilha em Excel ou CSV e tem um modelo para baixar. Antes de gravar, você confere o que vai entrar. Se preferir, mande o arquivo pelo WhatsApp e a equipe da Aura faz o cadastro para você. Dá para controlar o estoque só pelo celular? Dá. A Aura abre no navegador do celular, sem instalar programa, e precisa de internet. O cadastro, a entrada de mercadoria e a venda no Caixa funcionam na tela do celular. Ver a frente de caixa → Funciona para roupa e calçado, com cor e tamanho? Funciona. Você marca as cores e os tamanhos do produto e informa a quantidade de cada combinação. Na venda, o estoque baixa da cor e do tamanho vendidos. Ver a Aura para loja de roupas → Quanto custa o controle de estoque da Aura? O estoque já vem no plano Essencial, que custa R$ 89/mês, ou R$ 74,17/mês no plano anual. O plano Negócio custa R$ 169/mês, ou R$ 140,83/mês no anual, e acrescenta crediário, notas fiscais sem limite e loja online. O anual é cobrado mês a mês, sem fidelidade. O teste grátis é de 15 dias, sem cartão. Abra a conta e cadastre o primeiro produto São 15 dias grátis do plano Negócio, sem cartão de crédito e sem fidelidade. Se quiser, mande a planilha ou o XML da nota do fornecedor e a equipe da Aura cadastra seus produtos. Criar conta grátis Chamar no WhatsApp",
+ "hrefs": [
+  "/comecar?de=controle-de-estoque-para-loja-pequena",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20controle%20de%20estoque%20do%20site%20da%20Aura%20e%20queria%20entender%20como%20funciona%20o%20controle%20de%20estoque.",
+  "/etiqueta-de-preco-com-codigo-de-barras",
+  "/emissor-de-nfce",
+  "/planos",
+  "/frente-de-caixa",
+  "/sistema-para-loja-de-roupas",
+  "/comecar?de=controle-de-estoque-para-loja-pequena",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20controle%20de%20estoque%20do%20site%20da%20Aura%20e%20queria%20tirar%20uma%20d%C3%BAvida%20antes%20de%20criar%20a%20conta.",
+  "https://wa.me/5511956305269?text=Oi!%20Vim%20pela%20p%C3%A1gina%20de%20controle%20de%20estoque%20do%20site%20da%20Aura%20e%20queria%20falar%20com%20algu%C3%A9m%20da%20equipe."
+ ],
+ "alts": [
+  "Os quatro números do Estoque da Aura: R$ 55.889,89 em estoque a preço de custo, 108 produtos, 13.032 unidades e 23 alertas de estoque baixo",
+  "Cadastro de uma blusa na Aura com estoque por cor e tamanho: rosa, preto e marrom nos tamanhos P, M e G, cada combinação com a sua quantidade"
+ ]
+}

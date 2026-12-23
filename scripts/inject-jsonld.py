@@ -206,9 +206,12 @@ def extract_faq(src):
     return items
 
 
-FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html", "frente-de-caixa.html", "emissor-de-nfce.html")
+FUNCAO = ("sistema-de-crediario.html", "whatsapp-para-lojas.html", "frente-de-caixa.html", "emissor-de-nfce.html",
+          "etiqueta-de-preco-com-codigo-de-barras.html", "controle-de-estoque-para-loja-pequena.html")
 # migalha escrita pelo Leo, quando o comeco do titulo nao serve
-MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.html": "Emissor de NFC-e"}
+MIGALHA = {"frente-de-caixa.html": "Frente de caixa (PDV)", "emissor-de-nfce.html": "Emissor de NFC-e",
+           "etiqueta-de-preco-com-codigo-de-barras.html": "Etiqueta de preço com código de barras",
+           "controle-de-estoque-para-loja-pequena.html": "Controle de estoque para loja pequena"}
 # guias no desenho novo (07/12/2026): a migalha e a do Leo
 GUIAS = {"quanto-custa-sistema-para-loja.html": "Quanto custa um sistema para loja",
          "como-cobrar-fiado.html": "Como cobrar fiado",
